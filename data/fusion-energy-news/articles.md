@@ -1,8 +1,38 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-11-28T12:44:58.396848+00:00 · 50 articles_
+_Last updated: 2026-11-28T21:35:26.260072+00:00 · 50 articles_
 
 ---
+
+## Fusion CX Limited (FUSIONCX.NS) interactive stock chart - Yahoo Finance UK
+
+- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE10NHpHOVF1djhCRnlqSUppcTc4Ny1PUFZQSWx4ZVQxbE1DdndGOEVFenV3a1lCTk94SFpzdnkxRUhUUVlfTlZNWHh0OTRLMTNnMTVvYTU1YW5xWlRqYzJlUkZ0aw?oc=5
+- **Source:** Yahoo Finance UK
+- **Published:** 2026-11-28T18:20:37+00:00
+
+## Bhubaneswar: XIM University Celebrates Foundation Day - KalingaTV
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxOVk40eTJCRVVQZTJqZk5wTmJaNkxmaEJmRDZEUTFkZHZZSFA3WlpFMWN6bVVVX3ZKYmRva25lRnIyalBuR1lVTU96UUg0UVNkVGNsajh2aHV4RDIzZ3d0dVU1WFM3bHYtdDVGQk9sS3E3Sm1GTzV3dTdqaUZhQTZad3FKWWI5X0xieXc?oc=5
+- **Source:** KalingaTV
+- **Published:** 2026-11-28T16:06:06+00:00
+
+## How fission fuels the grid as a giant teakettle - Concord Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTFBKOHdPcG56cVRxQ0Y1ckF3NzRjczFiVHFpTUpEdWJMQkdTbG9FalZFbm1sZ0R6X3lXdHRwTXEzbkNWR0NMRWw4ckhCUlVQbnd0T1dtcGRTZms5V1l0U2FXLXpYZjB4d1VNcGxPdnBXdTRwTFRU?oc=5
+- **Source:** Concord Monitor
+- **Published:** 2026-11-28T15:00:00+00:00
+
+## xFusion FusionServer V7 Architecture Breakdown: Thermal Design, Power Efficiency, and Scalability - mykxlg.com
+
+- **URL:** https://news.google.com/rss/articles/CBMipAJBVV95cUxPZl80Vm9zMVphdS1KNlpLcHYySXNRTlV3Tk5XamFRNmhQR1E4QVdKMUtEVU55enhjMVhjTWJSOW1pMlgzN2FZVWZVSFhETDRidURnQ004cjM5M2VFQjVXX3NWZ25sOUgtdUE4T2drWFRDT1J2cE9YSnhld3ZKQk92bXRJaUEyX21KRVQ2Z2J4bUpyaDV0YWcxT2NIV1NkbFNCUjdBYzRXOHUwd1N4ZHdyNjNxQy1jY3JKeldlZzFDZkRoYkg1TWg0TW1mX3JDR0lvR1FZNEoyOEJESE55Q0hnQ0xWbXVnNmJDQlhlRFdCYWtvelVWSlo4bGpHMGZJZXdDSlVucTZwd253eGZzTzZWZzB4ei1rMnFVZW0tWFV3S055cmtK?oc=5
+- **Source:** mykxlg.com
+- **Published:** 2026-11-28T14:55:02+00:00
+
+## XIM University Foundation Day Oration 2026 - India Whispers
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxQTExrWW81d1ltM3FNdnlCSXo3UlpyOHV0LWM1VmVYQVJZeWRZbkQ3MDJrSHpJdXpuWFpsT2VVR29LQlpjOTU3YlFubnNjcm93RDE5Y0ttS1pIMUg5SVpaUU1meHQ3T0dLbDdEVmNVRVJPUGNkaGRubWJNd20tZ3I4REM1WDR1Nk0?oc=5
+- **Source:** India Whispers
+- **Published:** 2026-11-28T13:54:53+00:00
 
 ## Inside the race for control of NASA’s Jet Propulsion Laboratory - Los Angeles Times
 
@@ -273,33 +303,3 @@ _Last updated: 2026-11-28T12:44:58.396848+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxONVVORHBCUWhPMVVfOU1UY1JpX3lkRkxBS01ZRW5qVWo1aGZzSWRlWnFKTGd0SEV6emgzeUNXSEhQNXhraUJTenJydnVGWG10aXNNOEdqdTFXb2JZMHN2c1pIN2hVS1ptN014YmhxbWt2aHNxMXBlYVMzbUZxQTZDcDJEbVJYTkFsMFZleTlB?oc=5
 - **Source:** Yahoo Tech
 - **Published:** 2026-11-26T18:47:24+00:00
-
-## Fusion Startup Starforge Wants to Sell Reactors, Not Electricity - Business Model Analyst
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxONkg4NVNjdWJoWXlhOEhfcDBSTGJjMmZYVTE4bDBnYjFpQlBycGd5V0xrTjNKQUlQRXVkMXF6ZFFjQ3l0eEd5WVREcUM0cFp0OVZ3VUh2a0VkeEZqTDhzT1B6ZXNpeDF1RUkzSndFZHQ3LWt5c3Q2eG5NZl95c2hqZEpwQl9OUUU?oc=5
-- **Source:** Business Model Analyst
-- **Published:** 2026-11-26T17:17:33+00:00
-
-## Japan’s Nuclear Restart Programme Hits Snag With Delay At Kashiwazaki Kariwa-7 - NucNet
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkFFek03WFQ5elRibWhtRkZGS1hTZ2VSZDVzTlJ6QUd6STlZaE1FN3Nwc2w0T09GeUpXSm5mTmJQa2ZSTzBkdkh6dERpQ3I1LUp3YlRXTWRLQ3Z4TTFOcmxFSWFUM2dvTGNmYXFwdE9CdmxBdlAtM0h2b0FMRnUwR2hGSnVKR0ZqbVdkbGVGVzFmeTludmlVSlpGYXR2VUhCVy1ud0ZSaERyQnFoWS0yMFpES2RENkk?oc=5
-- **Source:** NucNet
-- **Published:** 2026-11-26T15:35:54+00:00
-
-## Top Cleantech And Energy Startups In Sweden To Watch In 2027 - TechRound
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ2w4Q2RCaGJkaUpwS1F1WXdGalBkRDVjLUcwSmNxdGNkekRxdmhEQTZLY2R3bmRIU2pYZ1h3bTVsZTFDZG9rbXlESzZIV0tPWWNfNmdhRHVfeDhhai1kXzgyNlBQY1Ewd01vQ0kyODJQcGdObWlRZWtrQlBPdEJob19kTHMtNnZqWjF0OHo5QVE1bzFI?oc=5
-- **Source:** TechRound
-- **Published:** 2026-11-26T14:40:47+00:00
-
-## Japan's METI awards Kyoto Fusioneering-led consortium up to JPY 23.3 billion for tokamak fusion power demonstration - Energies Media
-
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTFB2QzlvbVlRMXcxOHFyVmJOd3dYX0RRVnQ4c1ZtdzM1cEdnTUlWaXZSWE1GSjdvZkh4LXc2NDJSZHpKQk9TLTBkNGIwQVZaRENsWkpnLW1MWFFYcFpfZXpaTno2NjluWkw5bDFHSF9TLWg0UQ?oc=5
-- **Source:** Energies Media
-- **Published:** 2026-11-26T14:37:20+00:00
-
-## Will the Democrats defend US science against Trump? - Science|Business
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxNeElLWWdIeE0za2NJWlNWQ1g2V29LNWlqbGVXSUlYckNlandodDhQYzM1UDBJcll5WlpRUk5sczF5YU1kS0tnbnptdktFRHZ6Q21jbEpEV0Y4R054LXJ0LVVPNGJiaWlRd1BFWmNtZlFVYlJ1cHgtNS1zVnFzNGx5VHRiR3NZQQ?oc=5
-- **Source:** Science|Business
-- **Published:** 2026-11-26T13:43:43+00:00

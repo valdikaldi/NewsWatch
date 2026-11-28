@@ -1,8 +1,14 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-11-28T12:44:57.186297+00:00 · 50 articles_
+_Last updated: 2026-11-28T21:35:19.518162+00:00 · 50 articles_
 
 ---
+
+## OpenAI Countersues Apple, Accusing It of "Coercing and Threatening" Suppliers - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUpfSnBiS0ptOWFOeFBFM2E0THJiRnpMMm5ydktKbnR3R1lVXzZUNGxiaVpyM2FUbkJPNENqaFRPMnk3dzFsVXZHeTlTYUN1bEpNS05EeDJOSF95SFNMOHAwQWZZLVpFQmJfNS1MQ1Rrcl9sZm1KTGNjcEpzajByNTM2TmlydkRlYm5BdTNnbUt0Q1o4QTZ4WWRyRHExQlFEVERvWTNiTnZLS292WU1nd0F1M1NiOC1ROVE?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-11-28T12:57:00+00:00
 
 ## Form 144 APPLE INC. For: 28 November By Investing.com - Investing.com UK
 
@@ -297,9 +303,3 @@ _Last updated: 2026-11-28T12:44:57.186297+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQcERpcHVBMy0zZTlJcDlBU0NQbkh5aVRVM0x3TWJNcGdDX2tmREEySy1PS2hWZWNKakM3MXJ0VjVXc2ZPM3QySFhHTWVlRTAzYjdiS3gycU9jUEp5UXpDUmlLUkVGS3MyOWM5bW5pZUpzMFBxZGFBdEJwc0NKa0JPVHFrNnZDdjBrbGRiMmNQSV9HQ3ZlY1JyUi1pWW81QmlKY2lOeDBZa2xuZWJQWHo0djZKbGZKSGNQcjJyYTFUMHhTck5D?oc=5
 - **Source:** MarketBeat
 - **Published:** 2026-11-26T10:19:42+00:00
-
-## Apple Inc. $AAPL Position Decreased by VCI Wealth Management LLC - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN3RybWNYZkJyM01yWE9DMWY3YjViLVdBVG9aMEFyMVItd2JIOXNZRkk4S3BwdUJMRmFZSkI0TnFWZm9OeEJMbS1EbFN2WC1oMVRpZTBEM1RyME9uOU1VTjQ3RVBXSktMcEhjdzhDQXpDYXVnbkhYU2VoNnlZQi1oRWthbnJORDY1Ym9NUTRKbm5rdzNubFVGYmRnSUpWaTNTQl9Pa3dIaEw0MS05Zmt0YWdmb01FNDZDYVNMaHFjblE?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-26T10:19:41+00:00

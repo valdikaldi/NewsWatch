@@ -1,8 +1,116 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-11-28T12:44:58.053455+00:00 · 50 articles_
+_Last updated: 2026-11-28T21:35:24.120840+00:00 · 50 articles_
 
 ---
+
+## 4-Day Kayaking Tour in Hornstrandir with Transfer from Isafjordur - Guide to Iceland
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQd2ZGQXFrdVRSTEVLTEpVRVNuNi1PVm9LTGI3aXRmamxuaEdYX0FwM0ZuY3lYbmZRQjNpbnpuYl9EN3BSTWdxeFlNVnhwVnpRS1BCemtvY1c4azNvbmJldU1Ock0wbkduMHRlUV9GWEgtRlFoZnl4RUh4S2ctUG1QLQ?oc=5
+- **Source:** Guide to Iceland
+- **Published:** 2026-11-28T19:35:15+00:00
+
+## Iceland Joins Nordic-Baltic Push for Digital Sovereignty - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTZ1S2U4eXd6SHVweDg4SkpVeDFfWk5xc09LZHhTejdkSHFBdE5wbE53SDNSZ1I0NThpT2xpUE1ad3dpZlJ5cUlRYXE5T3VUNWZmaW9nQ0xRMGxCcUtVY2ZzdGtfVDZYYU1GU3VVclNXYV9iWUNPLWFlbmJTMlhVRk1RM25SMHBfTFE?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-11-28T19:00:02+00:00
+
+## Veðurstofa Íslands | Icelandic Meteorological Office - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMiPEFVX3lxTE8zdk9WTXUwY3NRTHdmTTNHVXZIWW1ZYV9PSUJEU0xfQUw5aHJXR2dPd0xCdFFmMmxHQkY0Zw?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-11-28T18:53:02+00:00
+
+## Iceland v Luxembourg - Kayo Sports
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxONkFjX0pYQUx0NGFMU2VZeUNzUUFidDNDN2kxLW9MN0Zxb1c2ay16cFp5cDNfU3dESUREMndaUzU5V29LSFNNRlU3RUVFam9VNEh2aEhtQnA5T0w5S0Y4bkl1SVVyNEZNc3NkZ0x4S0RnRkJsaE9kTU1ZclU5UktjUzcwbmhiTTdodFFrbngzbER4c1RmT0hmR0RFT3hra3dscVlSVW0zWHhCclJla2dWR1gwX3d2dw?oc=5
+- **Source:** Kayo Sports
+- **Published:** 2026-11-28T18:50:41+00:00
+
+## 2027 Arctic Circle Assembly - SDG Knowledge Hub
+
+- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Tc1dLanpRNUt6UVRqbDdkNUdPYklzbjdPRkRPM1N5eXBHTmFKb2F3N2w1aHdpTEFGd2o3eWJKXzdQSUg4UDBTMHJJOHQ5T2xBck1haFdXaHU0R3FyaGswTHJycENyZ0k?oc=5
+- **Source:** SDG Knowledge Hub
+- **Published:** 2026-11-28T18:29:55+00:00
+
+## Bardarbunga - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mLWs2WEZvYlZQaHdNVnR3UHg2RHlZOTQwVDBGQ1A4N1IxTWF3U29RT3RFU0d4VER6b2NYNGphVGhPR3FyYldfNG1BZHAwYm9LMW84QzgwaWRicGlPUlE?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-11-28T17:43:01+00:00
+
+## Iceland wedding called off three days before the ceremony explained - Attack of the Fanboy
+
+- **URL:** https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRmlET1pHQ29OUXgteUhiX3FpclQ5LVliRkIxZ3gxc2FfcXZFWXpyYndRX2Q2UDFCTVpNWUpiSkk4NUlpb0d6Y1h5QUVkOW1BWVV0dU1nVER1aU80VkMwZnVRMklxSlU2aUxzM29MRFZiRnJON1ROYjYweXRKZDhTNHpWMGU5MDBnS1dHazJLTDRTWHNwT0h4ZVdMMVVzSEtTSUZSYVJkRnFLTDM4dDNCTnhGYlc1MW5oTHpfNGlnNHpqTWYybGV4dzBGc2FDRkQ0UG5zUjdiWW5MLUU2TEtlSDlXc3BoMUdvTjFZNDRfUUdReUd3N3F4TlV4QQ?oc=5
+- **Source:** Attack of the Fanboy
+- **Published:** 2026-11-28T17:30:00+00:00
+
+## Turkey vs Iceland Live Stream & Tips – Visitors Underestimated in the FIBA World Cup 2027 Qualifiers - FreeTips
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxOOG9wVElUWDBOdHV6aXZLLVRxMFdsSnlhVTkxRFlTdXZZX19mOUFOYXg0eDJxZ3NzaF9jS0xGZU9ncjlrVW5CZ2o4dVRGcUFyeGNVNF9RcEllQ0toQV82THE3UnJKVVRuWmJqakVsTkRLcDFENlBBRUJhZ0dKLXdHTVNtOEJIeTg?oc=5
+- **Source:** FreeTips
+- **Published:** 2026-11-28T15:45:05+00:00
+
+## Minor mag. 1.8 earthquake - Iceland: 43.2 km NNE of Hellissandur on Saturday, Nov 28, 2026, at 02:27 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxNOXhpVlBLSG5rU2gxSzViSVIyOWozNDdzZ0RhQTUxOFRrTk83dXNaQURfWHI5RjNOZ09kYmNUYzhSX2Y2c0g5cTJzRllobjlqZDRqd191c2ZZQUE0Z1Nwal9TV3I2aUhYUkptRTA0N0g3dmRDYk96cXJXMzlCZ2UxZ0tTMm51eXNWUVl5UEotZHNybDU3N2dsdWswRUswOUFRV0NVSGhpT0tzbUVhQlk2akw1T3pPSXd0dmdNRlhSOE5nNUxh?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-11-28T15:27:48+00:00
+
+## Alan Carr 'heartbroken' as he 'had to call it a day' on bucket list challenge - The Mirror
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxNZFBjcGw3WnlBTUdWU2NaQndPZmFadFQtbE1kaUsyRmxqVGd5dU43MGdwUl9GdGItYnhJRmNrVjQwcHZtSmFOQXRDMU92TUdKeS15c3JiV18yOEc1Q0FMZXVVYTFSRE1tUEEzNG9XVkdQcWZKd2N5dlA1ZVZvYzBNUFZpdlpLUdIBhgFBVV95cUxNZFBjcGw3WnlBTUdWU2NaQndPZmFadFQtbE1kaUsyRmxqVGd5dU43MGdwUl9GdGItYnhJRmNrVjQwcHZtSmFOQXRDMU92TUdKeS15c3JiV18yOEc1Q0FMZXVVYTFSRE1tUEEzNG9XVkdQcWZKd2N5dlA1ZVZvYzBNUFZpdlpLUQ?oc=5
+- **Source:** The Mirror
+- **Published:** 2026-11-28T15:03:00+00:00
+
+## Saturday Storm Warnings Put Northern and Eastern Roads at Risk - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0RXY2M5bDNjVGVDLUFlSVcwM0JhcUdSZWNibFpfcWRJWlBkejFnTV8tdDZWV3daTjgxa2w1VzVib0IyTE9IbHVNRHFBZkFEQWd4TXNiR2U1OURDYW93bDY2WEptWC1Cd1FRMWFTOFpKTmNBMUxwYVlNM2E2UkRldU1BWUM2RFJJNkdQVHBJMA?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-11-28T15:00:42+00:00
+
+## A Lufthansa Boeing 747-8 from Frankfurt to Miami just diverted to Iceland - airlive
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPdEhkY19UU0NlSlFkaHQ1YkNfcV83STFiYVBXZWpUQUFrUnptRUdtV0tFdVFtSlBMVUtGU2l4aEhqQkZEMlMyQlVsREZ6cWwyX0R5eGMxZXRERC1BV0pPMUNJc0E3ekVuUGlCOVFTNE5LZTFVaUY5alpmd0JaeWxDOFZuNXhXOVY0VVAxVzBsZ3I0WkhuNGkwUmdNM2M4LS1Pc0twRl9wb3J6NC0wZ2tn?oc=5
+- **Source:** airlive
+- **Published:** 2026-11-28T14:57:22+00:00
+
+## Tragedy in Iceland: goalkeeper Ingvar Jónsson, Euro 2016 hero, dies ᐉ News from Fakti.bg - Sport - Fakti.bg
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxNQlRxNWpYbnhULVZINVU5M1ItYjlhc2JYbWJjTG1KTzgxdFhIVGdNckJEeVBGNnBTVFF3YU03a0Jla0NBcTdJaFcwaXlyc1daamNRUDhXNUx6ektucjhuMC10RkM0WTRKQTNwUGc2Ni1MVXBnYTB2NGRad3BHS3hXQmFsX004VFRFVkNfc2pvUWM0V0RHQ1VtNm1BVDUwYlU?oc=5
+- **Source:** Fakti.bg
+- **Published:** 2026-11-28T14:41:00+00:00
+
+## Minor mag. 1.4 earthquake - Iceland: 3.9 km NNE of Eldey on Saturday, Nov 28, 2026, at 02:27 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2Fob3JOUWYzdjdkS2FIREIxNEMyWEVSd1RZSmFrNGNraGE3aWV3dDRIWlViaU1UeExSakw4cXlkM2E1d2dyRVlqUUpGNVNwZ19xeFhaQlNHWWxnU1Zfd0h6dEhTbE5YRGlnTFlRN1FDOU9LZ09zMG44d0QtVk1BekhQY2tBQzhvZGpSUkZweGhBR2hkQmh3SjU0QWs3UVdSLUFRdU9mSzJmQlpVNzdUd255MVRMbFpZeFE?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-11-28T14:33:00+00:00
+
+## Minor mag. 0.3 earthquake - Iceland: 2.8 km SW of Hrómundartindi on Saturday, Nov 28, 2026, at 01:50 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQOWFmOTBKWHBBVmNCRi1fSDJKdTR6ZVNITGtnWThMZXB3SGc5TW41bU9uV2pCRGkzeDk1cDJDYVY3bHdvTVpaN2FNTlM4WjdZTlUxd1lmX0hDd1RtdFh1MzNzVFl4Y0Z3ZGFWSEU5NW1MWGZpWGkxMjVaSEM5VXdCdmF1X2hpTUwwN3lJbGVTYVlYRm9sTVRqdlJ1N1R1LUFENC13M0pGdlZrZ0c1UlR1djl1SFk0cUpTWDMySG15WVc2UmIz?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-11-28T13:57:00+00:00
+
+## Iceland confirms 'boost' for shoppers over age 66 with 4,100 helped so far - Birmingham Live
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlJ5azVnUk1CdWxuaGcxc2dMMWg2ZGlEVF9hQkFmVGwxb0J5MUxvM3IwWXNVaUFfbWt4eXJmMmRQdWgzTUtMWmJVZlFXQUZIMk1UcXNLTnpBMk5adXJVeHBsTVA0ajZ3OFNpRndVX0JTUTNYcnJnZnBUS0dNLXFKUTd4SXFRWmJscmRoUVk4ZjNMRTFKbmxtTEZMSU_SAaIBQVVfeXFMTVk2WnI0ck91WlJ1UlJUR1QwX3dEaEItV2xScENPMEtKN2R3bXVPNzlQSkQ0RVRWR1R1cFRrbnZvQnEybFVqSDJZbDEtRkJVa1dsdGdHcm5PRVR5UVEtSnFSZEZJenpvYmtmc1BPWVk5V2pfSkp4ejNuZC1nNUJwTjZKRy1Qal84d2lTTk5TMzFtODhNTDBSYllKYnlhZmRkd1ln?oc=5
+- **Source:** Birmingham Live
+- **Published:** 2026-11-28T13:41:00+00:00
+
+## Iceland’s Services Surplus Hits ISK 159 Billion - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE1iQTllc09UbXRJUG9OTWtOWkZVSjhuNEZ5amd3dHNyVTkzRU9obk84SHZ1WGdmQks4SGZpcllpcWNxZTFXVFFpT3BCNlV5ZU5kc19ZSHo4WXV1elhhWDQ1MENLYUR4dE9UQ3Z6Vm1vekIySVUxSW1FY1lZTTBQS0U?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-11-28T13:08:32+00:00
+
+## Nearly Three in Four Young Icelanders Live With Parents - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxOWEstOVFTX0M3UFZBT3VBaGRZcHVCcDIzTEwxUkpITkxEQjB3SjNnMFBLSno3dVJJVGpxQ3I4MGtiTDVnUHdyNDR5bHd0ZUlFUjRaLUFtbmpybk9WUE5nUFBoeHg2VWJCc3g0eE5HSDBlN0htTktjZFRLd1dvT2NOTlhLdw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-11-28T13:05:26+00:00
 
 ## Iceland's Ambassador: "Russia continues to be the most direct and significant threat to the security of the North Atlantic" - Diari ARA
 
@@ -195,111 +303,3 @@ _Last updated: 2026-11-28T12:44:58.053455+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGFQazlkT0JBajZhOExLeWpYZTlIenQ3akFLMnlJWFNrWm5qSWNIcDhQWDEyQlFvVHhFZDRUcDRwejZPUUR6Y2N3ODFBdFItaDc1dUtrRnF5US1sMUhZOGVKSGlwa2xOZ1BFd2dnR2VJRWFRelJ2b2FrTEZiUWk0Q21DYmhFMlFRc1YtdzRQaDQxMmFscDhHcUZYaHA?oc=5
 - **Source:** TOD
 - **Published:** 2026-11-27T16:15:18+00:00
-
-## Plumstead supermarket welcomes customers back after major makeover - London Now
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXhSeFZCaHVRTUxvSURkQUJHV2ZEX3hoWkx2dmFqTFRuZF9od1hmbFM1Z0hlOHItSVhXa2xzcGpkSHo1eUlzTmRaVEVvRGFlNGpKUU04QnJDZ2pIWDVsdXd5bnQ2OTBhQzhXQXN4OV9nTi0wcE84ZHo2Sk9ZUlBscVdWRS00WlJnREE0cWdYRUZXY00tOHZXX3ExQQ?oc=5
-- **Source:** London Now
-- **Published:** 2026-11-27T16:00:00+00:00
-
-## Reykjavík's computer systems under intensive monitoring - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxPckxGNVFhWDMwc1BXRF9qOFpKT0V5X0oxX1NkQWdNdmJKR1lQMXBLdzZ6RWdxdlJBclh6T0NJRzVFNnBQT0Y4MFlPZUxWMTZaUjVlUU5IdDJlNWhyanZ0VW1wMmFjWHZSS0NsNzd3YWtrQ01iY2t6cENmV1YtM0dvdEd1cjFnNktJY3BrOFR1Q1Zub29HM3ZZZjdYaXVQeDlSamVZVGx6bFFWemktOHV4Wk1LcTg4VUFlNUc4?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-11-27T15:52:00+00:00
-
-## Minor mag. 0.7 earthquake - 3.1 km ESE of Bláfjallaskáli on Friday, Nov 27, 2026, at 01:17 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQOWo3QVBPWkZUREN2YVItMjdyV3RDbld1MUFJektZNGx2MlVuM1o5TE9nRzRpUVhxN24wVE1rdkRoVlJ0Y1R1Z0ltOWh2bW9VZUhLVkFoa1FCSy1lRGV0Ri1MbDdpazQ2SDhVRzNGdTR2NGhWeGYyVE8zWG1rLWF4SlFGbndNYXRJWnh6Z2x0NmxkOHpSVG9KMFc3SkNGblZSaGNYSVhVcHp0c18weDRQVXB1RVNjVE5kczRzZ29IZnNjOWdEWkE?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-11-27T15:06:39+00:00
-
-## Iceland's Ingvar Jonsson dies: goalkeeper was part of Euro 2016 run - LiveScore
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUzdqY3FYakgzT041dWpFbk85dnNVMEZET29URllzUmNXOXQzeVpaeEdWSk9tMEtZdng3NmFfMWV6b0k4SEVfR2tYZGlDelNrRVZ4alJGZ2hUU3NmVHNxOEU0aTNaRWI4WE94LW1Gak9LQUtoX3FQTG9jY0dNbTVFMGVOSDc2T0lpc2t3ak9Edkc3Si00VE9rVURnYUF6LVJUNHZKenQ0Yk5wOVkxcDBIaDk3SDJhMGFXdURZ?oc=5
-- **Source:** LiveScore
-- **Published:** 2026-11-27T15:00:44+00:00
-
-## Iceland Prices Fall 0.54% as Airfares Drop - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxObWx2ZGM0WW8xenAtSE15MEJMdGE0V2plS201TXNuUFJEN0hqbUJNOVJya0MxbGUzTUVtUHE5ekRjYkktNk5mSWJvdFpJX3VXSUg5QWp4WFJpcHhlRjlwZkxvOUdYNjBHZkhXcnpiT3hDTEhXQ1RlMXNFeEpDa3FPNGZsTXY?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-11-27T15:00:42+00:00
-
-## Ex-Iceland goalkeeper Ingvar Jonsson who was part of Euro 2016 squad that stunned England dies aged 37 - The Independent
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3piRDhOUFZZWVhlLTUxZWI0bzdJTU5oYzhKcUxNQ2RKWXVrWFdPTERMd2RxTFhFVGRUQVBtNzJOYl9qWERFR0Iwdzl4dXNHM19iWHFKTmRVYmdRTm9yNkNBYzRmTlkwd1lDMHBnRFBYclpyTFpTWk9YRThGWE9IZWlCd2ZVbVVGMHJZNGtOMkgyRXpPdFJ3aXgxWkY?oc=5
-- **Source:** The Independent
-- **Published:** 2026-11-27T14:55:00+00:00
-
-## Iceland and the European Union: A Complete Guide to the 2026 Referendum - Guide to Iceland
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE05SnNCSEo2ZVo1cTYyMldhQ1ZDdnp2YTdnc1BXT1lsRDZNVUwyenFBZEp6VWx4RVR2TlFPMVVtWnF0d2FWMWJ2b1hvUGNwWW5rQWtvWUZBZmJ3emZoaGtjSUxiakdxNzRBV3gzWW14aU5HdlZBNVpoemNhRXg?oc=5
-- **Source:** Guide to Iceland
-- **Published:** 2026-11-27T13:52:58+00:00
-
-## Speaker of Iceland's Parliament meets Qatari Ambassador - The Peninsula Qatar
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2lzRWNFVTcyMzI4NkZSdUs1UGdIR3FFLVdHMGRuYkFyMTBDNVZIWTd3ZGZ1OHl5ZFlBSmdhOTQxQnY5STkyZkJqa1ZNaHVzWWtja082ZElBaUZ0TFhXbVVrNGNTaXFacG4zR2ZKSHVoR3VCeWhUNVlRVVRfanhkZUJDZ25mVG5aUHZNUXNtRGlfajhKWFVsb1dvV2hFMENNMnNRT1ZB?oc=5
-- **Source:** The Peninsula Qatar
-- **Published:** 2026-11-27T13:42:29+00:00
-
-## Ingvar Jonsson, Iceland goalkeeper from historic Euro 2016 squad, dies - Mathrubhumi English
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlFKVVFSczVOOXZ3bG51bE5MSm5XTmtRZHk4bkVlVHdlWGV5anJ0N2pTOTZwSzF4MTdGYW96RWc2N2hneTVKdFlSOVRHa2o0Qk1Cd3FpY3lzVEVoSS1XTTVlLVlhcXFqNVpsNVpYVHR5Q0dkVmxQaU1nUTl1Zk5URktuRV80cXUxNWtlN01XdHh2TkdfbWtpWkRzS2paWENKeF8ycHM0TkJ1UdIBrwFBVV95cUxQMnZBZHdrNEoyWHJDNXlzdUR3dDNIOE9tSHZEbEdCdmxoZjZrNnhxUzIzWUg1UXhYZk1qWFp2VzdLVG1QZTVrTkhBaXJqbVJ3SENwcVRDYmdEQmNXak1PS2s5YXl2elNrQUNzSmMySWZ4WEhCb1MtempxRmhETGg3MVliVkl6RjI5LUVwNmdTOWtKVE5rWkZvU0RjVDJDVkdHZHFrQXBFOFJDdkpQbnQw?oc=5
-- **Source:** Mathrubhumi English
-- **Published:** 2026-11-27T13:39:27+00:00
-
-## Former Iceland goalkeeper Ingvar Jónsson, who was part of Euro 2016 squad, dies at age 37 - Houston Chronicle
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN0I2M0dYcVUteW5vWmRXc3V2UlNUVmUtQkU5Y0ZIRmtENUVoSk1BSjBjekk4eExJYUFLUWRVejRSNnA1SlJLS0dLWFRuT0NyWnNOQXRmMlkwZEVPMGIxWnV4RkNlV1BEQTVhaks4NHRlVEd5dERuRkJlRnR4Q2ZkdEJMd2dHWVRNelBSYjA2Q2JQSVVxTmR6VEdtTnNQdWhyT3RmUzRXNi0?oc=5
-- **Source:** Houston Chronicle
-- **Published:** 2026-11-27T13:25:18+00:00
-
-## Corny Energy Bars Recalled in Iceland After Metal Found - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVc0cUlQSnZtbXZlN3NaUG1vbkU2UXhod3I4Zi1jTGdIaThnR3RxbnZ6SXZtQ1M0WVNPV0xBQ1JDLVVlVV9iZkhWdHNZcERMRjJHSXZpOElWQ0FYWGhXS0xpQTNUZllxWmdTOURMV1BQMWlmRlNKRmowYjBadnFjVGZZM2Nydw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-11-27T13:00:39+00:00
-
-## Former Iceland goalkeeper Ingvar Jónsson, who was part of Euro 2016 squad, dies at age 37 - chronicleonline.com
-
-- **URL:** https://news.google.com/rss/articles/CBMihwJBVV95cUxPYTIzcmZJNDluYjJaSXQ2WE9mS3FNN2VRUm9KbDF5ektvMkJxTXdObTRlVU41RE55Mk1DWEhDVlYwUGFUZU5wTkZtTktjRUdWRE1zUWdJUllwY1ZnTVk2U2swYUNyV0dQaU9EUlNFb3ZhLUx3b2hJa1RBeVZPSksxYmk2RWFWWDdGbzUwUUJVZUlkZVVGaHNOR1dOdDczX19uekJKYUw2TFNMS1JKSm02OXFyYWFDci04MHdDbGcxRXBxOU1WODdiamFmVnFEdWd6UWtJSTV6OG1uRDh3LV9kZHV0UXFHcjBVU1hmVW5ZdlpCTjBubVVZR1BUcVQzcFJKYVdDcDZQUQ?oc=5
-- **Source:** chronicleonline.com
-- **Published:** 2026-11-27T12:58:54+00:00
-
-## Former Iceland goalkeeper Ingvar Jónsson, who was part of Euro 2016 squad, dies at age 37 - Herald Bulletin
-
-- **URL:** https://news.google.com/rss/articles/CBMikgJBVV95cUxPdldvc2NCaWJlaFRWU2Q1LUdTZG92TmxxR09rVkxxemo4Nlg0R2o3Vld1b2JwYkRnRTlyQ21mc1k5VFVkbVJpZGVjLWNDZDVBeHltRFRjWE5LMXBtZ3E0S25OR1J0UTNnNXhCclk3UWU4Y3I1ZUhJcGZhWjdJWi04Y0tlWG9Rc20yVi1STVVsLWxlZnVTOURxQzkxOFFWOUtMSzF2NlpZcmNPZ3NOVXkwYWRzQkhCeHZZRmRlVWlMUHFhWFBDYmU5SjB1SHhfdlVSc21iMG5ETW85Rl8zUDZwekZlSTJGMzBBYTQ1Qmt2QnlKZE5pNG96cFVIZDM2YzEwUkR5LUc1X0RBc1FHT1FBRVNB?oc=5
-- **Source:** Herald Bulletin
-- **Published:** 2026-11-27T12:58:54+00:00
-
-## Former Iceland goalkeeper Ingvar Jónsson, who was part of Euro 2016 squad, dies at age 37 - couriernews.com
-
-- **URL:** https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNE9GV21mMzdZQkxSQnhXRjFfcmltNG5VZnlpaXhoQ2hfQU1FUGRTTlhPbG9WYXdrd0VON2I5d0lMV1RoTWE5aWQ5UU5ESElxZVRDaUhNdEt5MUYtbDQ1d2djQ1VEVjRoSmRicGVoc3hZQVF0UUlBSjBBdHZHdDJ2OHVBR0U1dUpsUFZ5Y241azlSamE4RF9EOVNwU0VSYnR5a3lYTmdXZTlOMGY5OFNSWW9rcnAzZEpXYVNaQ2ZFNF9JcW1yYnNib0p6TG1MbmNIWVBEVXR3QkVIRXIwYmxUWkdGXzYzNi0xX2hXVV95MWJqSmJRYm5DRQ?oc=5
-- **Source:** couriernews.com
-- **Published:** 2026-11-27T12:58:54+00:00
-
-## Speaker of Iceland's Parliament Meets Qatari Ambassador - Qatar news agency
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWxzUEJVY1RBdW01R1lBSlA1ZFFWV3RlU09XY1djRW9GTVRRODZhN1o5dTdaNGc2T08zTVNMNzNmcFpWREVPVE4tY1JOOTdKenpicllualBuaEF3QXUwRHVOOWdOUGkwOFVBTlU2bXRFSDh5LXdKTFh1X3FzMUhta3cxWGpyTV92dDY2bm5mbDUxUVBLQnFBQjl6R0NaUGg2TUVmNg?oc=5
-- **Source:** Qatar news agency
-- **Published:** 2026-11-27T12:44:03+00:00
-
-## Deadliest maritime accident in 14 years - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkNvTkhGUllIUmc2QjE1ZEoxSXZKRjdJb3MtTkpEeUc5OFJUZUR1S0pkWFNCWWhlcEhGRE1FTi1XWk40RmloZVNRZHYwa3U0dkhzYVI5a3BqWUwwVWhFdkdEa001YW5fLUlJYnRYSW11bnVXMGJrNHBjRWhuY0FaUUY5cGxyQjF4aWdwY01JanhSMER3VGc?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-11-27T12:20:00+00:00
-
-## Shoppers brave 5.40am queue for new Iceland opening | Bristol Post - newspaper - Magzter
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR2lYRkYtVUU1OF8xTmpNTDkxcDMtbjJQREJMdHpTUDBSTVZNN3FubnQtZDN5X0l4YmhndmFUNzNKdENyV2JJS0NuODVWZW4wY0Fwb3ZQUFhicGh6LXQ3MDdiLW53SWNjTWhMMHJUREZWM0VNTDRibkZzYVVHTmc2SVRpZDNHSThzRE9FOEhFRmF0NjNKcTh0eERRQ2tGNDB0Z2N4SkQydnk?oc=5
-- **Source:** Magzter
-- **Published:** 2026-11-27T12:18:22+00:00
-
-## Iceland keen to work with local suppliers - 3FM Isle of Man
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPZzQ4Um82Y3lLWktuMEJXWUFZLWZyeGZYckxOWUtKTFdZeEl1Mm9YbTVSaDZVUmZDUUtTbWtqbGhObHNWZ1BCQ0s5STZJMmpoSFA0cmd0c0lOb1ltNzBBX1hvb0ZTcS0yYXhzUHRuUEU5OE9DMkszT3EzejNVci1NS3psT09Zak5RMUFUeEp3?oc=5
-- **Source:** 3FM Isle of Man
-- **Published:** 2026-11-27T12:09:00+00:00

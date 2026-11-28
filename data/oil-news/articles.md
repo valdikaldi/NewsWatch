@@ -1,305 +1,305 @@
 # NewsWatch — Oil News
 
-_Last updated: 2026-11-28T12:44:58.975679+00:00 · 50 articles_
+_Last updated: 2026-11-28T21:35:28.190902+00:00 · 50 articles_
 
 ---
 
-## Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - The Washington Post
+## Court rejects Argentina’s request to stop UK oil activity near Falklands - Modern Ghana
 
-- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX0UyVUlTYmRaRkR4TzdBb05fVi03UTNoeUlLY1hIeUlQMjAyMVRESWVCekZLV3BMS1hyaVNIbEU5VGNkZ2NpTFZ4SnBjSDJoTVRxZkRXZUZqSUJ6T3ZtWm82Nkllcm9zeDN1cTl2LUJBSEFxNEZZU005bXV1MzBHeGJnUjc4UmNyYWlpc2JfVExJazZkRmc2RkFoWm5YLUstSkYweEJ3N0NLbGVqanBIa0lkSFBpaVB5M3hqMlBPQmNIYzFOS3hIWXFMR0lLdzZXSDhNTXln?oc=5
-- **Source:** The Washington Post
-- **Published:** 2026-11-28T12:41:35+00:00
-
-## International court rejects Argentina’s bid to halt Falklands oil drilling project - The Independent
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEk0eDhwUWxfX2JwS1Q5YmRoOUJuaS1laFB2UjZyM2FrNGFOYnhxMkM5WUI5RkFmZGlReEFaaDR6d3ZHbnBlQlVjSkFFcVZLVXRSZE1Ic3YtZEZyelRaQ01Eb293NzcxSlZkOVZnTDhOZDJVTUlXVVNhZVRXbVNIUFdteHNoOXdTZEl5WE02Zzd1c1NSc2JHT2hFWVR4ajFVd1ZsSDFB?oc=5
-- **Source:** The Independent
-- **Published:** 2026-11-28T12:26:00+00:00
-
-## Argentina loses bid to block oil drilling near British-controlled Falkland Islands - The Times of India
-
-- **URL:** https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRUtydjVSOXFhMzJxZEhLOFpUb2FaRUl3ZmdBcWx4TlBRZXBaYnh6QkswMjJUYlo0R3pjc2JzTVFOd3RWZzBaT09BNG1tTjBxcm1SbXhZY3dOSTJyZnNSUS1GX1BfTHQzYzlEbnBIaFVCMGltVW1MUDRDanVRMHAtd2R0S0ZvOHV3dk43MW9ZYVNlS3p4ZHlpZEJ1aVFwZ0RvMV8xQ0VtOHRpSDc3T2JrM3QzYVZZVlp1Yjl4Sm94YUR2ZVlNYTNHWnMyQ2NzTnNlNW8yWnkyUFcyR004WUgtOEFWcTlZdDJkczBkX2s0U2M2ak4xcVc00gH8AUFVX3lxTE5PaXRSZG81cnJqNm82NXkwa1ZuZGN5TDR5RDdwbjRrOWJ4azBJWFoyMTVHZEFaaTE1UUpXVDVfUFd2TDBmdVpBOUdvWWNUMjFTTWJnTmxla1FfQzNnMVpsUGdJMmZ2NFhiUVFHczBVMWd2Ym5fSll5a3F1VDVWb3dkbGR5NHJnUDZjcXctNUVDOUZzZm5pTy1VMW5HMWxJRElhRmk1OXhLQUczR21nQVlKRlp3bFQ5cHpQNS1raDBXWVNzX01OVjRzRU84R1Q5dkoxVFh6TTZ2OEpRYzRUWFMzYlkxSmVoXzNZeVE5S2R4OWdkSkJRUzZaSmY2ZQ?oc=5
-- **Source:** The Times of India
-- **Published:** 2026-11-28T12:25:00+00:00
-
-## 🇦🇷🇬🇧 Argentina's attempt to temporarily block a major oil drilling project near the disputed Falkland Islands (Malvinas) has been rejected by the international maritime tribunal in Hamburg. At the center of the dispute is Sea Lion, an offshore oil field estimated t - X
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE9vcV9BVmtUdzVUWi1ab1ota0xMUjcxZlc4YXNyV2s2QU0tNU04OEN4T19JZWZWeG53WldiY0ItSDhscVhaNDByTGwtaXlOdlgzdHpqaW1aVnhGbTJ0RnlWNXc4UXBadkZGZzRxag?oc=5
-- **Source:** X
-- **Published:** 2026-11-28T12:20:00+00:00
-
-## Hormuz Oil Throughput Falls to 54% of Prewar as Ship-to-Ship Route Hits Limits - https://houseofsaud.com/
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE91RnJTSnRPcm5mQnhTZU9URkVlQ1ZqYkV0eWxTazNKUkx1LW01M0gxV21aQjlPRzk4QkVJblBFeTZnSXo1eW90MEUya3BMUTBJYlI0SC1UbjlES2VOLVZaaW93THpRaXBKQjgxek5MVUs?oc=5
-- **Source:** https://houseofsaud.com/
-- **Published:** 2026-11-28T12:16:26+00:00
-
-## Argentina loses bid to halt oil drilling at nearby UK-held Falkland Islands - Toronto Star
-
-- **URL:** https://news.google.com/rss/articles/CBMi-wFBVV95cUxPekctcE85S19uTXFXVzliajNBdm16TVRKZHlval96d0t5S3MwLUFfQWZNN1FXZUljRG9qUkJnMnZXVVR3RXdsSXJyNmlYV21sbjRFdGtaR1M4RGJyX0tGWWh6aTBNcUJpYk5uRThMM3duOXNkSWJIOHVoMWpOelFWY01WRDFKM0l6QUYtQ0lDY05QYXBKU2F3SnFndHM5SVVDeWcxSjVTMGw1UXo0Z0dRQXlta3J4d2s1eHRRUExkVVRRTEFNOVFTWHltVmw1WHA3Nm1ILVFkS3JmOHh5WlJEUm9XSGs4MWxBQ0NIQlNnTWhnUEQwOVFaeVFvRQ?oc=5
-- **Source:** Toronto Star
-- **Published:** 2026-11-28T12:14:51+00:00
-
-## Argentina loses bid to halt oil drilling at nearby UK-held Falkland Islands - Herald Bulletin
-
-- **URL:** https://news.google.com/rss/articles/CBMihAJBVV95cUxQVHJkRktMc0dMVjdsaDN5X2tfQVVYZnRnWXBRRjZLUHl6UTJITW55VThyUkxMX1Z1VjItcktpa0FYOG9KQmpvUGx6eGxrandPRnJ2amRHMGZUQmRsOUhWZDdRMmp1Y0JvV1NLSXlTSFZPY1JCWFd4Y1BaV1RqSG1sZ0NnWkRNTkpVQXE5MTVYcDJnWV9HZ25NT3VIQy04MFBkUUhQMTkxMUx3MWMxVGJrSUU2T1hHb1B0Q3hxV0pPRTJTVE1oOXllMHl6S3E5SVhWbnNYWmN1VWVuVjRHdVlyVWxDUjk5ejlUWmIyQy02dXNrYVh0d1NHQjRfdHRLZUFSYnoyUw?oc=5
-- **Source:** Herald Bulletin
-- **Published:** 2026-11-28T12:13:40+00:00
-
-## Argentina loses bid to halt oil drilling at nearby UK-held Falkland Islands - Temple Daily Telegram
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlpwaExJOTF1T2RpOGRrY2R3WllzeVhtS2FjR1pqRkpJZ3Y4ZVdzNEEyMDFfcUhrR1hoRHo1VGVNRV9JSTFPMjNNMDBuakRjVFpMcVd0aDJ5cDhVaWEzb19VUDNrNzNjbG1xLVV6VEQ5N3kwMmgxdHRyRkFRN2RKTXV1N3ZkRDN0Z0haa29Rc2dpeE5TZWc?oc=5
-- **Source:** Temple Daily Telegram
-- **Published:** 2026-11-28T12:13:40+00:00
-
-## Argentina loses bid to halt oil drilling at nearby UK-held Falkland Islands - The Independent
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3diSGRLbmFJemFvSGVmVF95c1EzdVZDN1RVQmtZUTc2WHZJdUpFNl9JODZOZ0E5MWpQdTZ4WmRzd3lPMXRJYXpHdHRJNVgwM0tsdkxKNlJpWi1UWmQ2b2thUmhJUEVaTy1SZHEzZDMyOUthTm1wWEVsdDZoR2RFT0p1eUIwSDlOaEJQN2pyR2JvYVZJQUlzZHdHMEtkNG90d2Z2clp3?oc=5
-- **Source:** The Independent
-- **Published:** 2026-11-28T12:13:00+00:00
-
-## Argentina fails to block UK-led oil drilling off Falkland Islands - The Guardian
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFlyQTFRY0VhMkNrNnY0N0tET1FMUUZMXzQ2ZkE1cjRPOUs4a1BINFduYWhiZ3RIVmdHbUpCM29vMklram1jcVVXV0dieklGY2x6WXRZcHRJZTJ3d0pZTUVraWdSNUpiaVZkZ2hKQnI3eExTRmtVTngwcEpQUHBiYjRPSjBWQjB5YmZwczVMUWhyLWNQbXNKbVBYZ2V2ZEU4X0NldkUtTlNxdW1CX2k0?oc=5
-- **Source:** The Guardian
-- **Published:** 2026-11-28T12:12:00+00:00
-
-## Jordan’s Oil Imports Surge 42.3% to JD2.77 Billion... - Jordan News
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNRGh2RTNyLUxCX04zeXNHRGVDTXNBYWp2ZmNNRFM1TlIxRGRVcEdWS0hEOG5zeXRCcnVFTk9JbmVSckFYNzJlbjhvSzktVFE5Sm1nX3pEUTdGR1QxbS0xNXg5WGhwZGVVaHh4Y0UzMVBJeG1scHo1eFpnVGJEaUNWY00tc2RZblhDejlOTUlrTzZCbzZqcko2OUltOXNXU2pGQ1Zj?oc=5
-- **Source:** Jordan News
-- **Published:** 2026-11-28T12:05:28+00:00
-
-## How the Strait of Hormuz Crisis Proved Energy Independence Is a Myth - The National Interest
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVNmYUVxdkRacE5GVEg3SzlFZUpTZThrQy1pb3Z2dnNEZHRibkJsWEJQWjNaMmJHWm9RWWxCMVpIX1RsRTFteEVOU2N6Z1JyMTFoN1lZQ1I2d0RKbXdTd2tFYXVSTkRzSC13X0huLUg5Y0NmdDl6azdFOHJlQWZNQ3FnUTZqYzdXMTBTck9rTzJ5Nl9LRzFpZFc4X09tUE8wR2dadEUwNDFXaDJoRl92OTE5WFlMdw?oc=5
-- **Source:** The National Interest
-- **Published:** 2026-11-28T12:00:49+00:00
-
-## Rystad Says Russian Refinery Runs Drop to Lowest in Decades - Rigzone
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxQNTBNMTBVNXYzZ2pnal9KR043bkpyZTJXc0dOYzlEaHY2STNsNXRtOHdKRE1LWXZUSmJ5WUZXVWg0cVR3X2wyaWNUQXVYVFVIY2w4VFVXQ1FWZGJlR0xvMkhmWC1LX1dBSE5Ta3U2dkdXd25NZDFPb0toTURjWkpsZ20tNTBybkYxNVhQMXFuVU1mWHFHU2g1Y1l5MjhDLTZ4WDFIRUdYVV93bS1aallPX3hlTFRSUFl6NXlyb1hR?oc=5
-- **Source:** Rigzone
-- **Published:** 2026-11-28T12:00:00+00:00
-
-## Court rejects Argentina's bid to block Falklands oil drilling project - Sky News
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnQ5S05MSUoycEFyMTBIdW1ZbGdvbFJqaWMtQzBZeEh3NDIxVktUdml0S2hQTkRoMXlvQUstYi1fZUpKVGZZaVdac0lOZFJjVVRtcDZwTzRycHlmbUhSS2xQZUFBcTA2b1J1SGdQVHh1ak1tVVBJVHBwcFFhb0VmalRmenZfWU1LSS1PV2x4UkItaDhCZF93MlhpVTlQQ25JU1NtVUN4cw?oc=5
-- **Source:** Sky News
-- **Published:** 2026-11-28T11:58:42+00:00
-
-## Oil Posts First Weekly Gain in November Amid Supply Concerns - صحيفة مال
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE9oNTVkeXl1aENrQ2treTlJOU5OSUpZWEE2cEh1ejlzWTdrNTlXQ19RVnNLM3ZQQzAtREdwbzRHTk5GLVlZQTQ3SGg1SVJ4VWg3RWNtNlZHMThKVl9SOTZSdnlWZzZJckVLS2lXNQ?oc=5
-- **Source:** صحيفة مال
-- **Published:** 2026-11-28T11:52:06+00:00
-
-## DEP - Day 1,185: Routine Inspection Finds M4 Energy LLC Has Still Failed To Plug 3 Shale Gas Wells Abandoned Since August 2023 In Hector Twp., Potter County - PA Environment Digest Blog
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGhBN2hkUjVUUXNxSFNYZklwQkxsXy1tMEJfYm9VdWg3SW1QVzFvcVg0VG90eUZGdUk1bWtmY1FSOV9FeFhKR21jUTJ3R2FsVFNkRGpaVnB3cmJYQ09JT0ZLLVZ0bnFwUHlHVFU0Unl1eVJfbE54MkdTMENNYWc4Z0ZWYS0wd1IyYW9UQzdHeHFINkk?oc=5
-- **Source:** PA Environment Digest Blog
-- **Published:** 2026-11-28T11:40:16+00:00
-
-## Ten Arrested in Iraq’s Babil Province Over Alleged Oil Smuggling - Kurdistan24
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxObS1GWjdLbEk5OE0tSEIxWEwxTFRtcWE1akoyakpaa1Nxc05PcUhGb0g1VTY1YUlOU1BIbTBmTUtOaXpFbEFfQi0xMzhtNDA4WjVkcGZlMFR1ZU5tZzVZV2RLNHdFQk1Qcld6ZFdrcXNnLUxERG9ER1ZiNEptYWRQZDBKUmlnYXRvX2dRVXg5ZTVGbm5IYnE5MWpLeTByTDcwRWxFcWw2alRSRjQ?oc=5
-- **Source:** Kurdistan24
-- **Published:** 2026-11-28T11:15:42+00:00
-
-## UN maritime tribunal rejects Argentina's bid to halt Malvinas oil project - Buenos Aires Times
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmxBWmFMeGJJOUM5Z19CVy04SV83dS1rTVExSTl4VWpYOVY3QjN5cUdvUFVLMkY5dThZRXdwbWl3TXdxb09PcnFNQUhHcXJBQlI0MDZ3WjB0VTVTRkpYMDBJRW5sVnZ0TGdjeTZvbmNCQzM3RDI5UHBiOTVLSzFST005Zk5XUFBoay1wWm1XMXFCdmxWbnlaZFMxSWVtWnJRQ0dBbXIwdTZnc2VzUXNIbVJ0a9IBuAFBVV95cUxPUUY3LU43WnRVNERsYUUzTXhMQzV6TkNVNWxReTNqYUJVT2htVTVsdnhDZTBuM1d3WnU1TVBWajV3RXk5cUVDb0tBZURlUWpiZGh2QjBYbVAyRVFZWXI3aG9zMG5RWG9lSmt1ck51dV9vYWJVeElZbWUyVUwtaEItZXQxLWpSUEI4aldISWd0bDVDZ21FYldWU2lCSk1MNmNYcGpyMDZUSDNzc0wzRXBwaHpDMVE2d1c1?oc=5
-- **Source:** Buenos Aires Times
-- **Published:** 2026-11-28T11:10:12+00:00
-
-## Airstrikes targeted Houthi oil storage facility in Yemen’s Ibb province, Al Arabiya reports - Crypto Briefing
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWlSc0hNRFRRQUJtWkU0aEJSakd0cXZkZ1lVTlRuV0NnX1ZIbE9TS1ZEV0NTYkxyQnl2a1JhVWpsU1ZkVWlzR3VkajZEaGo3aXd5RWdlcEtpVGtVOGIwYzNZUGowOGZaRm53Mi1xVFVCa0hFTVZTODFYSFR2MG5WVlVmSVFPUVZYYWkxNmlXWFQyU2xpaEpCdzU0ckhhUjNoQ1lN?oc=5
-- **Source:** Crypto Briefing
-- **Published:** 2026-11-28T11:00:32+00:00
-
-## Oil-rich Saudi Arabia bets on futuristic luxury cars to build an EV industry - Los Angeles Times
-
-- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxOeWRQUldtaXVwaVZyRzROOThjNFBqcWRqajA2bVZtcDVmRkd4Z0Z0emlHZm9DbmU3YmNxcUJXTkI2NHBMZngwR1B5emVrZEpFcFdzZ2JVLWM5MlNDZHR1SHZRdkNLN05DTXUweDY5WnZtLVJTQ1h1T2dLUzFGM3dXbmJzR2pIYTJjOWNLbGhRaHFNUE82R1NOajdtcDJUbVdrN1IyUmJWMnpMUzNpX0E0Mnl0RTg1cEx5N1lSOW1XQWhJMF9EVVE?oc=5
-- **Source:** Los Angeles Times
-- **Published:** 2026-11-28T11:00:00+00:00
-
-## Costco’s $21 Olive Oil Is a Shopper Favorite—but Where Does It Actually Come From? - Real Simple
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxORWN3aldBNWdXQW5ZanRLWUE2enJTbFcxbFJ2Wm5aYzIzYkcwZ3Y4el9OMk9idFBxTmREOWx5NVJWYzQ1RHZjY0ROZ09vZWd6X0I0eFNJbFlpbWVlUXdBZ182WHhKazNHMEJVN3d2U0k4SFpMM0gyMWpmSWh4a1hrRExjSW5CTjA4WHBjOVhQUlRzRUFDUnBJ?oc=5
-- **Source:** Real Simple
-- **Published:** 2026-11-28T11:00:00+00:00
-
-## Heating oil woes, Newport tourist gateway, Hasbro letter. Top stories - The Providence Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVFloU0RRUU5DVGpnVVR4WEJSR2JRNVQyR1ZQZnFkZDMzQ2NBQm1TcE9DZlFuWnNwYkYtVTBaSWo2QXlqR3dJdkxNWHpSTHhkMEVzbUxiOXpiMXdiaGpVNjJkSEpYcW00cDZhdEtMUjFXUThQeVhxcWJneXBBLUlUcWhvX0tOLS13MGZMOVBlWmxzX3B5VURTNmlsdGhTcThoTVZLZ1MwRjQ0WnpnVXBkSHpZZUlmR1RVOVlScXpRdUVWSVIzSGl1VVozdnRrRWtWRWVGLXZCNnV3NUlBWXZKUTdndw?oc=5
-- **Source:** The Providence Journal
-- **Published:** 2026-11-28T10:32:00+00:00
-
-## Court to Decide on Falklands Oil Project Amid Renewed UK-Argentina Tensions - Modern Ghana
-
-- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Sa0xVbVNEek5vSmdkaUd2N0lyUjJxbkMzRjBOVlU3RktJakxGRllzTElnODBLTXNMd3QyajdJYzdwVDdyeF8talVDY0RyajdPTVc3YTJKdTNHMjJTWXZ2YzhwczdWcFHSAVxBVV95cUxQV0N2UmxraU9JZGRSWENidkwzdEU3bHNDdWlkeE1UTWpjaXlHemNMSHZYTmJLMzVycHhKNWNTbm9EcEE5MjdhTExSSktKR2s2UmdPbmhfREpzS0M4WA?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JMEhHc3hJLUJXeVk0b1ZNOE5paExvdzlvVkdUQWczeTh5MnNxLUNnV3hYcWV2bWktMDU0czItb0UzT1FxYWZjeXc5VGRGMVpYc2R2bzZXenNLTnEwRnVaN2JZX2RrUjTSAVxBVV95cUxORHJZMTBRYXo2NnRsNkhPWW5NSUNRVHpIOU1XNUFHdlZ0UUllb1YwQlFKa0t6QmFZOVlMQ2JVYjR4cURBeVIwNGhIdndZY3ZoUlJKN0pXUmZvS256UA?oc=5
 - **Source:** Modern Ghana
-- **Published:** 2026-11-28T10:10:00+00:00
+- **Published:** 2026-11-28T21:10:00+00:00
 
-## Ukraine Sets Europe’s Largest Oil Storage Hub and Russian Refinery Ablaze Again - UNITED24 Media
+## BAAJA and John Hickenlooper favoring Oil & Gas once again - Yellow Scene Magazine
 
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM0ZwVmVRXzh2eGlQRFRrYUpYVGpUYUVJX24weUZVczJFLVF2MkY3S1B4R0p0RU9vVW5acFFIS0tZUzYyUzJ4ZUxCNG1pYzA2eFNGZWtBV2hYZGtnREo3Mmo5eFhGZkJGZ1YzNTBtUXY1T2pfejZtNEg4TDRwZ3piVkdScUtQaXlnRTZTZzJyVmszbHNGZmd1Ui1BUUhKcGowTzRLSFZ4bGZHS1FzS1BrNFVKN0dvUjRMZHV1eXdTdk93RDA?oc=5
-- **Source:** UNITED24 Media
-- **Published:** 2026-11-28T09:38:32+00:00
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQSkJtYXJleDZoOTREamFhdk9hMXJ5M0JDMmNOaEYtcWgzRVBGakRjM0tha3pQSWNVekMzLVdiSFpSQVVINVBDSkViN0lsTlZkcnFub0s2c0d4cUo1Z082VklpQXJaVWl4Qy0tQVV5QnpTb1had3ZxYkNHeGV2NXI4RUxiQjM3WFNURmlwY3JKLWVRM1N4bXc?oc=5
+- **Source:** Yellow Scene Magazine
+- **Published:** 2026-11-28T21:00:41+00:00
 
-## Gas and diesel prices fall in Grand Junction, offering drivers relief at the pump - KJCT
+## Iranian Commandos Recapture Two Oil Tankers "While U.S. Personnel Sleep" In Rare Hormuz Raid - The Times of India
 
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPd011U0d1cXlCTDlCRGFDUEg2RFZwTFl0ck1nVi1pZGdBdXhiWnpBUFkyQ212YS1fSTR6a0ZvNUNQcW95aWdaTm9wc2M3UWdKRGtTQno0NUVJd3hzYTV0RlQ5MFUyZFhycDVCYnJaZ0FRWmxzbzAxXzlnWUd0TGdWYzBzb2pkTkRCS19WX0pVWk5RMzhwM0REcU9QVnlHX1NBTkHSAbYBQVVfeXFMTmw1NTlSdWxWNUxDU3VpSVhOUVcyVFlVamNlLUJYODhZR2x6Mk9JUFZMOGViUjFqLUIxTkVWeGMxakdxUEt0a1hUTG9TTzNVcFhFYWJwM2pITUFxSWRLemNoaEQxOTl4cTVtTm14QlhMZlZBWkFGTGF5TnVWT2hrRURTeWxHOTV3bzY5bTNIOU84QTB5U01wTHktODZrdjdtNnlSdDZNUmNnY0hweXpWb0puZ3RTYWc?oc=5
-- **Source:** KJCT
-- **Published:** 2026-11-28T09:31:10+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaWZEMEs2VU1TXzVTMjI0Tzd2cFdKajFuS1NzRlpmMUF1a0NOVEpiY0gwN09XS3J0X0F5NU96ckVQQ2tWNWlYa3drRzV1Z0ttcVExeThHY0laZG5aZFk5NFpGUHpVcURIUkJZb0xPekI3VVVhQU1peVEtcXpiS3puQVZSSnBWWm1tZ2RlOGJzbEVZZ3YyWnNzYkJXR3ZvTU5yMGZrRENDUE9QV2N0a3dxWjRHMVdlNUR3c0FyRXlkNDRlT1lhVTlMSVdjSW1Pa19SX0J3UnQza1ZvbmhHLUZXYTExTWFZNjNyRWtDSF9saFJTaUlfWW5iTGVvU28tbEE?oc=5
+- **Source:** The Times of India
+- **Published:** 2026-11-28T21:00:08+00:00
 
-## South Africa accused of hypocrisy over Israeli offshore oil project - Middle East Eye
+## US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices - Beinsure
 
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxPazRlUXRJUlpkem9PbTR3YjJZQmpHZDR0Ml92SklYNlFIZkVZYTBweGMyQ1ZUSjhRYk92bnFXWC1tR0l2cVZ0ZXBFcjVNODlPcE0wR0NDRnB0aTBvdUhncnlKVkgxRzR0VDFXTlJHR3NTUVZ2LXhwclFjQ0E2bzQ0SkJzaE5rN0VzeFhQaWdTLWdWSEwydVVpbmdXYS1KM3M0?oc=5
-- **Source:** Middle East Eye
-- **Published:** 2026-11-28T09:31:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXJtdXVuUWVLSzhFWklHcXdKZERSOF94a3hZRm1odVhSMF9iNUNqLUJmNnpqV2xOcF9CQUhobnZMa2w1STNxaEpNV0JKSERhYjNRaXVFUzRIU3hzdWluT0k2Tld2NVRJVDJxd01hcEhuc2xPLUlfa3BoOFFuTDQzM2FMYWtWb0pxWmxGR0RUNGZSdVJYcWNXMDRRR0ZYY0Nic2c?oc=5
+- **Source:** Beinsure
+- **Published:** 2026-11-28T20:59:31+00:00
 
-## Energy Market Wrap: Crude Oil Prices Surge, Brent Tops $96 - MarketForces Africa
+## Argentina's bid to stop UK oil activity near Falklands rejected by international court - Reuters
 
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQWllBdmpfeURBNXg4ZnBLR0ppSjEtMGQ1TGd1eVhSa0tJU09YSkg0eGlVNHVaSDdUMjV3Yy0yUnA0MzAtRVpHX3BFQ3dRd2Q0djR3UnFuR3IyQi1hVnNHTmV2NXdWYTdHa2tGQ2Z5cWE3WmpYMVotNkx1aFBuakJqWHdEUmVFS2xjWGc?oc=5
-- **Source:** MarketForces Africa
-- **Published:** 2026-11-28T08:47:19+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5
+- **Source:** Reuters
+- **Published:** 2026-11-28T20:53:58+00:00
 
-## Drones Strike Russia’s Novoshakhtinsk Refinery and Samara Oil Hub - Kyiv Post
+## Who benefits most from Singapore's Saudi oil deal? - Nikkei Asia
 
-- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NbUZyZXc4RHdhVjVURGctR1dKSWJ6dnhOckswQUU2bzQ1ZVFYcThrYVhHeVB6Sll3cVdDN2hHS3YwdUFZUTZzNF94bw?oc=5
-- **Source:** Kyiv Post
-- **Published:** 2026-11-28T08:45:31+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlJGWThUMFUwVHpqMGNVWlNfVk1MTFl4NkZja3Y1cnpGS2c3bDQtVlEyRFpPWkxqYWt4WFpfcDlQV0Zmd0R0bjRrcFBseFJHWW5NUmxRZlMwRmZsbWNEUWIyVnJwSUpXX08xWEJHTF84UkxHRHA0MXRuNjhOT2t4WTFoeWtQczI5?oc=5
+- **Source:** Nikkei Asia
+- **Published:** 2026-11-28T20:05:00+00:00
 
-## Saegertown Boys Varsity Basketball @ Oil City - MaxPreps
+## South Adams and Milan face off in IHSAA Class 1A state football championship - IndyStar
 
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOWm80b3h0R3RWSE50WUZFWk1NTGlzd292MUZaRXY5QTlkWFNJUmx0N2tpOHEtMjNnYWxhQ0w1Uy1NZzNHMzM1bFlKV1RVZlAydTBQMW1HU0R4ZTFKOEtqeWt6UENJeXJaeFhlTld5cXJTS1dCSjNQb2M5VFVNNUJubGJsOFpYQzdHYUNBRklNLXZlMFhTZWRENGtLTm5TWUhERWEzR0lGQmp2OWV4a3dTRWhLN1k5eTg?oc=5
-- **Source:** MaxPreps
-- **Published:** 2026-11-28T08:36:15+00:00
-
-## Saudi oil shows why the next OPEC+ production increase could deliver less than markets expect - CryptoSlate
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE44OFA5aWUtSUdLajdjWEJscy1RZERhS3Q1czJpckwzTDM2SElxaFNuYklPVVgyLVVseFRzUVU5NWxEYVllSUZyZWtxdXZ0NFVYS2ZwMElVeVBwVkh3OEVoTW03QTc4X1JTU3FidVdONERYaDVNRFE?oc=5
-- **Source:** CryptoSlate
-- **Published:** 2026-11-28T08:30:05+00:00
-
-## US urged Venezuela and Iraq to consider leaving OPEC - Nation Thailand
-
-- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WNEtsQmRaZ2RBZXRPT0hOV1pHTFh3T2NIamtheEFTdUJXT3JiY0RCRjVEYlROYmJBbGxrc1Z5aHZTMkVZS1JQdDJxaE5KeHprVFdOUGcxSVJRREJGTXdn?oc=5
-- **Source:** Nation Thailand
-- **Published:** 2026-11-28T08:28:00+00:00
-
-## Indian Oil Stock And Dividend Yield In Focus After Dangote Refinery IPO - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhQcDFPejdBa3pxNU51OXpJWE14bzJEeTZyQTNvM0tucmpTSk1NT3J0UXJkYUQ1NHJ5eldDeklmaHVYUkF5RWR5S0Y3U2dOUHBRa1d1Q2lrNGhWbXNDdEZXTDhueU8yRFRuTFN6RkRYTndERUt2T0VwLTZzcjVYelQzaGdEeDloME1WeUt1ejRjdWMxalJpMkEtLVM?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-11-28T08:12:03+00:00
-
-## Consortium agrees to take Russian oil assets - Northwest Arkansas Democrat-Gazette
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1hsWnV4NE1pdy1PTHpacVc0SWlCOG9XN25JWWhGeTdwOWs5cUt1aWtoVFFHRkdlZnctcmhvVEV0SVBDZ3R0SkR4aHc4dUJCTFloSGVtd3RxdTlXSmpPYUlpNXMweVdFdE94eWhKcW53MDN1SVk3ZVJ5TUw4d081Z255T3J5TGw1WHlRNTBmWnhLdw?oc=5
-- **Source:** Northwest Arkansas Democrat-Gazette
-- **Published:** 2026-11-28T07:43:00+00:00
-
-## EU biodiesel demand may boost imports of Canadian canola and rapeseed oil - BioEnergy Times
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxOT0hBQUpyWFpRQWp6WW1GSEpsa2lDNnZNeHZBMTl2RUx4T1d2RW9YMUlaOWNNRFU2aFExTHJOZHlDcjY4eHNyZ0NDR2RvS1VrQnl6RlItR1oycnlnTG4zQkRMamU5WE1uUURrdUw1THV1Q3pTV2JpN0c5QTBmU01LSUM1YlZoaXJlWngyVDF0RU1xSlVpRGhqV1RuNXB6RVBtRnZn?oc=5
-- **Source:** BioEnergy Times
-- **Published:** 2026-11-28T07:32:01+00:00
-
-## Oil Prices Down - 27-11-26 - Armenpress
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yQ05UbV82Mmc5aF9Ec2RuZjFPNy1SMmFPZTh0TDZPTVpIdDRrNkVnbWtwQ0U4S01MSGNXZUJMQzNOMk5feV9oMGVHemxoMm15SFHSAVdBVV95cUxPQzVlSzBsN2JBQnlXaHp2QkQ1MDFIQUZOam8zQXMwQjZGNVc0MFljWU9sLWptTVdFTzFXZkdDMGttcnR6aHJlT1hnNjdCX0UwNDBYNUN4enM?oc=5
-- **Source:** Armenpress
-- **Published:** 2026-11-28T07:16:00+00:00
-
-## Iraq: Truck Suspected of Transporting Smuggled Oil Seized in Kirkuk - Yemen Online
-
-- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ha2ZLZXgyaEp3N1d2SkJNVDhwb3ZxSnU5S0tFaTlBWWIzQXpMU0o3b053NjRRV0k0SlRLb2FJek55SzBoZ1pGYkV6d1g2TXRfSGJIUw?oc=5
-- **Source:** Yemen Online
-- **Published:** 2026-11-28T07:04:42+00:00
-
-## Why Is The Dollar So Strong? - Robin J Brooks | Substack
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFBrMHpnMk1sQ2tTUGFpaGdyRFE0OFNOeGFrMDhmT3FPQmItVGZ3MkNKLTN0aGh1c1hjZmYtRm1CTG1EcFFUMTZKNWk4UkhOY3F3OUs5a2c3RGFZZDRmRmFaV3VlaE8zUHp4NzJ5SlJKem9oYmpvVXc?oc=5
-- **Source:** Robin J Brooks | Substack
-- **Published:** 2026-11-28T07:01:31+00:00
-
-## Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks - Investing.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQm85OXVKbVpTR3BTcnRoRmxTbGxCcFBhMVBPd0xuNWkyYUdRX1RyRlVpMEdEalI4aGRDeXZ4alB3RUc3Y3VWWHZUTWpkTEVMTVVNSEZodWdnaVZDZGVuZ2w4U1Q1cTk2bzM0di1PdUhBdG10NndLNDJWNXFCMXBUM0tJUWZ2UkZNX3JmZEVQd3R6QXVYWVFnakdpOWFqVW5Ib1pYWjZuMVdDemJUNXJIMHNWTVBqZU91VVhmQ21NVlo4Qkk?oc=5
-- **Source:** Investing.com
-- **Published:** 2026-11-28T06:57:41+00:00
-
-## Drones have attacked the Novoshakhtinsk oil refinery for the second time this week - UkrMedia News
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxPMF9lX3lMY1MtbUgzclJTSFhvZ0FCc2dZOVdHcktRWTY5SzM4ODRGcHpVRC0wcWkyNk5Cb29mQk0wUTg5UjRkNXFnYjVCT21nSUZXSUxIcnJQaFRsdUxmVGk1alBWMWJpRzRycnFEVVRnT2VyVzJTcVNkTWxjcTNuemxaNDJPLXA0WFp5cy02bw?oc=5
-- **Source:** UkrMedia News
-- **Published:** 2026-11-28T06:47:06+00:00
-
-## Oil Mixed Amid Middle East Attacks, U.S. Inventory Build - WSJ
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPMlFfb2ZwYzBlM1lBVThaMG55RTZDYXpNMnFidlZ6dWlydTF0d3RqZ1NWSDRXUmVJWDJMNFQzUnBWWHZnUWdjZ1NtTS1yOVE4WFpfeVBhVlFreHVPby0xczRIcFVReXh0X2hFUG9wZW5nbWtyWFpyV19ud0RtWlVYR2J5QWxlMXZ3SHZPX01SVmxuQ1lHdFE4YkY5dVBtcm85d1E?oc=5
-- **Source:** WSJ
-- **Published:** 2026-11-28T06:21:17+00:00
-
-## DSIC Delivers North China's First 307,000 DWT Crude Oil Tanker "Jerolimenas" to Dynacom - iMarine
-
-- **URL:** https://news.google.com/rss/articles/CBMiT0FVX3lxTE56T3BlR1U3TmRJMHVYQlZ5Y0p3ZHdScHBvREY1WnRMeE5UbS1uemZhX1B4WGdkaEJraGNLSXRPb1N1S0ZmUVp2cHhPdzA5SEU?oc=5
-- **Source:** iMarine
-- **Published:** 2026-11-28T06:16:35+00:00
-
-## Africa’s richest man is taking his mega-refinery public in a blockbuster IPO - CNBC
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYzJ1aFdoTmJMblVXMF9fR3pMaXBqbjBzMkFmNTVuMTFzcnlhaGpQRk1VdVRtQXQ4djVsWGxOMTVMTFBiR3U4dV8tZ3NQN19xbmE1Tlczb1pJOWNOZmY1dVI5Z3ZNejhqOUtTcEVUdjRqbzY3NVVPU0VxWUJSekwzOXVJdDdoX3NtWDBF0gGQAUFVX3lxTE5IV1ZJamZyaVZDR2lTREJiQkt4N0tfMnlIUUNVclBDUG9BUmZLTmtpWXB3NUtRVjRzSlRZRmVOQjBiamtUNEU3eWY1WW1kSms2S2tvbzREcEJnMFlTMEIwUnFCTExUU0tYXzMzZnpNN3lSeWxWc29jRG9XcXVGeE5tT2pDaFBadXRCSWhiMnFZaA?oc=5
-- **Source:** CNBC
-- **Published:** 2026-11-28T06:00:01+00:00
-
-## Freight rates for Russian oil fall further in November, sources say - Marine News Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFExdFNaOXhVek56UGN4T0RvTWFnM0dHdDF0VFZURnNFYk9EOGRBckFGWmJCejBReENaVGNSZWJkQ253cU5Za1JVTzk0WnhxRWdnYWJRUVJxenZobEhhRHluSk1zZjFFUzcyMVZaNnpLOEVTSXk2bGhrb0hzQXM3Zjd0c2F4eDRxY2ZxdG1ndHRXWGFaZHdxVV9TaGpPVEhrSThtbEgwa0NUSTA?oc=5
-- **Source:** Marine News Magazine
-- **Published:** 2026-11-28T05:27:06+00:00
-
-## Your Saturday, Nov. 28 Guide: Five things to do in the Oil City - Oil City News
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2VKOVI0dHdlVURJVlpUQjZqTTQ2S3FhTnRMUjdJbW5BVU80V2ppSlF1UUcxRFZrQllmZTVpaFh0aWlXWWlhOHVoNlc3amE5V2JKdFRQOTBPMGpzMVJ0bk53X05jWXAyMFhzNHRsN0F3d0JsWFd2NzlhM3FRend0TDI3bGZGSTJnZFcweHFFNFV0TUZ0ekhORlp1alpONFFCTnZNSno2Y0gwVkdTbzRJ?oc=5
-- **Source:** Oil City News
-- **Published:** 2026-11-28T05:21:29+00:00
-
-## Amid Iran War, Bloated Big Oil derails COP31 Climate Conference - Informed Comment
-
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTFBTa3pTVW02QmotcUFMTGs5eGVtclBES1M5NVNhUWFvcXRLbzVlYjVvS3AxZzJ2TVI4OUt1RjI0ZDVtbmpoeHRQQ2p1OF84ZzhuUGl3MDRnUGNjOG1jZ0tfQnNESHBSTHhDVWZCamt0UzJadw?oc=5
-- **Source:** Informed Comment
-- **Published:** 2026-11-28T05:15:57+00:00
-
-## Brent Oil Ends Its Losing Streak As Hormuz Risks Grow - Finimize
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVFd3Q0pTa2N1X3RtMjU5WFlvdmhpaW41S1l2dGwyVGx2Wi1oamt1SXpWZzRYd3FPaUNSWC0wVjFMUzBmMHJfai1JdW9IeWxCelBYZGlMR1JnSHBYejV1aE5oRVFKMUpzb2hGR0ZiYi1KN2ZLUXpUbmhENGlqLUF2NFJhMThoUUpZbS04?oc=5
-- **Source:** Finimize
-- **Published:** 2026-11-28T04:40:18+00:00
-
-## Oil Prices Remain High: Boon for BP's Energy Operations? - The Globe and Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaGwzZzdJWWFZeTMzWVZJaDNGNy1fMnMxLWRjcU11TVpWa2ZhdkN0ZnZ2MUFvVlU4UTVpQ2QzTUR4SC1fbXg4YmVoT2pwS0pDWFVDazRIbENhWmxabGVpNEdtV3F1YXNfRmxSaGNhT2Z5OXlJblQtb25jQ0JTVkFXVG5jUEk3Y0N6N1ZfdmdTR0dmU0JaMVdQTkRJb3pvNkxqSmYzdF9qR1h4aDJCRmd3UkRwdGVKT2d0S3R2SFZxdVJOQjJXdFNwTUNyZEUyUkRBZmFZR3UtSQ?oc=5
-- **Source:** The Globe and Mail
-- **Published:** 2026-11-28T04:29:20+00:00
-
-## Brownsburg and Penn battle for a perfect season and IHSAA football state title - IndyStar
-
-- **URL:** https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZWdhYVlIdlFsTWpDVUxrbC0xdWJvMC0tbi1aSTFKLVN6Yk9wajdrZkhGYTRqZXkxd3BvVS1zbXlnREFQUDMwaW1RRU5RZU9nWk5jdzFGWlU0dTMwQUlmaHZoQTNzQ2oyd3haSTNhMUN1WllNT1FTb0lzUk50SE5VN1Nsejl1ck5HNWxKZGhEdmQya0t0X0JfdGdZVkFrR3I0OGxmT1EzRU52NE5QMDZ5RHA3VWt3UHBzRTV2MWgwVXZnaGk4ak5JMkxhLWlHOWtPcW1yOHUxNnUwTW9kZEdGc21wY0l5cWZUcUNsMF9mbXRXRU5sWExpUg?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMiigJBVV95cUxQelNTdmlYbXhwa2hQcnZldTU3c0FJa2p3eTdzZ0M5TXNGTy1uQW1sRUZrY0lBaHU2VTZ3SWR6YUJSSmVleXN1S2Rma3FNcG1BYm5Xc3hsNFB6SlBqZS1mbnUwRTJjb09JWV9wRDVleDVlMjhwWWwtLVJ0a3YwRWpRVFpmajk0akQySFQweXBYMXN0a3hQNVFQbDV3ZEx6ZVpwLTY3eF91dFJmQWNnYi1BSTZlTEpsdXB2U21fVG9UV1IwY0UtNjRNRjB5M3V0aUFVenZsejV3WktEZkhhWWhlb2g5c0hlMTFwQmtnNmJ2dnQ5bVU2YzJGSS1mc1NRMW9qRVVYbEh4RWdrdw?oc=5
 - **Source:** IndyStar
-- **Published:** 2026-11-28T04:15:00+00:00
+- **Published:** 2026-11-28T19:38:00+00:00
 
-## Trump backs Iraqi leader’s efforts to curb oil-smuggling - アラブニュース
+## Argentina’s bid to stop Falklands oil drilling rejected - Channel 4
 
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdFMGQ3Z3lnSW1uUkR0LUtkTjhhYzdaTE9lbUc3aUNtSkNJSnNBdndxTHFrQmd5YkJfcTd6YmczbGY1R3lqTGFMSl9BU09KTEttMWlaWmctc0pJNzJqejliNm1nVmdDQUJsU2dlY0NKWThvLUFfMk5rOFhVTGNQZ3ZVLWpJZ0Nsc0VXbmFhSllZSVJCMjdiTExEb0ZYSWtfQkdkWA?oc=5
-- **Source:** アラブニュース
-- **Published:** 2026-11-28T04:06:22+00:00
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQYlRnZWR4SU13VjZxN3NOWXNCbmwwT25VZklJcFVBNWtRMUZzX3R4VTJLN3BKdXFlLWltMGx4dGJhMEFJOE9Kd090Vmo0NHphSExmOGFJWHcza21sdjVmcVRRWGFRbUhMWjI1ZU9xZlE0THRGN0gzck1ZeVdVbFZaZl9nWWFRZW1helJUMQ?oc=5
+- **Source:** Channel 4
+- **Published:** 2026-11-28T19:26:46+00:00
 
-## Fire reported near oil refinery in Russia's Rostov Oblast amid Ukrainian drone attack - The Kyiv Independent
+## Iran warns Iraq not to be ‘tool’ of US blockade efforts amid oil smuggling crackdown - The Times of Israel
 
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0wyd3NDQmZYdkxZLTk4azlaNUt3YjQ4OTFPSmNNMi1IVWlqaDZ3UDhZU28tV19nbENrZXRzSWZqWVNkc1p6TGlNeF9BMWh6N1hZLUFRck1XYWY4MG9TYVkwTFFvQ2wyYWk5aFFLUi1IZjNBTlBIcFp0QXY2RzBEYi1FTm1pSndLdDBuVzNMX1JNd3dMbjctdnB6TElzRkNJT0QtWV9qbWFZUjdkUUREV3padw?oc=5
-- **Source:** The Kyiv Independent
-- **Published:** 2026-11-28T04:06:01+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxOUnp4OWFOSTNpNzJNR1U1Q29halhyN1YySWxXWG1ienR3NENNZHo2NXNuZDJFMjdiQ3d4ckRoTHAwSlp4WG1GUExLWUVkZDFNMTNWbU5xeEtIVmh2czBkVm9pQ18tTDJzcFh1YmkxLXZsVzdaWGZ4Y0djZ3BNTU1sX0N6bVh3Mll4b2YtRmFEQTFDN3J3UUhKMkhHS0RTemlSOXN5alE0UFJRMjhEM3BEdlFtc9IBuAFBVV95cUxPNkwxUEREQ2tSX3BwRHljTXJGLXNjaG9scjF6bENqUmktZ21FbE80RE9hRlZPRGJxTHRpc0hpeFkzblNTQzlQX0Y4dW1rajdWek5xcXJ2Z0dPWnM3MnBQQ2tiWEpoYTZDNks4SURLcGdNbVRtUU5fQ203YVRTLS03MXJUN3ZvdDRDOE9BZjBBZklxV0x3S1l3RHN4SEs2bkZSU0lNV2ppVlpKY0hLOEdMNVlFRUZxMEg1?oc=5
+- **Source:** The Times of Israel
+- **Published:** 2026-11-28T19:26:27+00:00
+
+## Brent Rose After Strikes on Saudi Oil Sites, but U.S. Pump Prices Kept Falling. Here Is What the Inventories Say - Energy News Beat
+
+- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUlVOUlJJQ2RsM21kU3RVdDltZFpnZVlJSjhZSWlPNlhSdFJvbXNROUVDY1FSZlhxTExxbHhldmRjVDVTNEQ1Znl1QzJCMFpHWlo3RXVkMWo1ZExJYnRaT0pzdXBlMlR0RmpIRUZGdnJIaDlwREJtVEJiaENTSHBvQWEwU0VnbWdmb3cycUh3SUdmZTNrVV9NX1BGQk1nT2hrZ19JeDFnTmdfdS1pUS1JbDA4cS1CYmEtWW5LQWlsQ21SZGZqZ284eXhBbzBuRGNqTk1xNzFoR1hnR1ZfZEZR?oc=5
+- **Source:** Energy News Beat
+- **Published:** 2026-11-28T19:23:43+00:00
+
+## International tribunal rejects Argentina's bid to halt Falklands oil drilling - AzerNews
+
+- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KT3B3SkRkS01XalU4S21LTEstdF94LXEwSVlCTHRXLW1qLWJ2NlhDUHdQYWIzMGZkeVFsVlNsY1pacWFHY0dtVEdpQVFYMzJFQUVpcQ?oc=5
+- **Source:** AzerNews
+- **Published:** 2026-11-28T19:15:00+00:00
+
+## British-Israeli oil project off Falklands to go ahead as UN court rejects Argentina’s objection - The Times of Israel
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc090NXNFazFWRHNRb05XenNhWkRGZ29XOERxYzZCOEJPQU5BR1BZS0FlSEVjMVZQUlV0TDEySUttWTFTNGpWNkZJajcwMGpxLUFETWhUNUNjajM4dkdKakttRHpwb3d5VFNqWTdaSmI1Z3kyU3BVQ0FzaWkzV2dxdG5tQ2dTMEpCS1RDTDB1a2JhUE9tUDI0RTZzMnNyd2s5bG1VQ0FQaWxGaGp4V1lyRHF1a1ZjYVhFR3Z3cjQzMmw0TGPSAcgBQVVfeXFMUG1mRWVLX2dkU1V0OGxjS21FaVRxZEJQNy00VldEYXV5VFdGMWhPX1lmdzI0T0llZ0MwZXdpMHgydW9qX1JTYjRvQXFESnJ0U1VEdW1WVFpybURGLWNlbXRkdFRjNFptR0c2RHRWaHRFSWY4MW9lSkpSNUNxOVBSVnJfeEdWc0hyOFNIYmRkMklNcGMwc1B2Wm1OaXg1eEZ3R0FVVXdJdEVYaG1QU2UtMVdHck5KdXZPZTBFTlh1bkkweFUtQUxCbGo?oc=5
+- **Source:** The Times of Israel
+- **Published:** 2026-11-28T19:10:56+00:00
+
+## Argentina Loses Bid To Stop Oil Project Off Disputed Falkland Islands. Milei Says Decision Is Not 'Final Word.' - Yahoo
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTRLMTFlcG0yVmwtbWpDN0dDZjd1ZngwWEZlbjBlUXZpRVZLMXpGbVk0REtTMEVDUDVqcVk4czE2aF9RVWtqa1Z5MnJ6YS11TEU4cjNubzdISFVHdXh5UTNSRWdVdzBmM0gtWGwwaFVhQzlRdG5xR0s5dWtQQ0h3aWViNTFJTjQ5cG5pdDRB?oc=5
+- **Source:** Yahoo
+- **Published:** 2026-11-28T18:54:46+00:00
+
+## How Argentina lost its bid to stop oil drilling off the Falkland Islands - Chatham House
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPejFMODlYSDRsbDMxWmpZeTc5bkJSalFNWUQ5RVpJcUgtS3pyWmo0MzRoWUViOEtZUVRNOUo5N2s4VDNpR1NDUC1zSF94RVprWUMwVTVZdWU0T3lVTlNzN0dUMnMzZ2VaVmdfdDFJUFNOeVplbF90UW9HbjljUHZmN0pfX3V5N0o1ak9aZGVybnBuV0dXQTBNcmNwWl8zaUE?oc=5
+- **Source:** Chatham House
+- **Published:** 2026-11-28T18:39:48+00:00
+
+## Washington Blocked Venezuela's OPEC Dues in Covert Campaign to Weaken Cartel: Report - Latin Times
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPYktadnEwQksyWFRnakdVMGl1Y1lMZXI0Q19lS0dzVU1kRkxuUWpFVEtpLXJycmxuQW5BclUzMGNlQlZBazY5a1d5QzlMTnBNVUdQWU9NMm9ybEVmTzBZRGkxRUlYMTltUjF2UG9McXRDQXkyWEJweFM0bHhMZEl1ak5GR3N1eFhHTkhiMGVtOC1IQTE3UWFHc0V6VGFYRW11UHJFNi11X1ZMVWMycHBn?oc=5
+- **Source:** Latin Times
+- **Published:** 2026-11-28T18:26:50+00:00
+
+## Oil Prices Fall as Traders Weigh Supply Surplus, Gulf Attacks - WSJ
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkRJdUt0LVhZdzVhR0RpSnN6RWh6cDdGQVhOUU9vNENLN0hnSXB1YXJFU01rMzZBaXhuelM3ODlra1hKdnRxcnYweGNRSmFmSEpnMzJSQWxkOXZqZVM3NjBrZ2UwQS1PQS12di1uaHFUQWJRZHE2aHhxMnlLcVJ5Z3owcXd2WTV4NFJQSUM0SWplUVA5bW80ZU9fdDYzV1Z5QnFvcW1kdlhPMW8xc2JRQnVJc19mZw?oc=5
+- **Source:** WSJ
+- **Published:** 2026-11-28T18:12:44+00:00
+
+## Big Review Asks: Do Seed Oils Really Raise Your Heart Risk? - Dr. Axe
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2dXaVpIUS1BMmNMTzlobXRGTFJhZDhBMFNyMVRseFgza2xhSjkwNkFDMUFXN0hnVWJ6ZmRnS2wzVDZkdmp6V1VORy1HZGM5Um4xeFpPeGJwZnI2TXo3STV5eXdWM2x5NF9LbDRKdEprUGd4Y19pc2RJa3hBZ2Y5cWctODg0ak1WODZ2NHJic29mOUZfVHltZ3h1aC15dTJHcjlGaC1BWQ?oc=5
+- **Source:** Dr. Axe
+- **Published:** 2026-11-28T18:05:37+00:00
+
+## SSU confirms strikes on Novoshakhtinsk refinery and Samara region oil terminal - Ukrinform
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxNV19fUEY5bWhJYlpWRVZEcHVlZEVtU08tdWNpM3hmdlZ5dENvNERQT0EzS1d5dFN2TmlPNEJMYm5Ybjh5T1dVNExKTkJEdndpMGJRUlV3clNaYkRTMGJwNXVsd084RFdRcm1KYTRnT0tyVXRTOHAwMHl6X3dQTWQzT0dUYVhYRTBycjhGbW43d0JfTTNCZFZLUE4xeHNrN3o0TkR0VF84VFF3d3hLZWJ0SGJPUzhpbXc3UUZMOGktM0pwTmNzZVRr0gHMAUFVX3lxTE1Hak0yc0swLUdlc3RwTVZaNUo1T3pHX2RuNmt6ZnNxZjQyMmkxXzYyMDRLNjZKbldUcGxiYzVKU1dzVTRqV2J4RkFXa09JcmQtUk9meXpSd0JMejB0RHdXRU5GU0hhZ0ZVMjh0WnFhV3hTS19JNEQ1WXdwY1RYQ00xWk5yaHlRQjRMSS1DQlBwUDRpMHZhUTBETkVwNWhlLXV2NTBWNjVnaDVOWU5Ob01GdUZtbG5wakFiTTlfMGZ1eTQ3V2JEY1RXS1ZFOA?oc=5
+- **Source:** Ukrinform
+- **Published:** 2026-11-28T17:58:00+00:00
+
+## Opinion: Oil revenue and New Mexico’s climate push - Albuquerque Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXJCREVmX3o5ZVgxNC1haHlrMGdwM2xLR2FUS1BjYUlCdWV0Vi1Nd21wdDVwSE45V3lVcS10TktKXzk2QzQydUZ5d0JSc1VudGhCVndIcGhTTkh2aXZFUGx4TXhCeE11QXRsVnpldEV3Tk40eGt1RjFzMnRaUGF4M3pVbjNYYU02MGgwZmxmNW9KeU1JQUxQQW93cDM?oc=5
+- **Source:** Albuquerque Journal
+- **Published:** 2026-11-28T17:50:00+00:00
+
+## Ukraine hits Russian oil refineries in Samara, Rostov - Breakingthenews.net
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQYzQ2dVdUWlJxNlllbF9wVW5nVkZMVng5MUozV3BPLTdvWFlzY2ZacUdqclFVM1d3cEw1YnNmTHdTenpkMlk1VTV2cF9wQmM3YlZVTjZLdG9iNHd4WDhfY01oeFJ1Ym1tUWJRd0EtSTZfVEpMaWNCRXd2d3BkZWlDLWE1MEgyNjNrZWhJUzloM0cwdkJ6cm5JWGk3d3hFQQ?oc=5
+- **Source:** Breakingthenews.net
+- **Published:** 2026-11-28T17:44:00+00:00
+
+## Why Argentina's bid to stop Falklands oil drilling was rejected - BBC
+
+- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTE9seWdwLVU5RkhLUGxKMGxpS3NFUklKZk5QbG8tcmhZdGFNNFBFWU43ZzVpTXhRUU9nS0FMdWRpSHdDLVJXeXNtQXBITENIZXAxNDZoXzYwVXQ?oc=5
+- **Source:** BBC
+- **Published:** 2026-11-28T17:40:05+00:00
+
+## Oil Prices Rise After Washington Tightens Sanctions on Iran: 7 outlets compared - NewsCord
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxOSnZ0NkZ6S0ZkTG5JQnBDdDkxWHYtMVFjbXlJM2p4WF9tM3piQVJRcUdLRWVHejN4NVpVSU0tbWlpRnV2YzdSdlR3RjBwdW9yNVJwTHllS21oX3Z6cnBOaVZROTY0TlZaZEZ4VDFGanVIOEIxek5EcURLRjM4d3k2ck81bFhjZGFQMXl5NXRGRkZJdGZnOHNxTWROSFhrODVqenNhZ0ZsbmFNb1lWSmhUSmpVMkF3c0FiVU40MEEtU0llT3JsVVZKRDIwLXJNQQ?oc=5
+- **Source:** NewsCord
+- **Published:** 2026-11-28T17:38:31+00:00
+
+## Argentina’s bid to stop UK oil activity near Falklands rejected by international court - WTVB
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPUExHTERwTm9ZZUpRMVV5cE1fYVk2RXgxNnV5Z1RvWXI1RFdwdzJ2V2U2UmxTU3NwTlQ4QkxEVjdLR2stcTVvVENySVN6Nl9xNE5HY1UwQVVjekxRR29KR3FUc3hCN3MzNVVDODNtd0xGazRJNXVzMmVTUWRXZlIyQmxta0diV0MwdVotQTdPLWpuWmd1bmNiN2VxV01xOFpRZTVhU0Q4aldoTnB4YlpjSjhpU3I3VVU?oc=5
+- **Source:** WTVB
+- **Published:** 2026-11-28T17:37:20+00:00
+
+## Argentina loses bid to stop Falklands oil project - DW.com
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQdXZzZ205STlqMXlPMkRDYjM0TGdNb3FTeDA5TkxLR29tQllQcmsyMUJfSm5NLTYwX09OeEdiaEZDT1RCT0psVWc2cGhsekVQeGZhQm9KVWxrTHBONnpWZENHVEFDaDF5ckZqX0NWNG9BOHpKdWV5Q0M4Z0N3VWxKMkdpUmRvZG1fcGtzWHpsRWozbVgySDRvZW85aXVBd2JJ?oc=5
+- **Source:** DW.com
+- **Published:** 2026-11-28T17:30:44+00:00
+
+## International Tribunal Rejects Argentina Bid to Halt Sea Lion Oil Project Near Falklands: 18 outlets compared - NewsCord
+
+- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXhjRmw5Nkh6ZFVWeEp0eDlQR215dTFCRXFYWTFVeklwUmdRYmIweXpHQzU1Vm96bEVvRWpfdUZJa3N4Y1E5ZmtmU2VsS1JfX3RTdVl1S21XX19GalNNWk8yQW92dXg4YjNDVFpFWXBvQ2JCdWt6VS00RU13dmpTNDkxd2pIeklXMmcyb2U3d1IyTzJzS3Rsb0dqVnluNk54T1p6ZDd2RWluanJNTUVKYU1zekMwNWE3VTZpX1VVdk9USVVvWDMtWU10NFJLdU0?oc=5
+- **Source:** NewsCord
+- **Published:** 2026-11-28T17:24:50+00:00
+
+## Court rejects Argentina’s request to stop UK oil activity near Falklands - Al Jazeera
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU5WR29pQ29Cem9qTThINm5HY2FvdDhrWjRhd1RQLS1JRXhGdkR1TkJmZTQ3Mk10WU1jR0FRWmtvSmwzbG9yUDdDUGpaMm9qWUFMT205aHp2N1VuS2NBWWRGb01yNzRjdm9RUUtKT2wxeXF1S3VBcTdKLTFjWE5oaGZRTVMzSkRKS2xLOTYxM2xDYXRXbHVXTzk1QTRNWS1qUVFtVUNDcU1iTzhwZE9qbm15c9IBuAFBVV95cUxQckt2ZHFOX0VkRGxjd0RXTjFfN3ZRWDdjT2ZDS0p5SjRuRm9qNkpIM3QzdGM4bkVIWV83Q0swUVBJUkNIblNLUHBXeFlEcXFyUDF4cFFTb3RtblZ2YkZoOUs5REZuSmRJbER6am5xRGdZRXAwLTZSY3MxX2VJaXRJYzc2cE1xSW5EWVdYLW5rTzM3NnFZUk9qWl9acGhMWVBmOTBnVkxxQnJtSmhQNzM4b3BaYkRKTER2?oc=5
+- **Source:** Al Jazeera
+- **Published:** 2026-11-28T17:06:12+00:00
+
+## The Best Oil Pastels for Beginners and Artists in 2026, From Pentel to Sennelier - The Art Insider
+
+- **URL:** https://news.google.com/rss/articles/CBMiXkFVX3lxTE45SG13LVZrUlZqZFdIMGR1UkxhNkVZS2lkYVpXUUYtYVVRN09YQmZONTdXTllWMlVZM3M5c0dYUzRRRTdMU3dvOHJoQU9EZlNwSlpmZU9mS21wRWY3VFE?oc=5
+- **Source:** The Art Insider
+- **Published:** 2026-11-28T17:00:00+00:00
+
+## Shafaq News..Saladin: Oil pipeline damage detected - شفق نيوز
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9uZUNtUlF1RXJqQzktUGRQY1Bwc1B3aEtvUThqeDlBZS11NlVZOVlXSTB5S1k1b204WTlHSUhBeXhVS04zR0owanF4ZUFRQ3pOWFNUSFpLcEJjd3lQQWRHcTNYR3lyWkJ5cXJZbklEdUdlZjdqOEE?oc=5
+- **Source:** شفق نيوز
+- **Published:** 2026-11-28T16:59:46+00:00
+
+## Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - Herald Bulletin
+
+- **URL:** https://news.google.com/rss/articles/CBMihgJBVV95cUxPT2Z4Ul9QWFRYREJseHBGR1NRaTczQ1luMHdYdU1tVjBNVTVKMi16MjV2TkNWQWpOR0RqbmNoQkpnaTVDVWgtcTJaV0dOTW5UVXpwbXVka2JtRjhIMWJBbGdfalRKV1R2NkRkSmlpaEFjSFkxVGc0cEtIa1p3Q2hsSHZLc0FXeGxYUFJoMnQ0V005d0ZBQ2hQODJVODVBYnI3UzFheXh2LW9XU3g1aDNwX0tEeWl5NDdreE4wdlBlRnFFck9yQVVFOUxrSTdtSnhYUUh3a0hSbVFOaDV5QjhFMEx4emJOanZJYnctSHQxdkRjQkx0RDZwUG0tNWs0NlBLR19OVEh3?oc=5
+- **Source:** Herald Bulletin
+- **Published:** 2026-11-28T16:58:13+00:00
+
+## Popular Fish Oil Supplements May Have an Unexpected Effect on the Brain - SciTechDaily
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOZnpadzR0ZkI3cGptekEtaGdHUDdLU1VmYTRKTUJHZHlkS0c2YkFqZ2lyRVA0eGtDZk5Td2VKVjNQaTQ5SWMzbFp1cC1LbUpGcmZvb0E0N0dXSGJsbTFZRXh4Q04tNkVfR09vbGV0TUhkOS1wRzBuNGNuMGRzX1ZWUE9XbTl6ZUQ5UUd6c2VIVFNfWGJ0RmlqZGRuNXhGdw?oc=5
+- **Source:** SciTechDaily
+- **Published:** 2026-11-28T16:46:02+00:00
+
+## Argentina loses bid to halt British-Israeli oil drilling off Malvinas archipelago - thecradle.co
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOZk1MM3ZQRFhFdUc4Zjh5dEJtaEZLWGZBdW03SkRwWEpLdHktb1lzbnJhbFdPa1hZWURpalJLQmdIcHB6bk1HR0hxN2lWTXBvSEplMGV5cGlzb2x2SklyLXljNGF4cXpmeE5zN2wyQUpfZFZpVUtXZkc0MUd5U1hoelhTWkJpWm9JQjgzMEFsdmFjbXY5ZklxemFiWUtIUVY1WWwzYXFTOEU5ckFJQXBDZw?oc=5
+- **Source:** thecradle.co
+- **Published:** 2026-11-28T16:38:44+00:00
+
+## Eclipse pilot produces hydrogen from mature Permian oil field - Midland Reporter-Telegram
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUZRZnpoQ2FxUU1CUHRSRUVHTDM3aHZ6SFIyN2V1OXI3ZGNwYm50TFIzWVJvX2JjdUdHbVpNcTNYY2xCVXJra25YUEJBbm5vQUZLNGN5TXhrQzltdE5oSUpwaGNNaFJldDB2cmtrbU9FcjkwVHItTmFyeUZZQmloV3V5bHY4TUZpMWJKVUR2OFpVQ3M3ZUxweWY3YVp6VkdpMVE?oc=5
+- **Source:** Midland Reporter-Telegram
+- **Published:** 2026-11-28T16:38:15+00:00
+
+## Why is the Strait of Hormuz important? Oil, LNG and law - Envanter Medya
+
+- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE9nVGlTa3dwNkxCWTFMUkV1bXhwZ1N1eUZDenppUGVyU19VOGt2eV9pLWRPNE5DRFhPbG9pamxxa3g3NHNabU1MTmhxUE4yNkI0TE04RFp1N0tHTjBTRGt2c0pRYUVHaEhwZkprMlFn?oc=5
+- **Source:** Envanter Medya
+- **Published:** 2026-11-28T16:36:00+00:00
+
+## Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia - Bloomberg
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFZxMnZWeFIyaGVwUzdHUlB5RHRULWhIMVNOOVM3aUlyQ1hKZUpRd3lWekVNY280VGk5bHJIOWpKaWl5Skx1aDJCd2dJbEJQeFhMZWVaTFZxa2hwUG45TFZlQkJ2RmJuWDBWNTVWOTRCaW5MWUxSd0RmTTA0bkJ2emNBLU9TY3d3Nm9MVFdVdW05Q2xHODMwZmJIWWhXclExb21jNFg5V0lGM3FsNEhQTHZXWQ?oc=5
+- **Source:** Bloomberg
+- **Published:** 2026-11-28T16:18:32+00:00
+
+## Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas) - UN News
+
+- **URL:** https://news.google.com/rss/articles/CBMiV0FVX3lxTE42ZGZaOXM5N1ItZENmcHQ4MS1VdDRvanNjaE5PU1B3WHlBMWMxeWQzMXhCUTJoQWpabWhnby1DMjRyU3lacHgwakw1M3lTYU8wYUdzY2RWNA?oc=5
+- **Source:** UN News
+- **Published:** 2026-11-28T16:08:10+00:00
+
+## Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - FourStatesHomepage.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGkxOV9PRnh5a0R0NF96aWtwSUUzU1hRM3VURWFQWWtJWWhORTlRaE1QTEszbzd6TFhEYnR5WHFvTGNFNDBZclM5clpRSWFGNVk3Y2pvX21JZjd1NkpueFRGa29ReHg3cm1GUngyeG52WktUcmsxT2FwRV9qb2J6dE9qWHpJaXhnQ1BCZUxmNE0yWlM5M2x5UGVLM1NKNkVVY2hkYzNsdDFxY2R4Y2ZPdlpkRzdIOUg4VmVvaTRuWDZlb0xXaE95Nk1uak8ySUJm0gHWAUFVX3lxTE5UV1FLbmdlVU16emR6VU94aWxkNUZnOFRabmY1bHJLN243b21HYmZLc3dURDZaa2ZBOU1xcE1lakRoY283ckhtN1dlM1JhWlZBYmg1TldzSlZkUXJQSFhkcUp3UnVHbzZLSkRZMno4YVZfVzcwOUZQQ2JJODJrZDRMTlNDRzZONXdocmdkZzBJeklTWnBIMExsRFFSZW1rWnA2MEMxeG1tWE05ZTF4MkdOS3o0VDZBdVRsWnZWVm5xcUJCSXNMNzE1LThfQk5LcGpIMzVKeGc?oc=5
+- **Source:** FourStatesHomepage.com
+- **Published:** 2026-11-28T16:04:55+00:00
+
+## Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - The Batesville Daily Guard
+
+- **URL:** https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQ241MDNDVmZISnFGQVA2X3lpOFJCbEwyaDJNbkpHZXZ0OUdhbzQ5Q2d5VzE2TDVHSjhQUXJDMURtYlU5UTdCUzZVWlhBU2wtUENsR0xWa3RVQ3BmVDNmZ2IwYU4yVlNCQ01lMDd3WHU4ZGVZRlBYOWI0d1lZNGlPRzlZTkVjWGUtY3BETXJ2ZGI2cXk4dnJYaHBrOURURG1xT1NZYngxTFdzMndkcHBHYUdKM3ROV3h1MW5DZUFPOVFxbEJiVkpzMDBkYkRRZ0Zmbm81X2xQNS1yNGVETXB6TmdDcVpUM1M1cjBzRFJjUGF0N2RsNy1mWg?oc=5
+- **Source:** The Batesville Daily Guard
+- **Published:** 2026-11-28T16:04:55+00:00
+
+## Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - AP News
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHl1djVaZzBicnRRMjRlRWJFaERiMmxLbEU5THhvdnFoazU4VU1wWWlfY1lJMjM1ZThpaG9vR01qTVhEQ1RERENZTzRPeXRnbkQzQ28xNVFtSFFfQkxQQlBnN0d4ZnB2dmtydHVvcXRyeGFjTm1oUC1yWXV3UXM5RGo3bWNwWjJoTkFEZ3BHMUM4cF9ETDA5WEliZGNsN3k1TEE?oc=5
+- **Source:** AP News
+- **Published:** 2026-11-28T16:04:00+00:00
+
+## Railroad Commission wildcat drilling permits Nov. 13-20 - Midland Reporter-Telegram
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQV0c0V2RsLVFQWmE2OGdBTzg3OE5ZYWtTQ0J1LTc2UjI1V1FzY3ZwUFZCa2FncF9QTHdLa2d1SC03QWVHOG55UVZsWFJBazdjaWpWQzdGU1pjVUJFdWoxd0VXeEk1dXlOM1RSaFBYdGJrUG9hTWpDSEx2OEFlNTFLUDFweUxlNXdCY29uVlhjQ2M?oc=5
+- **Source:** Midland Reporter-Telegram
+- **Published:** 2026-11-28T16:00:46+00:00
+
+## Development Wells drilling permits Nov. 13-20 - Midland Reporter-Telegram
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFZzUWt6NjJjQ1hheFdTRTFva0NWRXBDczN4RDhzM1o4TnZ4Nlg4enVZTVQtZklaSDVHNzlvb3RoVGhlRllRY3pOQzBNMDZOLVQ1UHpuY2I5Y1FoRTRkM1duelYxX2NsWm1TYkMzQUpiWjRQZ1Jac09ackRqVl9Ub1hPRXF4UzVUMlo0WExCQm8?oc=5
+- **Source:** Midland Reporter-Telegram
+- **Published:** 2026-11-28T16:00:46+00:00
+
+## Why Some Automakers Don't Want You Reusing The Oil Drain Plug - CarScoops
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxPbVdmY2RfdFZoUTFwbXhsazFyT2ZsQTVXZ3ptZWNOa29VeE00dUNoQ3VlOFNaSEtNa01WV2tuNGVUTXhmRWlYREYyMFp6ay0yOGVoeFJXZlNaMEhrbUNnZzlpbzJPNF9lQmdvZWtzeEZ1eE9HSS16aEpmLU4tM1JQTmx0Zw?oc=5
+- **Source:** CarScoops
+- **Published:** 2026-11-28T16:00:00+00:00
+
+## Ukraine hits three Russian oil facilities, Kyiv says - Al Arabiya English
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxQcU1rR2pVbU5GWjNYUHlDcGpkdERrcEQyaW9tNHpQRFhCWXUyY0tuWUxtbS1jZzUzN2pXZnNMY1dnTjVITFJFREYzZnh5MGlLSV9lak1PZ050U1B6N296Skp4QTc0YkxCVlRCVW5OREpBT3dWblNBd18zS1dGMHNVaGtfNmg0Q2tuZUN6TGh2OXVaM0NBanF0Tmp5cDEyUWZaTTlWd2Jn0gGrAUFVX3lxTE0zaHlXdV9fVkFQeEhiRjZ1dDJDOXY4UHN3TlozQzZxeGNSbHlQRUxQb0xCdWg1dDk3V19lMWkxaDlQZGF2Nmx0c3R0eTFPY1JuQXJleWxYaDFEdVhObWhJS3JDV0J3bFBTazd4Q2kwcU1GT0J3eVhRN294eE9XOW80ZjZ5Q1JGZnVsanRyTTRwTVVuZUVSNWNIczRrcFBDenRlaGstNjFWcXhUWQ?oc=5
+- **Source:** Al Arabiya English
+- **Published:** 2026-11-28T15:50:00+00:00
+
+## Acting oil minister announces return of 106 mcm of gas to production cycle - Tehran Times
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNT283a3lwMGMyb3ZUUTIzbDJmb21vX09RcUc5TlpCRC1TQzF3eEotWXBYVmdsR3VNSGJvT1JTRzY1Z0lDdGtWTnlwOXBJR0pPTHpSZ29CVi1UcVc1VmprRVFJcXdTaFliVHE4VC1QYzdSTkhPUzlSQ0xoUFZrcENpR0x4VGNBVnpONUs3Xy1ORXFNSG51Vnh3SkhtOWhoMUUyRW9CZXVTNW1jS3hM?oc=5
+- **Source:** Tehran Times
+- **Published:** 2026-11-28T15:48:50+00:00
+
+## Why Gasoline Prices Are Falling So Fast - Forbes
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjladHZOTUN0UGxkUG4zdEJ6ZWo3TktXamFpQUYwclhJcGhIRTBIN0E2XzRfV3lWbDJmWEg0M0tuRklKV0FoT2JFalRXZ3Q2WkdES0N3d1B4eThTbUZpRmxPY0dEdmZJMVZEMEV6NXJzU0tKLTVmYTM5LVBrbWF5LVBCTnNMNXRXVjdwZ2FySnZQQQ?oc=5
+- **Source:** Forbes
+- **Published:** 2026-11-28T15:47:20+00:00
+
+## Oil spill forces closure of westbound 210 Freeway near Rose Bowl in Pasadena - CBS News
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS2VZQkZYQzM3UG1SLXVPanh6dzR1aTdVb0thd2o3dklJNDU5QjNwdkRlRHBxNlI1MFlLb0NoeTlGVGc0ZzVMNGs1VGdvTE5uMERVUHlGTWw3X1drMUlfN2FaTjZQV3h2dFljNGcxREZpZ1lHYjhzcDdpbzViUjh6dlVZREtBUXZscjBSZ2ZGa01zRnRWdXpVWWMtLWJCQ3p5ZDF2QVFwaWlkczd2N1Rpc05pVHJPYVNj?oc=5
+- **Source:** CBS News
+- **Published:** 2026-11-28T15:19:46+00:00
+
+## Turn Oil Changes, Brake Jobs and Fender Benders Into Passive Income: $90,000 in These 3 Stocks Pays Nearly $3,500 a Year - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNX09DSDNRMnlRbzJZOFJRSVZrRkFxdGdSV25iTXdoV0FNVmpwb1JadDl0RTh0Z0ItYmQ3WjV4c09qLW51SjVvRDRTb2IxNTdtWXZFM1B5MGpBWlkwXzRMNTFkeTc4dnZCSHZnekdOeTZDNG8yX2pCVjhPSFRjUVdpRlM2WGV1eWVCNkpNeTF3UUFhcnBtYTJV?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-11-28T15:14:44+00:00
+
+## Turn Oil Changes, Brake Jobs and Fender Benders Into Passive Income: $90,000 in These 3 Stocks Pays Nearly $3,500 a Year - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWUZodjk0a3dtMnJPZWc2QjRIaXQ2Zk5BOFpxN2l0MHAwUnJ2Vnk5d0liWFAybDN6NV90aHRYXzRNaDJKR3lTQzZZbGctQkVXdFViSGdpUmlnY2NESElNZDZkZjBRaTEzc2tVMTdoOGtyVGQ2dmx2dUhQV3VxV2RiaW1LQmh2LTBqejJiNU9YZGE2NHhTcDdPa3FnNU9iNWlGTUEyN29LcWp4MjNYelpMUEtSMy04bzFkczdlS3ktaWd4MlIxU2NJNXYyVEwyR1cyZFdFYm0yQUNSUUk4eU5aWXlGbzJXXzFYVTR5VENBcw?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-11-28T15:14:00+00:00
+
+## Why You Should Be Adding Olive Oil To Your Morning Coffee - Mashed
+
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTFBRTmdMX29wQjk4c2pUMzRBNWhTUVlPQVVPQmhxcnl6SnhQb1g3aFhzYUt4c1lZRzBrVXhWcThMcDBpRUhqRzVkTV9kTUVxY1Z6S0ZqWk5yVWRacDg4dlhSYTVybFJqMjU2YmM5ZA?oc=5
+- **Source:** Mashed
+- **Published:** 2026-11-28T15:03:00+00:00
+
+## NYT: Ukraine Has Struck 40 Russian Oil and Military-Industrial Facilities in 50 Days - REFORM.news
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWS1lS1NabXIxeGJCcFdya2VGUVZQeGhlV2FCS214b0hqTU9UYmV6RWtIX1BPVXgyLVJwMjZ0eVdXVlRmVEswZjdrbFVVclZYdC1kY1VKbERjMENhakFZdEV4a2Ywdk1RaG5FMHh6YURtREJXZEFidVhlbjhWelU2WEhzSGFmX0hYNlBuREtCTDRuS1I5UVJKazA1VmFGYW1WRjFTS1d3NGJ4TXPSAbABQVVfeXFMTXZtZl9zUUJvNTlKc096NU9RblVlZnNac2RGRHQwcmlhV0E0ZEhtX2Y3REhOUTVQVFBpQlNGSF9TdFNRM0ZOenJpV3g4OU5lOTJMOFp1TUpoY1RzQU93OE9ZRTdGY0FzT09nLTJqR3NFbW83UjBXRkk1M1VxNzNUQkNVcjV3LXZ5MllocHloZnU5SkZjNW56bm5PSzRLcTUwU00xVXJLQkFWQ3YxaGY4R0E?oc=5
+- **Source:** REFORM.news
+- **Published:** 2026-11-28T14:59:20+00:00
+
+## OPEC Monthly Oil Market Report: Data Architecture and Research Guide - CASRAI
+
+- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FZXFYc2l0Mmdhakg0TUEwM0JsQzlXYWxwMlFRanJjRVhhT05xSS1IT3F4QnFLTUpqZWdFOG52bkh0REY0dXVYQ0hSY2JCUlRUTER3QmhDSkM4VUtSNlhxNzdLZkNIUkE?oc=5
+- **Source:** CASRAI
+- **Published:** 2026-11-28T14:50:00+00:00
