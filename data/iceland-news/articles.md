@@ -1,8 +1,26 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-11-28T21:35:24.120840+00:00 · 50 articles_
+_Last updated: 2026-11-29T02:51:24.118653+00:00 · 50 articles_
 
 ---
+
+## Discover the film locations for Supergirl (2026), around the Cairngorms in the Scottish Highlands and in Iceland. - The Worldwide Guide To Movie Locations
+
+- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1USUEwakZRMEFZQ09IMEw1eFVfdVBtRUhDZ3dJaWhlNlUtelFfQ1B4OXN2UVhTY0V5SzJpSmNJNXB3UFVlZE1UZ3hwVmJ5ZVk3bzRkVXE3aWxkREhEQVpHWVdvMFV0Zw?oc=5
+- **Source:** The Worldwide Guide To Movie Locations
+- **Published:** 2026-11-28T23:00:18+00:00
+
+## Nordic and Baltic Nations Pledge Digital Sovereignty - Wisevoter
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxORVhBZ1JqTnRjVi1EUlBMUGNuVkZXWnRVWWhva3hsemNBUUNOVU5JdmdOREVGTkoxVXRXMW40cy1ZY0YxUGxWMkN1akVSNF92SjVXR2kwN1AxUEZaLWFYY0RIVVlHd1JlS2F1NkFzSGt2c3c3X0dSLWFrN21GZDVPbW81QWVtSnl1aTlHWWU5a0dVTEU?oc=5
+- **Source:** Wisevoter
+- **Published:** 2026-11-28T22:23:08+00:00
+
+## Minor mag. 0.4 earthquake - Iceland: 4.5 km NNW of Krýsuvík on Saturday, Nov 28, 2026, at 09:53 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2NUWHAyWHNNREVlRDEwX0lKa0VyS1Z0OEd5MnZqa21WQjJWV09GNUtTV2F3YXBaLXZybmJXWjVid2I2UnhCOTNDYTlQNGVjdjdWMzYzYnZjQkVkdVBVeXdlUlpJekwyMUdWdk45U0c2Y0NBZmdEeHZjenNLV1pWdndTLS1mSkJfVXRPRE9ZemtlUjY0c3VDWHkzcm1hN1cyUmxtUjBkQ3EyVGxyazcxMDFUMmtDczIzM2h3ZA?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-11-28T21:57:00+00:00
 
 ## 4-Day Kayaking Tour in Hornstrandir with Transfer from Isafjordur - Guide to Iceland
 
@@ -285,21 +303,3 @@ _Last updated: 2026-11-28T21:35:24.120840+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQM3RjX21rOHZOUTB0ckZpMUxMOWJQc2V6SmdIQlEwSWlwb2puSnNKX0lMcGxqaU14cWtHMDNNckFkTzJIZllaVnlmNDd3R2Y5UW13N0kxaTNVbmdDQXl2amJzTmxkd0s2YlF4NzRKRm5TcE0xc1VMcTh5T3RSNm5qQVUwYUlvSFZDc3JzZUFLVlF4cUM0ZWs3WENXal8?oc=5
 - **Source:** London Now
 - **Published:** 2026-11-27T16:51:23+00:00
-
-## Iceland gives staff 26% discount for whole of January after energy bill rise - Retail Week
-
-- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQbmh2WTMwcXhMUWJDM3J4ZDQtczY0NHBEOWoxcDBXWGxKYlQ3cWxzSmVjMUdWdXJaRzk1RkQydGZuR1dtb05ENmNjcXpDRVBRYVdnR2FsdnFKVE02aDBoSUNaQ3I4WWVXb01vdG1hX0lrV0lTS01OOVBTMUxlYWQtLU5paENuM2daODlIYTJaZWlOZXhIWUY2WDR4UjdBMW1LSDd6Q3M2VUlUc190UmFXSnRZYmpZcVVjR1FrX3VPdlRubDh6WUE?oc=5
-- **Source:** Retail Week
-- **Published:** 2026-11-27T16:46:57+00:00
-
-## Scientists unveil the secrets of Iceland's spectacular lava fountains that pulse like a heartbeat - ZME Science
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxONnRSYjlWZ0ZQeDd6b1BSajdjV3R6OHoxQlNPTmxpdEE3SEFTVmJmTXpVckJkYlVGek40by1CYjFpZktLTk1EeHp1VFpVRHlQMUk5bi1YQ3dxLWlIa3MzVmozSGZnZmQ5ek5hUGx6d2lHTXNWbTFSbWJWSGlaLXBTZVJRNlpRR2s0cXpuV1dNel9HVnM1eENrNg?oc=5
-- **Source:** ZME Science
-- **Published:** 2026-11-27T16:21:45+00:00
-
-## Watch Iceland vs Luxembourg - TOD
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGFQazlkT0JBajZhOExLeWpYZTlIenQ3akFLMnlJWFNrWm5qSWNIcDhQWDEyQlFvVHhFZDRUcDRwejZPUUR6Y2N3ODFBdFItaDc1dUtrRnF5US1sMUhZOGVKSGlwa2xOZ1BFd2dnR2VJRWFRelJ2b2FrTEZiUWk0Q21DYmhFMlFRc1YtdzRQaDQxMmFscDhHcUZYaHA?oc=5
-- **Source:** TOD
-- **Published:** 2026-11-27T16:15:18+00:00

@@ -1,8 +1,20 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-11-28T21:35:26.260072+00:00 · 50 articles_
+_Last updated: 2026-11-29T02:51:24.504093+00:00 · 50 articles_
 
 ---
+
+## Iran reconnects Bushehr nuclear power plant to the national grid. - Vietnam.vn
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQb1FaemtTZUZWWHFaTjNZYjlzOUFxazBNSTBRcHRHRWgwek1mQ2p3Y3NqVFdxWlJVUG9MX1VKbFU1bUZjV3luRnFMT1dxa1NqSUZjdmJwdkZSOTFRNUlmTWZjR1dzSFBPSmVYcnBEdHJzVTZLR0hSNTRkdXJvNExWS09qbU92Q2pjVDNaSnVibHAzSjZWUFJJTkJLOA?oc=5
+- **Source:** Vietnam.vn
+- **Published:** 2026-11-28T23:48:31+00:00
+
+## December 14 Shareholder Vote Could Determine Whether Trump Media (NASDAQ: DJT) Breaks Out Or Breaks Down Further - Foreign Policy Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWWZpYVFsaEJXQ2dKU2c5OWU5VmQ0aG5TTmxhUzZ1U1VwenlsOUNCQnhhcHJjdFRFRkFPRXZndUl4RjZpdjN5YU55bWVaaXZaWDVCc0tkd25ncVFDcnZtWEdabHJKT3JxcWZnUnl1ZFBuZ2ItOWRnd2pIeHB2emtoaXBwQ29rVlNpQ0tGNVhhTXJ4NjNsU01naUhSZDIzODAyQXlyNFZyZWh1Q3J1R2VfdFpiLW93NEhXMFJyMWZudWVCMF8xd05oeDZEQzNGMXdYSDExX1dFcEJNbG5DT2dldzdXSzhQd0lGbkZyS2JiTQ?oc=5
+- **Source:** Foreign Policy Journal
+- **Published:** 2026-11-28T23:05:00+00:00
 
 ## Fusion CX Limited (FUSIONCX.NS) interactive stock chart - Yahoo Finance UK
 
@@ -291,15 +303,3 @@ _Last updated: 2026-11-28T21:35:26.260072+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQVnJVMWxVYks4R3o2YkxpWWpna2hoZ0FWaTcwRHhXMmprMDBMT0lnU0VDZ0lwV2pDanlvYTFWYTJ5UklELXN3ZHdGenhVQ0FuRW0w?oc=5
 - **Source:** Wowtale
 - **Published:** 2026-11-26T21:22:48+00:00
-
-## Pacific Fusion granted radioactive materials license for fusion facility - The Business Journals
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS25oSGRDNjRlMjB6MnlKdC10YXN4Y0ZITFRUMXg4RnRIOGpRdWtCQTdqa0ZEOGFUVENVZXpaNEdReFQwWFdUdEFMdTRyMUswUEs5UG41MkZaZUxPeEhnWUVMTGpwck5UN0NLbmZ6cC1SVmJubFljWXh1c21JZ0NZcHVwTW1pZGhVSFlkS0ZwbFBibXJsZkxmcTFVZHRMcGpPbExyRW50UDQ?oc=5
-- **Source:** The Business Journals
-- **Published:** 2026-11-26T19:00:00+00:00
-
-## 100 million laser bars: Germany launches project to power laser-driven fusion plants - Yahoo Tech
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxONVVORHBCUWhPMVVfOU1UY1JpX3lkRkxBS01ZRW5qVWo1aGZzSWRlWnFKTGd0SEV6emgzeUNXSEhQNXhraUJTenJydnVGWG10aXNNOEdqdTFXb2JZMHN2c1pIN2hVS1ptN014YmhxbWt2aHNxMXBlYVMzbUZxQTZDcDJEbVJYTkFsMFZleTlB?oc=5
-- **Source:** Yahoo Tech
-- **Published:** 2026-11-26T18:47:24+00:00

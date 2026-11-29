@@ -1,8 +1,14 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-11-28T21:35:19.518162+00:00 · 50 articles_
+_Last updated: 2026-11-29T02:51:23.332894+00:00 · 50 articles_
 
 ---
+
+## Apple Korea AI ad fine: KFTC review and scenarios - NeoTeo
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxQREFFSmZ1M01TYWUteDgxRW50a0swM19sdVNiX1hfSVdKQnNFRVJZM2txQzlncHE0T3dlQmpMZlNuYzhWZEh6YUFTSzRkOTBtRC1LNUF4WUtON2JWMWQxTHRaZGttQ0h1T01pcGZ3aFRpS3ZHaU1obHdPaldWMW5CX0dvVQ?oc=5
+- **Source:** NeoTeo
+- **Published:** 2026-11-28T23:30:44+00:00
 
 ## OpenAI Countersues Apple, Accusing It of "Coercing and Threatening" Suppliers - 24/7 Wall St.
 
@@ -297,9 +303,3 @@ _Last updated: 2026-11-28T21:35:19.518162+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxPUG5SR2toV0UyWm9pWkxURVlYU2VSaWhyUGJrcUpONzdsbFpoMVRGdnBITU05YXg2YTZmQkZNYUtTR0hjbGtPWVpQemR4X1N5S1pqaFdRaGtGUW1Ra0J0LUJwZUZkcERVOF9qZ3MxMFliUEdVVUZjcHRKTlhGWkJlWmh3WS1tMGF6dG52TE51RXJ0TWxGOGNhdThSVG5ZZkJaNTkzNzI2NEM1SHEtbVNib0tpeTQ1U0EwUXc?oc=5
 - **Source:** MarketBeat
 - **Published:** 2026-11-26T10:19:46+00:00
-
-## Apple Inc. $AAPL Position Raised by GRIMES & Co WEALTH MANAGEMENT LLC - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQcERpcHVBMy0zZTlJcDlBU0NQbkh5aVRVM0x3TWJNcGdDX2tmREEySy1PS2hWZWNKakM3MXJ0VjVXc2ZPM3QySFhHTWVlRTAzYjdiS3gycU9jUEp5UXpDUmlLUkVGS3MyOWM5bW5pZUpzMFBxZGFBdEJwc0NKa0JPVHFrNnZDdjBrbGRiMmNQSV9HQ3ZlY1JyUi1pWW81QmlKY2lOeDBZa2xuZWJQWHo0djZKbGZKSGNQcjJyYTFUMHhTck5D?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-26T10:19:42+00:00

@@ -1,8 +1,62 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-11-28T21:35:21.766957+00:00 · 50 articles_
+_Last updated: 2026-11-29T02:51:23.804849+00:00 · 50 articles_
 
 ---
+
+## Microsoft 365 outage cause: how the failure spread - NeoTeo
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVhBcG1vM0NkLUtHdHQtcTFwUVZ0eGYyODIycFpCRWJOMEtZdzlQZ0xaOFpxaGprT2xtX0lGMU93eEVIM3h5dERSQkFmWFgzOUlfS2E2RC1RRmNsdmk4WkdlSHl5YkgtemdxQTJHN2xsTVF0cEdHOFAtTkI2STRwOWZiczRDLWJRYUI5YQ?oc=5
+- **Source:** NeoTeo
+- **Published:** 2026-11-29T02:31:19+00:00
+
+## ARTEX cyberattacks: Microsoft names six groups - NeoTeo
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1Vsb1QwWEVpbWh4dXV2eTA4bE8xcXZDQldJd21XbmZpelBlV0ptbGkzSkJaWFM3ZGJSNXRCMERuNTVrcXlpTDJQMUlpdUdxM3NibF9LUGhnX3hlb1otSVBoYXpjdTN0ak8yb1c1VklNdzZ6eHF2QlB2V2hNekdSX3RpdXBrUQ?oc=5
+- **Source:** NeoTeo
+- **Published:** 2026-11-29T01:45:10+00:00
+
+## Microsoft Surface Laptop 8 with 2.3K 120 Hz touchscreen, Snapdragon X2 Elite drops to lowest price yet on Amazon - Notebookcheck
+
+- **URL:** https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZzVLaGdhaHdDSVJQMVVvaUVBZUtDY3g1QlFxQmU3N2NRTUczZVFqcmstZ2hDN29VcTNFb09LQnlHdlhsZVNMZ2pwU21Qa0xrZ3JFamhCS1BWZU5Gb3VQb2RlM0p2dUhPYXZ2RDQtMnAwYXB0M3FiTmhUdTJFNGIzZ20zdWw0M2pGZzRFTTJaWTlBNW9DTXFjSXZRMmF6Ny1wQXhNNUVIamZVbzJQNXhIeXdLMUFrRVlDcHB5VFRwXzhZRVBMSk9jQy1tdlI2RHdIWFZtU1lYSGZDZUJKeUl0QkpIbWxqcTV0ZFhjaQ?oc=5
+- **Source:** Notebookcheck
+- **Published:** 2026-11-29T01:15:00+00:00
+
+## Microsoft, Apple Pay and FAA: A Recap of November's worst tech days (MSFT:NASDAQ) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDBxY2gyV1RHR284b2RYQnJvT2JkTWFqWktLQ3hYSWw4VjlsRElFUUlDLUZJdWEzNmZnVzRHbXpkeHk5V1hiUmFqckdwQWYySk1IZFBkNFR6VnlOMjdFVkxncDlpNVJNb1J0eUtKcnVjQW5nSGdxZWh3ZURBNDZXTVYya3ZiTkZ6VUJfaFV0cUMtYVJ2SEV2bi02NjBVUDZLTHktXw?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-11-29T00:05:11+00:00
+
+## Microsoft prioritises cost efficiency in AI model development - TechGig
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXUxUlBVV0lhWWE3dHBFVWVmcko1aWxtVTkxdXh2aU5KMUh0ZmRDRVlSZ1U3VEZfNlVINDZ4Rm9vT3hjSVYyX1FlOEJid0RoVkZwYnppbmhUR1ZfREpxbXkzcDRVSkJYNl95UktwSmJTVS14cEx6QkN2UVJsZTNPaGRWaHh5QzFsR1JKeFdldmd3Q0oyOGtoSHVRRUNYOHNxbUVvdnJqQUxOb0ZHU0E?oc=5
+- **Source:** TechGig
+- **Published:** 2026-11-28T23:20:37+00:00
+
+## Bill Gates, Microsoft Co-Founder: “If someone had a credible plan for slowing down AI advances, I would likely support it” - El Cronista
+
+- **URL:** https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeDlhOG0zSDNSNm9qalM5aVJ1dXRieDBicGg2NHBKSUQ1cEtFSzZkZGtzREZMbGVqMklKSGJIc0JmVnVWVDl1elBFYjBMcXNiTnI0M2dqUzlUSHR5T2JSZS13bjJENDJ1ZTFRb3BVbEY2YXdteF9OSHRkVjB5TnpvRzdsdlJDZWdqUi1uZEk2LWJFY0hUd3h0UmJ4OHJ4N2VsMnJEQXRWTWpsamJVTUllTXRiNHhlcjdtcUhoUlJLeWpzeTh4czRlQ3hjeVRBMjhFR2tfNVB2V3FENmtzRWhPRkhqU1QwaHc?oc=5
+- **Source:** El Cronista
+- **Published:** 2026-11-28T22:55:00+00:00
+
+## If you bought an AI PC a couple of years ago, Dell now admits it "maybe was a little premature," and says it's "more real than ever" now - Windows Latest
+
+- **URL:** https://news.google.com/rss/articles/CBMigAJBVV95cUxNcjZQcURxOTFGZnotMHRMQ1ZTX0RXVGpfMzY5ZE1Vd0tOU2ZlLXJCak9tMHhjVjlqZlhzd0RhN3hmYUJRY2Jtb2tFc19GRFY4ZDdiUVhGQlhCUENjNHkyckZRaVhKTmgxN0cxYjF6QW9aZ0NXUS1tdERNWlJlNUc1cGpJcFdyVk15UUpoSTBIUmNKVzNyMTR2OVMzMzhXRzYtenVPVEFUblV2cEtaQ3lRZGJQTTlHdVVYZDQwQnpsQnZVT0c1Y1ZyTUlONVEtT05NR0ZIbDFTR2lIVVBia0E3V3VtTFlMTnVWZ0RsWTBXT2JNbWtnRlJhR2RqREE2NnBm?oc=5
+- **Source:** Windows Latest
+- **Published:** 2026-11-28T22:40:53+00:00
+
+## The PC and Xbox Black Friday deals that you need, as fast as possible - Windows Central
+
+- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN0pNRHVKQUFjY01obUNBdlJFZlBFVkk1MnMtMjlYTXY3VTZCQ244aFMwZjhzZmpDUFdiRVB3aWJieDg4aHNHOTlOazU3TTNmZE9JcERGNnV2SDZ4M3o0V3RmLXEtMnpRUUxUQkdpREFpb1lfSDdDbjc1cHlKQWc4OU1BZENFRS10R0JBaGQxdUhpUGJpdE45YnNua2xHaV9FODRYQ1RYR1c3SnkxS182dEpaQ2ZpeGI1NjZnRUhVMzFDMnQ5elhnaXJSdXNtclQyN2c?oc=5
+- **Source:** Windows Central
+- **Published:** 2026-11-28T22:18:21+00:00
+
+## Harman chair Son Young-kwon tells Microsoft CEO: In Korea, people talk to Samsung phones with AI - 헤럴드경제
+
+- **URL:** https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DM0pzdjdiQ0pSVC0xYTF5Y3NnZTRVRlRzV2xRZkIzRzB3RTZCVUx5U0NxMVJaZGNWOXhZeDRLdW9wUENPNDh5bk1VM19YS0RVQTE5N1pfRQ?oc=5
+- **Source:** 헤럴드경제
+- **Published:** 2026-11-28T22:00:00+00:00
 
 ## How Google, OpenAI and Microsoft, all, triggered ‘Code Red’ for employees, but for completely different r - The Times of India
 
@@ -249,57 +303,3 @@ _Last updated: 2026-11-28T21:35:21.766957+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3ZaRTBvN2RLTWltcFFidEdlSEFMVnpQbzBvVGpWNXlXX2QtRGZXR1QzNXB6MDlCMUpvbXNjNGo3eWdJNUh0ZmJkeERVYnpXUzc2c1BCSGpQNWlyQ1NFRUQ0TDhPX3VlZmZxX05qdVlsQlZtV2doOVpmT3o2MTZvUFJLOXpfRzRha3hJ?oc=5
 - **Source:** LinkedIn
 - **Published:** 2026-11-28T12:00:12+00:00
-
-## Microsoft Employees Challenge Nadella’s AI Push Amid 60,000-Staff Buyout Offer - BW People
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdlB6OVowTmVyVDZvSVJyb3lzQW5DUWhxYkl0elg1Tnh4Q2REQWwyQW5NWE5yMWNPd0tVUTJfTGZsUjVBTnZGdEFwWVBGOTJDdE5pWVNCTlJWRGVlY3VUenFxMjBQV0dVV19wU3hZbmtKYTJGTUNnaXVtZHVEWDBrZl9raENnZ1lCRGY0S1FrRDBjMHRYekhVZzZ6aElrY3dLNVctbDQ5RGNWcFN0Um8xQWZfd29TZV9Y?oc=5
-- **Source:** BW People
-- **Published:** 2026-11-28T11:51:16+00:00
-
-## qScreenRec 螢幕畫面錄製 - ดาวน์โหลดและติดตั้งฟรีบน Windows - Microsoft
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxNVmxlbUk5QmZEalM5bmYzQkFZaVNBOThzZ19COXdjS0hhUE5RM180VU9vRE54NEN2Y0wyNlFLVFR3MjNERGNINlhMaVJZNk5CVlZRc0ZFUUxiYk1lMmtsLU5TTHIxcndhcVJiWm1ib0ZDWUZ5UjNwWE41NFRGdVdVNWRKUTV4TUIycUFLSldNQUNKcVI0a3pVbXluVWZvb1ZEbkJfZzFoLTVuLUtWM01iOGlB?oc=5
-- **Source:** Microsoft
-- **Published:** 2026-11-28T11:38:22+00:00
-
-## The Best 3 Dividend-Raising Stocks to Own Until 2030 - شبكة تواصل الإخبارية
-
-- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTE9McEtMRjJUTU9aekZkb1hGY2ZLa2VhWl9vcHRPYkJ1ZkZ6S0NkWGlHSkxpTW11ZEFvYVZZN3NFZVp5blduWjNMSUF1RHh5OFZXTjlz?oc=5
-- **Source:** شبكة تواصل الإخبارية
-- **Published:** 2026-11-28T11:32:48+00:00
-
-## Microsoft 365 outage report: cause and recovery - NeoTeo
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE9VVzVjdnBJa1ZWZXlDWmYtTzVIVm02V00yVWJ2ak80bDZVRUNuNkIzWFRmeFg4YTJ5bmpCWF91VTM4NGJqRlVWUWJuOFpaNnJubFV5VFJkdHpfSEIyMHpRZ041V2FEcHB3dmhPNzlKaER2VjBhVFU2cHZYbFRFb2s?oc=5
-- **Source:** NeoTeo
-- **Published:** 2026-11-28T11:32:38+00:00
-
-## The Best 3 Dividend-Raising Stocks to Own Until 2030 - The Globe and Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeFJMaHBWekNiVUl3WnhNQ1ljZk5rQ0htWVBFbUdOY3hwbHVfOURLQXBvWk1pdk0ydkYxZkotMjktMERmQkFmNjJUaVdKWU11NGdfamI3ZHhXRUM5X0FQdW9FbkxRaFY3aElKeTVxVUZ2Z1pydG5TYTlvWk5laXNTbzdkY2V0S0toWEoxWHdCQUU3ZlRwTS15dF85N2trMXhCOW84Z1Zrc1NURlhxNG51Um5ZLVB1dmpLbnRVNTdnbmdHN2pwM2pNc2ZDYmloMEdSWUpFUXd3?oc=5
-- **Source:** The Globe and Mail
-- **Published:** 2026-11-28T11:16:31+00:00
-
-## Iran Releases AI-Generated Video Threatening Amazon, Microsoft and SpaceX - صحيفة سبق الإلكترونية
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQdkpVSUE1Vmp3SnVjTGNQcjAxblhGREpaQm01b0diTXZuWVY5eEdvUnI4RHFpd1YwV0oyaHJGZlNGaEVJSkRyYUMxbm1NV21LUFpLQVJkZVNLLVlUQ0xTQzlGRFdXZ1pCZlA0cUJORTQ4SFFkckk0RzZMWjdRZjR5d2pwWjZDU0VuVkV5MkV5THNoQlQtdzNGSWZKOWdhZkdWV2c?oc=5
-- **Source:** صحيفة سبق الإلكترونية
-- **Published:** 2026-11-28T11:05:12+00:00
-
-## Industrial Logic Simulator Pro: PLC Trainer - Laadige alla ja installige Windowsi - Microsoft
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxPT0hjcUY1U2JJblpENUFLQWFsb25haVo5elpmMFJobGNfQU1SWFk3VzNfTmpnX2ZvZVpSeEwxbDhPQUpuYm9KSVp6R0l4RVVDYjFNT1VFMWVmTm9CR1laazFhVDd2MFRUVFBMSElwN0x5YzdjdjVPMVlJWlFqcXRQUlltN2pwM0I0YWlRd0pfVGN0RzA?oc=5
-- **Source:** Microsoft
-- **Published:** 2026-11-28T11:01:20+00:00
-
-## Microsoft meltdown: Outlook, Teams and Copilot hit by global outage - IOL
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPcUdkZE1oOFJNQ3g5REZ2V1gzMXJmZnZla004ci1oelpldnFDYm1FaHREVXNSanRDRUgwTEI0U3NBU0FaNS1sOU1iQUNDZ0JVOW9qRy15UVdNeUQ2LXlLNDlENmJ0bVJjeXVST1l5dFZDUGZhaVRTM3FocU1ZMk1MTGJGQ1VYd3VpSmpQZTFpLUU0dmpIa1NmRE9mZlR0eTVLMlBCRzc0Z3FYaTlhZEoxc3RR?oc=5
-- **Source:** IOL
-- **Published:** 2026-11-28T10:52:58+00:00
-
-## Microsoft outage hits South African businesses, government services and universities - IOL
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxPendFUktGazBkcURFNFpQUjZEWnVwWWNNb1MwVkxjSFdpejVTOW13VExocHpTaTVRSmRaMnlkLTFDUzNzb2kxNm5oZUlRR185V2laWU5fYVFRbURRdExXUFVfVFBSSHRpYXBqb1NGVTVuMjlfSWRUZmx1U0hseEk0MGRrV0ZIWVU1MER2bVNOSWM2YUJhaVMtdUctdklJU20yQkRpZVIzb19OSDNqVE9uU3Vyb0JpbkcwMzZZdnJYaw?oc=5
-- **Source:** IOL
-- **Published:** 2026-11-28T10:38:53+00:00
