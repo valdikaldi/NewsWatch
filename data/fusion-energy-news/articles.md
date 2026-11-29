@@ -1,8 +1,44 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-11-29T02:51:24.504093+00:00 · 50 articles_
+_Last updated: 2026-11-29T12:58:57.832219+00:00 · 50 articles_
 
 ---
+
+## Odia diaspora hosts inaugural Baliyatra in Tokyo - The Times of India
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFNDVk9TTV9mWVVmWnVQOFJoSHJ5RjFnWFAxdlJGYVBDZWd5eFoxbHdiVWRDZUVpNENVenFBUlh4NFRZQnhHTnRwb3FxeFJwYnZSUE9KN1I0LTRpX3gyRHFmR0dXSG5HZzFlQ1VYQVZVbDVOZzhodmFaV0NNNHhpTm9vRHBkNlc3UzBES2VlUVptcjk2TmZEZ1RkMER2YWNBU0JYU21WM1JoRkEwaDFueUlpMmtZTHZ6V2VHcjNVWnNwVURWTlHSAcsBQVVfeXFMTXNMU1doUUl2S29zNFE5SC1sWDVRN0pUXzNqV29zeWZPbENkYlVydHV0QUpFcWFBdkpDSlhwbXRpaEFqZ3Q0NjlKMVF2YUFEQmpKOTJoTFJUdktRdk83MVpEZlFDbVVzR19YTG5leFp5a2pRTTZjNU9FWW1KUWtNemwxRnJ5QkRmTGlfc2taejBjT0xNREc3SllTUkxyc3poYnVfaVh6WVhabHlqUmFWV1gtQUJ2MDBCSGx0OTNucjdWOVBVMWNkSHN6QTA?oc=5
+- **Source:** The Times of India
+- **Published:** 2026-11-29T12:16:00+00:00
+
+## XIM University confers honorary doctorate on UK fusion energy expert - شبكة تواصل الإخبارية
+
+- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SZzUzT1pvWng1U3lib2lWNC1KZ3RXdjVFMkNMZHhKc0dLYmo4RFNIVVJ0ajVndW5LU3pPWmtBMml1RldPQ1Jwd1J6bXQ0NmtOT2Jv?oc=5
+- **Source:** شبكة تواصل الإخبارية
+- **Published:** 2026-11-29T11:52:49+00:00
+
+## XIM University confers honorary doctorate on UK fusion energy expert - The Times of India
+
+- **URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSmE0anNsdEU4Z094RllsZ2N0RC1PaDEyMEh3WHNmMDB2MG5DdTRLVl85WjFkWDlMcEYtNU4xTG9JcENQd2NZdG44YWN6clBEV1pzWjlWNE1DSUdRLVIxYmthWXVaeFBpWmN3bUlZYXpjb3BHTWVMN0F6QzVHZ2JLdUpuLXFiV3laYlZyY3BRYzJHd1hHVDFnZG1oYjBjanNkanpRLVduajZBcWlKYzdKYzdRcEQzMmMxSHM1OHJhdFVQT094NFFpMkNxU0owVGZNYmJzYWJLTFFWVGh6REZFWnlrakdpUdIB5gFBVV95cUxPSmE0anNsdEU4Z094RllsZ2N0RC1PaDEyMEh3WHNmMDB2MG5DdTRLVl85WjFkWDlMcEYtNU4xTG9JcENQd2NZdG44YWN6clBEV1pzWjlWNE1DSUdRLVIxYmthWXVaeFBpWmN3bUlZYXpjb3BHTWVMN0F6QzVHZ2JLdUpuLXFiV3laYlZyY3BRYzJHd1hHVDFnZG1oYjBjanNkanpRLVduajZBcWlKYzdKYzdRcEQzMmMxSHM1OHJhdFVQT094NFFpMkNxU0owVGZNYmJzYWJLTFFWVGh6REZFWnlrakdpUQ?oc=5
+- **Source:** The Times of India
+- **Published:** 2026-11-29T11:18:00+00:00
+
+## Photo: Afro-fusion icon Racheal Magoola celebrates 40 years of musical mastery - Pulse Uganda
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQMi1ER1NEaVF5NUZmQ2RMZjA5dlFWWFlmazQ3X1pQX3l6bXJCdm9yUzlmWFNZVmtadktEc3pDM0FERGwyMW1qX20wYU5YRjBodFgyNFFEX21WUEQ1clVTdlU1aUZUeWNUQlVwOG5nM0x0cGlGNHhEaHJDMnNENkJibTVPRm9heUhZVVJ2Y2N2bm5HSDdQcjFj?oc=5
+- **Source:** Pulse Uganda
+- **Published:** 2026-11-29T07:52:37+00:00
+
+## Israeli fusion start-up sees opportunity to reshape global energy security - The Jerusalem Post
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxPeTFLeGUyMDgtd19jZURjajVEWjZ5NjZHbmFZU2RPR2I5eHVQOVRPWnI0Z0tKc3FXclduVE9JX3Y5dlQ2ZDFPbHN4OXAyUHFDQWxJVGlNV3dkWkJQWjc0MGhfZlBVeDlrU1NIVnlqLUxtN1BoNGVnMG1MYWZrMTJSdzZUVk8zdw?oc=5
+- **Source:** The Jerusalem Post
+- **Published:** 2026-11-29T07:05:55+00:00
+
+## Trump Media & Technology Group | Truth Social, DJT, History, & TAE - Britannica
+
+- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5lT2dhSXRTdXhSaGh2djRnVUFnTUdVRlZzRzdxdXdjTElyMF9ZeWJUUG1kbWJIYUlpWkhJVTdoREJsWU9TaEdibjNIdE4wdjFwQTk4bmZaU2lNRm4tM1Z1M0trcFdhZ2kyM1ZDYWZwQmphRDg?oc=5
+- **Source:** Britannica
+- **Published:** 2026-11-29T05:01:17+00:00
 
 ## Iran reconnects Bushehr nuclear power plant to the national grid. - Vietnam.vn
 
@@ -267,39 +303,3 @@ _Last updated: 2026-11-29T02:51:24.504093+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IWUpYRUFpZ2x5Rk9KXzNUVWdxN3ZuVU5UYkNtb2lZVTlZSlQ5eFJ3NWRpRnQ2UUxleGZXQzV6OTlleHp5UVA2MWRaQ0VtWktQOTdMdw?oc=5
 - **Source:** DongA Science
 - **Published:** 2026-11-27T07:43:00+00:00
-
-## Strike attributed to Iran kills two Italian technicians in Kuwait - Howl.Link
-
-- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zMzFFcjJLOFFPdDhvaVR3OG00bXJNSUdyTGFsdWZBX0FVTFdScWl4NjNwUlVyY1BKS1hr?oc=5
-- **Source:** Howl.Link
-- **Published:** 2026-11-27T06:34:51+00:00
-
-## DeepMind says Gemini 4 found leaner quantum circuits. The hardware still has catching up to do. - Digg
-
-- **URL:** https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxX1N5c1FYMXhEMk5KaWRsN005YUNDbS1WUEgxalgxYVVxeEdsSDNnc0EySndsRm56SmhIbVNZNlMxUQ?oc=5
-- **Source:** Digg
-- **Published:** 2026-11-27T04:54:18+00:00
-
-## Johannes Amo-Aye: The Ghanaian Engineer Bringing Reliable Power to Rural Communities - Africa News Agency
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzkyckU2cUR3SXhXTjFJMUl6ZDVlc3Z0aUQ5aWxOYm5QTVpyeVdqM1lFcUZQeGstQ3dNc2kwb1dBNVE1NGFtTDJiMUwwbnR5aTAyR2Z3WG1DalIycUIySFFvMHpUTXpPQVFPNlRDOXUwbVljODJROTRtTnc5aDJSazdKZTd3NTRZLXh0U3FlRXBHaDQ4VnI5SHlEZWpiYnVBcVVibDRCYWRXbURhbVdKZk9wQTV3dw?oc=5
-- **Source:** Africa News Agency
-- **Published:** 2026-11-27T04:44:59+00:00
-
-## Kyoto Fusioneering appoints former Idaho National Laboratory fusion lead Pattrick Calderoni as Director of Blanket Programs - Energies Media
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE5NZG5YMGRwR3R4Rm1fYTFzV1NWMGpUeUJIbFRRdkZaOEN1dHQ1NU9uVkRqNS1ZNGhwdzE0RXViS2dJbWo3ajZsc3dmX3BJNmdUZW1OSGNUOXhVdUc1bllXZHAxVno2MU1TeEZUR3BsZGdWSnZtRDlEbWMyVXM?oc=5
-- **Source:** Energies Media
-- **Published:** 2026-11-27T02:42:53+00:00
-
-## Cambridge Multiphysics named Best Clean Energy Simulation Technology Company 2026 – UK - Cambridge Network
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVRwNkdXdnp6eU9SOWNoNGNwSzZON3d4ZHVaVHNBQ2Z2ejVvWU5NckV6TDJJTnFhWXNBcVJCc2dXSGhhN0JONi1McWRHWEVnRWZEbjIwanUxcElibzhndU0xTWdWaVNYdDBzN0hkT2tkczZFbzVxeG9IbXZsRmNOcFBNYllPVnREWkNVcF9qMF95eURKRG5zR0VMbXpPS3R5MlJJYTFkTFAzdGtQelFINnNvWGxITU92MENZaEVoNUxkUQ?oc=5
-- **Source:** Cambridge Network
-- **Published:** 2026-11-27T02:23:26+00:00
-
-## Munich Fusion Startup Starforge Raises €6.6M Pre-Seed to Mass-Produce Reactors in Factories - Wowtale
-
-- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQVnJVMWxVYks4R3o2YkxpWWpna2hoZ0FWaTcwRHhXMmprMDBMT0lnU0VDZ0lwV2pDanlvYTFWYTJ5UklELXN3ZHdGenhVQ0FuRW0w?oc=5
-- **Source:** Wowtale
-- **Published:** 2026-11-26T21:22:48+00:00

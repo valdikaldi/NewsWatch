@@ -1,8 +1,224 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-11-29T02:51:23.804849+00:00 · 50 articles_
+_Last updated: 2026-11-29T12:58:57.175672+00:00 · 50 articles_
 
 ---
+
+## Black Friday pricing sticks around for Visual Studio Pro 2026 marked down to $19.97 - WTHR
+
+- **URL:** https://news.google.com/rss/articles/CBMimAJBVV95cUxOc1BaMF92ajl3Vk1oN2VYZlJRUHpaWUs2bTh5N3hOcGZqSEdQcVE4dkxjVHhzekgwQXBHZlRsSFZrZDd1WnpMeWU4dmhtdzBpYzd4a0VJS3l3ZnlTM1d3NXlRdXpOUzIycGpZXzRDcFkxRGNvMDFicEFUQnZKR2V2bEhjdDlpdWxpQVhlYmF1czlMQnhwaU14SmhwTVY1X3VUWjVrTnNkYjZBSDBpWlRoc0loa19Sa2hGeGxmRGdnNWh2bks1V2dJNk02enBpLUZxSzNrcGhwTDN3amRsa29WeFgwWFNlTVBDSm1GMWhWWUpvbEIzbE9yUFFTdDhEaUVucTJaOWZ1YXhrOXNWZnZTMzI4Rm0wNVZV?oc=5
+- **Source:** WTHR
+- **Published:** 2026-11-29T12:00:00+00:00
+
+## PHL ranks 12th in Microsoft’s global tally of cyber threat impact - BusinessWorld Online
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGVmbTlwVEhlSEh0aTNiRF80bUYxeFJuSGJyZmZBYWpSNzc3VTZIc1V4TnpuVmZoSWdFMlQ5QVNxWVlXQ09sQXhvaGsxSGpxVlh6bjlQcUl3ejJkMFVSX2Z3c09sUmFOQW5YeUU0R2dEYTllZURtNGVlVnlfbHQyNjZPd2JXZWhBajNZSG5HQll4WWtvWUhocC1qYzlJaEVtQ1gzWloycldzVE9LdlBra0g0VnRDZVpWeVE?oc=5
+- **Source:** BusinessWorld Online
+- **Published:** 2026-11-29T11:37:30+00:00
+
+## Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI” - TIKR.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNWRxM21UTjRYcHNfaXNSMVJpTTJoX1hOaWJiRHBWek1oVGpSQnVEbTdCNDlOSVBhcEh2NjNLVkVxczFRLXExRlZJM2Z0OHlQQTBNSlloWnozRHVVZ1IyOFRSaW1jSTNMX001eGdUMWZzQnpIaXA0WmIxN3FpWDdTZkFvNXhvcE5QYUJVV0VFRE9JeFhMbXJjOEtkcUZfSnhBLVgxS0xwWVB5SlI4T1hVZkZGalB2NUM1bGc3VWhZOGtfbGVLN01tSmVYSTA4RzNHOUtHcnFSQlF2RTFZT0FhMmVkRGl6ZUxLVTlfUENZczNFSDVGR0JVTzVPeWlaWXc?oc=5
+- **Source:** TIKR.com
+- **Published:** 2026-11-29T11:36:55+00:00
+
+## MiamiTV – Ingyenes letöltés és telepítés Windows rendszeren - Microsoft
+
+- **URL:** https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yY1RNbFhDbFFxNkdPOFBZTGctRFZLMkJveHBaTzlRdThpd2lGQ3JMZkxRWkJuYWVjWXNJX2tBZDRfNE9UT0RVdzFMMnhWYndkOE9yWEdXdkprTURMTmM4NUs5bG0?oc=5
+- **Source:** Microsoft
+- **Published:** 2026-11-29T11:30:35+00:00
+
+## Microsoft explains why Windows 11 File Explorer kept hanging - Notebookcheck
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0paakVFbVNtcmVoSENZaldubXhGRVEyWXh4MFQ4WXBaNUJDNFJCbTFTTkUzM3gzQkxlNUlxVHhzSy1KME9faEZ4a1piRWdMeGpQc1NXM1B2ZDRxSnFEZS12VkxYY210dFFKMG83QkNDNm1hWnZtZ1BCRVA4U3dMVC1VUTkwZGRoVUZ1WU9RNkp3d1B3RWtPV3BIUU0xZWhTMnR6ZGxwRUQ?oc=5
+- **Source:** Notebookcheck
+- **Published:** 2026-11-29T11:26:00+00:00
+
+## Is Akamai Technologies (AKAM) Undervalued Following Its Microsoft Mobile Security Partnership? - Simply Wall St
+
+- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQzdNd21DMm9WTnZ2enRHczlrOGlkQVlldGZ5b01yX0ctaDRHYzYxSEJhNkNab2IzSk1Nb2psVzNKNjdlMkdQRVdBUXNDbnAyZEdIZEFrNVEzcjVzR2RPbWFCcm40N3IyU0o2amIzYlU1elVPR3Y4b094clhmTGdqQ1RyMm9WdEplNURQclBJeGNMSmV3Zkp6Vmc3ZW9Xak5ZbkZvZERPd2NqVEtKaUI3VUVXX2hfNVRvb05MNXVQaU91RVVrcVFiWEMyVnhWMFBjNm5GQdIB2gFBVV95cUxQTFBwUUgyTHlYTXBaRHUweVRsM0R4T2tCeF9IMk5zV0ZfZDNweW8wQnhUVzJBMjFxWklGMTc4VFZTWWU5cXJjelE0UEtDQWdmd3pJQkd3WS1lNzFxZ005WFllTm5idjZhVEM2bmxkUmQxS2NpR1E4SThQMElhcU5fNV9WTE45cnBkRURsTUtsUkNqQnRZaEhkc0lrTklrS2xiQmpPRTNXckc1aEc1SnlmUnBITVBJM01GUDZlcU45MzE0T0k3MVMwTy1Hck5lNlplNDZJQ3U0ZWVCZw?oc=5
+- **Source:** Simply Wall St
+- **Published:** 2026-11-29T11:11:01+00:00
+
+## Setup Assistant linked to Vinci RAT was reported inaccessible in Microsoft Store by Nov. 27 - NeoTeo
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPT0ZfVXIxeV9SUVVybXE1aWEzNFU4N09zN1hrRkwzZmlocVp3eGwtYzh6UVNWWjJPaGJ3clZnVjVRc09RdlZCT01rbC03OGNOTmJkZzJhMHY0NFQtSzd3ZUxPZjBNdjFqMkRQdlhSckc1YXZ4UmJtZG5weThoOVJvYk9VREsyYjR0TVozTjN2cDh3dXJpNDl6eDdnM1BaRHU0elNWcWJnTzRjdjEtMm0tdUpTODU4QkU?oc=5
+- **Source:** NeoTeo
+- **Published:** 2026-11-29T11:04:32+00:00
+
+## Haoyong Video - Free download and install on Windows - Microsoft
+
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTFBsQmVSVDg0SFUtTnA2alZQTE1uZXJybXRIb1RPYmxTbktZM1BzRlVsdEFvNEE4dTFOcHlHWjMzMG9jdGRmbGozelJxLU50UFNCRG5jczNIc2NiZjlkdlNNRTZFN05sdEJJakNuag?oc=5
+- **Source:** Microsoft
+- **Published:** 2026-11-29T10:53:23+00:00
+
+## Adobe Brings Customer Experience AI Into Microsoft Copilot - Small Business Trends
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0kwdTBJMjBiTXhwZEF3N2lnazFJa3hMUEdXMEo0TG1rLUgzcWxtVDZlUjZiOHV3aXNkMmFpTTNEWUhZcUMyWVFYRDFNa0llWEYtZ0U4OVlHLURmRFRGWkR5ZTR4dnhJNFo0TmpKaXRRV2N4b08yNzhjU3lZcExTMmY5WjFCTFp0SFNfd1dGZw?oc=5
+- **Source:** Small Business Trends
+- **Published:** 2026-11-29T10:35:00+00:00
+
+## Microsoft Corporation (MSFT) Stock Forecasts - Yahoo! Finance Canada
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQTWZveU1jLW9QYXljRlVEQlYxaTVaMEhZYkgwanJGS0RXbzdoQV9mMEhtYkFhNFM4NUQ4WVRZUXBCMHZiOWJFSTRta0J6ZEtTOTVFYkpLQXRSQmxkTDhka0NsZU1uRVN5Y0hGNVk4TjNYa3FyaDZtN19KX05ZczFjYnN6ZDQ0RXBSV2lHZ0ZXbW0?oc=5
+- **Source:** Yahoo! Finance Canada
+- **Published:** 2026-11-29T10:08:18+00:00
+
+## Get Microsoft Visio Professional 2024 for $35 during Black Friday 2.0 - Mashable
+
+- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTFBlOENrVzBDTDNNRXBCelhnSHA2V0xyRzY1RElDZkdHUWFERzI0NmltOTg0MnZMTkd6WGRLZktYSTM4OWJlY1Y4QVQxbDRaclNhMDVjSzNsWG03OTJiSWxLSVppU3U0aG53V3NUX1lTaC1scmhz?oc=5
+- **Source:** Mashable
+- **Published:** 2026-11-29T10:00:00+00:00
+
+## Powerful Snapdragon touchscreen Microsoft laptop price slashed by hundreds in Amazon deal - PC Guide
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNQTI0MUY1VTl4bmdEcjFLSXE3aHhjN2NkOXhZMG8tM1hUYnctd2Q5cC1adGl2a3phRnRfeF9udnd2RE93Sno5WFdBekFJVTZkdjFDaXdyazdBMG55MDhmTl9hdHVKUlM5SUhZRzRWMmttbk5mbC1DempvaWhYT0JkOEhQRkZZbThyM2M0MnlLZXA5dlQzZC05dFBUYmQzYl85UmF1T0ZSRkR1MnhRZndjbTY5V3F5RXlMNnpmZA?oc=5
+- **Source:** PC Guide
+- **Published:** 2026-11-29T09:50:49+00:00
+
+## Xbox Series S - IGN
+
+- **URL:** https://news.google.com/rss/articles/CBMiT0FVX3lxTE04MWZiS05yLS1WZFpUbXVKTDBydkNqS09aQ3E0VjZyYndTMjdIZm1vMFRNZlB0SW5WVENHaHpoSFlPREZXd21CcXZHOENGR0E?oc=5
+- **Source:** IGN
+- **Published:** 2026-11-29T09:41:15+00:00
+
+## How to Calibrate a Monitor: 12 Steps, 60 Min - shattered.io
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ3BRNk9GU3NjWjIxU0treHR2b0docGkyWXRTOE9KS0hCeExtTnNxZDBGbFh0Mm5oWXBkTl9YbWloWV9tOE5iWWxNVkhRWE9DTkwyQlN6NFF2eUo4LVJvdGtJRzg5M3B6R0dsM1dodDBQd3pjTEVRY1R1NjNNZUZVM1ZUelIyRXM?oc=5
+- **Source:** shattered.io
+- **Published:** 2026-11-29T09:30:09+00:00
+
+## Microsoft Unveils Enhanced Security and Hybrid Intelligence for Windows - Small Business Trends
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWVzMTBUMGJxeTZNVUNCMjdFR0VUREdCZ1JvUGZsSjc1ZzRJT1JyRjVYUGpfNm54cWoxMS0zMG94Q3pXc2xLcE1FUGhXODRfcDAybTlfcG90eVpxRVE4eGdPZEl4XzhkLVdpWloxRjctOFBRUEYtakM0dVFMaUpPRk1VT1FIVW5LckUwQXQwLV9fdzZ3Ml9RMWthcTB2dTB6?oc=5
+- **Source:** Small Business Trends
+- **Published:** 2026-11-29T09:30:00+00:00
+
+## Microsoft, Google and OpenAI Lead the Ethical AI Companies - Trending Now Sustainable Construction
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPZHUyQ1k2QkV5Z0hQS3pyVWZzcFNPQnZUdzBJOFgtSVNQeU1kUnFhdk5yalptYlBqUnlPV3pFYVJfMVJ5cElQNFJuQ0Ytd2xCZjUtcGtZakV0Nkk1WDZDLXpYQUU2OGZ3bXJ5R3JCM3lkWWdvLTU3X3YyTWR1cXEyOEdZajAyN2dUX1NsdThIQ25uek1YZC1QcGxwOTJkelBJQjZ0UURCaFZ1Y181LXNQMUVrZnJ5TXM?oc=5
+- **Source:** Trending Now Sustainable Construction
+- **Published:** 2026-11-29T09:28:50+00:00
+
+## Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised - Help Net Security
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxONlBxYmZTZVJ0akxnYnBENE9vT25rYUJZTlJFWjljcTlaMmU5ZDU3VGtldmNTeUlZWjRFZmZOQ1VweWpDUlJsOHZiVm9YWHlnMndsbkNkR1lGdS16OWJnaGxVbW53WWZKSUFweWdwTVJ3eF9DXzVNaTBycms3SDJrdWdoaVVWSHhRY0xXQTA2VXd5Q3U0WnMwSHJJRE94Tm9hRHNRN1dGTmdOdmZ5OWcyTEJHM2ZraVB1c1JLNzJaUVFUckp1aUFzbGt3?oc=5
+- **Source:** Help Net Security
+- **Published:** 2026-11-29T09:00:10+00:00
+
+## This Black Friday deal is still live: Get Microsoft Office and Windows 11 Pro for life for $29 - PCWorld
+
+- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU2NkbFpRY2R6R0hiNDQ4eFBnTUlneF8zQ2wzakdtaDVwaVY5T2F6YVNfNmpuOG5EVWFMZkZfM1VLeDMyWkQ4akxKZjB1Z2R2anB1M1NHOFZjbXdiTzd6clhmUWw4ZmdIWl9NWl9WTjg4QlJlSGxsc09ycVFhYW05aEtsclNTT0luS3pwTjdpMEpPeGd0UVZHZHBoLWpTNXJRaFU0STlhU2dzZ1A5Q1VTRzctYTdfbnYxN3RHUHprdW5adVlSUDdiWU83THkxTXZLd1lv?oc=5
+- **Source:** PCWorld
+- **Published:** 2026-11-29T08:14:25+00:00
+
+## Concerned Microsoft Workers Demand AI Strategy Voice - Wisevoter
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTURQdURLRHd1WW1UQjdNTFFpREZwa2d6c2tQQ05CR0ZGWnpSS2ViU1ZlRDFuSGhDb1Q0VllfRThTYmNRR0JSc3l2T0lrR1d6NEN5WHRtRlBEcVpVc2puemtCclNoYUlqcW1PeFphLWNodGZ1azc5ZFFFaURpdmctcm9iMnRlWFVY?oc=5
+- **Source:** Wisevoter
+- **Published:** 2026-11-29T08:03:41+00:00
+
+## Missed Black Friday? A lifetime of Microsoft Office for Mac is still a one-time $99.97 - Macworld
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxPLUlKTWI0NGFfeXBaTlBxWlpoUzc0b1otSzd6NVJHRG9WR3h2ejVOTmNVX181UjFXN2c2Vmh6c2pma1k3cmZ3TWVHWGRzcDJjYk52bm1aTE1YMExneHNMbnpSdmxaeDFMWktRZjdVX3k4RTJCTEVBeGJBajdCWW9YMzlFSmUwT3pjbUdUUFN4OGdpT1A5M1l1Z3AxNXpROXlvLTVlcHlIODNLOWZXbjBfYVpMcC12NEZzcGtqSWo0WUtDcWZUc2xTcWRB?oc=5
+- **Source:** Macworld
+- **Published:** 2026-11-29T08:03:04+00:00
+
+## Microsoft left these Xbox 360 games behind, but my PC runs them better than the console ever did - XDA
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0x6V3BLTlN2eWhJYjFCdE1WZEhQc3FhaWJXRl81R2ppVWVLWkpxb3dZdVNUcllhd2ZJaVZBY0JzZFE5N3lJaVhRRG5udVpwZl9OUy1PRWNLOUlqZHMxeXZEaVRtczZOekFGbk41dHhWcWd2V2JPSVdaemdkY3hsZzZVT1o4T3RUSjdDaC1jRXlMU2IwczF5MUNneXQ1RVRTcEJNckQ2TzdzYWxxSGU4R3NxaGJTNGd4ZmVtenNzdFVoUkI2THc?oc=5
+- **Source:** XDA
+- **Published:** 2026-11-29T08:01:22+00:00
+
+## Developers do not want to spend money on Xbox. The new Yooka-Laylee will bypass Microsoft consoles - iXBT.games
+
+- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYV9vcGpUVXIzY3A4SXp0U25ZN1R2a3BKUGZMWVU5T1hMSUI1dmV1cVpYMUItajl6MzNwY29QNkk0TEFjOTJtclE0NkJ4NVdrSnNqT1dKV0dFVnlLaC1nMDZHd05CS3BPWG1ORGtnTDRPMjFVZnZVYmIxQ3pWdlNUaVYwbFoxVUo3NEMwS042bEJRY1hPMFRSSXp5ajlOZUxGTkNYdzVjaGhubmd3YVJHeEJzbmtJbk9yLXF6a2pseDNXTmpMcWVtRlJtM0laZzcwTHfSAdIBQVVfeXFMTWFfb3BqVFVyM2NwOEl6dFNuWTdUdmtwSlBmTFlVOU9YTElCNXZldXFaWDFCLWo5ejMzcGNvUDZJNExBYzkybXJRNDZCeDVXa0pzak9XSldHRVZ5S2gtZzA2R3dOQktwT1htTkRrZ0w0TzIxVWZ2VWJiMUN6VnZTVGlWMGxaMVVKNzRDMEtONmxCUWNYTzBUUkl6eWo5TmVMRk5DWHc1Y2hobm5nd2FSR3hCc25rSW5Pci1xemtqbHgzV05qTHFlbUZSbTNJWmc3MEx3?oc=5
+- **Source:** iXBT.games
+- **Published:** 2026-11-29T07:04:00+00:00
+
+## Why Scottish teachers look beyond ‘fine’ to spot when a child is struggling - Greenock Telegraph
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTRmTGZiUGFndUV2OXJCTENPdlIzZE9QeDA4NGpkMjBuWENEeUc4WDdWZ3AxamdxV1RWeExoRlBFQ29PdmR5bEFmX09RY0g0QVo3NGpvRnhqVDY2Wm55LTgxTWJLWmQwUEViUG9XNFFqSDFVUWo3cm5oR1ZRZWlFR2I4Ry10Qkp6YnBzUXJaWEs1bVR5X1FpSmNmdzN2UTFyN0E?oc=5
+- **Source:** Greenock Telegraph
+- **Published:** 2026-11-29T07:00:00+00:00
+
+## Microsoft is shutting down To Do – here's when the app stops working - Metro Mode
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUJvQm9ZaTZpOExYTG12VXFOZy1iR2kxNS0wWDBaUktEYzM3M1N2YktQMnRaaHh6R0R3X2pZQV9qYmlDbllUOFNpcXRRbXBTTGEwTFk3TExodkhGVDhMWWxpQVFwMXk1ajhzb2w1UGMtN1llU0E3ZzVFVzVMRUoxcWhKRW5GV1lyenF4Zw?oc=5
+- **Source:** Metro Mode
+- **Published:** 2026-11-29T06:32:30+00:00
+
+## Microsoft employees question Satya Nadella's AI strategy amid buyout offer to 60,000 staff - Storyboard18
+
+- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMi1yUEM2aVVoYXg1bDByOUlvT0JNMHQwSjRXRTAwZUNOWnpUZkw3UkpzbXE2cVJka2I4dFNYbVJRdnJ1YzRYUzdldzlSMVVEdE4zNHF4RmJ0QXBwT2ZQOUJKWWlET0JzejhxVkdCS2g0elc2RHhLYXloNHRmQWE1U19JWmlQTlRNWVQxVnFHcnprYlpoSnNXY2RwUjhhaW91X0VIV29OOUhHcjRhaWtiTjZPSlFRZzhybDZtbkg3SFR2eTl4T3IwVC1UUURpOTM3bjBJRFlGZFI0WmlB0gHiAUFVX3lxTFBCS2hyOGNhRDQ2d05ITTlXUzJMeTdYZjZjQS1ERzhwVHBsdXVyakV6elEyTWNKS0N6S3pWVzJPbmJWeFRmNWpLZS1Ub2lSR1Z4cWhiQ1dUeFZ6T0diMzNIdWwwRVlUcTEzRWYyOEdqeGNIVlI1SW1WQ1Fza2g3T0JpWHRWdzQ1S1pDMElMN0lNd3kzQjJWQ2pIWGNiR0FVcGhfNzNrNm4zMVNkb19CRnlfNmo0aUhVWjVZby1SamQwMlllQ01aZXR5aGNNWnp6YnRJNUNEOHh1ZndadDY5eXJSeEE?oc=5
+- **Source:** Storyboard18
+- **Published:** 2026-11-29T06:31:01+00:00
+
+## "Loading, loading, loading": Microsoft reveals why Windows 11's File Explorer kept hanging, and says it now opens "substantially faster" - Windows Latest
+
+- **URL:** https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdnJlZDhTYURwb3loekVRS3hyVWdadEh1RVpIQm5pUUthaV9IVmVxWVdnY1BVZzRXTExIVEUwcUFDY2M5R09qdC1lN2JVWFRkRWZXdmRkUHVLQkFhMTVsM0lKSHZhd3RiblE1SnBsNnJIbXlIVXBjSDlTV09ZQXprTjZ2TUdTZlJFYkc5UEFNNFZnZWN3ZmVsMGtiWjBsVlQ0NW9Ga1J0R0g5R3NjaEtyeUJkRElWMFZZcklFcWNpTnlJMUZZVEd2bXhMNWhYZXNnb1AtdjBEYW9aa1Vfdnc4SWdWU2dMVkpmZkdoYVc0VUR5cjNEaGFXYWZ4NVNtUQ?oc=5
+- **Source:** Windows Latest
+- **Published:** 2026-11-29T06:00:57+00:00
+
+## Microsoft launches ‘Code Red’ drive after historic outage exposes engineering flaws - Cyprus Mail
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNcnpYRWNxd3ZIc25xTmwtMkVqc0dkNzlWdTZlMWtwcGw5eGZWRXVncVBzeVk0Q2J1WnVhSWhOWlR6VC1KU2xtWlBvT1psaGJVQXZQZkZuTkVqbXNIZGM5cF9yekFRMWF3OGFxMjAwenBSVlU1ZmUxS2xnY0JSMkxhYUFqNXE4NGQ2Rk1CRV9zbGNjb2hlbHYxX1BvRnlCU1NISTVqYXhNM3ViX2ZSbXI4M1BCN3p1aGc?oc=5
+- **Source:** Cyprus Mail
+- **Published:** 2026-11-29T06:00:00+00:00
+
+## Microsoft AI Economy Institute Open Call 4: $75,000 Research Grants for Global Researchers – AI, Jobs and the Future of Work (2026–2027) - Global South Opportunities
+
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5
+- **Source:** Global South Opportunities
+- **Published:** 2026-11-29T05:30:20+00:00
+
+## Google, OpenAI and Microsoft Hit ‘Code Red’: What Went Wrong? - The420
+
+- **URL:** https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lZi1VeDhTOXBIR3NIYjJFeUpudUJKZzBNRm5VUGtTQW9OazJfTnRwcVdIT3NubzZrZXMyZ3VjeUp4M21qXzhNUXJpZmNZYXdqWXUzdEtfekdEcG5TT29LVg?oc=5
+- **Source:** The420
+- **Published:** 2026-11-29T05:18:04+00:00
+
+## Bill Gates says open-source AI can now break the software that runs hospitals, banks and power grids; war - The Times of India
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AJBVV95cUxOUlhpZmFXS3lIM1NJMnUwcC13YnZ1WGJ3SVlYdk5KR3V6TW1PNGJjTUx0YWZvMGg4b0NTNEhQY0xKLWlUeXhvLXg5NjV4bjNYVXZvNzJoT1hkTHFEM0F0MWtlcjdYdkNSb2tadS1LdVo3M25TVmU4dndBRU14RjZDZWVGWVA4MGdsMXVvSEVQVTlBYkVUUkhqS0hNSzJPMWdqdU9nMndMZmJ2ckxiczZkMHhTQmVTZjMxRUtFTUliVm9hY3dlVFh0NGlaOU5sZ3dCZkxBYUhDajhtOHREQVhsSzMyOGlyTGpwTTQ0Q0h5bTFqTFd5WGNsTjQ3VnNyZlNQaGdlZHBpeTZadkc4THdjMGZlanZlaGxhbnkycDVTbldsclVrQ0kyLS01Y0RpdWU3cll0V2NhNmZ4bmNNTDVNSG1GdEhQaHVqZWxUaEhtTWTSAdYCQVVfeXFMTWJENkVITmFYR09WQzZBTmVUOUpsUHNhaU5paEZ4ZVVtb3BkMi1UN3ZSRjRUOHlUTm55WU1ObUNESWQyTXFTRGFXdGRUdGJ2cDhmRWVlZTRaLWVKT01Gc1ZGNFpUTnJDRjlLUkFuSExnTVZXQks0WElMU2VnOFdWNzVRNzJPUHIyYXYzUXpoUXFkdXV4RW9UVS1PbTBuZEJzR3QySldvWXN4czFzbHQ2eVQ5WnZrX2pjVlFHSmRTRVEwV0F5Y2s0MmVRYzRza3dERGsyZ3dhdGNFOTBXY1dWcThpTXhMM0Nnal9JZjBJdGlKMGdUckFRVjZtQWs3Z0dMSFZLUHFWR3RWcnRBNFFydG1YNzFmSUM2UzNmTmZ4NEFKRlZHQ0FPeWwtY3pTMTM5LUlLZFVpblI3ZkxVeXU2LVZMQkFzdS14RkhreDR3X1Fwa0R3VkdB?oc=5
+- **Source:** The Times of India
+- **Published:** 2026-11-29T04:44:00+00:00
+
+## How to Use Microsoft Copilot in Windows 11 for Everyday Tasks - Online Tech Tips
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTQtZ1Zvdm5QLUhpMS1ReExzbERMU1pOckhtcXVUVlplRGdPUzlOREtpb1lOVWxoOXhkeFdONmswaDI4bXRGQmZUMmNYTTJRYjdiVUVDbC1uTEtIQUx5czA4YVZwTHFMWmpTMUlLRE5scVR1VTFUMndyM0dSOXEzM2pnbTFOMFpnYjhTWGZlNjZ4aURuY295eGFLdw?oc=5
+- **Source:** Online Tech Tips
+- **Published:** 2026-11-29T04:43:13+00:00
+
+## PC Randomly Restarts? 12 Steps, 60 Min to Fix It - shattered.io
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1c0YmNieExNYWNJVzhEdkZ0UElXMnVGWUlHMXRDRkF4NmZiWWdJaWI5cS1Za2h3V2c4eTJGdi1tVjlEOGtTOXRQd1JzOE5nY3Q0ZldwSE45emZTUUUzSzgzMHI5OWMwVkRGeGw2VXBvS3V2N21xOTU5UWtFNFdXWW84Si0tZw?oc=5
+- **Source:** shattered.io
+- **Published:** 2026-11-29T04:14:48+00:00
+
+## AI Data Centers: 25 Projects Canceled, 7 Firms Sign Pledge - shattered.io
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPbm5uR0Mxb2NSa0o2UzFVYVpoZ3pweVFna3o2OWFXQWhQOWZMcjhSS3ZEU2JjMUUtUlFWb3BheEl4c3V1Vm9TdnFMWWZrZEJuS1hnTVlnVER0ZjhJSGxHbmVzMWtLX0NJb3ZvcmNua0RyQ3JWQVpNaEw2RkFWWFZrcWZwRWlKN2c2UkV4akJ2VVdJRmV2SEM3bkpuSDBvTzA?oc=5
+- **Source:** shattered.io
+- **Published:** 2026-11-29T04:10:09+00:00
+
+## Microsoft Q1 2027: Azure and Copilot momentum - The Fifth Person
+
+- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wV3M1cXJPbmV1TnM4X2tYS3BIdTdxWjE5MkJ0c0VDUXZyck9vemo5ZGVFSGhvcm11RmdORkFuak9Yc193bEh2Nzl3cHZWMjNNa3VnMA?oc=5
+- **Source:** The Fifth Person
+- **Published:** 2026-11-29T03:29:34+00:00
+
+## Microsoft has disabled support for Bluetooth headset microphones in Xbox Cloud Gaming on smart TVs. - GameGPU
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxNZENWaU1JcWQtS0NmZm4xUlYxd1RULWdld2p3MGN0d1FqZjZFamVka0ttVC0wSW5MeU9yanY0VWoxQzJlYmpzbHVlYUU5ejNyOVYzSGVsSF9lOFR6ZnNnVGY2OUdMbk13QTFLcTVaRENjamQzZ2QzVkxCbkROMkRLM3d6SmdwRXRRb1NPY1hqMi11V2E3WnRYN0R2NzkxWllJU2MzUUJIWmhzZHE1Z1o2MEhyT2FqWXFEMXUwS08xS0xEbFhBWVE?oc=5
+- **Source:** GameGPU
+- **Published:** 2026-11-29T03:19:52+00:00
+
+## Microsoft outage raises uncomfortable questions about business reliance on Big Tech - IOL
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVkwY0VXckx4clllNllTVXRYNHYtY1lTbFFicjF1RzZjMV9pWVVoeV9YOFhZdkhjOW9SNllPbVRITDhpVE1CeG9rNjZJM1ExTkxwQ3pydFUyYk1IS3Z3Q2oxVTdHZjdvYUphRHhzX2ZJdHhBLWRqck9wRUVYeEZGVHFfaHVabXhvVHdNYWdzS21WZU9yVGRXQkVyWUZBMW1fek8yTHNpVndpWEk2VUJWWldicHR1YXVzTHRRTlBwajZNaUxnTTBtNGVR?oc=5
+- **Source:** IOL
+- **Published:** 2026-11-29T02:54:06+00:00
 
 ## Microsoft 365 outage cause: how the failure spread - NeoTeo
 
@@ -87,219 +303,3 @@ _Last updated: 2026-11-29T02:51:23.804849+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU0NNa21vU1ZfSVlDZHNjY3Rla2NwSWdKZFlBZjhVVnplZ0pWOWtDeVU0XzFNMno0ZGFIYkZnaS1ZNDhmdXFqWktjOFBiUHZ3b0VUYkFrMVp4akpKOVBJdi01M2c5ZlhaeE5zY2NGcFp0Qkp4bzFSS2RvVEN3SEFWWHkwUEFLcGJaVk10N0lqbUYzcW5JQks0NUFaa0hQQ2NGRzVsZWJmQlNmMjVkR2pLTERCNk5FLWll?oc=5
 - **Source:** NeoTeo
 - **Published:** 2026-11-28T18:41:59+00:00
-
-## Lenovo Business Laptops Ship With ChatGPT Preinstalled, OpenAI Offers $100 in Workspace Credits - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE1pRkpiUjNTc1plRlBLSEo5UGVOUmxOYXp6dC1obGhmZmNYZk1tcVZNcWRyVzk3dXBfNmRFdllWcGRINUdGU2U4emJPblhvaWpzMVBEMndSTVNDQmVyVUltUmZibnd5dUJMQWl3T08yVGsydWRIaGc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-11-28T18:05:00+00:00
-
-## Cam Ward Delivers 3 Touchdowns | Film Review powered by Microsoft Surface - Tennessee Titans
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxQMEpNNW1uazE0RklMQWx0Z2l1UC16ekhoeG5yWlc3dWR3eGZ2bkxKZkdlaXhMU3lJUTAxT0tmb3BMN04tNXF0MFZid2dJODMtQzhtRUpfNy1YLUc0cEdhMlE2Mk0tc0NTblRGbDU0WXVMdVI0a25UcnQ2aG9VNUNSS05PdDVINXdaek02SjBZNGhzYWYyMlJLS2ZpeUF1ZVE4QkU5ZHV6NUVraWp3b2c?oc=5
-- **Source:** Tennessee Titans
-- **Published:** 2026-11-28T18:02:58+00:00
-
-## Microsoft warns of AI-powered ‘attack factories’ as vulnerability reports surge ninefold - Ynetnews
-
-- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaUV5ZEFsamJIM3BDeXVCQXJ4OXp1cXhmWXRnLXMtN3NMYUFlSEdXaTMya1l4THdfZDNpNk9scGRBQXJFVk91dW1IcUZSOFhhekNPWEZfSk4wa3lXU1VmWW13UWpCWi15ZnlGS0Rn?oc=5
-- **Source:** Ynetnews
-- **Published:** 2026-11-28T17:52:01+00:00
-
-## Windows 11 hid 5 useful switches on a page meant for developers, and I use them - TweakTown
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxNTFlDT0ltV0NCMV9PVllNTzZibk5wY2ZabkJlNFNpNjBuemEtR3F5bjV0UldpdHJ6S3JtVmlPS2lxU2VXUDVzTVBTdjRRc3ZOZi1xOXEta1RfalkzOVJmMVlLRXdwSXVhZFFoX2w4cnFxcU94MENxZGQxQUNacFBOMWRwZW1qMjdpNjEzai03ZGhpZjZLdUw1M3QxR3E1V2JybU1PaUd6UkNiNl9pUUVZd2lDS0QzUmFMUmJrdVNzMklCem5wQVpN?oc=5
-- **Source:** TweakTown
-- **Published:** 2026-11-28T17:50:14+00:00
-
-## This Lenovo Yoga Slim 7x deal survived Black Friday, and it's still the laptop I'd buy - Windows Central
-
-- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxOc0RvYTlNVUJJdXFLT25MdVZYQzdsTHhTV2pXeS11UUlJODVUcVVWOTZBVmFaN3cwNzJvdFp3bldlZGRXZ3N0ZDk2MzJvUXQwbVZ3ZzRqYnpsb0RXWFN2S1E2SElOSWc2WGgyZGY0NEV1M3BEbUF4RXMxWWpSUlZ5S1RjcXQ4aU8tTDktNEJXOGl0Q3JxOFItLTNIUGNiYWhwZmhxd083QUw3UWFvSUNKVFVtcHNoRGZEYWtFMTNxMmxoTGRFSDFiTjQ2d3JVdw?oc=5
-- **Source:** Windows Central
-- **Published:** 2026-11-28T17:46:06+00:00
-
-## Quest's Virtual Display Now Runs Windows Over a USB Cable, and Your PC's Mouse Can Leave the Desktop - https://vr.org/
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTIwTzJURlRlOUE1NXdxMHRWSXRVMW1MX0Vwc0pfWk1qRzNNZ3ZBS1RhZmF6R0xhOXd4Qk4wUlJGdjdCRHpRN3hZdENDaHJTMmtYckxkblN4amdBcWtuT0dQbzNRSm5wZ2pFc25UVlc1aHNvVDdPUnRPQXZqdWFINld0Q0llR3NqaE9ocXA1clBpbndZWVVqNUM4bw?oc=5
-- **Source:** https://vr.org/
-- **Published:** 2026-11-28T17:40:24+00:00
-
-## Windows Update Installs Insecure Driver - Yahoo News UK
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE1nRVFEcHotRWlHYzRlQW9CQXd6YlNfM2J5UVVOTTA0V3ZPOE1IU0xsdmNFMmtkLTRFc2VidGMtRXZiSmhUbVdWYjJsdFdVR3dOU1hrdEhENmFoTThPMnB6WG9UaWZFMmk3b2NfMlNFRUlLM2dRM3lBX0pjTkg3UQ?oc=5
-- **Source:** Yahoo News UK
-- **Published:** 2026-11-28T17:37:00+00:00
-
-## ضب وتنين - Free download and play on Windows - Microsoft
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2hrY2YxX2dUcV9HeFFFWVhTZzhnX0tHQkYwRlR6U3VFVlN1bkpUSVlWVHViOElZTVRYMzRaY0IxczRiZVJfblFQelRQRDJJbC1fcERSU1pZSk5GQUhybkxxNkpMZ1l4ZVo4bUk4WkRDeEtpVFBScnZTSkZkRTR5UEFaWVk0T3Z0eVBjZUxMUkdWZUNN?oc=5
-- **Source:** Microsoft
-- **Published:** 2026-11-28T17:25:43+00:00
-
-## Microsoft 365's Black Friday price drop is still live - Windows Central
-
-- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQTBNcFNSQTNCeFRYWERPVDI1U1dwREdRM0FHN2I4cTdKNWFSZmV3ZHJqbjg5aVBlYmY2MVdNMG9PN1pBNlhLcTlRRTRwdWxNX3hCMEU0bkF0LTRnNTF2Z3Z1NmhKTXZ6Qm1QeTlTQkRZbU1WOVVianI2bWdOb3hCOVZwNUp4OG1SQVJ5VlpTZVpoUS16c0JaQlVDYU5XLUtOR2x3WDJRdGVfVUxONGQxbEk5UzhteFdWWkxJU2Y4RGJZbjlCMFVvTEZJeGt2ZXY1SUVNa1JVVQ?oc=5
-- **Source:** Windows Central
-- **Published:** 2026-11-28T17:10:47+00:00
-
-## Microsoft to stop sending SMS codes for personal and work accounts - The Windows Club
-
-- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQNnptRWstZVdqTXJwZURPWTFBQ3VVUnEwV3BzUWxSb096My1rbGxnY1QwWVI1aWQ2dlp6bWRudHZSS0lTdFh3Rm1fUDdIVXZJcF85ZmhlMFhNWXZMNURkLTFpeDJqRVBtZUREcXBwczJRWUV2V0RFNWpoWDk4YW9kbw?oc=5
-- **Source:** The Windows Club
-- **Published:** 2026-11-28T16:51:06+00:00
-
-## Microsoft’s reported ‘Code Red’ follows a day-long outage—and 11 very busy Teams chats - Digg
-
-- **URL:** https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5
-- **Source:** Digg
-- **Published:** 2026-11-28T16:12:55+00:00
-
-## Windows 12… Without the 12: What Microsoft Is Really Preparing - Root-Nation.com
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxQdEZvUWE4RUNMMWxCN0JSRE5lUmFQa0tJSmVLR3N3cDdEb216X25RRHNfTFU2MjNydEFVRnlXYnZ6QS14S2N4QlZIRW1OcUdnN0lLaWFnQUJQYzBvQkIzX0Z1MkFLRExzWktYTmdaeFA2REpxT1JMbmt1enBhS1A1a2ZTcWlrNXg5OXluZUFCemItMVJKTzdFNnI0MW03c1dUWG9JbkRZTm4yMWh2NDcw?oc=5
-- **Source:** Root-Nation.com
-- **Published:** 2026-11-28T15:49:58+00:00
-
-## 6 Best Email Backup Solutions in 2027 - Cybersecurity Insiders
-
-- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUtQcnFna1JrVjNmQUU0ZTAxaDZCTE96dm1MdjNKX2YyQTBwVndJbXFvTU1kcGw1MVpGM1RIWEJKMEotZzdNWFZkdUlTemM0cktiNE5fZjhTMXdmUG12TkYzb1lvaTN3azZIa2J2T3p0RnlnbjdFWGVmTDFvSUFjMTBqZw?oc=5
-- **Source:** Cybersecurity Insiders
-- **Published:** 2026-11-28T15:31:16+00:00
-
-## A Windows-To-Android Feature Is About To Be Canceled, Microsoft Says - Forbes
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQSlViOGJoU1VFRy1mUTM5c19uV0Q4RlRUcjZkSFhYano4M1BJc3VIcURWR1FxNG9tVFlkZXdGVnU5WkN0djV0N2VQYUdHTk5NZTE1WE96ejdadFA1dlhmaU5ycVNnUFV1Tnl2OUVLVTk3TGNkeFFIcEJoSHlDTFNZeGVvU1ZNNXVMWGVNa1ktZEFIeE5ITDllZDJnZDFFcENKQkoyTHVnYUdLRWFTaDlRWG5nY05mTEhnamVmMA?oc=5
-- **Source:** Forbes
-- **Published:** 2026-11-28T15:30:34+00:00
-
-## A Windows-To-Android Feature Is About To Be Canceled, Microsoft Says - Yahoo Tech
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOTlJmeGxSekNLMHhBblVpRHpQQ2xwcy1jMlN4TVFhTHdsa3lUYlhmcHM2VXdJYXZKa2NQanBObHJtTk1IYzNaVnlzNFVnUnJzX3pLSmpkMmg5cWlmckhIZVFYdHIyNkVJSUlNOTEzSWZHUEhESDJlTkVMRDJ3MVp5VXRlaDRaVWxIVlZKUzVGYWM0OW1TR3BFZzlDeURuc3dO?oc=5
-- **Source:** Yahoo Tech
-- **Published:** 2026-11-28T15:30:34+00:00
-
-## My Microsoft account was sharing my data, and I never said yes - MakeUseOf
-
-- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE5pdjZjYzRsTmcxTzJFX1g0WlNfSHlQcU9ERFdUZlFmX1ZRNFJOX1BoYnhka2gyellHazVyYldMeV9zQ2NtdUdJMzlhYzVHU05JcWxGX09FblZaaXFack42S25EcmgzNnlZaTBJQzRIYnp1dWg2UVM3eQ?oc=5
-- **Source:** MakeUseOf
-- **Published:** 2026-11-28T15:30:16+00:00
-
-## Microsoft-Owned GitHub Deletes GTA 6 PC Porting Post About AnyPS5 - Game News Plus
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1NOdzAxMlFWTWNCSE1rUTh5YkVBUlU2eHNhbU4xRFRDS3NjTG02Mm9yMjBIT0EwY2xGSXZjNWg5RER3MUtyS0QyVG92aXA1cTlZU0NaR2htZzV6Nk5hcElKTkVfMC15cnNmVzJ0c2xqV1h5WWZ4cERsNlIyWUtFUVRsTUJrUGkxQVlfQk95ZWpXMFdTZ0tNcnJpbTd0UDdya0IxVQ?oc=5
-- **Source:** Game News Plus
-- **Published:** 2026-11-28T15:18:42+00:00
-
-## Is Microsoft Office's Moat In Trouble? - The Motley Fool
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxQSFdybWFDWkc4b3JqYXFJNXFmTlQxTXpPVXk3NkxvZDBXTWNSV0VIS2YxUWo3Wk9XTklYOG42S085ZHA1b3RvS0hZSndDTUJpTWxTX19uWGJHdktzd3pCWFVMN3RSSDU2cURhanJuOXBNamRLd2VxNnFYaDhra0V2c0dXaVo0T2c?oc=5
-- **Source:** The Motley Fool
-- **Published:** 2026-11-28T15:00:02+00:00
-
-## "Better than any human being": Microsoft co-founder Bill Gates admits AI coding, starting with Claude Code, beats every human, and wants the US to decide if open-source AI should even be allowed - Windows Latest
-
-- **URL:** https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXhYZWpsblJxblItTUxXNmJ5akRuTUVMa2p5RVJVLUFxcWRuX1RGQkJ1eFp6QTNwbXp0RlprZ1U4dlBEUXYwVGhSa3QzR2gxMWYwS083MXhNZDRIOHYyU2dYR29iYWRlOVgwYjZPaVNkY2txdlc4UkNmQlJldmZSMmk2MVBxUkJWMC1oX2dZZmFCMmhubkFFWnJWZG5nMU8ybXdEOXVlRmVMZ1JzR1ZtbVRuRkFZSGJiVEdGVVpSYVdfRkxrTUVNY1o5UmJfMmhtV2xYa1ZwNTRNV3RTLVlLWW1sZHJVdDlhbTNpRUZ0MXVhSGdjV29ZUnRBLVE3R01KUTFMdEtpdHpUMk9uYWRsdzlZajdiZmVSdWhxN2xvZW5ic1hhVGFieWcyWi1CLW4xMzRBbVd0ZGZZcURwUS1zQXJXZHFBeWY4dmZFTVhGQQ?oc=5
-- **Source:** Windows Latest
-- **Published:** 2026-11-28T14:45:04+00:00
-
-## Salt Typhoon ARTEX use: Microsoft’s assessment - NeoTeo
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE5YOVdma2NvemhEaUZpdHphOUxsWldLTHNnVE1ONjJHY0UtQjBJZ2NFWGw2NHFWYWNUYTJoSHNYZzhsMFYtWUc4MXczaG9ON0UxWGJUbzVIa2ZPcGwxWDlPclp0b3Z5MWJ2NkxnQzdha29mRDZZdkhtVXBibXU?oc=5
-- **Source:** NeoTeo
-- **Published:** 2026-11-28T14:21:12+00:00
-
-## Skip boring black and white, Lenovo has the Xbox Breaker controllers up to 33% off - Windows Central
-
-- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR2x3OS1vTXpFMU05c2FrcjlTWmRPUW01VU5JUUM5X1p3UlRPLS1NdTZPNUc0OTZ2QkhmejNObWUwMDgxZ3VFWUFhQzhQa18ybXNKbTBxZHk0Nk9UZ0lDLTc0c092bjY0SGJjaE5EaVhYYTNmVklaRUNjcVZLQmNHalJMUUtpNG5mT1FKQ0xSRzBMM1BpSldXbzVkMDg4Z2lFWVZ5Y29kel9yWEVzaGNUaEJ6TGg2ZjE3aEZGWk9SbmhGS3lOc3l6czBlS08tVWZlNkNZRlpWcFM3WUlOQzJiblBlY2w0bVR0?oc=5
-- **Source:** Windows Central
-- **Published:** 2026-11-28T14:19:24+00:00
-
-## Add haptics to your Windows 11 PC with 15% off the Logitech MX Master 4 this Black Friday weekend - Windows Central
-
-- **URL:** https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRndEWkU0Z3FZaDAxWVlBbmJPYkJpVzhIa3dBZFdKMzY5aExsc01JSk9Qcl9tX3dBaW95bDJZVkVTZ3hFcDcwT2NLdFMtZy1WbzVNeEROMEJrbmNvOHJPQVd3OERiXzRKYnRNd1RGbFhtNWtMQ3dIcjdqMnRyYjFoN2FzUWR6UEp2WFllZFFnYkNuZE5uMlBMTkJqeEI4b0FhN2dWWm45WnlSWDhZSm5uNWI2LTNmQnlILU9YemJ4Q094NTY2Z2FYdG9YVUdFZVNWY25yR2o4YXB5dGN0aHZuT09jajJ6VzMxSF9EcUcxbVEtS2FCNENn?oc=5
-- **Source:** Windows Central
-- **Published:** 2026-11-28T14:13:46+00:00
-
-## Cyber outages a warning to furniture industry: 6 things you can do - Furniture Today
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSnlJbklsWFFqTjJFcFFaaEpxRnlGNXlmc0hpa2NHclBHQTNqeEZTUnVMSnU2TXh0OV8yOFBydGhMMjV6YTZIS2ZYelVySmlXbUVlNU1wYllMem1adnhrS2xCSGFkLUh6SjNrR216dWY3T0VLZy1qbl9XYzh4ZTM0SGk4RGVVZTlTS3h1TFB1SzRLVnYwS2dsaEJmc3RkRFZONEh4aDBRVzE1RlNrWFNUZV9qMzg1LVRkYkE4ZzY1UFV3dw?oc=5
-- **Source:** Furniture Today
-- **Published:** 2026-11-28T14:06:08+00:00
-
-## Xbox Game Pass: All Games Coming Soon In December 2026 - Pure Xbox
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPUG8tWndBSlprWjlxcEpUSWZPYkpSVF9WT0NWdVk1SUJqVUI0X3ZfUEZKS0hnSE9CaHZDV29SZ19WaENYNzVyWE42QThHTmNFZ0hYVlBaZ2VpbmJuYUdtMjRmSE9rNzNhTGZrOWstdE94Z2xKWDJmbEJjenpQdE83N0tKemdsb2R5YXB4M3dn?oc=5
-- **Source:** Pure Xbox
-- **Published:** 2026-11-28T14:00:07+00:00
-
-## Microsoft says the WSUS server role won't make the Windows Server 2028 cut - Digg
-
-- **URL:** https://news.google.com/rss/articles/CBMiREFVX3lxTFB3bG1EYjVRQ3Z2SVJJZ0pKd1VISzBmSzVUbkFtaEFqQ3EwYnY1cDlTZDFSV1ZhbHg3dG1kYnoyVDBvUDJw?oc=5
-- **Source:** Digg
-- **Published:** 2026-11-28T13:16:06+00:00
-
-## Is Microsoft (MSFT) Undervalued After Its Atos Sovereign Cloud Expansion? - Simply Wall St
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxNakd1emZIdjY3dkFzOW9rZFM3QkdGX2JLc0JtMUVRXzh5ZjdlckJ4UVY1YVNjQUVYRlpidGVaZU1aV2ppdUx6cDFRcjNSdzg2d0xHZjRWS2E4WEhoWVNXR05nYV8xa2kyRU5iQmdIa2RndDlEWmg3WUdpT24xdWxHelEwcmZYenoyWDJaUlhEaDRlVDh6azNnTUxZbHM4Vmhwbkl5SjRPNXMzb2RiNGxwWDZ2TmdkcWxXVjg3bzE0S29KcTFZZkQw0gHMAUFVX3lxTE52bzU1RTZDdTI4Uk8xOTJMTTZVM2hNcjFOSGR3UDJhTkxoN0UzUmJuQm4yUXlYQlBMWmZXUlQ1ckxkY2x1UzU2eld0V3J4YzFmWFB1aThMWWh2cXEyV1NtblhPMDFWOHRtaDkyZlU4VnIyb3NvSlllT0VQSGxjclA2eEJFMHo5VWRMSmZpTUJSd1ZiVk5tM0k5V1lhVVFXTnMtc0ozRWpxOFkzc3c3bGRhbWNCcktaWUl1MFRTNGhmZGRrSm1WbDUzNVZLOA?oc=5
-- **Source:** Simply Wall St
-- **Published:** 2026-11-28T13:10:52+00:00
-
-## How Microsoft AI Lab Partnership Will Impact Danaher (DHR) Investors - Simply Wall St
-
-- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWkpRZ1A3bmtxSXl4WmV2ZTl2UWhGVm9BbnF3a3h5eDQtOUVlSHpDaXNoY0ZXMEJDeUs0UjFIYkNqak92eHV3WWZIWWczOHVlV192WTFFWUlXSGk5M0dHMVFTRFZCTGV0NjB5Y0pFSlE2SmVTNjFMSE5nYUs2Qy15R1pRbHh0YTN1U25pUlY2RUJsU3RqUFc4dTYtaTl5b1padDBYRnpWclN3Wi1QeGFwbUxGM1B0ZkhoSmJ1VklHUnh4ZzN2MVdHbnRObEtRVzJYMzM1adIB2gFBVV95cUxQRjZ4NFdJa3d0WWdVaFRpWXRBNzVOb3RocEhGVmVTVUJVRzBvOVdjd2w2MFd3VHk5c21PaVhVWUp6a3lnOU1DbUFCLUJDMG5hY2ZFMkJBbFIweXFzRnlWRkljT0l6NGVZOC1Yb2FtNG83TVFOTUhBWXp5bWxyT2xwbi1yQ09WVk5IcVNaTF81Zy1iYjhlY2VXRjNsLXhRS2VzaFhBSUVvcHdFRnFEQ3NJa3o4cm0yaURDSnpfSG5LTTdKS29jbl85bURqc0ZXMDVJc00zcVQ3MEphQQ?oc=5
-- **Source:** Simply Wall St
-- **Published:** 2026-11-28T13:10:23+00:00
-
-## Intel (INTC) Expands Foundry Deal With A Major Cloud Customer - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEJYS2otUnpjZVZDNWprOUhyUU5kOFRUWWNpem9XaHY1U3c1OHdGSER1V0Uta1g1MzBFUF9OOHNLRDlweXlBNExpOUJldUNIYkNiYkRWa3pmcHpxNjVES2pHV3V0bVY1VDliSlJuQWRMcWk0aGdueHk1QTNVd3VDU1BvcXFKNWtKWkpJa2lBdEoxczhSMmx3?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-11-28T13:08:53+00:00
-
-## Xbox's 20% Cut and Four Studio Sales: Inside the AI Budget Squeezing Microsoft's Gaming Division - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZa2wtUER0RmQtdmxMOGFwaVFnd1J2bUNOTzRwbDJpTHJQRW1Cb29BUTZQbklHZlV3VGZMeUpNNnZSdG9IYUt5MWloRFY5RWlMWDVLZmRRWG41S0U?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-11-28T13:08:00+00:00
-
-## Why Everyone Stopped Buying Xbox｜ColdFusion - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DcWRTOFVORFNIa0FvZDYwTy1BeUpJTjdzdlpiZTRfQVZKRjRuYWJxcDlkUnctbWs4T09qUjRUU1RHQTRPNmR3dFZjZDdyUlV5b3RTY1hXMGtFWGFWMWlJ?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-11-28T13:02:51+00:00
-
-## 74-Country Outage Forced Microsoft's (NASDAQ: MSFT) One-Hour Recovery Pledge, But The Company Admits It Isn't There Yet - Foreign Policy Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaG9ic0libkxRWnloX1RZMXVPcDRaVlFoOFgxWGp2Y3FhcFA1Tks0UUNhZDAxUExmb0hKbkdKdEt2Q1RyWk15VGljeXdSWFBlcl92TnN3OE9lOVlBOEQwMGFfeldaYk9PcFNwcXZ5aExNb0RvMkgySDhydnpibURyMDMzU0VRcndFS1dRalhxYnVZM0dwZlJjcHpNeXExM3hKeF9TdEpNc190TEJ0Ry1Sa1hmNVNvaVE2ZmVLZDlNWTRqUUxveVdlTmNueF9USHE2NEk2Tm1GMFlHemNvNWVVNVNLSzgtdE53aVY5N0NsdDVxNXNv?oc=5
-- **Source:** Foreign Policy Journal
-- **Published:** 2026-11-28T12:55:00+00:00
-
-## Ackman Expands Netflix Stake and Defends Microsoft Investment - cwibc.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wcEphRFJnSy1NNGw1aTRuaG9sbG1EeWYyeFViVHFuSTBaU1dSMU44anRDVW1PRkd5aGxWWVNpWFRxMGQ2VVZDY0syUTNYSmtNd0ZZZ2o2YmdjaGFnTE1TMzlGTWRTUQ?oc=5
-- **Source:** cwibc.co.id
-- **Published:** 2026-11-28T12:18:53+00:00
-
-## Microsoft Surface Laptop receives epic $650 price cut this Cyber Monday - PC Guide
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQQnI5Sk9iMFc3d2J3MDhSbkN0TXVsS3oxYW92UUlGSTUtMjBnNEhzUGdqbl9IUTZrcUhMVEJtdk5yc2tnN2VCblk3Mml2V01Sd1JKd2xpeXI3N00yZ1pDdzQ1c3liZEJvSHdLM2h4ZWNTa2paWXJyYllKWEp2eVZybnBTRjJic2p0OUkyaUo4NEk1NE9CNlRqZ29sc0RzVkdINml3?oc=5
-- **Source:** PC Guide
-- **Published:** 2026-11-28T12:15:39+00:00
-
-## I built a meal planner in Excel that writes my shopping list for me - How-To Geek
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxNeWtFWDk0Rk9KTW5oN0FydUVFd1lSWWo0LXB5T3I0aC10eGlLdnNxR000YmVibTNLRmFicEhRVGVOQkxxd1J6TTdqYjRBRzltcXNSQzRsUzVTajFLcWZwcFdpVFVGZzZFVHlCZ0t5blR5TERkcEo4U291NmpzVGZrdUE4cnZOSEhtVGNWTF93?oc=5
-- **Source:** How-To Geek
-- **Published:** 2026-11-28T12:00:16+00:00
-
-## Microsoft Office and Windows 11 Pro Lifetime Licenses Start at $10 for Cyber Monday - PCMag
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxORUNUZHBUTjdSaHhkV2V6SUhKczFJNERvRmJXbk1BODlFdDhDZDh6QnNXcUhfRFFiVG1pa0pIQzRlbWlVa2JPTUtCLTctZjliVlhWZndZLXpma0dFSkQyaXVIaFNmSExzQXVsNXg4dENKZE1taXdOV0JUcVhwbldkdURxVUNQZ201RWFsajN0ajZjS3hJbWJFbnVGRmxQaWZTenZOUGh3?oc=5
-- **Source:** PCMag
-- **Published:** 2026-11-28T12:00:12+00:00
-
-## Microsoft Warns ARTEX AI Hacking Tool Actively Used By China and North Korea - LinkedIn
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3ZaRTBvN2RLTWltcFFidEdlSEFMVnpQbzBvVGpWNXlXX2QtRGZXR1QzNXB6MDlCMUpvbXNjNGo3eWdJNUh0ZmJkeERVYnpXUzc2c1BCSGpQNWlyQ1NFRUQ0TDhPX3VlZmZxX05qdVlsQlZtV2doOVpmT3o2MTZvUFJLOXpfRzRha3hJ?oc=5
-- **Source:** LinkedIn
-- **Published:** 2026-11-28T12:00:12+00:00
