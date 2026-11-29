@@ -1,8 +1,32 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-11-29T12:58:56.634486+00:00 · 50 articles_
+_Last updated: 2026-11-29T21:35:12.753042+00:00 · 50 articles_
 
 ---
+
+## CPI | OpenAI Accuses Apple of Trade-Secret Theft as AI Rivalry Escalates - PYMNTS.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPUG4xcFVTU0taY1dnUTlQUzdFQTJQUmE0alQyOURMSndFbG55cU9VMm5RWTFneFppOWVfV2h4c1QtRUJnanZaVFVObjBWeHA2b053QlMxVUFxQUhKdEpNTXh0RkFGaU9RbkRJMllXeUJDdGl1VTg0OFNYRTZKcXVob0R3VFZwTWk1ODA0elFyZk81azdLZGxPanp4U2QzclJnNEE?oc=5
+- **Source:** PYMNTS.com
+- **Published:** 2026-11-29T16:51:25+00:00
+
+## LVMH Weighs Swapping Louis Vuitton China Chief as Sales Slide, Shares Drop 38% - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5Pd3dvUlh1SDZDSEVZdkR2UVliQ25vOTJYRUtSUGlLMk1aYl9xM2dOYjVIYVJmVVlwUWhnVHVUWUU0ekpyc2lPanA5bmp1cC1CNnJKTjktcDllTE9ZRGFkaDFwMFpuVEVRSk9iZDhTcUMyVWM2S3c?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-11-29T16:05:00+00:00
+
+## Apple Watch Step Count: Simple Steps to Show It on Your Watch Face - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE1uTVBoUm5ldWwxLTBXajhiMVp0ZjhKX01KeXJCV1JhUHU5ZzBLTWp0NUQ2U1dkakZEME1CeXNFUks3aTdTWHozVUZMeFFlSlcxczFuRDRlTzVEZWxVWXc4U2JxeEZqeWtrWmI2VWY5UnBUUdIBckFVX3lxTE1uTVBoUm5ldWwxLTBXajhiMVp0ZjhKX01KeXJCV1JhUHU5ZzBLTWp0NUQ2U1dkakZEME1CeXNFUks3aTdTWHozVUZMeFFlSlcxczFuRDRlTzVEZWxVWXc4U2JxeEZqeWtrWmI2VWY5UnBUUQ?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-11-29T14:27:38+00:00
+
+## AI stocks like Palantir, Apple, and Amazon may lead a year-end market rally despite recent challenges. - Pluang
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZlMyZ1BGUHIwTXQ4WngzOGF2Tno1UnFyU1pzWDc2SzJRelBpdl8yemc2b1JWUDFyNlE4TGctUlU5QUxmdmpYN2FaU00xNS04UmFZV0FuZ3FYUkZkXzBNb0gxRWhjdF9nSjdKNzA5dm5KRldwTDduR0F3OE9xMUZZUGlzckVqcUlLZzdV?oc=5
+- **Source:** Pluang
+- **Published:** 2026-11-29T13:23:47+00:00
 
 ## Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech - Benzinga
 
@@ -279,27 +303,3 @@ _Last updated: 2026-11-29T12:58:56.634486+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQYkNScEpYVXpIbkNXU0I0ZTlIUDdaNG1mNDBuc0FwbW82MXpES3Jzb3BvTzJmWERqdS1PNHIwaWg0ZUVHQV9UVHZkUXh0eHJqSmpYS2Vjd3N0Y2ItcnNnbjhWcDg2S0ppSF9JbEZPZEhvSG9EZGwzVDQ5MXZ1bjR1RXJ0anBPblQ5ejVwelg5WlA4bXZlSGpzb3lqbmNLdjFjNV85YXNDZ3VlMEtfNXA5SzhB?oc=5
 - **Source:** PYMNTS.com
 - **Published:** 2026-11-27T17:13:08+00:00
-
-## Apple US Smartphone Share Hits 57% as Android Rivals Struggle - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE9rc2M4QTQxUGthODVZeWZaMXRyM0NuWjYtT3ZfTlR6NWxHS2pjZWd5LXRDZlNOOTFtYl84Ui1vOVFqWFZUYW1hc0oyc3dDRm9mSGFDYUNhY1dDUThPSnN2eEsyc0pIRUJKVTZYeNIBckFVX3lxTE5GLXVTZHF6X3pYWVRnbEdvQVZYUWl1Qk9GcXhGWXdsS1htUkNoX2EzSU5qN3FfbWE4NklFZTB0cEc3U2JCeGNDTDJGQm4zRlJIaXM3aHhSdzUwVWkwNjJZSTRXYlVubkxfNWZPZkhMckx1UQ?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-11-27T16:21:09+00:00
-
-## Is Apple (NASDAQ:AAPL) Worth A Closer Look Now? - Kalkine Media
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNeXpvUWN6QjJtdzhVdklnam1EZmtiZ2FFWEpHNThZU21aejZSa0pZSWNtMDY2S2lUbmRwSldZZTVpejRMRGx0MHcwWDljX3pseXZHTEpwSFBucjVCbDYwYjc0RzZNN19VTHlCSTZGM3lVWG05ZzBaUVozcHJtLVNEdGFyRWNQOGFNZ1R1WlViVTU?oc=5
-- **Source:** Kalkine Media
-- **Published:** 2026-11-27T16:10:00+00:00
-
-## Apple Takes Bigger Bite Of US Smartphone Market - Apple (NASDAQ:AAPL) - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRlNHMDNhLXJpX0xrbkFTMmNJd1B3bGVJS3BVTXR5UXRrRVlmNHZoWG11eXR5Q01OWEJrN3Z5ckowek5QY0JHcnZPTnNKd0lFQUhNeXgyUC1RSTMyY0R1eFNtb3RDaHNqUVc1d1ltSDl4cHMtRGRhZ3BaOVd2dlJLcVluNDRKZTZRQVlmS001dFJiN1R0LUNMaHYzT1BQNVBEVkZqa2lkaDhFWVRydEIyeU5JNjBtNUhSZ29HM3BNVTZNVXlvVnd3SHFTMTdZZVo0S1JnR2tNRnNOZw?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-11-27T15:46:05+00:00
-
-## Apple: The Mispricing Of The Market's AI Hedge (NASDAQ:AAPL) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPaFA3a0FPQUUybWRiS2ZBdE9iU3ptTUxoZzB5YnpiajVyaDktbVVMLTM1MXNzRDlGbnhkWld1T2RKQ0FzczcwaVQ5NzY0eW9FVm5hS3VucUNhR2E4Um1pX1J4dmNXXzNOTk5MTVNMZ3pQNjVzOU04Y25MVmFGSW4tcFlqLVRjUVVSZTdaa2Jn?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-11-27T15:17:30+00:00

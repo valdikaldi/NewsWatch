@@ -1,8 +1,80 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-11-29T12:58:57.534722+00:00 · 50 articles_
+_Last updated: 2026-11-29T21:35:13.553694+00:00 · 50 articles_
 
 ---
+
+## Reykjavík Health Inspection Cuts Services Ahead of State Takeover - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUtIOTEweGgxS3AxOXROdGRfbDNQTEZQWElyNmpDSnQtV2NaT19XMURPdGlReDFlZmwyZm9Vb2ZmekFuNXNtdk1FMEctQ2paNWdwVHJOV1FkSFp3eDd0bU9lS21rN18xQ2I0WUl0cFVCeXFYWHJCMF9hZWNPd1dKT24xeDBPWGdfNFFnZ19nZ2xtS0VISnZBMzBfZGE?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-11-29T20:00:46+00:00
+
+## The 12 Giant Men beat Iceland by a wide margin. - Haberler.com
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNWEtnWDNPSmNGWkcxRkpTRXVBR0c0M1hIU25keU1Qdl9qX2Ztc1ZESGNPel8yWThad0VIUGExc0FMYkVpNFpxSUZsZjdZYXNJYk56ZlpWR3N6VzZpTmFKeVdvN3REclpqa0ZYaFVmR2xZR2FoUGhKVXZnbHBYaklMY2FzMTc?oc=5
+- **Source:** Haberler.com
+- **Published:** 2026-11-29T19:24:49+00:00
+
+## Turkey defeat Iceland 101:83 in 2027 World Cup qualifier - UA.NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZlRNbDBoQ21iQW1uc3JMeVBodmhaOTlEZGhSU19valByZXp0YzFnaWZoeU54bDFHTW9Qd3hYaV9yX1ktc2tNdENrOUpvY21BZTRjbGQxOWtLeDM1X3NyNllucy05aktwZnhKTnpuOEhWZUQ0S2JqYUN0dURrZGdqVHFqNWQ5aVJwUDE3ZWwyY1k1Y3I1WVBCSHgyTDRWdmRCdFVMVWRWRXZrdw?oc=5
+- **Source:** UA.NEWS
+- **Published:** 2026-11-29T19:21:40+00:00
+
+## Türkiye beat Iceland 101-83 in FIBA World Cup qualifiers - Anadolu Ajansı
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3ZTbkZKQ0tBdHBQX0p6cXpWOUtxZ3ZOR0U5RVNOaXp5SzZiRVFkZmlxX2t5eWNfcS1VbzIzdklkNmw0ZmxsWUc1U0YzMjM4N1JhYlZBdTg2ZVlGeXlrSThrV1Y3Y1NJY0E2UEhHMk9ZbENpVVBpbHUxWHQxZkhqdThzam8xTFlmMVhVQjJSUV9HeWxTRWN6MVc2b2E?oc=5
+- **Source:** Anadolu Ajansı
+- **Published:** 2026-11-29T19:00:59+00:00
+
+## Freyr Alexandersson Set to Take Charge at Swansea City - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVpLYjBscFMxWFRBQ1U0dFltWWJ0Mmc3R0Z2TmUwRjZxdnpxOGpjcU4tTXhncWs1eHZsVjJOR1c5dGtabHBqVEdnLW0zVXk5S3lodFp4RUgxTDI1Z0Uza0paRmNEZm44eFZtX3hsTXVVYzM0azNPNHRmT3BZLVJ3ZGFzWGkyTzJL?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-11-29T18:00:52+00:00
+
+## WC Qualifiers roundup: Huge win for Georgia, Turkey beats Iceland - Eurohoops
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxNaldTQ0xSSzBnT0hUQ2p3VVRNQThFakp0MU9KR0prWThDOGJfUWZzV24zSzRKX1A4YXZYZ2JrVS15VUtwelhqNWgxODRhbEU3UzlHQ1o5YlE0QnlmLWFVTGNXUVNrRnA2S3c3NGRFSWhtRzV3X1FjRUg0a0pTdzY0U2s2Qm5pZlJnWnZWMS1tNFh5RDlFRlhIQl9TbEhjX2FaR3lEYXptU09MdFlqVEpYZ3hR?oc=5
+- **Source:** Eurohoops
+- **Published:** 2026-11-29T17:45:00+00:00
+
+## Norway, Iceland to Apply EU Carbon Border Tax to 2027 Imports - Wisevoter
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxQbGEzUUJva1dzZDU4dEdRQ2RqZF9BbHZxQVhmbzBoMjJCMW5KNjJZNEJRa19NWmZvR2IxZXRuNXczd2dHWVBCQUNSWEItWXg2cmp1UHU4ZHVYSmQ2MWhJNXQ2clZwM2Y2ekxxQ2t4RmxYWnhFbVpoYVl2cnpRZ2pjTnhWQnZhYkdITFpwVkJR?oc=5
+- **Source:** Wisevoter
+- **Published:** 2026-11-29T17:13:13+00:00
+
+## School geography class: Blue Lagoon owner plans to float as Icelandic tourism booms - Financial Times
+
+- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE84UWRmQzNMNGdKRTh2LVNhbmM4ZEoydGhXRzlNdHVrTGwyNGx3VnZZXzh0dEhTWFYzQUhfaDBGMFpBNGpTTlRGY2RSeGFiUHNWOEoydTItRWg2Zjd4bXZ4bHJYaXQ2TXlaVmJWRllWU3k?oc=5
+- **Source:** Financial Times
+- **Published:** 2026-11-29T15:47:25+00:00
+
+## Icelandic Artists Apologise to Nína Sæmundsson—67 Years Later - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxNYndoM2lPRkNuUkhmY08zMEVzR25vYXdJaXpNcDV5d2J0Vkt0QXZkUDZPZV9hSVQwcVZWMlNZTjVWSlR5R0tSQURxRFNadkVjOHJDT0Rxc3dJeHBHOG9sRnVaLVV3TDljUEFjZFZFcS1yZldSWjZoMGQxcGMwX0FqSFpkdw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-11-29T14:53:30+00:00
+
+## "This is a tragedy that affects us all" - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVpqQ0tZS2tHcUxablJlb3p6bkM4eVFkSHpySmhsNXFQSU1OQ2FPUGVnSU9RMXBTdWstQlk4QjJuenpHRjJxUGVTN0NmMHdvaDVYajBhSlVFbG1zQ2tSTXJOZF9ud0FxRVFoQzRvcTlLVzM1d0VkbFFueWpBLTRXdHMyQkJXVzhUVXU3N000MUQ0Qnc?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-11-29T14:30:00+00:00
+
+## Iceland Cricket Mocks Australia's Narrow T20 Loss - Wisevoter
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQekxxZm8tYnUydVBnWHRkTXh6NWFlbkZzSGJ4UDV2VGdGLXFEN2dfeGpCODB6d2RNNHFuM3VPcXIwZDRqQ182RUNKbUNibGhURWxtbEI0Q3pPckViWGNQcE1PT0owYk1QQ1c5ZHEyekZhQmRId1IzTUhVMk51UEhta283TjFkSkxqZlMtQ3paYkloUzA4ckRnTElabw?oc=5
+- **Source:** Wisevoter
+- **Published:** 2026-11-29T13:33:54+00:00
+
+## Christmas spirit marks the first Sunday of Advent - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNazdxVGQ5YkxBTnJPNksyYmJsamEtUndZRnltdGw5LV9POUNpLUloRlg1WVI1OHFycDNvc3FXdWZ0TEpsSzBjV3pkc2l5dERwSERlaE81MTRHVDhGamJhZEt1d3F2NzJ6bHpPYnZScE1PLWoxRGI2aFZ2bjh1cVBRNk81eUotdmxqX3FyMTNvbnRMdHI1MEFrNzROVEpFWDBHSnRF?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-11-29T13:00:00+00:00
 
 ## Iceland Cricket's Cheeky 'Sandpaper Thin Margin' Jibe At Australia Goes Viral - News18
 
@@ -231,75 +303,3 @@ _Last updated: 2026-11-29T12:58:57.534722+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjI0MDdDdGhQRndtcTZtSnhRQldrdzFXRnk5XzVWMEhrRHg0SHRHY3Rob3V4TFd3QktZSGUzeVRIMWFYMjNENGtybW1tWkNmbzVPbmt0QzJKN0hDLWlkSnZzZWV5WGIxQ2FIcHdXRWVyNVlRRHlydlV5NGpRd1hvX2JQai1lcDMtdUgxb2RBbi10cHlMdktVb1NpeVpoRUVZSVRtZ0NqbWZOUzJmNlZ2dkhmcHZXQXM?oc=5
 - **Source:** Hagadone News Network
 - **Published:** 2026-11-28T08:08:00+00:00
-
-## Jökulsárlón Glacier Lagoon hosts Advent weekends from 5 December - ad-hoc-news.de
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxOWG5NNFd6NXpZUndEMzV5NFI3YmlkaDRzeUYyZXRjTGJaQWpKcS1QclZwQWR5M1JIaDZGTUxUazNOLVp5dnhWbEdTWGl2V1lOc193M244SElTUmpQaHFyTlYzYzQxcHd0WDAxMl9Fc2FNMmlQa05ZdVZKNVg4bEZCc2dpMW4zalFuRHQyV3BGejd4OFRQTzY3UjlUUU5ZX1RqRF9tNlBqWUkwWkNWVXZDVGplZnZRYS1YS2xjSDl3?oc=5
-- **Source:** ad-hoc-news.de
-- **Published:** 2026-11-28T07:39:06+00:00
-
-## Hallgrímskirkja hosts choir Christmas concert on 13 December - ad-hoc-news.de
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNRnpzTHNzRE5FQlN0YjVGd2ZvNTU2NzNXQ1psRWp2ZzZnalNVT3lnY0k3ZFlobThGOWRJaWNaWXVEWk82R0VkNDNoMjhCc2t4cFVDMS0ySTVwNFdwWlNwbHZkd3ZDRFRVSERWbHhHamg3R3NMa2tUMmVCSHhHaHpLSWxyTzFPVUtXOU4xQmNsdFliRUxNZUJDNlRFX2kwTWN4cGthMGw5VjBlVjRYZUEzbTk3VjNWVTQ?oc=5
-- **Source:** ad-hoc-news.de
-- **Published:** 2026-11-28T07:13:32+00:00
-
-## Iceland Fast-Tracks Fourth Rescue Helicopter for Akureyri - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ3pJUWhFc3dneE9BV0RzR1hpQ3BkVC04RGJkWUFSdVlwLTFsUU9HVVVWdGtsbGRCVHN6RUNUZ1lLODl3bVI1TjVFSWNBNkdRaC1nOU1mRmZiSy12YV95bUNHeEpob1pWN0JqaVAzS3dIMFQyTDFCeUxubkNjZ0twNmd2amlCa05jZm5jeGd5MUw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-11-28T07:00:00+00:00
-
-## Reykjavík - Forecast - Veðurstofa Íslands
-
-- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OcU5UZXVBLTdGZVpMU2pyR2dJbS0zekhaeC1iRTBtS1ZaMXMtQU4zMzU5aXVlUTFieG0tNFAyYTB2TTJmdER0YWQzazJEZw?oc=5
-- **Source:** Veðurstofa Íslands
-- **Published:** 2026-11-28T06:40:26+00:00
-
-## The five best LGBTQ+ solo-travel destinations, from Iceland to Austria - IOL
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVF1Rmg5dnIyZXFqMVBBUDd3dGwtYW11WF82Q1JyZ2J3ZVFNZldEVGFHdmhwOXh6NVJxNW1ydDBReUE3a2RZeUJkQ29YNVNxd1pyM0pHdDRzSmRXX05oczNENlp2UEdWbmkwQ3kzdXVRemhOV04yX293Mk9sTW1MMDRoN2NhSGNtN1VoMmVwZ09kU3F6dmUwaTFjWjlSOWRFQ1lNY211SEJtdkR2dUJReg?oc=5
-- **Source:** IOL
-- **Published:** 2026-11-28T06:28:27+00:00
-
-## Soccer Player Passes Away at 37 After Brutal Cancer Battle - شبكة تواصل الإخبارية
-
-- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZQ21iX0s5RjFfUlp2UjJFNGN4ekF3ODBFeDhGWk5udUF1SGdqWFJWZ3NBaVJtM3dkaldQUUVJbE1CT1pxSzM3bGoydFVhTmJmNkQw?oc=5
-- **Source:** شبكة تواصل الإخبارية
-- **Published:** 2026-11-28T05:45:47+00:00
-
-## How did Ingvar Jónsson die? Iceland's Euro 2016 goalkeeper had cancer, Icelandic media report - Nacionale
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlMtREtvZWVSWTdiejdEeUs5Z3lmRmlONGF2d0l1TktQcGJINEdOWXV5dUdYNUlFSDREanJDREVkMFhPZTlNRjBFMUR3LVZuMTQwTDkwLWRReFJ6M3g2c19ucXhqZThDQjBfMnlnT3EyVkJWbUhHZWU5R1Btck9JZ3IxOTNWblJmQkx5alFUSGQ2SEs5VnpuOUVMM0RYdnJ1QXpmdE9QXzA?oc=5
-- **Source:** Nacionale
-- **Published:** 2026-11-28T03:24:07+00:00
-
-## Iceland mourns former international goalkeeper Ingvar Jonsson after cancer diagnosis - AfricaSoccer.com
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxNQmVZUjhQME9lMTcxdGdkMnpxTENacG1jVTBYSnVseDQxdktVRWRpNFZYSjRuYk1ON1lRdEJleWRFM29HbEczRXBOOFV3TVdJVmx6T1I3VU1KR3ZxaTlyNERJUk1ia2RZb204NlVNdDhfQy1JdGl6LVB5OXpxRHpTVVppaG9BQUJVekt3UkhpOUttRGlLU2pFeXBZdV9ZRXlIV0l2RlRiR2N4NWRvWGdn?oc=5
-- **Source:** AfricaSoccer.com
-- **Published:** 2026-11-28T02:21:44+00:00
-
-## Ben Phiri thanks Iceland for motorbikes, ambulances and vehicles for Malawi councils - Nyasa Times
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPbVpCeFlSdnZKNEVlUGdQOTRRazF3R0VVcS1hRnh6T1FiT1ZWd2JhQXpNUlFjTjNtN2RkMDloWlBxcm9BVjF1ZHI0V01hTnZlZXhwSUpzeTU1b00tVFpvTnZ3U0Y0bHNtV2pIV2ZMMDA2U2NXUXNIQVZkdjlCZWxNYXVNaHZMcEZLX0otOE9JUnhwWktDN0FqNnIxUWo4SGFNbkxvSW1lRXBPclFYQlU0VA?oc=5
-- **Source:** Nyasa Times
-- **Published:** 2026-11-28T02:07:16+00:00
-
-## Flights for 'once-in-lifetime' trip to see Northern Lights departing Newcastle Airport this winter - Chronicle Live
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOOXV5aVAwUm5nckxYNHc5WGprWGtsNDRWeU9SemZhazFkQmhlZnhoWkRyajZGbTcxOWtiUU1kS09yVUxxM2F0ZS1tYjBhSVZFLWtGQ0gzUVZtRkNYdlA2M1hJaHNaa1Roc05xY1lkVDI0RmlvT2dBMGM1Sk82TkwxdVdaSEUwMGUzaHV5bVBqVTlTb0hfaHJPNnZlUdIBoAFBVV95cUxNUlpwTDZJeTl0UVduUFdsMFYyeHRYSXBVcGdPV2Z6Nlh0TXlUWmpycWJwRmxPdzNoNFlieUZ4ZEVhR2drYzh1ajFEN2g3cmdmTk9jOVJQRnpGRzJUTTYtOFpuamY2cVZvdmZHRnVjU2hITy1Ga2U3Z3g5dm4yUndnblNyTjBuMm0wTEFiWFk4Z245ekZvclpTSW80ekR5WEJG?oc=5
-- **Source:** Chronicle Live
-- **Published:** 2026-11-28T00:57:00+00:00
-
-## Why did pagan Germanic religion survive longest in Iceland, Norway, and Sweden? - Britannica
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxONmpDSmRqck5GTVNuc3NNeHlpajRXVF9STE1PYWx5S3otWm1RT25xal9LTWU4M1BIWG5jMUdRREJKWG91UDJjQmRHOEJxc0FzYjJody03T2o3X2NqX1pSendTRWFhaXdOWXNQSGdKMHhQOUVSUnoxVWFRMV9LVzN6YVNPdHIxVjJqR2FEblJCRFN5Ny1va25NWkJwZ0sxaWdpb1dxbVpRLVA1eFhUMkE?oc=5
-- **Source:** Britannica
-- **Published:** 2026-11-27T23:56:06+00:00
-
-## Who Was Ingvar Jónsson? Iceland Footballer Dies at 37 After Cancer Battle | Know His Childhood, Career, Achievements, Euro 2016 Journey And More - The Sunday Guardian
-
-- **URL:** https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWxnNklfTlEyUWgtYThGYUlQME8ycEJzQlIzcHhGUkZBLVFtVkVaRnVxX29ibFRDdDlPeGY3VUtIOXB6YW05dUgtQUEycmRFUEtfTDh2TzNvaGlWSEhpOVdOUmRqV09SMnV3R01YVEJkd2hVem5FazhVbi0wVHpzT2tGSE9rMVhPcHNteFFGY3RPNEdENVBFTHNRSHpSeUxXanVOZjdfUnNtblVPTDYzVTBRbllNWDhTY3pQbHk4emp3OFVOSXFPV2VLSlBrbFdCcllWdTI2bkxCcXFFS2xBeG52SUZGeWE5OXVyZk5HMWZrVXdrU1dKUXZUaGg5SjFteFBXR3hjTkJqOEhPYm52RdIBlgJBVV95cUxQTDRBRUpHOEpINGY4ZEYzZzRCSVlnT20yWmlWbS13d3d5TU9WNTR3QTF4bGdKUjNSaE85YVRmbzhjQ2FqTlBzbW1EQW80ZmtqdGJnb3JuU0F3SENSNXBzeF8xQWJRcGFiRHBOdUdvOGduYmVfUEdBNWw4WF8xODExOUtnemh2OTRhbExaRFlQSlZxZTFTeVZlcGVnWmdrT2U4VmZnUEo0RlFsVnlvRVRLd1VwR0tNNG1zX2NVRDNKMW1RY3N6OUtYWDcxSjFpODRnY0QyVDVSM1FuUkExczlXVzVKSFY0LU5UTU8tekxJUkpUOERBbGktSWhvNk1WV1JZOGtxTVRhcUpXNFNBQm42SllRZHRMZw?oc=5
-- **Source:** The Sunday Guardian
-- **Published:** 2026-11-27T23:21:03+00:00

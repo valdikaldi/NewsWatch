@@ -1,8 +1,32 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-11-29T12:58:57.832219+00:00 · 50 articles_
+_Last updated: 2026-11-29T21:35:13.868910+00:00 · 50 articles_
 
 ---
+
+## 7 Most Powerful Dragon Ball Techniques That Aren't Energy Blasts - Comic Book Resources
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTNTT1YwdTZxdGpLd3Z1RXpxOEwtbXVDSFlaSzdFcHA3Z1lnM0FtVlVpTjRFVmk2ZXp5b1BkVmQzR3gwbDdDT19EYk5leThETFZ5Sm5ycDlzRWVHMVdkUHpZOXVWM1piNXg5TjhXeGRXNFhlWHBhTk4tQWo0TDF3bA?oc=5
+- **Source:** Comic Book Resources
+- **Published:** 2026-11-29T20:15:11+00:00
+
+## Energy briefs–increased oil prices over Middle East tensions - Oklahoma Energy Today
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGh6Mk4xcUVydXExekZ1WkEwYVN2LVBKcEVKTFBRMVBLLVk4djdDcXM1SW5RUG9MdnRPbXN3X0dLczBGdi1YdmZzWHV2cWQ5U2tYWUROVzNubmtSbmduREdHcm14Y19zMlFGVmozODRhVlhTWlNkVTVqd0plRk95WnJUR0h2bGhlMC1iTGhWdDV0TkZFNVJPUmkwcw?oc=5
+- **Source:** Oklahoma Energy Today
+- **Published:** 2026-11-29T17:45:07+00:00
+
+## Ganjam worker’s family appeals for his safe return from Russia-Ukraine border - The Times of India
+
+- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZDg4UnYwWWpkZi1wZ1J0blM1aHJSMVNtVm82SERfa3NlTmg5b2xTdG1FaDBIZHIzUFVPd25TYWV6bTJWaUhYWEZWOHhYekpwZnc2bkdkUml5TjJlOWVjQVl1bk5pNERkSjBxSFlKNUg3cDlfc094TDFKcEQ1bkVIalZMYmxIb2ktYkY1MVNzRTBaa0lFLS1LdEJ6MzdPRHJJRk96R01TRUUzNWJGZkt4N2VXMUtxeGFjY3RxVjVtaUM5enE2b2xiVWxSSm03am1Fal9oTUFmNDg0ZUpIVWRpN2xieFZ5NEExR3pFX2JxNnjSAfABQVVfeXFMT2Q4OFJ2MFlqZGYtcGdSdG5TNWhyUjFTbVZvNkhEX2tzZU5oOW9sU3RtRWgwSGRyM1BVT3duU2Flem0yVmlIWFhGVjh4WHpKcGZ3Nm5HZFJpeU4yZTllY0FZdW5OaTREZEowcUhZSjVIN3A5X3NPeEwxSnBENW5FSGpWTGJsSG9pLWJGNTFTc0UwWmtJRS0tS3RCejM3T0RySUZPekdNU0VFMzViRmZLeDdlVzFLcXhhY2N0cVY1bWlDOXpxNm9sYlVsUkptN2ptRWpfaE1BZjQ4NGVKSFVkaTdsYnhWeTRBMUd6RV9icTZ4?oc=5
+- **Source:** The Times of India
+- **Published:** 2026-11-29T14:45:00+00:00
+
+## Similipal to map village livelihoods, hunting trends to sharpen anti-poaching strategy - The Times of India
+
+- **URL:** https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUFplaHZOOGtTV2dGNEVmaWU3VEQzb2NtWGw2X1VodEUtQkt5Nk9MXzVzazNKNUwzZzlGSWtkQTNQZHliRDFfcHo0dXVvS0NZV1VqWThKZjFBbXpuMHktb0hQNDQyTVU5ZmdCcGxTaE1lYldJeWt4VEVnU2xFUzlmNDZVWlV1dEl2dzlnY3FBX1NMcmVZUUladHVwajhsczRqYnluczRpcVlZdC1WSGE2ekZRZ0lYOXFPZVkyRzNqcTdZX3ZVVWt1X181aVo2UU1nUVBuellyVnZjc2pNNUZXb1dUdndTbXk0aEt6TVZQN041YWNMOFlCeGpMdkzSAfwBQVVfeXFMTlBaZWh2TjhrU1dnRjRFZmllN1REM29jbVhsNl9VaHRFLUJLeTZPTF81c2szSjVMM2c5RklrZEEzUGR5YkQxX3B6NHV1b0tDWVdValk4SmYxQW16bjB5LW9IUDQ0Mk1VOWZnQnBsU2hNZWJXSXlreFRFZ1NsRVM5ZjQ2VVpVdXRJdnc5Z2NxQV9TTHJlWVFJWnR1cGo4bHM0amJ5bnM0aXFZWXQtVkhhNnpGUWdJWDlxT2VZMkczanE3WV92VVVrdV9fNWlaNlFNZ1FQbnpZclZ2Y3NqTTVGV29XVHZ3U215NGhLek1WUDdONWFjTDhZQnhqTHZM?oc=5
+- **Source:** The Times of India
+- **Published:** 2026-11-29T14:43:00+00:00
 
 ## Odia diaspora hosts inaugural Baliyatra in Tokyo - The Times of India
 
@@ -279,27 +303,3 @@ _Last updated: 2026-11-29T12:58:57.832219+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOURrTy1PUTd6WmZCaDU5R3RvTmVVMHdfdHUzNFRvcGdlNjBpdjRYamNMWnBkdlM1cFZLVjNaMVVqdU9PNUlTSHIzUERnX0lyZzR0VF9DcVIzdkdvRG9KcEo1SjVWX3BVaF9sZ0kyLXctcThucV9rVGV1UzVLLV8zZ2JHMnRMYndLTzk0VmNsUUJoN0gyUm1PMUMzVG52V21TempRcU1tYm9vWFBBaHdQWkxORVNxU1YwM2lweE9DYWRqNmxSLV9BLTFBZE9xVXoxdFNkY0xVc0FkVnIxQ280?oc=5
 - **Source:** TradingView
 - **Published:** 2026-11-27T11:00:29+00:00
-
-## General Fusion Group (Nasdaq:GFUZ) - Stock Analysis - Simply Wall St
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxPdHR5cUNXNkJpN3BjYnEwVEU4QUxJcndiN0F4T09mQ3lWdzY5ZmlFRVpHUFVfb2Z4b3cxQWRMMlhEajB6MTgzcTZGNU9XSnlxcWQ5TGJaOTR6dFBic1ZLcjlQRGJtclI3ZDdOS3IzdUtzdmlCVkFXNC03Um1KUll5QTN2TXc?oc=5
-- **Source:** Simply Wall St
-- **Published:** 2026-11-27T09:41:49+00:00
-
-## Larmor mmWave Systems secures Venture Kick funding to power the future of fusion energy - Startupticker.ch
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYU11LWNGYnQ2RWpRakNRa0k3clZvQlJNbGpqWWp2RUI1RG50dGZiUV8wTEJuZVJaTUxyUmtPQ1RXS0VOMG9nWkg3QzlzRWd4U3RUNzJsUUxBNWVZQm8xX2QxaDFUWWJCX1pRS0RUTW5PbEdidE9DdWxDXzNnekZCOXAzdGQtMFRxU18xdEo0X052ekFKWl9IRWtZTDY2bHJ1NFJkX3publNuMTZRRG56N1hmR2N5azI2RnZFdTZCamUxUQ?oc=5
-- **Source:** Startupticker.ch
-- **Published:** 2026-11-27T08:19:58+00:00
-
-## Nuclear unicorns gallop to meet rising AI energy demand - Enlit World
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkplTFMwTjFobHBrVjlFQ3gzMldjLXNGLXF1dGdKWlNEdFZzalUwRnViT3lVN0pSYTRHT0tmX0lSQ2lkRHFvLUFjTGJoQU5UVmNudzZoMjNIUmx2c1ZCSnhpVHRjcjNCcjloRzI0anRXaXIyTEw2NHp4Y3FIUm9VMENJMk5XZlNjVW84QWhSblI?oc=5
-- **Source:** Enlit World
-- **Published:** 2026-11-27T07:58:45+00:00
-
-## [Science Bulletin] Korea AeroSpace Administration opens test site for crewed and uncrewed drones - DongA Science
-
-- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IWUpYRUFpZ2x5Rk9KXzNUVWdxN3ZuVU5UYkNtb2lZVTlZSlQ5eFJ3NWRpRnQ2UUxleGZXQzV6OTlleHp5UVA2MWRaQ0VtWktQOTdMdw?oc=5
-- **Source:** DongA Science
-- **Published:** 2026-11-27T07:43:00+00:00
