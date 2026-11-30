@@ -1,8 +1,32 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-11-29T21:35:13.553694+00:00 · 50 articles_
+_Last updated: 2026-11-30T03:09:58.555814+00:00 · 50 articles_
 
 ---
+
+## Skagi stock to leave OMX Iceland 15 index from December 1 - ad-hoc-news.de
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmZ2MFBvT3VvT00tbklmZFlFbE9RMERwdVVlc3Q2RGt3REdWbnRkX3RBQkhrS29aeXBRV0lxb0N0N0RDQ3ZGTGNvYUl4bkk3S2lBUlYyTE9ROGhmanZWMWxaVkN0aE5rLTFhNnd4dTBlVVhtQjlIdlhzcDNvUm5qMDVkOElpR3NDazl6SVVUS1NpbXV5TTZLS1NNblR5RWhMTnZMRVRTQXk0VWlmZ0k4S1lUWFdqU1E?oc=5
+- **Source:** ad-hoc-news.de
+- **Published:** 2026-11-30T02:00:49+00:00
+
+## Skel stock to leave MSCI Iceland small-cap index on November 30 - ad-hoc-news.de
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxNeWllQ3hjMEgyNGpoT1VhX2wxMnh2a3hFYkpqTHpIbGprSF8wMV9NSE1WRnk5Vzc2TGhPTlllUFU0cFNRVWRfVDFlT2JnbDFqZ3NSWksyMGRDLXpfMHJqT25VWEVkdk11aHBOZWNLR3lQRVNWamV6VlZ6VW1kaVZrZEFmTDBhTEVZR044bkFWanh0RXZmTlFub29nV3JJREdvbThZaUtFM2JTazFzX1lCSjZ2THI2aUh1N0Z3M0lBdw?oc=5
+- **Source:** ad-hoc-news.de
+- **Published:** 2026-11-30T01:05:30+00:00
+
+## Press release: 13% off Tröll winter Ring Road tours - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQM1NySGF6XzRnVmhqNVQ4a2lNOWViSjNiaFNZem5TV0ZkenJ3dERSMGo0Z25uWDBWRkJkN1d0Vk1VMHlUaXNTd1h4SG9GQzBWS1dHVHk3RFUtYUNXc2c0QTFwcjJyZ1NmbVM3bEkxVjdBRXVoT2IwWDV3TDk0dkhtVlRGOUVhMmpnQlE?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-11-30T00:18:20+00:00
+
+## Arion Bank stock: Iceland approves resolution plan and MREL rules - ad-hoc-news.de
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHpGVFEtd2t1SW82SFBnNmRsZU5hNWlIdW9tLWtPeXJvLVZQRDZIMmVYcjJIbXAyWExlLXFoeHgwOWZETko4TVJXZXNUVGtRMTdWc2N1Q0tKX2xXeW9ZQ1haUnhUS2R3eGtwWEdYR3loa2FkNW12X1V1SmlOaWhYdVRxcXNmZ3p1MERJbm1EWFE2QXpNcmo3cTZFd3Vfall4OElDQnFLaGF3S1I1OWgycHdfNG1Scl9WSjh1ZG13NkE?oc=5
+- **Source:** ad-hoc-news.de
+- **Published:** 2026-11-29T23:07:18+00:00
 
 ## Reykjavík Health Inspection Cuts Services Ahead of State Takeover - Iceland Review
 
@@ -279,27 +303,3 @@ _Last updated: 2026-11-29T21:35:13.553694+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYkdkSUJHaUZGTzF4SkhDeGppVzUyOE82VkVhT054NF9WSUJUUWMtcGlKZlVPSjlFQlpsUXhXdFE1OHhDbkw2UlZBY2RKTjhWVm5YTTVLeThVX0pMeklyR0NHbGtLa2Izem9jbEtqWjlHZEJzUUpUOEg4MnJDMDFMTEltRUREUXk1dHVsQzlhTjU2Wjk1SXpJWEhLVWFKaFJxaUkzTFZmWl9nc2haNnlpWjBfdkxjaVBMRVI3S0hDQmIxWU0yQThaanpIWUoyQ1Q2S2k3NE0tRdIB3gFBVV95cUxOczdtaEc5VVh2SWNvZTJTcUhhYWdKTldtT0JVSUdnU0RXYmxEWXRvNEJEQ3VsVEJhamVGQkszMmx3Nnl1dW9fdm9qSndHdmlUMGs2emZKcmsxLURYRmQ4b29BNUUtbVZsNlRWRHhzaHJmVHhqLWdJRlNEQVRFejZUN2pjUndlZkVvdDdNM09nRFBjZWtBVmJ5ajBXd0dyck9hM0lKdHpBVjBfNi02UUdoOHJmYjdCWkRkbktfVy1pcXBFa3ViT2VBM0tjNUdLNkdwaEI3TnBnOTFqVldxclE?oc=5
 - **Source:** The Indian Express
 - **Published:** 2026-11-28T11:34:59+00:00
-
-## Light mag. 3.3 earthquake - South, 34 km east of Reykjavik, Capital Region, Iceland, on Saturday, Nov 28, 2026, at 10:51 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTTA0ekRnWi1idzZIV0VfcElDWjh0RkYyc2x4LWY2NE1zQ3daRjA2bFp0VXNyUkRhd1dkdDBGd1JsaUpIc1A2bGZjS09NblJ6WmtMb0ZHVjdlTktYTXpTaDl5N0xQR2ZQaDhZY3I2U0dnZXpYZm15SzVVV0w0eHR0bjd1YndfVGxVZVluZUF3RGdIcjRHMzk4YTdiWVlnV0toVkdTVVBNZjVGTE1WeTRMVUduNktka1k4bnBpWHNnU3Q?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-11-28T11:31:11+00:00
-
-## Northern lights hotels: 10 luxury stays to see the aurora this winter in Lapland, Norway and Iceland - La Revue des Hôtels
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNUUR0b2NpN21JY3EzRUFURHZ2TDJwYUUxMUdTLTAzUm5PVFRvSVNFd3VRV3QzYWtudm1IOUpJWjJmTUZrQzE1VF9yaVY0M3h6dHE2MVlTa0RnbUpTb3VmRTZVZUZON3FVWG1sekppbG1fWU1BSURyTzNXekZleDBOdkNVRmxUWUNva1NVMV9IMUhvZWxwMldicnlSdjhPZW9rUjRr?oc=5
-- **Source:** La Revue des Hôtels
-- **Published:** 2026-11-28T09:23:16+00:00
-
-## I live in Iceland. My five unusual wellbeing tips for winter - The i Paper
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPdzViOGhWSzJPVHhua1lwT2NkTFVVaGRJWXhRTnZJanhVT2h0enZMMGx5ZUVRNnFHZWdWQXJMb2p4SDFXajZoLWJFLTZ3aFdLTEE4dE5yd0RPZU9VZ1VXX1hsNEx6RG9raFpvSkhENlVydkNyaFlldFl6YzhreklYMDd3cm8waklhei0wZkwwRnliUQ?oc=5
-- **Source:** The i Paper
-- **Published:** 2026-11-28T09:00:00+00:00
-
-## Festival of Trees competitors bring Iceland to Coeur d’Alene Resort - Hagadone News Network
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjI0MDdDdGhQRndtcTZtSnhRQldrdzFXRnk5XzVWMEhrRHg0SHRHY3Rob3V4TFd3QktZSGUzeVRIMWFYMjNENGtybW1tWkNmbzVPbmt0QzJKN0hDLWlkSnZzZWV5WGIxQ2FIcHdXRWVyNVlRRHlydlV5NGpRd1hvX2JQai1lcDMtdUgxb2RBbi10cHlMdktVb1NpeVpoRUVZSVRtZ0NqbWZOUzJmNlZ2dkhmcHZXQXM?oc=5
-- **Source:** Hagadone News Network
-- **Published:** 2026-11-28T08:08:00+00:00

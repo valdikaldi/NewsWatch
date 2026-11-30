@@ -1,8 +1,104 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-11-29T21:35:13.261828+00:00 · 50 articles_
+_Last updated: 2026-11-30T03:09:56.758723+00:00 · 50 articles_
 
 ---
+
+## Microsoft may retain 36GB of memory for the AMD AT2-based Xbox Project Helix console. - GameGPU
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWhaRlJQVklKbXlpSDJ6bkhUNVI5alplRHdNMDAzeHg0Q3lWSzB6OG9qblNrdm5CSTdqWlBmbmJIbDNQSng1dVBGMV9zaUFwb0pBWGkzZkl6dTVFRW1aX3V6QTJvV01jSXhpeFFQUGhaS19zc2YtQ3lJVDlrdG5zV3VsNTY1Qm9nb1FONmFsV3d4U19UcjBVRnFyQ0d5SjRhVktxY0MtUy1ISnZfd2FPZ29oczFxaGF2TlpzRmN4MlN3UQ?oc=5
+- **Source:** GameGPU
+- **Published:** 2026-11-30T03:05:48+00:00
+
+## European opposition mounts to AI data centre boom - RTL Today
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQWExUdy1RX0gzY2pGelVrVl9GZS1VNVdzS2NOVHdxWnlxQ1FpcWRkMXJsS3lUSF96ejVkVnNDNk1kc0VTamk5SnpYNzh0NkdnMHpnaVdGS1ZLUm50cFBkOWx3NEJLZWk2Y3BudDZlWHkzZDlfOVhVbGh4MHY1bkNvcjdhd0g4aHhJU1JSc3l3NTlUaUg5Ync?oc=5
+- **Source:** RTL Today
+- **Published:** 2026-11-30T03:04:27+00:00
+
+## Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMilgJBVV95cUxQd1Bta25oY19IVlp3azNuLWRBdElOVkU1TDB4Q3dUbUY5Q1JlMXFZRk16cVdqRHR4aHdYTlFIb3pVaWU5cDRCWkllX2NoMjlzVVRyT3BYamZuOTFBc3Bhc2VZTV9ENms5OEJUZkVpZmV1UUE3bWJfRGhlOE1hUEZYSHZFRDVhNURLVVpKMVYwLTctVkwxUkZ3N1lnMnB1d3gtQUQzWXJmRUFYdHlDcVFDSVNnX3pjeG0yaEwtbVRoUFJFbktmLXNoakxDc3RyaGdKOWJKVnhncTdQWHFNUnowOHgwUFpUN0RMU25xNGhfMjFZRFpMdnJGSTR1ZlMwTnVERDhFcFA3d0t4eERXQ1cwR1JPVGJMdw?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-11-30T02:47:00+00:00
+
+## Meta, Micron, Microsoft, Nvidia: AI companies comprise 40% of global stocks held by Indian investors, finds report - Livemint
+
+- **URL:** https://news.google.com/rss/articles/CBMi_gFBVV95cUxOXzNId1RUY1NQMW40RWwySnY4OWVuZTF6TnBwWEZlVEpMaHp3V3phemJmakRjbUZCU0hxWUJJUnktX2NrbVB2SEI0UDRwX2xDYlJZNUFZX2FqTkVxWGNjYmo3Q09oUWtwV3FRSEhaR3loZmVvU19OX1VydVhHVUh5bVktOWlRWDZCSnBDNTJjZVZxbVAza2lrYVgyQXJEYnl4b0JhQnRYYzlwM0F2dzhBcHI2aWVodERTYmZRRmhPY0ZjRFNVc3kzRlJxT25ySXNuQ1kxUXRMbHRJbndqUUh4WDZMSWtqdU9WOVFtb1NuOUFXQ1hLNjRXZWt3d3ZJQdIBgwJBVV95cUxNX0JrbVZmN3liZFBzY3R6dkZyajhaZFF1bThDdWZ2QW1uLTdJWDd4MkZyQld6SWtWOTZLVjlVQ19WRUsxdEpoRXNqMXZyU0VwWGdkdDVwTlczRzRMSU5QakpET0dTV05DekcyMFR0aVhLSjduOU5pTnBUQm1YWWl4NEJqbXg1X0ltLXlJRkRXLWlsRnpxM3plem1abFBrNkxuVXliaGc2dXVrN1NRRm9mb2lXWXVubDA1ZDliWHFFVVlHSzlNcF9YaUcxVkhESzY1eDlRbUNTa1lSbmt5WWFvWDVrUEVqcDhQU0dZQkJJeHo3R3c1OU80eFB3TklPbUF5Njdr?oc=5
+- **Source:** Livemint
+- **Published:** 2026-11-30T02:36:31+00:00
+
+## Proving AI ROI at Scale: Microsoft Foundry, Agent 365, and Evidence-Driven Governance + Video - Howl.Link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Ic1k4b1ZlT3RMUHF3c3l3QWs2YkNialZ0TkI1a1AzLWpwTlAwMTY5Z2ZyTlM1ZjEzVzJv?oc=5
+- **Source:** Howl.Link
+- **Published:** 2026-11-30T02:30:34+00:00
+
+## Microsoft’s reported ‘Code Red’ sets a one-hour recovery goal after a 24-hour reality check - Digg
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5a3lSUGM1cmpGNS1wZ2ZiQnNRRk1MZFk5OFJBeG1oSFZVVFNaeTJ5THZaWndab2VKeVB1RUdzVFhYN1dCRmNJMUJTZEJUQXlsQWc?oc=5
+- **Source:** Digg
+- **Published:** 2026-11-30T00:08:02+00:00
+
+## Microsoft Surface Laptop Ultra review - with great power comes great responsibilities - and great opportunities - www.techguide.com.au
+
+- **URL:** https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaXp5Vm9BMXN4LUhOOVZ1M0RhLVVBS2R1VXhVTjgteDZwOHMwdGQyNmNabjVtWXpIV1VfYXhFY0t3TndtZDduZEtEOVhXYTFGRUtZaUxDUmxxY1haTmdQUDBuWk9lMm5JRWNueXdWc3QxQlJZcWg4Z0phX3B0TjA1R2pjUGFxWDZydjQ5ZnJGY0cta083RWc4czlQY2EzVFdTaGlsQWlXNExnWDRHWGs2dXJEZDAzRjN6TzdiVDRMVHB0cHVETGJCUVJQRGNEZ0ZUVGNXbnA0Q1J4T1hyUVlqTzR2RkUyX3lING4zaGd3X3NSSVctbmc?oc=5
+- **Source:** www.techguide.com.au
+- **Published:** 2026-11-29T23:59:49+00:00
+
+## Should we have our own ‘big tech’ alternatives? What Australia can learn from Europe’s successes - The Conversation
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxNVnhyb2pMOXI3aUZNdG5vX0FaY0pRRUFhdWFLWlNWNkI0WFppVXJtZlFOTU02Uzh3dFQ2MWJYdTRCR01aZGdFSkw2Wk5iaVNVZEpLWFBHRjlUY2gycEdWX0lQb0hVS1M3WTFPaHZmNy1DcjlLY3A5TjBRMi1sa1V4dHU1b1Mxak1HT2tkcWxRSTRPdF80cV9WS1NwNWdSVjRCT3BYS29MWjJnZFRrTEd5OE41bmlPODlVSFI4ai1Td1ZOVFNjeVE?oc=5
+- **Source:** The Conversation
+- **Published:** 2026-11-29T23:58:36+00:00
+
+## VS Code offers enhanced development for InterSystems ObjectScript - TechGig
+
+- **URL:** https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVVRDZ21hWTE0am5mTEYyTUxWY3FlN3RGc0x0VVItMC0tck5xeFQ2RU5mSVVxSHpnc0hBckdmX2VURWdmbUJVWnNndkRyRmFKTU9YMVFBc3JmVDNxZVhwX1JOM1ZxZ2hKM3kzU3FWOTNCdC1LZ2FjM3RJWm53ZXBaVTBxcmF2ckMwNjNGZ1pHTjE2aEs5OHdYaGd4TFpWUGhEdlRWdHY3UTZMcW44aDhsVnQwV3o3dTlpRlFzN2U1R182R0VESVJzQzQtVGszb2NDaW5VX0h4X1ZhTlFBb1Q5VHFkWUUzV2d6Z1Y3QWRhakFDX00?oc=5
+- **Source:** TechGig
+- **Published:** 2026-11-29T23:48:05+00:00
+
+## Microsoft To Do - Metro Mode
+
+- **URL:** https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XeGhWMkh0d3ZEencyOG5YaWZrakZCSXR1S25QRVRNY3BUdGlybDhaeW4yb2lsWE9oa3hfb3I0cW5RWlhMalVEOG91VFA2S0pYOEloYWxrTQ?oc=5
+- **Source:** Metro Mode
+- **Published:** 2026-11-29T23:35:17+00:00
+
+## Google, OpenAI, Microsoft declare 'Code Red' for varied crises - TechGig
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUdIBqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUQ?oc=5
+- **Source:** TechGig
+- **Published:** 2026-11-29T23:31:18+00:00
+
+## Get Microsoft Office 2024 Home for $99.97 ahead of Black Friday - Mashable
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE1OamkzTmRLRElBUURxRHJ3ZEU1dUJweGxUS0w5UENLSXlMVmVXLTl2LWs3cGxvbEZDOXJYOEIzQWJjVGNva2p6SkkyRGMwaEdLNWtSMmNaSktKZWRtTzFYa1VQVkhFY3JYSlJtRVg4dUtaQzZTTmVMRmdheWwydw?oc=5
+- **Source:** Mashable
+- **Published:** 2026-11-29T22:55:50+00:00
+
+## Ackman's Pershing Square Puts 32% of $20.5 Billion Portfolio Into Three AI Stocks - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE92YVVfRGlIeGJXcFNETzNfYlI3Vlpmb1hsVV94Qnk3LUpFaDhKeHhvS1BRV2tQTlB3SWpfN1BVRG5ZcW51U2pLSU9jckpqbWQzbUduZWRUS1NFeFhEZ2lOTGMtTlVVRHdfYzB3aXBxTnhkMkNxYnc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-11-29T22:35:00+00:00
+
+## Microsoft Corporation (MSFT) options chain - Yahoo Finance UK
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWNmX1ZodmpMbVoxeTZiSzRxbjNQZ2JWaGNIaWMtejdkMGQzdGhxZzRybHJNbjZnRVV4NDM5MXBBeGMyWU5ZMFdiVDBOZVZPako2aU9PSTQ5SHJWSXhXajQyUkRyRnFJTkZ3TmFsd1VjRXNQMG5YcUVuTTFJQ3hGNGtVR00xN3VDaHZfNG9FWVpYQQ?oc=5
+- **Source:** Yahoo Finance UK
+- **Published:** 2026-11-29T21:48:54+00:00
+
+## A Windows-To-Android Feature Is About To Be Canceled, Microsoft Says - Forbes
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWctbzF5LWh6OVNldEYwVF82VVVkeDRyOXpTX1RJczVKLXhvLU8xTkgwMjZpNmlUWUpaOHB5eU1yYnpXR2RLUnk1YXNLWHNkOVItTmF4WHFtYmZnRjhRdkNrQkg5RWdEQWZuUjFkdzR6dWw4Ykx0cHdvUzF4WFcyNEpuRGt3VlVRaDlDeDZ3c0FVQV9rMy1zQU1GVWlkZjZHeG40cURRVW4yeGtqREpRUmxrNTRLVldiUlVSRQ?oc=5
+- **Source:** Forbes
+- **Published:** 2026-11-29T21:48:00+00:00
+
+## Foundry and Snowflake budget controls leave parts of AI-agent spending outside their reach - Superpower Daily
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxNczJVOEdaSmNOb0dPMUlpanFLdDAxU25EVE5ZSElEMVlxRmJZQjZZVkpJUHRpcTctQWItaE84TnVlZTM3TFM5MXh4bS1WWDBZcXJzZ183aTZHS2U1dVFfeFhNRkFSUmpXUHFwWUc5SUpIVXpKWkIyTlpRcmtPTXI2ckY1TUZXTXdzanROZGFrak1rRU9ia0ZiQVVMbHZiRlBuSGZUMmVfNGpKWHpRb1BudjJINndaX2hyQ0FuaFRpeUZIUQ?oc=5
+- **Source:** Superpower Daily
+- **Published:** 2026-11-29T21:39:34+00:00
 
 ## Free open-source office suites have caught up so much that I uninstalled Microsoft 365 and haven't missed it - XDA
 
@@ -207,99 +303,3 @@ _Last updated: 2026-11-29T21:35:13.261828+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQWFhRXRUOFRNNDNiQ3lJQ1AyRGFQVlB5aXZzVzI3R2pKVFFDWFhKckJLTE9wVVBoS3NKZFJpV0dGWldPdWctYVNHRHAzN2hHczRJZzlEem5mWEdGdGpfTXdreHg2ak94Znd6Z0RqcFdZRlpDWkJnOU9rRE1RWmlSeS1zdFZKcmJUNHFCd3Eyc2M1ZWJVcWJTLVlRUlNBSmNnRmF4RURCVk00UQ?oc=5
 - **Source:** Pluang
 - **Published:** 2026-11-29T14:34:02+00:00
-
-## Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google. - AOL.com
-
-- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxQanpfV3J2OVdndlQ5VElwaU52MWpMWVlFQzBYNUtaUDlTem55cmRoVHlKSDNRNy15OUNpMTNLRmdDeUt6ZVFWVER3aHltbkhNS2RNRjlmRDBqYUwwcEx3TWdud29vWnlYMzVFcWFBVTY5Y3NDa0tpc2VlUUxnX2l1elIyMA?oc=5
-- **Source:** AOL.com
-- **Published:** 2026-11-29T14:17:23+00:00
-
-## Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google. - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkFITkJlVlpRVnZiQXJ3VV95Sk9aWGEzXzFyUVc1MVZtQ1U2NWp4QzJQTUlPTXZvaUx4NjRnTVNqVDhPMmpmRl9OaUFwOTlKczJpQTV2SGg1cjRyXzVsT1ZSRkxKWHYyOUo3Qm1TeWpuc21VdkotcnZNcVgyV2FxM1RQa2ZyMWtma09tN2M0TGZHTWI2endoa2pDZTJVYlBwNXkxNUhlSUQ3UHkwVkpTTVZnVmFsd2xBVFR6YXF0M0s?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-11-29T14:17:00+00:00
-
-## 6 Downsides Of Switching From Microsoft To Google - Engadget
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOVG1vZVZnTXRaOWlHNFdLa1A4WnVfakxJb1BYSDVlZWZTVnl3eWI4aktoMGNPZ0JCNjlYdnJTdGNGVEVfUWV2bEp3Y3I5UEpYRGxrTlhUWVdRa2RuS3VFV21VSGtVYnZTb214RGNwSzlEU3ZLMmd5TUtxSmVjSW5aUE5JVjc?oc=5
-- **Source:** Engadget
-- **Published:** 2026-11-29T14:15:00+00:00
-
-## Tech outages are piling up, and AI is raising the stakes. Could this be the new normal? - Hays Post
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTFBlM1l5cEE3d192N3kyV0Q1YTlQRmh2N2NJaGp5X1Bpa1lTVElWQ1JmX2NZYlJlM0xVaHRpTmgyNXpwWG1YcDJCYnB3RTJ5U18wN2NJSy1oY25OaF91RTZCNVdPbThYUThKbVl2dVdxbEI?oc=5
-- **Source:** Hays Post
-- **Published:** 2026-11-29T14:13:17+00:00
-
-## Windows 11 26H1 ties hardware to ARM and cannot move to 26H2 - Observatorio Blockchain
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUNULVFJcUxiLW4zRDBmUmxGZXljWEpvcGktbF9fLVNVWUtUdjNZc0R2ZWZQZUNEVlM3bWFJUXVnX1hUeVBOSmJKMXZKTXFpeHIzYm9DNTlIbWZMMXdsSTN2bjE4MXZ0S3lWTE5VQ1pkNUkwelFEZEw1WTNXeHZqd3BZblNrUQ?oc=5
-- **Source:** Observatorio Blockchain
-- **Published:** 2026-11-29T14:00:23+00:00
-
-## Microsoft's 12% stock drop seen as buying chance amid strong Q1 growth and Azure expansion - Pluang
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTXN6Z1dYcDJjTmg1aHNLVnRwSUlKaXhnaTNLUnBTV1NVcF9jeUhsX1otSWZTVUZYY3o1RUlWR0ktX2VJOWs1cHhoeG9EaFFnZFZXV1RaNlBmU1RQdFkzMFNSTzYtaU13WVg0MEJfTV9DNl82Y2Y5TkdGdXlIWkJfQ21yQ2ZDM0c5ZldZ?oc=5
-- **Source:** Pluang
-- **Published:** 2026-11-29T13:51:56+00:00
-
-## Keep your favorite Microsoft Office apps on your Mac for life - Mashable
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNWENuaXVQTFNmMUU5TDNyeUt3WGhxM19yRTdNY3kwN0pxZlJEVWhHNkdxaFhtTkZrQkxjeFVrSVdXbVFiclNIek1LN0xhaklHeHE4UXVXRXBnT2NmeE9sVEpIcDBaMXBOYkpsX3RhN0c1dDViNUkyTWZPcHFwRkItVnl3?oc=5
-- **Source:** Mashable
-- **Published:** 2026-11-29T13:49:54+00:00
-
-## Funny Face Match – Download gratis, og spil i Windows - Microsoft
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE9fWGdVQ3pfZTJQZVduQlRYRXp6SEoza0VESHZUS29pODhjZFBXV3lLVi1aem1OakpRVDdIMW42dXpFU0paaU9iWG9QdUJnZXJVWVFCWlBuTUliQU1xdDBEUVR3bXhJd21DVzd6dGh0Qk4?oc=5
-- **Source:** Microsoft
-- **Published:** 2026-11-29T13:43:35+00:00
-
-## Windows Hello beats a password, and here’s what it actually protects you from - MakeUseOf
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2tJbWRqWS1LQ3A3Ri1RdlEwUktsWFcyeDBjUWczNzRyS0tOY2FCTDcySFplLXN1SmE4Tk1MSkFmUW5rc3NPZ1JvdU9mVFpJQTJGRDJ3SkFuU2k4THlrLVNab0RHZFRkVGc1TzVQVkc4MnpDcE1fX0ZMWkZtUVBNT2hqUDJua0RBd01nRXhmVmtGMU5VX0pvc1RKRi0tMWo0UWNZOQ?oc=5
-- **Source:** MakeUseOf
-- **Published:** 2026-11-29T13:30:16+00:00
-
-## Microsoft: The CapEx Is Turning Into $196 Billion Of Cash From Operations - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWFJd3hGSlp5YnRSeEhtQ2ZxMDlvc1FkN01BY3VnVnI4UnRYdGNpcThjWks0UFhxazA1cnd2X1pkRUVmOTZjb2QyNGtLRlE3VWtTQmJrYjFSYUpLd2Q1LVVydE5BZVh5REVLQzJmY1FUTGxscWlUOGJWZ3dxRzI0WXdrQUU3TWJtbXNTX3NpaE9WMEh0VEpNR2Y1aldIRHhmdHVDcGxKWjNVanBIcVZCTmlR?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-11-29T13:30:00+00:00
-
-## Save £500 on This Snapdragon Surface Pro OLED - Trusted Reviews
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU8xOThpNkRQZWVoNlcwaXBFYkl0VFFzMjh5bmdVRmE2TEFsU0ZNeXdyVG9LSnk5NHdIbG9oZDZZbHJYaDhNNWN6RENzeDNGV1lzbGtmWVNyMTVGZnhqTURFcFQwNjZMOE9KRnhpdlBKTXhXYmJ2RXE4ZWJJcG40T2NBN1pVODJpcFJXV081S1RFUQ?oc=5
-- **Source:** Trusted Reviews
-- **Published:** 2026-11-29T13:17:40+00:00
-
-## How To Free Up Space In Your Microsoft OneDrive Storage - Engadget
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXZEVW1QUmVrQTc5UktEMXk0RUplLUNVbEpHVmE4ejVnQS1WRFRhQXR0alF2QnFjNFItNlBmNzVjQjgxMmQxZ0RLWUx3YmQ2ZEJtc1VDVVJiSVgyWTUtUm1rMzhZVzIxeGcxWmw5T0p4QWw4SDc3ZVJ3bU4yZUZKYUN5S04?oc=5
-- **Source:** Engadget
-- **Published:** 2026-11-29T13:15:00+00:00
-
-## Copilot vs Gemini: $18 Business Offer Ends Dec. 31 - shattered.io
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxPaWprS2VIQTVTcE5TTFNFVktIYWFoMFpTanZjY1lxVVhTaU45RzBwN3c1TndURGNmdjRiNG9zWUJZd2M0T1llUVJ0bUVaOXAxNVFnYjNpNEtvZmN3eXVSMTFqZXN4cGpjd0prLWJ6V3BCNnJJYW5hby12dkdkcmRZUksybjc2NGVlUVE?oc=5
-- **Source:** shattered.io
-- **Published:** 2026-11-29T13:00:09+00:00
-
-## Black Friday pricing sticks around for Visual Studio Pro 2026 marked down to $19.97 - WTHR
-
-- **URL:** https://news.google.com/rss/articles/CBMimAJBVV95cUxOc1BaMF92ajl3Vk1oN2VYZlJRUHpaWUs2bTh5N3hOcGZqSEdQcVE4dkxjVHhzekgwQXBHZlRsSFZrZDd1WnpMeWU4dmhtdzBpYzd4a0VJS3l3ZnlTM1d3NXlRdXpOUzIycGpZXzRDcFkxRGNvMDFicEFUQnZKR2V2bEhjdDlpdWxpQVhlYmF1czlMQnhwaU14SmhwTVY1X3VUWjVrTnNkYjZBSDBpWlRoc0loa19Sa2hGeGxmRGdnNWh2bks1V2dJNk02enBpLUZxSzNrcGhwTDN3amRsa29WeFgwWFNlTVBDSm1GMWhWWUpvbEIzbE9yUFFTdDhEaUVucTJaOWZ1YXhrOXNWZnZTMzI4Rm0wNVZV?oc=5
-- **Source:** WTHR
-- **Published:** 2026-11-29T12:00:00+00:00
-
-## PHL ranks 12th in Microsoft’s global tally of cyber threat impact - BusinessWorld Online
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGVmbTlwVEhlSEh0aTNiRF80bUYxeFJuSGJyZmZBYWpSNzc3VTZIc1V4TnpuVmZoSWdFMlQ5QVNxWVlXQ09sQXhvaGsxSGpxVlh6bjlQcUl3ejJkMFVSX2Z3c09sUmFOQW5YeUU0R2dEYTllZURtNGVlVnlfbHQyNjZPd2JXZWhBajNZSG5HQll4WWtvWUhocC1qYzlJaEVtQ1gzWloycldzVE9LdlBra0g0VnRDZVpWeVE?oc=5
-- **Source:** BusinessWorld Online
-- **Published:** 2026-11-29T11:37:30+00:00
-
-## Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI” - TIKR.com
-
-- **URL:** https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNWRxM21UTjRYcHNfaXNSMVJpTTJoX1hOaWJiRHBWek1oVGpSQnVEbTdCNDlOSVBhcEh2NjNLVkVxczFRLXExRlZJM2Z0OHlQQTBNSlloWnozRHVVZ1IyOFRSaW1jSTNMX001eGdUMWZzQnpIaXA0WmIxN3FpWDdTZkFvNXhvcE5QYUJVV0VFRE9JeFhMbXJjOEtkcUZfSnhBLVgxS0xwWVB5SlI4T1hVZkZGalB2NUM1bGc3VWhZOGtfbGVLN01tSmVYSTA4RzNHOUtHcnFSQlF2RTFZT0FhMmVkRGl6ZUxLVTlfUENZczNFSDVGR0JVTzVPeWlaWXc?oc=5
-- **Source:** TIKR.com
-- **Published:** 2026-11-29T11:36:55+00:00

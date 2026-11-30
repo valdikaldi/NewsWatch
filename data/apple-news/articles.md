@@ -1,8 +1,20 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-11-29T21:35:12.753042+00:00 · 50 articles_
+_Last updated: 2026-11-30T03:09:54.714772+00:00 · 50 articles_
 
 ---
+
+## Apple co-founder Ronald Wayne gave up 10% stake in 1976, missing out on $521B fortune due to risk fears. - Pluang
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOREFxRjVxRjc2dUtrSkFIY3I3RVpsN3NUREZmWFUwVGtOTmhyUFNHUTYyQlJTeU1QOFFDZWxmWUlkYWxMZlVXSmZEc3VBQUlPSHdWVlpFTHpZUnNxd1hxeWs0aXFiQkhGNDhLTWhReDcwZTNuNFd4eVVWa1I3WDlDaGdQMTEzQzNyanZYUnhmNjR0cnFzQlk2YzYyVTl0bUdK?oc=5
+- **Source:** Pluang
+- **Published:** 2026-11-29T22:05:25+00:00
+
+## How Apple Ads Turn Everyday Technology Into Comedy and Emotion - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE5UTHpQU1ZobEVyWDlRUS1FQ0FOdnZDeGJvU2ZfNHk5M2pRZkpxaGFlZ0JoOUhUSVFycm9Nd2NrUUtpSllOalJwNmZ2ZEN5Q1ktaUpQakd2THlRUFEtck02V2U1bC1NZzFMYjdOYWNLWGbSAXZBVV95cUxNSFhaWXdIcWYtWUNfMFRaWVR0TXRkRVJhNURQSnZsUElLR2ZsVDJ5dFl1Y1hDaXV2eHNOdG9PQy04ZGE1andfc2s1aGVfSV8za2VOOU4tS1JpcTI0d0FpUGdnQWk5SmlMbDFNaWlkcW5qeHR1OTZn?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-11-29T22:03:57+00:00
 
 ## CPI | OpenAI Accuses Apple of Trade-Secret Theft as AI Rivalry Escalates - PYMNTS.com
 
@@ -291,15 +303,3 @@ _Last updated: 2026-11-29T21:35:12.753042+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPWE9tUlhiQ2lMUVJMeTd1alFiZE5NNDZYOXRLLUpxdGlvZjE4ZU81dzNaZzZhMEo5UU8wcmNXNVdsczQ5ZnZVdkttaUh1QndrLVV2ZEt5Y0l1Zng5Yy1RWFAwV3JSa3V2emgyRlVPZGNPT2NucHM5dWFlZ0g2WVpCcThrUlZ6amxRUmx0TVdaRUgwUGtsd1E?oc=5
 - **Source:** Breakingthenews.net
 - **Published:** 2026-11-27T18:32:00+00:00
-
-## An Apple (AAPL) officer’s trust plans another share sale after grossing $19.2M on Nov. 25. - Stock Titan
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzN5QV9wOGttd1BWV1N1WUVHbzVDZWwtdWFsMjZkc2RCUTVSQmxmVDRHZmRmNjM2TzFPRGtlMDlfeDdVYWtpODRXY3B5U0kwVk5zLXNwMmJJaVBocG9lNEFTMWhudWh4TTJyUkJWcUdqakdManItWl82c3JGeHZYRmFvMlg3RFZ1MTMybTRCNA?oc=5
-- **Source:** Stock Titan
-- **Published:** 2026-11-27T18:07:10+00:00
-
-## CPI | Chile Targets Apple With $80 Million Antitrust Fine Over App Store Restrictions - PYMNTS.com
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQYkNScEpYVXpIbkNXU0I0ZTlIUDdaNG1mNDBuc0FwbW82MXpES3Jzb3BvTzJmWERqdS1PNHIwaWg0ZUVHQV9UVHZkUXh0eHJqSmpYS2Vjd3N0Y2ItcnNnbjhWcDg2S0ppSF9JbEZPZEhvSG9EZGwzVDQ5MXZ1bjR1RXJ0anBPblQ5ejVwelg5WlA4bXZlSGpzb3lqbmNLdjFjNV85YXNDZ3VlMEtfNXA5SzhB?oc=5
-- **Source:** PYMNTS.com
-- **Published:** 2026-11-27T17:13:08+00:00

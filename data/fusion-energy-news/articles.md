@@ -1,8 +1,44 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-11-29T21:35:13.868910+00:00 · 50 articles_
+_Last updated: 2026-11-30T03:10:00.835989+00:00 · 50 articles_
 
 ---
+
+## Top stocks to watch on brokerages today: Tata Steel, Siemens Energy, BPCL, Hero MotoCorp, L&T and more - Business Upturn
+
+- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMEFjdlNRdERlZlpYbTVVRVh1TG9qSERoTlNxMGVEd3VXXy1LZGpxWlF5UXNabzJwdVpUR1VGVC1UTWk1U0pNS0hPUVpBTlJlTEdLZW1oOEJUMzhHZlNBWkI2OFc0WG04Y09XS1Z4eE5Say1BS0pDdER1dVdUeUtCSkMtTUV2dDE4YXl4U0UtVXl5RGZDUzRlakNBSy1YQjBZcEFScjRaYzhiQlRKejBwMGR0OXl0SFBZQm9mbXVIdTV1bXFuT0JPNGNZcWtIUWtDVHJmUDdfZlRiUjEweGc?oc=5
+- **Source:** Business Upturn
+- **Published:** 2026-11-30T02:59:18+00:00
+
+## Kim Minseok: "Time to Consider Using Excess Tax Revenue for National Dividend, K-Bonus" - 아시아경제
+
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE1qanVGdFg5cUoyOHd1VDFzU0MybWx5VGpjdzR4N1F0c3UyRy1sTUdOWTA5LVZYa3hSS0VuRjVZVHdYTkRteWRJRFRBd1lHSXhGTng2QXZIQ1NLeC1CM0Jkd3EzMTZ2YVhPalZXSQ?oc=5
+- **Source:** 아시아경제
+- **Published:** 2026-11-30T02:41:16+00:00
+
+## Win a $500 MotoFusion Voucher with Smoko! - rova
+
+- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE9kUjZhQ3JvNE9SSExOaGhWOHZGa0I2RGlPRFJYMHNPMHZYUm80eGRJQU5QQk9nV19pN0MxOUNjOXdwX01WeHdFMlZ5eWZiTXdxamE2aTJsUV83Y0VPek9pLVhaQ2ZGLXR6bDN3WjhYUFg?oc=5
+- **Source:** rova
+- **Published:** 2026-11-30T02:04:52+00:00
+
+## Stock Picks Today: Tata Steel, Siemens Energy, Godrej Consumer, Hero MotoCorp And More On Brokerages' Radar - NDTV Profit
+
+- **URL:** https://news.google.com/rss/articles/CBMikAJBVV95cUxNbFc1RFhUYl9ZUXNzLXpBTjZGN1VDWGNtYVkzb21wSllfNHJVTDVHd21RcmMzQkZOMllaUzlqc1ZTWWIzUzBQOERqbm9EeWctNkZBdTcwWFhQcDN6dWJ5T1gwY3R5ZDI3emhsR2hqdjdTUVVFeWJORWdpc3VKb0VOSjFmN1JUOHFyWTFMRE45dUt1Q0JXSzZ0eVcyWmh4X1BHTWI0VXdVZUd6d1k4Sl8yTS05UDNSQlVlMGU0ZnNLanRTUGVWMUtveTIxamxiTm00Z25yVERiUlNoN3ptSDM2NF9uSkprd0ZBNG1obXFlT080RFhXTHV3N0ZheXZzZFNBY1RjNjRkNEVQZmswSzNWetIBmAJBVV95cUxPdEFHcGx6cHF4Wmc1OTh6SzN5aGhORVBvMWtxSTZDb2ZXblB6TEtPMjVpVDFFS0VGVVo0Ql9wRWdmU0s2WDNHTWplN25ReVdZVkN3LVZlejZxdUVoQ21GdzBfZXdWbVkzdjMxRGJydFR4TF9mN0ZFbDVwYlZ3anZfTjJBZlBuU1JyQ3JjUWFQWDdMSDM1dENWXzNhY2ExdXZZNTVjS3lkWHlXbDNZZ0dqNnllN3paQUhIbVdRZ3U3cXBzZi1aNTFYQjBiZFBMVHBsdkZjV1dBM3FlTTJGbDQtc1dFS3M2cFk0V0Rpdm1aTV84cDJfMXVJNlRHZ1JfMi1GUEl4Z1M2MjlPVXh1ekNTNFZKVHFtZDZr?oc=5
+- **Source:** NDTV Profit
+- **Published:** 2026-11-30T01:18:30+00:00
+
+## 5 things you (probably) didn't know about Bowen Island - Bowen Island Undercurrent
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUpVYkdoZzNFS09QNng0R2ROZ3dIdmNmY3VTWWhSbElFYWl6ZXpfS29MM2FoMnp4SExWRE9wQmJidy1pNUlUd1JoSk9hMDFWeEJOSU1oNnRrNmFoc3ZDMjZHUTVpWGgzaFN4ekFYRUx4NWo4dktwSDNYdHB4YTk5VVNyem94R1J4OVR4ekNvZnR0YWp2TnNYc1hNOVhDRVpWbExiWUxyeGZIZ1hQVThaaw?oc=5
+- **Source:** Bowen Island Undercurrent
+- **Published:** 2026-11-29T23:36:02+00:00
+
+## Making the case for data centres - Sunbury & Macedon Ranges | Star Weekly
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxORXM5SUpFTkhPcVB0WHNsNzdXMHI5eS1kcFR5dzA4RXVTVE5TelB3Q0c1UndlZGo5U0N0ZVJsODJYMElNZnNCY21ZRU8xZGc2MzN4R3h6bk1lZlJUbU91OFBxbUc0Sng3R281M09yN25hM1lwLW1KYXpyXy13bjFGZWpybjc5UTJfRXZSblRB?oc=5
+- **Source:** Sunbury & Macedon Ranges | Star Weekly
+- **Published:** 2026-11-29T22:01:52+00:00
 
 ## 7 Most Powerful Dragon Ball Techniques That Aren't Energy Blasts - Comic Book Resources
 
@@ -267,39 +303,3 @@ _Last updated: 2026-11-29T21:35:13.868910+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQekRYaDFFZXduLTdDSkdZWWNXUVpxbUl6U1JyVG9vM2JNdUNCRktscF80Z2dQNHVYZ1BEX3FyRk9LbnlWSTZZdkcxX2lwYWowMFFfbktiLU90N182WHhWR1VnOXNSXzBTWXNjXzdIckFEbU1zWjlhY3FZTTRwUmFhcXExZUw4ZUUxZE1LbnltdGVNYVdPVkpLQ0x0cU4?oc=5
 - **Source:** Mexico Business News
 - **Published:** 2026-11-27T14:31:37+00:00
-
-## Munich's Starforge raises $7.22M to mass-produce fusion reactors - Dealroom
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOQjIwUGFjbWF5NXotQkVqd2lSekRXVW5qVmpBdkwwRDR6XzhzNlYwUnREWVhkNlJrQjNDQlpsbWpsR1JENTVUM0dPNng5RTJGaHpULWJ3a012UHVIYU5qajhjcEF4NlIwMzNhS0lSS0pUdllhOTl5LVlRMWhkejlRT0hsdzVhVE5kVmg3eHdBSGwwVjVVQ29rTDBJaG53UQ?oc=5
-- **Source:** Dealroom
-- **Published:** 2026-11-27T13:46:49+00:00
-
-## A tight squeeze - ITER
-
-- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTE41S1FfNHVwSk0yNFUzT3ZxMjBmV1R4aUs5RTRPSjRiV0tnX3J5c0tSTk1TV2Z2QldweDd4bHpJYnBsd0YtR2FaNHJfYzFlS25kWnl4V2VqM08?oc=5
-- **Source:** ITER
-- **Published:** 2026-11-27T13:36:26+00:00
-
-## UKAEA Fusion R&D Commercial Procurement Guidance - CASRAI
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0puRk14NEVIWkdPa0wySWtzeXNVX1piclY4NS11aWdOV0ppdFpWaUdiOGs4aHRpdHRaOURxWG1SSUFXQUlqN252NGxmT1RzVkl5ekhNUEt6Ym1Yc2lrQ2VUcndic2U5a05KLTJkRTV2MS1Ya3pfUWJQVEtvTnRZZWcycmgxXzdUeXYzdUdpSHdWQjhLbUpONA?oc=5
-- **Source:** CASRAI
-- **Published:** 2026-11-27T13:18:20+00:00
-
-## 'Outrageous' or Industry Standard? Trump Media Plans to Spend Up to $13 Million to Win Votes for TAE Fusi - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSkZudzQtNF9KM0ptWXpRVmhpU21sTElQTjV1cklQSFpGYTMtbUYyOXVFb0thTnkzSmtpQlhyYUIxZ3BWOXpkMzNtdGFaeXNWSzRFWGs1X2laWlRfQlF5Z0Y3aVhhbzQ1bjJiaktCQlhRSUY4S2RUU21aY2czSWw1QzBqTW1HazRIWUdxZ1pnYVB2aTlpU2dNRTdmTDh0ZVdtTGJySk1Zd0h5OTVseGJobzRvQU8zVTBGTk15dm4zZGNfb0pkV0s1RDEyT3ljaGpLRHhuWmp5SzYtb0VlcFRVdTRsRXVLSTF2MTVOa1Zia3RzdXc?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-11-27T12:26:07+00:00
-
-## Trump Media Expects $8 Million to $13 Million Solicitation Cost - www.tokenpost.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EZlhybGlhUi1fY25zYl9hS1RDQUFoTkNkRWFEczk3VERLd1FfTExBZW1yNGxhaExyeXFkamp5RDVMZFpKX3VFNjJpUG9UZS1WYmRVTUhYVXY?oc=5
-- **Source:** www.tokenpost.com
-- **Published:** 2026-11-27T11:06:50+00:00
-
-## Trump Media to spend up to $13M courting shareholders for TAE merger approval - report - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOURrTy1PUTd6WmZCaDU5R3RvTmVVMHdfdHUzNFRvcGdlNjBpdjRYamNMWnBkdlM1cFZLVjNaMVVqdU9PNUlTSHIzUERnX0lyZzR0VF9DcVIzdkdvRG9KcEo1SjVWX3BVaF9sZ0kyLXctcThucV9rVGV1UzVLLV8zZ2JHMnRMYndLTzk0VmNsUUJoN0gyUm1PMUMzVG52V21TempRcU1tYm9vWFBBaHdQWkxORVNxU1YwM2lweE9DYWRqNmxSLV9BLTFBZE9xVXoxdFNkY0xVc0FkVnIxQ280?oc=5
-- **Source:** TradingView
-- **Published:** 2026-11-27T11:00:29+00:00
