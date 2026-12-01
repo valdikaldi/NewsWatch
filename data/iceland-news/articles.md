@@ -1,6 +1,6 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-11-30T14:57:16.246327+00:00 · 50 articles_
+_Last updated: 2026-12-01T06:31:51.636384+00:00 · 50 articles_
 
 ---
 
