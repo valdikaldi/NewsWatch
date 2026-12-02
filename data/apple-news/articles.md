@@ -1,8 +1,170 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-01T06:31:48.633450+00:00 · 50 articles_
+_Last updated: 2026-12-02T05:28:23.193056+00:00 · 50 articles_
 
 ---
+
+## Warren Buffett's top 5 Berkshire Hathaway bets in 2026: Apple, Coca-Cola, Alphabet lead $335.5 billion portfolio - ET Now
+
+- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbGdpTjdjM3JRUjg4UXlzRGZRaW9vNEdxSWl0aTJ6UTJSQkZ4ZjJMSFJEc2g3dEh3WnVTWGVXOVQ1T29Sb04zNGZ1Z3dXbkNydHczYlN5QXhyLUFweUhvNEhwLUtkZk1Hd1c2QU14QlQ0MmwyTzhPdGJiNkxDVEl6RnBXMVJwNFdoNUhIRWM4U3ZtMFNCbS0zTi04QUl4cnRwZC1NaGdjVEtwMmdBYXZUYU5yVTdjNERXS29DdjVZY3htMmU3MWdJTi01Wmp5MzZGaW95SjBIMUxqeEZnRmw3Y0tkNGNWdjNTTG0zbHlUMDnSAfYBQVVfeXFMTnE0RS1tR0pDd0ZDSVZ5Ri05Qi1wWXA0NHlPM2hpUklqVmd3NndjWDNEMkc0bG92LXdjRThWQ25ORnRtWndzOEx1Q01QYnBMRksxdnNDMWs0dktLanNicEY3Tm9ZcElOSmhHekFLdWtCQWFGektCZ1JBRTkybklCeEl3bExRdzV2NVlqSHRpaUhHTDdwRTZDMlhGTUVnT3I0WVF3RDJWY094V3lJdnprOGpNa2VHWmNxNkxRMHFobFYwZWMzR094ZVQxZWFzQk1yWFZRLWpjUUIwVGdHYjZpbHR3R3FMSTJGWTUzUUpHd3RoOFMzU01n?oc=5
+- **Source:** ET Now
+- **Published:** 2026-12-02T04:48:24+00:00
+
+## Apple's Cook: Buffett was 'one of a kind' - Breakingthenews.net
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmY0U0kwSzRua1hTeDBfZzk0ZlFEOGVHU3pyWHV0OUllaU0xVDdZQ3B1RTZOQkVJbGl3NnRMQ0VYdnlYYlptUHpJRTdyc0RiSDdKMFp6c09PS2JsbkJGTmhCV1JKdHg1aGRXVXZodXI4TWtDaGtOdi1zNlduMjFUeEhQekx3d2o4MW5zemxWQQ?oc=5
+- **Source:** Breakingthenews.net
+- **Published:** 2026-12-02T01:20:00+00:00
+
+## TRADE SECRETS NEWS: OpenAI asserts trade-secret counterclaim in Apple’s employee-secrets lawsuit - VitalLaw.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbzRIaXgza3UzcklucFBmOTFZNlBrZmk1NjJ1c0lEY2FMVnhDZl9oR0FKZ1pqaktjb3FCNm92eVNfdW1DeWQwLV9Zd2N2U1NFZGdLbm45dzVtUG9uRm5mZHRIcTU4U2lEUFhfRko0MkIzeF9tMGFkZ1ltbFBJSXBMYVJtLXUtdjVyVmlQV0Y0Z2g2aFNsWHNfLUlmVTU0R0ljOWpkVl9ob1p2RXNFR2VHcndWT05NYVRrbm1raEpocW16aHVCTlBSS2VDWmlhYjdvYWtORlJXdjViaE9YRnVEY193VXppRy1IWlFTMG1vdmJwaHF6R1E?oc=5
+- **Source:** VitalLaw.com
+- **Published:** 2026-12-02T00:26:17+00:00
+
+## People Inc. stock rating reiterated by StoneX on Apple AI partnership - Investing.com Australia
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFNMM2QwT0JjMWdjR0Z1enFmd1p0MWVCTGRia0xfRm80bGNpNnY1VUpXT2p6T0tScUVjVEI1aHJLRGNrVTk2REVaWTBqYjNwQmtYeGdieEFPQWhYd2lER1pxVUVtUFpMMGVzdktZT21MY2lZYVlTMnFOYmRrQUtucnJFV2s5WnZJcWc4Q3dETDM2aUtTbzcydDF4bXFwU0xETDNCcTdPMUxnV053YWNWcWxkYlFPbjRkWEEtYVZ1aFdNNnBMQ0VNRQ?oc=5
+- **Source:** Investing.com Australia
+- **Published:** 2026-12-01T19:57:56+00:00
+
+## Rising AI App Adoption Drives High-Margin Services Growth for Apple (AAPL) - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxONm9EQXNVVXh4OV9wZy1uWENSTVBRTVp4eHRMWWdlUGV5UTJBOVVuWG5ReEVQaDBGcS1KLWRJNjREZ1k1YlFUU2lwR3ROSGR3Rml3ZDh2Qk1QeEdBS3N0NjVzZzhQVm01Z1owdEJadTRJNGZvQkFXMXVyM1RjMFB3NHBDODh6WDdhczlLUUVhLTBKRzBw?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-01T18:23:28+00:00
+
+## Apple: Margin Pressure And High Memory Costs Are Temporary (NASDAQ:AAPL) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPWnZueTNJWDB4RjZkdFpEYVNHTjMxcXc1VWQ2SjdFMk54bWtPLW02bU0tUHVyMlFSNk9WVlhNdG0wb3J1eXBUdXVDajUtTHpETEJxOTJDT25PVFlNTm9nOWNzal96ZWRkLUl3MkZ1THAydkZuLURrWExhT0hxV29Nci1CbVhZUXRvaTljaTRRQmRha2ZTYlBhM0luRUIwc28?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-01T17:40:42+00:00
+
+## How Apple Stacks Up Against Dell Technologies And Seagate Technology, And The Rest Of The Technology Hard - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMijAJBVV95cUxPR25PZ0UwSE1oQjlwWnVTajBWSVdZTm5FVXdYUVp4Z3ZwcmYwV3RzZlQ4V0c2dGtGVklCNjNLNHRoamZtSGlTRlpfeHFPbnNwdTlLUmpmb0daN1VFODJMaGJhcl9ya1RUYWV2N1gtSDBCMERLcG1EVTBrei1iSnd5TEMwWnpkTTZSSjNDYjdaU0pGMjQ1TjRLNmxURjJxVnVwRmFLazdQNkZwRU1CSWtzWmUyLVkwaGhpS3RGNW1oR3pZdi1lTlBvb2hTM2d2Y19Ma3JFOE56UU00SzBEZmVhanc2dzQ0ckFnb1V0VUh2RWJKOWswdnU4RWFjOF8zWmpZaENocUJwWGc5azlh?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-01T17:30:43+00:00
+
+## Apple Inc. : Bernstein maintains a Buy rating - marketscreener.com
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGJMRHpqSkRRWnpQbFhYMTNsWEhqQjVDRFg4NWdISzFsSVRYc3JRdVNCcXFfY2dfWU9lbFhDRk9jV2NaUnFfR2xyU1dBM29MQUIzQ09fYVlnOHkwUjNpQUZUWVhtRjRaRVpsS2x6d0lfajlUcUt4OUxNdzNOYkpocUpyUTI4d1lHVUtQY2ljejY2LXJOazRuQ3pObw?oc=5
+- **Source:** marketscreener.com
+- **Published:** 2026-12-01T16:44:29+00:00
+
+## Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco - Proactive financial news
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxQTGRleklRWmJYbW9hc1ZVZlhIQ01BSmQzZ1gybXVQZkxNRm91bEVmaUpZVGFwTWExRndOWFQ1QU54djFJNzNQMTV4aGFZRWMzcWFsamdaQU9xVWdGbjZGTnl5RmdOTFphbkZVUWRoTG0yaC1ZUVRBeVN0djZUWGQzNmRXOFNOa3RVc0dnU196WldrRkhuV0UxQWxBa1o3aDVxbUlVc3dNcTVIbG4xajcwTVN4c3lIV3g1Mm1QdGkzWEJfektFN0NKdVRxYnhuQQ?oc=5
+- **Source:** Proactive financial news
+- **Published:** 2026-12-01T16:44:00+00:00
+
+## Apple Music Replay 2026: Discover Your All-Time Listening Favorites - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTE9vc3NBNlVMWEowN1NOVzlFV2JYWWhHSUxHMTE2eTNycXN5TVdIVFlfX25yTUwyZDNNcGE1N0xPLURVN1k3OEVxb3ZBVDA0VThMZW5kT0hFb1FpclFfSVVqS091Y2FFR3ZBVUlZ0gFwQVVfeXFMTlp2N0l0U29TYlp1bEE1M2QzYTRQeFZOLWszWmVWQXEwSjJ4M0hUMnRqM1lUSUE4emhOMjhSTXJuVnl6UlNxWHhOamVTaU52emltVzVSNTA3Z2JIbDRDcFRzaXBEaXFNV2xkQUpmbWN6Yw?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-01T13:35:33+00:00
+
+## Apple AI news partnerships: 21 global publishers, no Arabic media - وكالة سوا الإخبارية
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxObTU5UTdOblhfaGZ6SDJCVks1em9jSTNVdWdVTTV0ZmItXzJ1bEVTQlhzbU9VSXdoUjNaSWZqbGJ2ekoxemk3SDlrSktvY2R3TXRoSmI4YWZ0MTRPYXVLT3BTQ3lSckg2ekFxMVVHWFV0Snhfb2Rxb3RXLTV6TEt6OWhpTmdLVUFuUlpsVWFTam1pN0luMHJ4N1RiMmdtVkgyYnFFYUxKTlVNbVh1Yk52UFFoODNLdHM?oc=5
+- **Source:** وكالة سوا الإخبارية
+- **Published:** 2026-12-01T12:51:49+00:00
+
+## Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5
+- **Source:** Yahoo! Finance Canada
+- **Published:** 2026-12-01T12:16:58+00:00
+
+## Apple Inc. $AAPL Stock Sold by Liberty Capital Management Inc. - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQa0xLVGRaVHdtYV93dGNZdEJuUlR0cWx5SUJSZFBCSnpPUEFvSWNjLTQzNldaaGFJUTI2c01Vdmp2THh4c0c0cHhjbElfekRKZldDTVYyemtod3VYT2tuekJiWm5heGVTblU4ZEhpMjVxQkRuRkM3UmZDNFZ6MGxNV2d4TTVTVjYyUHFLT09UemdJQ2hsSHhVVjAzMEE1V1cyZzBiQUxFYS1EbVlKajdGOFR4ZHZubW11YTBOdw?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T09:38:37+00:00
+
+## 44,139 Apple Inc. $AAPL Shares Sold by Sanders Capital LLC - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPN0lCSmVSanhIa0tmdmZZM2lVOXkxMGZ6ODBfQlRPWDdaV3V0MUl0ZUs5UEdaS1N5c0xGTnM1NDNVNld6SFdRZGJVYk9NUE90eUVrSDduUVFwY2R5OWZxZXB6MVM2cXlsTVFoazBkZklOY0JLVFJOSVFmMUdIY244SzBfRjltNjJxb0VXLWJOSUViWHlJN2FVdHYxd1pRU1ZoWDByaENJSHRnck1pVTlKYllfcl9XU0U?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T09:38:37+00:00
+
+## Apple Inc. $AAPL Holdings Boosted by Waycross Partners LLC - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSzZqN2oyNVVQbUdId0c5OUxIbDlnLVBxQVJFU1EzQVhoazB2ZjJkOWNiZ19QLV9pbGlIelhxcXlhMTExWXJwclJmd0k0bkNRUmJ5cFkzSzRLV0Y5VWhEVjJmeTYxOVdmLUg5UUhrM1drbWZmYmlQTU5CaGVwNGdBcXVXekpyUjR4X0w0cmRQQVdER3VCRHdHcXVWZzNDTzN3RzY5b3dvNEx3LVRpVXBjMXBVc19Sbkhl?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T09:38:37+00:00
+
+## 2,060 Apple Inc. $AAPL Shares Sold by Steele Capital Management Inc. - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNUF1QWRzTm8yNjREMlJTTDZPaXRQNnR5YVJUQjktcDVoNmxUcHotZHludWhqRGFXLWkxeEVzR1IyMXBzN2h1SnJ5cElZT1R0SUVXM1daR3Z4T3V6VG4tWEhTajV2NWJLRmx3eTg1S3ZndWtXb2ZGNVZFajdlOEhDbHBZUUgyX0ZleDR1TGY5T2dqeVJTNnc5eXNPdjNqYk5ZV2RISGRIekVkOGdTaksySzU3a3pxYy1GNDdkOVZKejd4azQ?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T09:38:37+00:00
+
+## Apple Inc. $AAPL Holdings Lowered by Waldron Private Wealth LLC - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkZ2eDk0aU9sbFQ1SHNaODdiS1VSbkFkNUlmUndiU3QtdlN0RUtGMkpiWHF5UWdQMXM1TUtsU0QzTWZXeENIRVNFY3ozVmIwX205MzNqVUJjZkg5TmdUUWpxbFBDaGVYcm9fVUdlTHp5R2dVVENRQVNNamxpR1NKcVNKREFmNHNkVEhVQzlHU1I4dDd3Mk15cU5lWFBfaWZsUF9wS3RiNmNKSERkamV4Z0EtdllQQzl6SU01SEVYUQ?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T09:38:37+00:00
+
+## Apple Inc. $AAPL Shares Sold by Providence First Trust Co - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2lpZEdGNm9rS09WdVE0TVQzc1k4UmNmZ1QtZFRTUVByV3lhUERkWE82ZG1mMWlnTzlJa19TSTlWTnIzNEtheHNNOWppajlNMGk2Q1lPazlhMkxzbDdOUFktdXZhRFZnbVRqS2ZFSWRRSmh0ZVdXRy00MVJRLWh6akpjVDVINTBDVmZFUFBJaGhXbU40alhXc0ZVanE0ci1zbi14Yl9GSVVYUWJISmZqMXpOYmRfUkE?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T09:38:37+00:00
+
+## International Assets Investment Management LLC Sells 16,573 Shares of Apple Inc. $AAPL - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTWFYV2MxeTFWLWNzYVpSX0hfV1lhX3F4NzAxZmNnbEw4aDctajh4YWdxRkhSQkZpZ2JZNG1qR19Ha0pCRi1iX0U5aklZeFZveWEtdm8xUC1lcjM0aF9IQTVWZHZOVWdvVVZ1RlRIb0hLSmx0TmpmYXFieGJpMEctQVc0SlhRd1BzUmJ6VVBuTUZkZHE5QTZ2VWhyMklXMFhTeVo5QUVQR1NoRnZtWGVFT0F5Z1ZfVWtQaW5TTDJUbjVMSDl4dHFaS0pzSG5zN2NQYy04azluRlpyMmlu?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T09:38:37+00:00
+
+## Apple Inc. $AAPL Stock: CenterBook Partners LP Reduces Position - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPaVlVWDdKbVNFTll5RWJZR1ZTMVlVOFFjWUZMTENPUXVGcldwTVNyc3JpeENEaVJybWw2ZFV3Ykt2cW5jUFdSU1NqTU1aQTN3NExaMWtlNFNrY1FrYU1zQXVMZzlUUlVQYk9vOW1GeEVoLWo0dmNWc0lXOTV2NnFoNHhBR1dEeEN1clJudTJwN056c1h6Um9nRnpfY2xIejJMRkdZTXVtV0NjOUpQNEczaEtSMVJqTVVSM25mTVVB?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T08:34:17+00:00
+
+## 2,480 Apple Inc. $AAPL Shares Sold by Canvas Wealth Advisors LLC - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxPcWRDcXB2NDRsaHAzdzJrZjZUNURmdmRQUHVFZWd3ZjBiUFdjTnFlajhydHNCYy1qdWhQSWZKbktXWldFbmxCX2UzWnNCLWNmbFp2Y3F3RDJWQ2lnWk9vMjlMbjZNUUEtRnJXclFNNmRicGRkT2tWNWx3d09ZQkxPelgwRWZzR0E2WFpOem1QaldHT3czTE5ueFB4N3QxdTFSZlo4dlF4MEJ2clZiSmJ6MzBsMTZtVmVNMjdUVHNjVQ?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T08:34:17+00:00
+
+## 17,578 Apple Inc. $AAPL Shares Purchased by Asset One Wealth Management LLC - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxQcHEzNzRUYjBzUGI2dHp2Q242a3JxeGJGanVHZkpnbUZHVmVxVlZlTkxtemRUSklNb3FnYVEyNDRiaWJWSTJNWmlvZlcyVWt3R1pKcWN5NlBacEpKQUliMnIzekt5elJITWZ6SnhRTmxRbEg4WkNCZHJnT01LY3VXRFpNaXpHbnpTMllOSTF0U3h6RGdBalF4NGp2RzFid3gzN25OVFN3SHhwbmFHdUZUQjBzN3BLV1hmb29qTGFVMkFMd2FxOTFhakhZUEpLQQ?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T08:11:42+00:00
+
+## Apple Inc. $AAPL Stock Purchased by Ashton Thomas Private Wealth LLC - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxNOEx4SmtlWnJQVWNrT2tRel9hdnNVN3R3NVdBaE40YnFuTjFDNDl4cjF3eG5DUUIyUm1yU0NTcmtZbUgzOU1hamxzdGpOcW5KeVlJV294dTNib3NhNzhONU9OZ3BKMXR1dDVEMjdUVzFjOVc1cmpjUmZ5TmgxVktxNGZZR3BnUjJnUEp4UEVVbW1mN1kyRXhLOTN4VHpVVW5YR1hTNDVSaGlwU29jV1ZsWFBPcDFpZG5MMU8zTVEtandRaEplMFE?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T08:09:29+00:00
+
+## Apple Inc. $AAPL Stock: Alta Advisers Ltd Boosts Stake - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVA4YkxkM3B6YnpySVZ2dkdWcmtkSkNEdUYtUjZFRzRGRjhMODNwbmJ3bWYxRUpHZ2U2WnlPRFpRaEo2dEE4MEpxaVRaX3FPTVptampNbFpwZVZTNTMyV3Utb01lSm9nZ0Q0NXhFRFQ5aXBQRmVvUVl2cXg4RnhSaWVYQkJQMWNnUUxySmRTWFp1WUg5NkZsbzRzVENsY1BMeGw5UFdyZl9OZWl6MXpJOWFB?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T08:09:28+00:00
+
+## 21,081 Apple Inc. $AAPL Shares Sold by Alps Advisors Inc. - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxNdnpYZWlYaFVZanhzcWV5aUd3R003SXN3RkxaZ1A5cEpnVkJEd3duVkFURFd0SHBhLUp6R0JyaURhcWNfUjRmc0hreF9peDFxVkZQZVB6cDJGZ0dWN21tQUZCRmF3NjNpYUJWYWRkMm1NdVlBSTV3X29wQ2drZ0NSSG1mek5nZE05eTZzSEFZT0ZQV3hVcnNzaWJzTjl6Ukc5UFJMM29EaVVFTkp3di1MX1M4SUY?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-01T08:09:28+00:00
+
+## AAPL vs DBX - Quantisnow
+
+- **URL:** https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lZ0Q1THlYT3JyRFpzNmt5N2VJNkl2RkV0MUUxaVRmNGR6WWhCMkFyaHRROFVBbnVsOUxBenI1V3M1ZTRpaW5qSURQVlMxRUgweENhUThTcGQyUQ?oc=5
+- **Source:** Quantisnow
+- **Published:** 2026-12-01T07:12:20+00:00
+
+## Form 4 Apple Inc: Sabih Khan (COO) For: 25 November By Investing.com - Investing.com Canada
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOTS1FZGh1OVFJY0xPeEkzODFEOEF0cGNNM3J2eGtKS1N1MnlyeXVyNkFkd19PVnNSLXpraWVXNVEwbHZBYTVEa3VvMjI1ZGY3X1FMUDM4ejdqVURVNjJzSjlJR0lnY0V3dXNoVnVBV3VFaUJ2ajU4MkJBR1J2VEt2TjUtZ1p6ZmlLWXM0b2E2c25GQV9oY1d3aS1UdDJTUDNITW5YOTFMZi1rM2VR?oc=5
+- **Source:** Investing.com Canada
+- **Published:** 2026-12-01T06:42:08+00:00
 
 ## Apple alleges OpenAI stole 481 trade secrets in talent raid (AAPL:NASDAQ) - Seeking Alpha
 
@@ -141,165 +303,3 @@ _Last updated: 2026-12-01T06:31:48.633450+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTVRUi1uRUpDdXVLZEJ2NWxpbWFZRVg3SFVWXzlFczNueVFzOXpKWThaSnI3aHRJLWJ2Sk1aS1lSMWVNUUpudV83NjN5RDZ2c1pWMmZCZ1hjRXY2YkFLTFRzYzY0bnZPNnVhTU1ZNFRFcFMzejJiWVp3ZWMyTUNEdkZhZ2lNZjRMVUpDSzNQd2Z5YlBCV04w?oc=5
 - **Source:** Yahoo Finance
 - **Published:** 2026-11-30T12:56:21+00:00
-
-## Weekly Recap: Apple revenue growth and OpenAI legal dispute - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPa3dQMTB2OU9TN1U5X25WODA5aW9tbjJwbWVZblM5S2V4UUZRU1RzRkRiM01Gd2Y4TkhTVmw4NnlWSllJRnpNV08xS1FHT0h1amJlcGIxclYyc3JOM3N6cFVyTjJnR3lDX3JWWVNNLVU5aGtRQi1UQkpFR2JyUmJfRnhjNU1YOWVWWlpCci1GUGFrVG1ZMDI0RHkwa3BmRll5TGNvdUhwR0tObnYweXJlYjJzWGljR2g0Rk9ERw?oc=5
-- **Source:** TradingView
-- **Published:** 2026-11-30T11:00:00+00:00
-
-## Apple Inc. $AAPL Stock: Valtinson Bruner Financial Planning LLC Grows Position - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZkI1ZllzTDEtZUREbG13VEZsRDBQVTlEWmhxZ2ZzZ21NSEoxME1kdU1SOXloUjhUZF9WNmJHUF9uUG9DZ1ZtZU1NRW9pYlRWemd1eDhIVE1scEpjU2hqM0RqTkF0OEhza0otU1FUUFFZblZvOFhiLVR3d3QxRExfUEFydzRqT2tLZTQ5d3dpQXRBXzhMR0dDbG9SU19PX0JTSGhldTBwS2JfT2RodWxyVVpkSVltZ3kwV1RPcWF2c1lYZVVWMTBJR3NxQnlwRDdBX3c?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T10:04:59+00:00
-
-## Apple Inc. $AAPL Stock Sold by Platform Technology Partners - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjhmVW50TjM4bG1PZUdSUm12U0hnY25Oc0cxcmJadkRhbTlfSG1zaEFlMXdfN0d4NkZVZmc4cjE4eklCTzJlUURocWxKYnUxeVZJanJWSzFEdW1Makd2WFJXdFVLWVNPTF9nNmpCM0R6TkdWbi1Ccmg2RURlYWl2SVQwczJMWFdqN01RUy1vRmM0SDh1YkFKN29NOGhfemFDT1R6ZmVpZ1BwZGZwbjEyTjFFaWY4SlBaeXc?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T09:48:55+00:00
-
-## Telos Capital Management Inc. Sells 6,485 Shares of Apple Inc. $AAPL - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcFg3QV9NblBSeDlKUkp3UWhHeGJsaUlzTktKdWZXRkw5d2tqR296UDNwc0lsbmxMX1lrM1dhZTRRa3JqYWtEN0pNUHd5blFjSlF5cnphXzFoUHlzeWRnZENCdkYxYnFDMFNnX2RBeVgwRzBFS1FhQWg1QXR5eXg4RUlvSE15UjIwQWFaMU1wZk9PRnNabmpOUGJnTlpHOUdUVWs4UXI1REVSMjFFbmdIc1JERFd1ejNibDRnQzFOaEpLbWc?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T09:48:55+00:00
-
-## Inscription Capital LLC Sells 47,024 Shares of Apple Inc. $AAPL - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNNTZiWWhuYkZkOGhqVDhSeHNpblB1aUQ4dS01eDV2d25PdlhwVFZCNVA4RnRCLU5OeWJGc05IVFBCYlJBMjBXcFkxTkVhX21XNnVUSEZQcmNxaTd6em8wRF9MajRPQU5kNzZaZFQza0h5QmtFenRRYjNLTjZhc3d1ZVlRel9UdWtnM2VQMnZWSFNkMjMwR2JoT09KQmZ0ZTZGaWk1TXRfelhSeTYwcWI0U2J2WlpzR3dGYW8yb3RR?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T09:48:54+00:00
-
-## Apple Inc. $AAPL Stock: Principle Wealth Partners LLC Boosts Position - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQWlRNczBidm1YbUV5NkZKWFkzaUhqX3dzZ193NDV0UTFxV1JKR01WVURGMmotMERMM21vYS1CeXNpQWVWcGtaWHFJcmtUU2c5Z3RxUjQzd28ycEdFeW5fckZ6YURHc0RnVXQ3UFdIOVN3SFBta3NxQ2gzMnhmOWd6MkI3UWl0YTBYOGp1SXEtVVFIbGliN0pVa2Jvci04T2JTc3hXaHFwN2t5TDRSMUdOTVFzTWVIQUpsbmMybjRtblRTbFI5dkE?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T09:37:27+00:00
-
-## Apple Inc. $AAPL Stock Position Lifted by Ullmann Wealth Partners Group LLC - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxOeU1HTGEzS3VIRW11RmNWNGc0Tkx6QUg4ZS02U21tRkVGRFRMa083eTZSREpEQ2RMZVQ1akE2SFh4Q3hrMUJhR1B3NDRGODZYMVdONmFPMUx5R24zNmhlNF9xTTZyelN1bFZWLVRKUXAwV1NpSUNCb3hVQl81WTAwQk9xQW1PV0N4elNqZWtfZEpsTDBsSmVGd3h3Z0dheUpPY1JzQ09WRDBVZFM4S3R0TzRMYnpvZlFXdHN3LXJvQkM1YWx4Ql9pbVV2MHlCRUU?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T09:37:27+00:00
-
-## 2,758 Apple Inc. $AAPL Shares Acquired by MMA Asset Management LLC - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHBEaVhNc05CLUx0bFpFbUFwZ2t5WER4Y3FDT2VFYmRMMDhkck56NHhQTkZldWNwY1VSaUpzd0d3d2cyejI0UWhSVTRWbXQ1WFdwanNIX3dnZ3F3MUJNYW5yTm1oX3V5Wm5wV2xsZlJpOTVMb21RakVTVE9xSHRsZlZLZ05xcmZna1NVV0xaYzF6YUhBMVlmRXBOaEZsRGg5Sk0zVXd4YlFTSWZOTEpPbXc5ZjZhWVB4MTV6VUZqbFB0QQ?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T09:37:27+00:00
-
-## Apple Inc. $AAPL Shares Sold by Quadcap Wealth Management LLC - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkhvUVliXzl2RDVrVnYxVGl4N3VEMGsxNlZYQ0tOWW0tNHgzR0lEMGFOX21HSVJNRHh6WGhDRXhUN1FqUlp2SXQ1bGJ3cUVZLVk3UnJ6LTNxZncwTE5CMjRFcWFYVW0xclJ0OHBvbWJJQkV5Rldoa2pVN1dSaV9uSkVNSmZPc0doNnVhVHdFb0g0RW9KN0dHWEJ2Slo2NFdCWEpEY2RXM0lLRFlxY3pGZ1RncW5xcXR5OHZTcw?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T09:37:27+00:00
-
-## Legacy Financial Independent Advisors LLC Sells 1,922 Shares of Apple Inc. $AAPL - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxQclo2T2RfNm1XTXgtVGd2cFQxSlpxUi1sdl9OQklMcjBsWkw3UlJGNTdCV0dQSGZ3ZUtYTy11aFhlX1BiSTZpOGc1Uk4zUm9PbG8wOUdFZUJEM09pTFZQdGp0X24tT2E5eVVzdzFRZ2Jnd21wSmw5RXZLRzRUQi1QVDV2T2ZMbFFndlZWNl9RQWdOQUlVV2JYY2pHM0I3UlA2Wk5xOHpYWWFDYW9JR2stMElfc3VNVUZPMTVOV1BVRXZLUjQ0aHJ2LWdWSi1yX3RTSW84eQ?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T09:37:27+00:00
-
-## Apple Inc. $AAPL Stock Sold by B&D White Capital Company LLC - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxOWUFfT2lfSFYzazhWWFVRa0xpSGFLeFlUQ1lNeVlEY002X0EtZWpUcDc0OXhQcGpnUnNXeWVpMFJaakd1SW9xQ19YYnVLY0ZOY2hESi04OTNhc0VKcjRFeHljZnNDSGZnc3l4bDdScDZRNDk3V3pRblBjRl9TclJPSnhCa21KZ1ZaeUVMVlE1MVlqc01BOG0yaEJidjFzWHRWNmcxekVHZzdYdGFJY2F6SFdjXzdVQjlFOFE?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T08:46:42+00:00
-
-## Claro Advisors Inc. Purchases 2,434 Shares of Apple Inc. $AAPL - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMVBfOFZmVHprQmZZSVFHbElfVUtPekNQQTdMdnQ2dTBWU1FJTUY5QlB3eDR2STRHTkYtWXFnem14bUJzeGZLM1VkS0VPZzN3Ql8yQmVlN2Z4ckhJZzNPWGRZbzFxSTlNcVZrR3FkbHJYUWVFdGZLS0RGQXNITzZMQkNTMHdFOU5VcmpBM2RLMW8zdmNWaTlPbW9CUGNYYWdhTmRHc1JtOXdfSGxFMGlkd3lrMHFDZDJ5UWM4?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T08:28:35+00:00
-
-## Brady Family Wealth LLC Sells 4,433 Shares of Apple Inc. $AAPL - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkNpWElLT29OSlp1QnRuZkhYbUtXUVRhOG5Bd0pDMmlVajkxeENFOURZSUhlSlp1TGRjcE9vUHN3TEVacWdMVWN5S2psUGJqOVI4Zm5mck85QmItOUN0MUVONG5mRG51TDFJX3VSWEdpS0pHUGUwZjA2ckhhWnFhMUVHYWJKS1FzdXplLW93OWc3bGNpQXp4U04wXzk4ZTJIVS1DNkZjdHl4aGQxWWQ2SDBOcDZabmJMb1pwSw?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T08:28:35+00:00
-
-## 3,111 Apple Inc. $AAPL Shares Sold by Argonautica Private Wealth Management Inc. - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZGE3Ymp6Z2JROVhPREh2M0pWUHpnY09FczItYTJhTHMxb0Iybk1ldUlHZkFfbE80d2U5QWxyNVZJbTRQaGNBMzhLMWlFRHBHazdSSDdaa1dnSVBWOE5XV0ZfamZCM0RibFdiUVRKUzRNSnZLQVVnUWg3RC1yNXExQktsWmY4TlUtdGJaQXUtOUxEWmw3M0FVTXU2MlN3M1Izdk1mSDRRWHZsenZqQWFST1VyMDVURTZoQWVFTDdMV0V6MXlVZlRYZEZhWHduSElXS0Fr?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-30T08:14:32+00:00
-
-## OpenAI Countersues Apple: Filing Alleges Shared Suppliers Were Threatened Over Device Work - Tech Times
-
-- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN0RtRDU5dF9KNnVValVYdXZ5V3JTX0JVLVpYZ2hhRkROZDJCQW1nZVA1WjFJeWY4U1JrN0lkV3ZDTE1sZEQzbHNVRGJRaFh5d0lvMlNQRHBzTFN0cXJjT3NoRmFmQ1pCNDBJWnRQbjMtak5wSHFkLWVhbU1VeU02bUpad1Npd0xRRWloeFNIU3VBb29rVmlGSjF2SXN2QkJXQTBSSFJxLXlmU0twb2RjQi00Y3Z3QXhleDN6bmZMZFpPZ1RRVjVDNlp1cjQtWUF0TDRtU0ZhYnNLZVla?oc=5
-- **Source:** Tech Times
-- **Published:** 2026-11-30T06:35:34+00:00
-
-## Apple Inc. : JP Morgan reiterates its Buy rating - marketscreener.com
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxQazlzY2E2UUNvVzJaMzRWdWptZ0JWWm9XTTNmcUxQNm0zZXRzS0JtY2o2eU5FejFNVDJkUkxzODNWVk5qSWR0U09OM3RVTWwxajQ0Rm9tZmNBWW52d1FENFFvb0RVZUdyTm02bmcwb1IwV0dGUjlMZ00xZUo0RFhwbmxpVy1HdFhfUTRpNEd6bkx3OWFnb3AwYWpEaHJ0STg?oc=5
-- **Source:** marketscreener.com
-- **Published:** 2026-11-30T06:28:37+00:00
-
-## Everything you need to know about Apple - أراجيك - Arageek
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MQm1tN3BtTzQxZUZsNjBBamZYRjNyZjRDbFNVRHF1V1Zud1JnVDA2UWUzM25RY0VmVFEtWEZXWXI2c1JDRlVFMWFBcXlVWTRSdmc?oc=5
-- **Source:** أراجيك - Arageek
-- **Published:** 2026-11-30T05:20:59+00:00
-
-## Apple co-founder Ronald Wayne gave up 10% stake in 1976, missing out on $521B fortune due to risk fears. - Pluang
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOREFxRjVxRjc2dUtrSkFIY3I3RVpsN3NUREZmWFUwVGtOTmhyUFNHUTYyQlJTeU1QOFFDZWxmWUlkYWxMZlVXSmZEc3VBQUlPSHdWVlpFTHpZUnNxd1hxeWs0aXFiQkhGNDhLTWhReDcwZTNuNFd4eVVWa1I3WDlDaGdQMTEzQzNyanZYUnhmNjR0cnFzQlk2YzYyVTl0bUdK?oc=5
-- **Source:** Pluang
-- **Published:** 2026-11-29T22:05:25+00:00
-
-## How Apple Ads Turn Everyday Technology Into Comedy and Emotion - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE5UTHpQU1ZobEVyWDlRUS1FQ0FOdnZDeGJvU2ZfNHk5M2pRZkpxaGFlZ0JoOUhUSVFycm9Nd2NrUUtpSllOalJwNmZ2ZEN5Q1ktaUpQakd2THlRUFEtck02V2U1bC1NZzFMYjdOYWNLWGbSAXZBVV95cUxNSFhaWXdIcWYtWUNfMFRaWVR0TXRkRVJhNURQSnZsUElLR2ZsVDJ5dFl1Y1hDaXV2eHNOdG9PQy04ZGE1andfc2s1aGVfSV8za2VOOU4tS1JpcTI0d0FpUGdnQWk5SmlMbDFNaWlkcW5qeHR1OTZn?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-11-29T22:03:57+00:00
-
-## CPI | OpenAI Accuses Apple of Trade-Secret Theft as AI Rivalry Escalates - PYMNTS.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPUG4xcFVTU0taY1dnUTlQUzdFQTJQUmE0alQyOURMSndFbG55cU9VMm5RWTFneFppOWVfV2h4c1QtRUJnanZaVFVObjBWeHA2b053QlMxVUFxQUhKdEpNTXh0RkFGaU9RbkRJMllXeUJDdGl1VTg0OFNYRTZKcXVob0R3VFZwTWk1ODA0elFyZk81azdLZGxPanp4U2QzclJnNEE?oc=5
-- **Source:** PYMNTS.com
-- **Published:** 2026-11-29T16:51:25+00:00
-
-## LVMH Weighs Swapping Louis Vuitton China Chief as Sales Slide, Shares Drop 38% - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5Pd3dvUlh1SDZDSEVZdkR2UVliQ25vOTJYRUtSUGlLMk1aYl9xM2dOYjVIYVJmVVlwUWhnVHVUWUU0ekpyc2lPanA5bmp1cC1CNnJKTjktcDllTE9ZRGFkaDFwMFpuVEVRSk9iZDhTcUMyVWM2S3c?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-11-29T16:05:00+00:00
-
-## Apple Watch Step Count: Simple Steps to Show It on Your Watch Face - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE1uTVBoUm5ldWwxLTBXajhiMVp0ZjhKX01KeXJCV1JhUHU5ZzBLTWp0NUQ2U1dkakZEME1CeXNFUks3aTdTWHozVUZMeFFlSlcxczFuRDRlTzVEZWxVWXc4U2JxeEZqeWtrWmI2VWY5UnBUUdIBckFVX3lxTE1uTVBoUm5ldWwxLTBXajhiMVp0ZjhKX01KeXJCV1JhUHU5ZzBLTWp0NUQ2U1dkakZEME1CeXNFUks3aTdTWHozVUZMeFFlSlcxczFuRDRlTzVEZWxVWXc4U2JxeEZqeWtrWmI2VWY5UnBUUQ?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-11-29T14:27:38+00:00
-
-## AI stocks like Palantir, Apple, and Amazon may lead a year-end market rally despite recent challenges. - Pluang
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZlMyZ1BGUHIwTXQ4WngzOGF2Tno1UnFyU1pzWDc2SzJRelBpdl8yemc2b1JWUDFyNlE4TGctUlU5QUxmdmpYN2FaU00xNS04UmFZV0FuZ3FYUkZkXzBNb0gxRWhjdF9nSjdKNzA5dm5KRldwTDduR0F3OE9xMUZZUGlzckVqcUlLZzdV?oc=5
-- **Source:** Pluang
-- **Published:** 2026-11-29T13:23:47+00:00
-
-## Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxON1dwREZTWG84TkhZWGRKRUp3allWaVZHd3RIVVBJM01FbEI0TGhVblJQSU9WVmU5alVoeENXSGNuR2ZvQ2xNaVFqMXdlaUNXN3ViOVo5TUhnOEZxZ0l3dHVocG9BT25NY0dPaUhfeUJ4ZkNEUDN2WVNobFZWdFotMl9KWXl6YUhtT2dHU1habHZfNEFUcllaUW5QQ05HVUxLVk9WaS1MMkV6YllEQU5tZnpuTGtjdnRUbjRpbl9Ub2pqV1BQS1JnSndjZm9lV29STDFuUA?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-11-29T12:15:22+00:00
-
-## Apple's Safe-Bet Status, Telegram's Fee Fight and More: This Week in Appleverse - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxOREhPeFRZM1hVeW9mTFI4aFJWMElRZlM2ODVyNHFCektuRDhCMkMwdXFtTkNlMGdkX0kzTFlFUDFBemU2OHA2bHgxb3JMQ19RNk9wR3NkV19UOUVsNWFPOHB4SXhNNjhMd2NUUTlXOTBscVhvMzJqUHNUeGYwakczYnJiQlZCZFVLMXloWUtnRnN6SU9JRnZ4bUo5ZFpvcFhQZmwxTXZyTjNIcTZoTEpucUQwc1FJUEdRblJrOTVOSGdGdkZNcXdB?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-11-29T12:00:09+00:00
-
-## OpenAI Accuses Apple (AAPL) of Stealing Trade Secrets and Blocking Its AI Hardware Plans - TipRanks
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNN191NUF2amMyc2tqaklQaHhjbktKcHRWaTNwdmF3WjRwVjBpLVZUN2hOWDl3Z21xMmVfT0tGVDNYcTc3d3pOT1V4YTJSRTA4VnAtMzA3XzZXbUI5aWZMel9FQlJDc3VaVWxFY1Y5TUs5aFp2VVY1NFRwZTB4Sm9ZdnlZUzg3WUxVak9PTVJ2YUVXOHd5S0t4RnVHZkhRRWE5X3A0emhZX25fcFJsWnRBRmRzaW8wS1k?oc=5
-- **Source:** TipRanks
-- **Published:** 2026-11-29T11:25:37+00:00
-
-## 15,582 Apple Inc. $AAPL Shares Sold by Kestra Private Wealth Services LLC - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxORTFqVkZkbGpSZHlEZm4zdzZFQkd0THVHeG5zM2w0dHIzTlk3TFVtcW1FdVM4N1UxRlNGRHZheUhXSk1IVEEwNnJhUW01TGtpUXB5a3JwR2paNkJ4cHJ3ZXVScFpHR2VLdS1faUFEUlhpN0E5VWs3UW9oVFVobUVhWWxSUmlKMkhxd01CM2Y4bWJiRG44MURhQkMyd09sN0ZFdFJxQjc3ckNZUllQMWN2bjlFVnptWmNWYnRIQWY3U05lVWhxUjFRNmViZw?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-11-29T09:53:34+00:00
