@@ -1,305 +1,305 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-02T05:28:24.985950+00:00 · 50 articles_
+_Last updated: 2026-12-03T06:27:33.750388+00:00 · 50 articles_
 
 ---
 
-## David Janashvili Appointed CFO of General Fusion - https://hrtoday.in/
+## Systematic Review Finds Smart Vending Detection Research Lacks Quantitative Energy Data - Bioengineer.org
 
-- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTE9RMUh6Y1dDYXpjYnduRkplSGdsZUQtSUZsWmlYUW5LaEc2X195cEtFbHNlSmlmTEtfUWR1T1lsZHFrTjJmNGZqM0NkYmctZUZTNG41YW5NdERvTC1Yd2NkUVI1aEg1VWl6V29jVHNjeTFfci1DUTFN?oc=5
-- **Source:** https://hrtoday.in/
-- **Published:** 2026-12-02T01:58:56+00:00
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPNEVXTkVRLU1DOGFZajVUeTNaemMtcm9tSjZ2czRVc3kxMHFmTjkza0NTQmRNMEp0d3dUMUhTakZtUEU0TGZnZ0ZhNDVoMDZSUEhjSWlOaHRzRnlLRVNEYXZSMjZDdTVucHNhajZNYl9tYV8zZm85TlhydWZSRi0tRjR0clVHWU9mM3U2R081c0lEaE9SRXVUYnQxdFdNQW50OXNSQ3BsbURENnRCWmduNThR?oc=5
+- **Source:** Bioengineer.org
+- **Published:** 2026-12-03T05:39:48+00:00
 
-## Model Maps Heat Trapping for Fusion Reactors - Wisevoter
+## Fusion strategy: Fusion energy intended to strengthen energy independence - Table.Briefings
 
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxQYm9hV1dmY1lBRmhPLVZReU54Rkpua09oZVhnUXcwYzYxamlWdlJWam1HV3J1dlBDTWdOOE83OW55OVB0UWpad2UtNVZjZUR1cU9nakFQRldMZElpRFRrM09VamVuenhVa21pSENEQmc4c1pTX2syY0l3X2xWZDRoRjA3UDY?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGo0VEZlT1pRck82ZnNoSFU0VVFQZy1SajFvdzNJbmtDdGhpSTVQWEg1c2pZUVlDdjdEVWlMTlBQYWwtQ21BV1pETk5waXpPT3JDZmpITW02SVFZbWlpMEtBdjl3SGdJWDZPTVBMWERUSkR6eS01dGtRcEZ4WFFnbC02VURIeXJaam9HWnlNczhwMWlxN3p0djdMVkNMN0xmNlpiNS1wM19kTEE?oc=5
+- **Source:** Table.Briefings
+- **Published:** 2026-12-03T05:37:38+00:00
+
+## Fusion Fuel Cycles Launches Tritium Training Academy - Wisevoter
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNNWM4NXE1VlBIY3otYnN0dGxRTnV3bk9kbFVVU2V4ZWRsTEtONlZBQTY2RnpFS1lkcG00QWNXZmJvZjVYR0dMSUhQNFdmR2pxZUhPU0dEaVNGcnRja0dKc0dmWTd4U01sOHV3bHJnaGN5dnRraG5RQ0VCcTdRamZIZzlMbVoxeEVWcHJta1R5YmJfUQ?oc=5
 - **Source:** Wisevoter
-- **Published:** 2026-12-01T22:54:54+00:00
+- **Published:** 2026-12-03T04:01:05+00:00
 
-## Commission to Unveil Energy Security Framework, Fusion Plan - Wisevoter
+## Zap Energy Stabilizes Fusion Plasma in DOE Milestones - Wisevoter
 
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUW9YUlI4R29XVUpxcG8yRkxOcmpZeEJWS0dxR3BVSW5aYnNzN0lXZUl5YVZWZlRZcVpuRXJuTTM5WjQ5Um9yTUt5WG1DTG9NQldIQnFpNTFsU3drUE5aQXZhOFIwN1FyWmJBRGtEUm43SU9sMW9nYWJmTC1MNVVtTDJDR29BeEkxaDdN?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxQVnNMeXFTc09tS2NXSGRmUURWRXdsRk81UlNrZ2I5aDRKY2gxbGpFeGtOUUlVSHhuWFlXWUVDYURCcmtFU1RfWDRXVU1Ta1V1bFZaX2ptSWlDYjQ4NE5aT3ZCRFo1T1V3VUJJR21YVXJPZjhaNnRLM0k5MzVaX3kzSGh6enJrdXBDZ2xxYUZ3?oc=5
 - **Source:** Wisevoter
-- **Published:** 2026-12-01T22:14:28+00:00
+- **Published:** 2026-12-03T00:13:19+00:00
 
-## Big Tech's Fusion Bet Gets a Reality Check From a Swiss Plasma Model - Crude Oil Prices Today | OilPrice.com
+## European Commission revises energy security framework to better address climate and geopolitical challenges - Agence Europe
 
-- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0FrdFhPMktKSXB0Z1oxeVdYWWVvdTFhTWlFYWlKZnNTdmtOcmhMdV9CQl94RmgtbGtyVU9lbHVQaWZObElVTVJtZXhsUDJ3alk3amhYZU1xZ1NLbVA4N1gzVEpZMEhTeXFqS3REVTRxTndyZllHYkdoNlNieUJFQkRMTmF3ZGw1bHVITlBZMHhUM2dzR01IMlVKSmhweExtWmhqMFFvU2hFUmVERXJ2d2p4RkhiYVBzRVNEY0RHc3FDZ0NZaEtOQzNB0gHKAUFVX3lxTFBHQWt0WE8yS0pJcHRnWjF5V1hZZW91MWFNaUVhaUpmc1N2a05yaEx1X0JCX3hGaC1sa3JVT2VsdVBpZk5sSVVNUm1leGxQMndqWTdqaFhlTXFnU0ttUDg3WDNUSlkwSFN5cWpLdERVNHFOd3JmWUdiR2g2U2J5QkVCRExOYXdkbDVsdUhOUFkweFQzZ3NHTUgyVUpKaHB4TG1aaGowUW9TaEVSZURFcnZ3anhGSGJhUHNFU0RjREdzcUNnQ1loS05DM0E?oc=5
-- **Source:** Crude Oil Prices Today | OilPrice.com
-- **Published:** 2026-12-01T22:00:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOXBCYWI1ODFGVnlGQkgtQ1dROUp2MDJiTFpHRUc2MkhUbjJiZzdUQ0t6Q1o5WFR4ZERHVW5Eelk3Qk1jZzlOdC1SMDBsR05HenZaUUZSNmVwYzRXUmZaRFgzVzRYTktGVjVfUVVPVVdaYm5ySTM2VGR6VXRVcmt6dTNjUkVwZ1o1dzFBQXBhZnNtMkhTSVl2NGpMaGFaSnJOWVFfQnZjb0t2M01sdVRiOWh0Q3JpSUNJUDIwdjY4bjkwcTY1djBMT25xYm5NSEExajViM0w3MDBxOUdFUS1VN3F1c0pPSEFKRUZmdVRoaw?oc=5
+- **Source:** Agence Europe
+- **Published:** 2026-12-02T22:59:20+00:00
 
-## Fusion Fuel Cycles Launches International Tritium Academy - Wisevoter
+## EU fusion energy strategy sets 2034 commercialisation goal - CEO Magazyn
 
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1p1R1gxZ1hzSC1UcDg3VEJ6VTRiaXplSXR6dER4aE5sam9tYXNBSFJkRUZfUkROWmsxLUtCMGhzaWN0bHR5OU1ieTZoRTM4UTJtLThoMjEyY1pJVk1BRXEwR3pYQU1pcWY3ck1ZS21mUGFjeDFBUEh1anRHWGp2WFppOEFNellTQ25WeFVmMU4xcFVLVEtRYTlTYlo?oc=5
-- **Source:** Wisevoter
-- **Published:** 2026-12-01T20:10:43+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE40QVNHLW44d1d1YUpjYmhOZ2JkamN3UWoxRDBQOEtwazVQcVFjMzNUdW9qalFfZFc4dTgySEpUUU9GYkRyR3NQeDRycTJ0U3YwamtDWERtOWpNTGh0dXE2elYwYw?oc=5
+- **Source:** CEO Magazyn
+- **Published:** 2026-12-02T22:44:57+00:00
 
-## Fusion research tackles fuel and instrumentation challenges - American Nuclear Society -- ANS
+## NVIDIA Joins DOE Genesis Mission Research Push Across Fusion, Quantum - www.tokenpost.com
 
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxOeE53WkNpV1VzNThUR3pjTlF4Q1FsUDQxOHk5MHBna3pqQjFoSUE0NjBseTdBVnRYekJKWldzMV9MSXNnWkxEcHE1R05NazUtOGZWajU4ZUVfUzZoQm1aakpDRkFfNmVnREYwZ2dzM0tleW9WeDY1b096WldPSUx5RFdKSmVJQUV0cVlCWnRDRy1RQVhLWGp0WHdHN2wzNFk?oc=5
-- **Source:** American Nuclear Society -- ANS
-- **Published:** 2026-12-01T19:21:09+00:00
-
-## NVIDIA Expands US Infrastructure For Energy, Robotics, Healthcare, Quantum - Quantum Zeitgeist
-
-- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0NFekFTLS04SnZ1QmZ6aXVXMEZJbkRpMUNMY0VpeUNrYkdGRm05bmw0OTEyRHVJZ09SN0NJcnc1cUI0TlB6Ui1HOVdESXpLZ1hvQ3dVTUZfSGRZckhSZUR1SmlCMDFwbUVQWVJ4M0JVejJfODhYakp1a0wyYTlOZg?oc=5
-- **Source:** Quantum Zeitgeist
-- **Published:** 2026-12-01T19:05:07+00:00
-
-## Fusion Fuel Cycles Inc., General Atomics, and Canadian Nuclear Laboratories launch the International Tritium Academy, offering hands-on training for the global tritium talent that fusion energy will depend on - PR Newswire
-
-- **URL:** https://news.google.com/rss/articles/CBMi9wJBVV95cUxOWUdoRTcwV1BoNkwzX19qOE1TMXRfcnFlcEJzSXhjQy0tbU5xTlpiakpJNWtHUHZidS1yRlMxQllweVhBZnNzNUZHRUhWb29ZYXdrRUFyY2dMdWg3S0k3TnlqM19KMFZ1aVk4Z3RENWl2aE1vUXpnVGlQTEVZR3VuTzJrMWxOc29kZ01aTmlnNU1TQWxmWmQtQlhjMGZXdDVQLTRMZC05VHliYnk5WjExUnBQZHRNb0hKR2ZZbVZWbk5lV3NBYy1UMGpRazlfZHlSMVRPRVhaYU44cEQwdUNPcWZEZW9PeHRJb3UzZHE4djZ0bm5MNFdlQXJuVGFuQWpTb2xkbHlqaXhEUTZ5VHBDc0lzeU0zaDZwRVJxRXFtZnl2WTRVN2NDTVpLcWVhY3N3VFZwQjNULXhoakZxLTh2RV9LRjVVUjlodzRPT3A1a00ycFFLM29PcWZKejFkLWFxUW1LY0ZuVlZwN0RGeW9Yd0FsVC0zYmM?oc=5
-- **Source:** PR Newswire
-- **Published:** 2026-12-01T19:00:00+00:00
-
-## LLNL Hosts Innovation Network for Fusion Energy Workshop - Lawrence Livermore National Laboratory (.gov)
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOWENEZnh5eFF4eXJOcnlwYjVUekozVlFFRlItVWwzNGJ3NEl1QmNkUzhaWTl5bEdJWV9sM3VLc2JhMkhJdTJxT1NYdHZRSFVfTGt3VndZREUzLUhNbUdkaF9HV29KZ05aenZ4UVRGbDZ5cXBmRUhwN3dBT2lFTUlQNjNtd18?oc=5
-- **Source:** Lawrence Livermore National Laboratory (.gov)
-- **Published:** 2026-12-01T17:44:47+00:00
-
-## Grant boosts Tennessee fusion ambitions - Nuclear Engineering International
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE9OVmhZZzM5cTlfT0NOSjU0QTJwSUVMcldUaVRaS2Mya0NwY3pFOUdLMGVkSk1MQ3EzMGJPOG93a29ieDRuSG13MkVxRVhPMzZneE9uM1dyVklpTWxrZFNCdW5STWJCaWtXSElHdWpzZ2xia1daZ2lBMENqdy1PZw?oc=5
-- **Source:** Nuclear Engineering International
-- **Published:** 2026-12-01T16:54:13+00:00
-
-## German fusion start-up advances plans for €2bn stellarator by 2031 - Engineering and Technology Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPUTB6WnJHVzhXRl9wd0hrX2lJaTZCY2pPVWRaQndtZ1hva08yMml5VnpXQUozQ082S0kwcHBCWENaa2IxOUZzM2NVcWdoVDBDbDcyczNhdzMwLWU0WUN1eXVzOTlTRXEyTGFSX1V0RElXOGxBUVZ5bEhMay1EYjg3UFl0TEVVZHhPbDZvZ0xEYnRpX1NrWlJRZ0Fn?oc=5
-- **Source:** Engineering and Technology Magazine
-- **Published:** 2026-12-01T16:46:49+00:00
-
-## Deuteron-Deuteron Fusion - IEEE Spectrum
-
-- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxOelYyOVVzblFibW91N3BqVndlLVJEc3BZZUNZRVNSYlpZS2YtQXZkazhGeG1IWWoxdHBGMnI4cXBwZ19wclctbmNCSDIyeUtWSjNaa18yQzNZMmFSZ01xNFhPZWRvLWJzdXdFeUNrR19DeEVZSFlkc1dEWjVDNU5zWkpGQQ?oc=5
-- **Source:** IEEE Spectrum
-- **Published:** 2026-12-01T16:29:32+00:00
-
-## NVIDIA expands US technology initiatives across energy, robotics and quantum computing - Intelligent CIO
-
-- **URL:** https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNkZ5a09WRy1qVG1rMGRxU1N6cGYyQ2ZlMFd1M0dEOUhndWx1aGhKeGtlMjNoQ1F2REVQbnpIeFlJWV9zZXpWSlBMTnpKYlpwbjhZWkhqQTBvamhVMU9EYnB3Y01BZnl0ZHY0aGt1YVR2ODRwdkxNSHlLQmE3Rk9sR2dRSGk0VExrVV9XVmZ6c2NMSjlub2J3T2NBaXU4dDJtRjR3N0J5R2NnZTlZb0lXaTU5dE8zR3RxSVI5UG94OHFELWZ0ZVQ4cmpUSzRrUmszM0o0dWJocDdMQQ?oc=5
-- **Source:** Intelligent CIO
-- **Published:** 2026-12-01T16:26:51+00:00
-
-## Midlands consultancy positions for UK SMR expansion and fusion energy opportunities following major utility contract win - East Midlands Business Link
-
-- **URL:** https://news.google.com/rss/articles/CBMigwJBVV95cUxQU1BsMmpZVEc0TWRiNmN5aVJmN0Uwa1RRNENYQnl5bmJXQkFkdGlYNTlJNTZYZkQyTXUydWtOdkZYSTJNUGQ3MVNMZVNTTVlwcUF6dTVobGNiLWtGRGE2a1BJZzVVdzZvcmNFNzFSTHFZbTJfS3FTejlUcmJxWldvNWVqbnJMVlJSeFJGclI0dEVtYWpuSVdNcThWMzRvc2w0Y3dLNUdUbG9nWkpIQ3ZFbThJTjNJR1E4bW5IWDJYVzY1T3M3YWE5bWdiZ2xKMHg0U18zbEZJSmttaVdEajR0WWZXSVp5Uk8xVE91RUVOOGx5Ukd0bmdpelNOeGl1UDRpZ3ZJ?oc=5
-- **Source:** East Midlands Business Link
-- **Published:** 2026-12-01T15:52:10+00:00
-
-## NVIDIA expands U.S. infrastructure push across energy and fusion research - Traders Union
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNN1d6R0QyTkZreFFSMy12WjFaRzZHUGItQmh0ZUl4NWZDNmdNNGNJSW9Idk1lTTl2SmdwLWpwMG01dGgtZFVick42ZXlZMkJ4dW8xQVhXS3k3bE5Nb2dvVXFZdGN3QmRWVmpvOTg1NjhMYm5rT3FYd25LX1J1M194UDU1UTZrcVFoazRqbTNEWmFjRlJEdEhV?oc=5
-- **Source:** Traders Union
-- **Published:** 2026-12-01T15:25:40+00:00
-
-## Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZU9Va3MxTHp6VjZJRklEZWlzMzMyV3NIZzlic0F2M0NwVmtMUGdSUDY1SVBmUk5lQ3MxRXR6V19RMm1CS1BkakxyVHQ0ay00UHpJSXlxbklkV2cyM19LandaSU5yX3dDTmd2WFZTeDduenB0dE9haHNEWkxLazk0eFB2Vm1Wb2lNZ3lhWVRRYmRtZGhlcEs5SWNycEVVRlpVLWEwQk1oV01vQjFPaVR4bW5uckVfTFptVHNuemNzSW1sSGNJQXNUQk1KNWRCMDhSVm9SdXFjYnpfdGlFNlJZVFZfSkdQMFY0bVlWLWFFMGM?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-01T15:07:00+00:00
-
-## Starforge raises €6.6M to bring fusion reactor manufacturing into the mainstream - Resilience Media
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHg1aUtlR085QUV4bVRUUzVBQU15S0FpWkgzOWV1OW8yNjQxOUxBOEN1empPRFBEVWxqT25NQlRNQm1ZOXg0RnJWT3ljQ0dub28xTmk3MDRtYm1sdUJYdjlsaVZTeHYyM2VGOFRscTk4ODlvN3NORDlFWENJMDZvalZFcEc4bGtMekJLOEp3OUJzVV9RcXNmSFdVSlZwOFk5a1hUajRuSlF6SlZ0?oc=5
-- **Source:** Resilience Media
-- **Published:** 2026-12-01T13:12:26+00:00
-
-## NVIDIA Introduces cuPlasma for Fusion Simulations - Wisevoter
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxONVNmZjVpY1dtTTluTXZXZmpnZXBfdEh6N2tqOVRVRjV4bG5YejE5aVFCR1l6WDFYWHBsSE1OUW1PWGppZ1dvWmNSRkJGOUdQVnZxT0FlYTNORU9FMjc5NE1vTTNCWWtpYktaN0VvSTYyQXMzeEpaR19uS1dWNC0yY2VYVHBiX2x5QjBGZENWd3NabHND?oc=5
-- **Source:** Wisevoter
-- **Published:** 2026-12-01T11:20:03+00:00
-
-## FUSION SPARK COMPLETES ACQUISITON OF VIVO ENERGY’S SHAREHOLDING IN ENGEN BOTSWANA - The Patriot On Sunday
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMHVuOHdjVld1VnFjM0txSW9VelFEZF9qZWFQaXAyMHpnR0M1aWxJVjdodzlkWHJFeTJQQi1pRF9PUW5YdUU0ZUgwUzFyT1kyOEFubUg4Q1MyMGtXaTYzRVlLNHpiWWIwT0ZBYURmWnFoT3ZJVEllZ0NIZVh5bzhaUnprWlJMYVBFNHp5SzVqdnlnOWdlekNleGVzZWlrSUVrMDdwRXVzeTl3Zw?oc=5
-- **Source:** The Patriot On Sunday
-- **Published:** 2026-12-01T11:06:06+00:00
-
-## Trump Media Pivots To Nuclear Fusion After Losing More Than Two-Thirds Of Its Value - 2oceansvibe News
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmNOVTRpTlFnTThuTTVoRy05Z1pDRWtCbkNubGhIbzVUVl84YmthS2hFNUt1YVlvRmk4OVItTnV5MG1NTlphM0thOFB6WkhENmxLcEJzNWROSGFfR2NqdEtuV1U3bU1Od3k0MjRlZUp2YXcwSkV3SFVDbzFrU1V2bjhfVWxHMkxDVFVieHlYcUtVMjZD?oc=5
-- **Source:** 2oceansvibe News
-- **Published:** 2026-12-01T10:49:46+00:00
-
-## NVIDIA Introduces cuPlasma to Speed Fusion Energy Simulations - Unite.AI
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0JOSWFZU1lGZk1WZG42YmlPQjdBZWMweDB0OWZuSHRYcWRDSTk5SXRtMzRVV3dxdGt6TExNNnFVOHNvSDM1MjVwQjRldTl5c1RScGlCUjdlek1xZS1hdVlFU19rUlR6QzBTc2dQalRpMGhGUG1PZjV5WTQ0U2Z6aVJ1NzFPV0otRXA4?oc=5
-- **Source:** Unite.AI
-- **Published:** 2026-12-01T10:48:06+00:00
-
-## Fusion Energy Market Growth Influenced By Technological - openPR.com
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkpNTUtOcHhfdEFnNDROQ3pSa2V0cTREMm5HdUpNcWhac0FzOHo3VjkyV0I2TUlISGlPb0hXNld5anUxSzNJZHVXazVVZ282WEMyVi0tY05kTjNBNHY2aFl2UHhUdHNHTmxUc05RcVNva3RqXzExVWptTzZGQ3ZBQTFzSnF6d2stX2EzWnNJb0VadERTVXc?oc=5
-- **Source:** openPR.com
-- **Published:** 2026-12-01T10:44:36+00:00
-
-## NVIDIA Introduces cuPlasma to Speed Fusion Plasma Simulations - www.tokenpost.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzd00yWVNPei1tS1p4dnp1dm1WZnozaUVRMjdqRndnbDgxYTdnNVh5VWZTR2VOUlhmWkwxQjk1VnI3cEREOUcxMUQzNlUxYWNCZHZnUElRLVh4YlU?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE56XzFKZkxvMS1yMjg1WmZkVEk2N2NPR25YSGthZlcxSUd6d2FUMkR1bURvNGl5bzlpekw5Ti1XTFFiak95ajdFeHE0Z0lGdXNUNHpiN1gwcGQwRzA?oc=5
 - **Source:** www.tokenpost.com
-- **Published:** 2026-12-01T10:26:55+00:00
+- **Published:** 2026-12-02T22:19:26+00:00
 
-## NVIDIA introduces cuPlasma to speed fusion research under Genesis Mission - Mezha.net
+## 'What Matters Is Doing It': US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year - NVIDIA Blog
 
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOVHRjWWhPZDl6Z3Z1Zy1rNE1aUy1DcDdPMVU4Qzh1TEFfc1YxMWJDQnRxaTJVN2d1Q3dZU0dWMWhFYThnYzUtZG51OHR2Yjl0YzdTdEZtMXctaGIyRGhBVnhaeG9zU1RoTElrQ0lfVThXODROZ2tHWU5iM2pjNW9GZ0x3TW5sZlZ3VGcxVnN3?oc=5
-- **Source:** Mezha.net
-- **Published:** 2026-12-01T10:21:25+00:00
-
-## NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources - NVIDIA Blog
-
-- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTE9kazZpXzE4QWRzMFRsWlhteVRCNFBkY21nMFNTVU5zT2xzWTMwMkFXeHk0aTVyTU1tUDFtanA1YWJpQXNZTE1tRk9xdUpfZHNSYkhSVTJHM1d5Wm5VYnRNSHZqVFU4NkFuYzUzZEx4MA?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE50ZXNuWk5XTVZwSW1GSDMwSl8tblVFMG04NFZhdGdGVl9WS2lNa2pHYmpUblNPVW5tdE9JLTYtYWhLX0Q5WEg2ZmkzRzNKR2JyeFVHbHptbTUxd2JvNWhRMDdNd3RVX25PV1E0Nw?oc=5
 - **Source:** NVIDIA Blog
-- **Published:** 2026-12-01T10:07:45+00:00
+- **Published:** 2026-12-02T22:15:21+00:00
 
-## NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research - NVIDIA Newsroom
+## The companies helping solve AI’s energy and sustainability challenges - The Sociable
 
-- **URL:** https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb182Z3ZoSTk5WnFWeGc3ak9hT2NDaHhiRm9hUXhaNTZTOTB5Y0JYZ3hha2cwOXN4NTkxSXNXc1JZUGVVT1VCR0pzczBOT1hhdGd2ZHhNQVNodTl5a2JpVjZkSWVwTlAybG90NWdBRURxeEUycjNLQkE5UzlKTUxOcWZsT1FMa1ZuMVUzQUpNQ2hfZ3lXV0laOG1mZkVTbjJ2d2xxUFdSbm1DamdWeHpPSmZndXBTMFlzUVF2dUtWM1g0XzJYbjc4R0NsSDJhMXBWdHB3MG1RM1FRUQ?oc=5
-- **Source:** NVIDIA Newsroom
-- **Published:** 2026-12-01T10:07:45+00:00
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxQY2xhX3NNVHJPYXRBWTNsNTRCQmV2R1NxNWNiUHhUaWQ4d1h1M0RlNUtDeW43YUxwYWNERGhIaXZvZExkWnI4aDRmTG1LWVEwc1g3aURpd05zcTMtZ0ZSajlheUpVVXptTzUtU2ExdldITHA3MXJxR1hXYjQtQUpFbEp0MDgwWWdRN1RoSzQwNDRHYmpYOUJYNzhIZkEyZG8?oc=5
+- **Source:** The Sociable
+- **Published:** 2026-12-02T22:10:07+00:00
 
-## Ranked: The Countries Building the Most Nuclear Power – Visual Capitalist - EnergyNow.com
+## The making of a record-breaking magnet - Phys.org
 
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEt5SDJ1Y3UwcUxhYUZ6dTFsQkFoQ1QyRVQ4R3IwSk9lcHZyTThvUXVnT2xaUmg4dVFSZjhBUkdrbUdCbXNLVzlWdDlYbEpPX1BDU2dwVEF4aFFsakJ5Y2hWV2pVSkJEcTZRZnJoOGc5TU0wdE1hYll1Q3dIM1RXM281a3l2WUxvOG5YZ29wNDR4bC1YWExVdFJfTjVwLUEzd3c4?oc=5
-- **Source:** EnergyNow.com
-- **Published:** 2026-12-01T08:32:59+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrcGJKX2pmZ2xMMUUxMEJhYlFmQ3RyMUhISHEtamNyTWxQcVNSMklKdlFKZ19udS0wa05wQzVyMlZGRFhKSkpHSmc5bmkxQ2dzNTV3?oc=5
+- **Source:** Phys.org
+- **Published:** 2026-12-02T22:10:01+00:00
 
-## Three U.S.-U.K. partnerships accelerating fusion commercialization - American Nuclear Society -- ANS
+## Brussels bets on fusion power in race for potential €2 trillion global market - EU Reporter
 
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnJZUjBuSnR4Q29mQ3lxSDU4OXd1bXExdV9BRmxmTkU3NHVjLU82RHhlcXVacGtyTGUxOXpKbzlFcGtseFVwRFB5NHJDQS1qWXl0SDJsVEJFRGk5NTh4cWhab2R4eTk2Q0VTV0ZUaVYwSzZFNUxVUjl5RnE2MjJxSnNNZWp6bktMSWZUNHFGbjVyaVV4NTBiN0p2M1h1N1ZiTGc?oc=5
-- **Source:** American Nuclear Society -- ANS
-- **Published:** 2026-12-01T07:48:46+00:00
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUhEbWlfdmh6MmhYVTFsQXRuX1B6Z2dxcE5kX0Y5YThGU1EtN3BWM1NiWHQ2M1VBM0lzRW80V252QlZHc3V4cVRQLWR2VGRjRF93LXRmRTN4YUswT0llb0FjTzZheV9kSDNiUFZKUXlhWWZ1aGxmeDhybVVvSFZVZEJZVkRUeE5lQzN5M3lHQjVTanBMQllPSHFRejM0WHI2cWlWbmxhODBuN1dFUDcwMVJZa21leE9PQ2dmSS15Yw?oc=5
+- **Source:** EU Reporter
+- **Published:** 2026-12-02T21:05:28+00:00
 
-## Houyang Guo (Nova Fusion Founder, Chairman & CEO): FRC-SMR – Fusion for AI & Beyond | Unleash AI Era's Ultimate Energy Engine | 36Kr 2026 WISE King of Business Summit - eu.36kr.com
+## EU Fusion Strategy 2026: SRIA & EIC Challenge - CASRAI
 
-- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oaFZERlZsb2FDRm45T19PdEYxOFE4d3JYcmFldnFrZWVRLS01VmtwWnFoa1RUTkdueVhIM1BtcHRKWUdfNnEtUXNDRjZhR3ZRbHJn?oc=5
-- **Source:** eu.36kr.com
-- **Published:** 2026-12-01T05:02:57+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXpQSzkxMTdORWdSZXNYUnhfNS1JVE9TWkdHN3ZQTUZobjI5TWlid2N5b2l1WFF1bjd0TzczdVJoc2Qwa1h6cF9fLWZhWWdPcW1WaTdQMFNYYmZyMU9nbGdGS1NKRi1DQ0Q2WUxlRlRlcU1MVXBJS3dabjY1S0c3dzVXWnhYTklmZW9n?oc=5
+- **Source:** CASRAI
+- **Published:** 2026-12-02T20:55:20+00:00
 
-## Fusion in today’s geopolitical world - Clean Air Task Force
+## EU aims to lay the groundwork for the first nuclear fusion power plants by 2034 - La Veu Lliure
 
-- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE9JVHhqWEV2Z1lZZDlENzNHbXlqVmluc01hVmVnR3lrd3QwdVN1eXZJaXhCOHZFMjVXU294emNBRFJGcGtEUzhKcE5QYTFTczViNnhHSHJkSzNFYVB4d2FSWDlLcWxOaXVpSmdfSFVn?oc=5
-- **Source:** Clean Air Task Force
-- **Published:** 2026-12-01T00:13:30+00:00
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlI4QjhJM3FzTGhuOWV2dXlFb0FuQ0VsVjBoN3p3R2UzclBjVGR2Qy1SbVc1MmpSYmhmaXVlTlZMYWdaZE1sNjhPRDREZmpQTHptYmxHelRvNGpUWWVLRjZpQjBHUU85TFdfVVUxSTFGQTZoT180UUlUMFhUSU8xZEhsTQ?oc=5
+- **Source:** La Veu Lliure
+- **Published:** 2026-12-02T20:32:59+00:00
 
-## AWS, UNESCO Select 10 Startups to Tackle Climate Crisis With Up to $2 Million in Credits - BigGo Finance
+## Commission unveils ambitious fusion energy strategy - European Interest
 
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5feGNFdnByNzlQUDJJT0phNzVnYzJyYVN0VE5TeUozeHYzaUJnRkZ3dHAxSVN1N2RHSlpDaXd1Ny1OS3dMVzkyZTJLbTh4NkJZRnNwVWw3WkdSd0dKYnVRYmV6ZkFxejgxNVV4dVA0VFBoVnFzaHc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-11-30T23:35:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNYnpZWmFmdUNfcnR0b0JJU1JjVEtfUVVrVk1weWhFRVlHWXN2WDhVV3pQVkM1ZnBCTVQyaFlaRnZ5V25CbE56ZFg3NGx1MUJCMWI2Zzg2NXA0cG12T1N0M1lWUlMzS3VjbDNzOWlvNzM4TndXNXlRd0FhbVUtNkZWS0hsbGZwSkhRU2F6eQ?oc=5
+- **Source:** European Interest
+- **Published:** 2026-12-02T19:43:19+00:00
 
-## AWS, UNESCO Pick 10 Startups to Tackle Climate Change With AI - Seoul Economic Daily
+## LLNL hosts Innovation Network for Fusion Energy workshop - Lawrence Livermore National Laboratory (.gov)
 
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxQMThPNnJTSU1Xc1dPYkYxUlo2MjUyWkFqekpUR0Noc09hSDRpcjhnMlFqZnFYc1N4VW5aMlNKWWZSbnJhX0RfUnlYVmxTWWpVRms5MHdWTllWMGtQOGVmRXhPX2lNdUY1QlFHZWFZTVBKU1lLcjZmZkNKTVBMOU1uWlZlUVpaX2EwUlllZFVYXzNHc0wyblZuUURNYW1PTkN4RGdGTVZn?oc=5
-- **Source:** Seoul Economic Daily
-- **Published:** 2026-11-30T23:14:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVZSdDBYTlh1WGpzWDc3LTM5elpsb0RZcS1MSlk0OHY5RExzcXByUzhfclFyS0h2UmR5eEx3ZGNtRkFuNWx1VWVoOE9zbkpnTWhIWmxXc29DWEdUdVFaSlZ0VGgwRGJPM09ieTljdVdXQnpKWDMzYWlSbU9HakdZVV8xb21MOHpHU093U2o1U00?oc=5
+- **Source:** Lawrence Livermore National Laboratory (.gov)
+- **Published:** 2026-12-02T19:07:30+00:00
 
-## Nuclear energy boom: AI power demands create a new generation of billion-dollar startups - Digital Journal
+## Energy bosses don’t sweat AI gyrations - NewsBreak: Local News & Alerts
 
-- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxNdzEtUTRPZkg5UnRHX1NsemtOX2hsLTU4a2ljYXcwOU50Nk1GZ2Y5OG5qd3l6b3RySXBJYjRYS1cyQTJ2VFhkN2tMMnYtMmluLXFlOFhEZ1BlQ0lQT0ZZX0p4REctWTRqWHJkZ2ZUOXEzT3BuVUdvMThIVFBaSEp0RG52ZExRTEpINDNlX01sQkQxWGdMSHAtdjFkdGc5Wk9JQXBUNTk4cV9Kd2ZSSWV3dXI2ZnNudG94aHRmS04yd1QyTHJDX1E?oc=5
-- **Source:** Digital Journal
-- **Published:** 2026-11-30T22:03:29+00:00
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNYkVBSy1qWkZUeWFwNkk5ZlNVWG1xbnRXVGlwRVdmLXJ0MThBT1doVHl5eGhGZC1RMzdoNkxxQlNtSUhIeXBmclZzNnV4QzFKaHNHQTNIT012dGQybWZxYWhhTVcwaW9oSzBCWWpFZWl3ZFJBN0xXM3hKcDVHbkstNDRGZ3dvbG1qbzRGRC10MGxxNnNDWlFRNGRB?oc=5
+- **Source:** NewsBreak: Local News & Alerts
+- **Published:** 2026-12-02T18:32:30+00:00
 
-## Catalysing Progress in Advanced Nuclear Technologies - Temasek Trust
+## NVIDIA Gives ARPA-H Robotics Teams Simulation Access - Wisevoter
 
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcHVydGhlU3E3bUZ0eFN2cE9XVGdobEN4NUNBTGYtZi1Fa0RfTThFWldTYzlWei1mbFJ2XzUyQ2NFTTNLRXZqRHNEUnJQTC0tcHJ3LVFWUDBVeF9YdkI3OVhRZnJucVR6cndxZlJnRmZVcURBNDBtcVkzZElCakI5clhRT29WVVVtY2ltYWhuOXBLN09zbE5Lb1EyYmE0cDhTRGpNZ2pvZEZQeDlFV0hlRGZvRFR4MzFZa21mM1B4eVdYLXc?oc=5
-- **Source:** Temasek Trust
-- **Published:** 2026-11-30T21:55:34+00:00
-
-## Trump Media Slumped 28% in November. Can DJT Stock Get Back to $10 in 2027? - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQcU5OdDZzVHUzd1ZReWVJNUh2STVoQWJmT2dwdk5ib05vbUdnQmMwdWJ0X0RINHZ2ZHNwdlBUN0VOdnBTbkxrX05GWmZGQUJPbzVSLUk1ZlNLZERVQzFXZUxrRXgzLWwwUW5MS0d5OFoxc3hIV1hVME96ZFE0bEFLdnhZOXcyLTRsNFZ5UjhWTmV1TjlJMTJ4eW9UTnN3Mmc1SVJkWjFkZjFMb3AxaWJZaTVpS2hpdw?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-11-30T20:07:00+00:00
-
-## Regulator Clears India’s Rajasthan-8 Nuclear Plant For First Criticality - NucNet
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE5VbjlkbmVSdW0yaXZwZVlFYmVjYVZQZnp4aDZVX0ExYU1KVllGU0RoVDV0akE5T1c2blJpSkRfLUFkSEJ3R0tzanJVMlVNNnZNSnhWMFlKZVR5Unk5c1UySmRuclhRTWNyU0dWOUZ4REFESDFaakJlcUswNzBoOXM4bUpxdE5oMG5COG5Dakp4MktzS2ZVOEZiNlI4NFVIWjVuRllSXzBma2Y3VVRB?oc=5
-- **Source:** NucNet
-- **Published:** 2026-11-30T18:27:48+00:00
-
-## Germany Launches Diode Laser Qualification Center - Wisevoter
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxObGVnaDFyaVIyOVNtSFA1RW1CNmNrSnJNWk9NcF9nSDZ0Sld4UldteExNOHVyWHFLMVN6b0JiYXB1RUNSZWk5S0ptbXR3MUN0ZkRSZ0lOcEp5VXY0S1plMnJpbXVZcGdyUndPOWRuSWhSS3ZPWDV4UDdTOXNWekhkTlB2aGgyLVZuTU5nZkhIWQ?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOXFYTHNoX3BrWnR3bkE2ZnNDY1lVVHlKdEZVLTJueFBTemlqTkd6YzVQaWMwNEQ3cnE0QTA0S3o1VUFFSmlOc2VITUFtWUtLdEtVTEZGZWZOaWw5NWQza2VhVkpxSEZWbzBBUVlUZDlSX3JtbFo1SU9SaUM5UFczSDRJTWlJU01V?oc=5
 - **Source:** Wisevoter
-- **Published:** 2026-11-30T18:24:24+00:00
+- **Published:** 2026-12-02T18:23:04+00:00
 
-## Starlight Engine Partners With Over 50 Companies to Realize Nuclear Fusion Power - News On Japan
+## EU unveils strategy for commercial fusion power plants by 2034 — Anadolu - UA.NEWS
 
-- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE54VXNYa093ZHljNmROclpUN0VSYjZOLXI2c3BGLWo0cThUa2E1aGZYUnJzVURhazR4OHpkVUNUR2duYmx2VDZoMVV0Y1VLaGR0c3FsMA?oc=5
-- **Source:** News On Japan
-- **Published:** 2026-11-30T18:19:06+00:00
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3dTRXoxbmNxN3lHQUJRaGRYQkRfbDkyWU5zVEJ4U3lpWElxd0dBS1pBRHBlWC1rWVhjeGw5NDNKaENFalRENDVIQWRDSEI2SFZqLWl6eWJwN3JNQ2JUeU1ZSXQ4YWJrd21uRTZHd2pXT2pURVJWbi04ZlpSTzFodFZzem01NGY3d2Z6cXlOMWYxV3dpcDRQalRpMFJWS2s4dlRreTVYMjF1NGF3aGQ2TDFxUnVGbEJ2VENtZXVlNXg4aVBWLWVN?oc=5
+- **Source:** UA.NEWS
+- **Published:** 2026-12-02T18:18:59+00:00
 
-## Proxima Fusion completes first 3D radial plate for stellarator coil - Interesting Engineering
+## Energy bosses don’t sweat AI gyrations - Politico
 
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWRrWmFYQUlQbDRmWFlhbkRhWlY3TkZYOC1SUlNCTGVBM3AtMUdHdXhzd0lqVnVIR3M2N283MWlFYUZVOFk2N3pDTlRXeFJJRk1fU2xoQmRkLXF6ZkF1VWxFRldyc2VtMkdQeTBxdlFLRHF0Yml3TVFXSHpTVW9Gamt5b3cxOVNxZ0E?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxQYXR6MkxsdVltanlxREFSYU9JWlltaDZOOUtSR1pBaUZ4R1B4OW5ycFYxSHU2RkoyOXlxb2p6aTZlcUMzRVdLdVB0ZEkxb0VlUDZWUlJZSm9RcTMtMHBxQ3V0Z2lKTjZNM1JVNDhXZC1TMERKbzRmbTMwWUhlc3N6SzE2amI4dE9DWmx4ejdHR1VoRkdYRjdvelNyS2Y5TlVHeDBqcHlEb0JPR2RqcHc?oc=5
+- **Source:** Politico
+- **Published:** 2026-12-02T18:16:24+00:00
+
+## EU sets path to develop fusion energy - EUbusiness.com
+
+- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE5ibW9kODVaSGJCU2x1YnozZ3ltS3RjZVFyWmVMajlYelNMS0FxQlhSSXpSUVE0UERrVHB6MUVaVndERF9Bb2VqaEkxd3dnQWozS2RoNUtEZTdZZTY0Ny1IaWx0a24tcVo0ZGpldVZ4M3h0eGdwSEo2cW5Relo?oc=5
+- **Source:** EUbusiness.com
+- **Published:** 2026-12-02T18:10:11+00:00
+
+## EU unveils roadmap for 1st commercial fusion power plants - Anadolu Ajansı
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNUUN2Q19HUG1Za01lVXF0M1kyWFBNTHpGb0F2MjVEOFdiN1VEOWJpY0FYUG1GaVV0OWZPRVRKTGotVDZTTGgtTEg2YTFCRGdKVXNHM2YyS0lVUlhELUtYV1VyRldlZHNhakdwb1I5REpEQ2JvZmRSdmVsblExejUxQ3hSQzNJa0hxb0otUEVmUzBITzlvV09n?oc=5
+- **Source:** Anadolu Ajansı
+- **Published:** 2026-12-02T18:02:34+00:00
+
+## US firm advances fusion technology with improved plasma stability - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE93ek5DelBRLXEyWDhnNVpTelJjcGxDTFlXMEF1YXBZMFNCaGRvaUp2SEVMZnFUTWU0Y0JqVkFKeWlyNlR2VkdFMHd2cGNzSzh2T2lKR0I1elVEZGRZVmgyTWo2Y2NxbV94LVdfbnp0VTU5eXlaWk8ySFNEUEF1QQ?oc=5
 - **Source:** Interesting Engineering
-- **Published:** 2026-11-30T17:28:00+00:00
+- **Published:** 2026-12-02T17:53:00+00:00
 
-## FAST Project: Starlight Engine Launches 57-Company Alliance to Build Japanese Fusion Reactor - Construction Review
+## The Conundrum of Repurposed Quantum Algorithms - Communications of the ACM
 
-- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTVSRDJBS0lQOEk4cXNfYXNzcWJwYjc2cWVvNE8tVGRXcGF6ZHZrQ2QyMVpTSHdkMWIwM2RPcFhOdlFEN2FCZjBBTVlTNXRwWWlIbDdMR3pFM19NaEVMcGdhOWVTU19ENnduRkE5ME5OcklEYkU3MzNlYXc1cnlFR0o4dFZBbnFVWnRraVJpdjZaWm1QZFlrR25tVlBLaHIzZFJWX0ZHenotbTl3UzdvSDZLM1dZLWRhSUJWM3JycFQ3QTc4NU1KNw?oc=5
-- **Source:** Construction Review
-- **Published:** 2026-11-30T15:27:23+00:00
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFBGRTNjQUwzWGhQNnZPZy1MZzR0Q09zaVc2VDRBTFFRREl4Qk5pWkZjanBtMS0xb19aRkpKUy1KWGJCbThQX25mdG5RR0NqSTNWaFczbzJMNk5aOUd6Zm9ncUFEamNoaFBSTTdWSVB1bmQ0MkVKcnFQQUN4eFVGZw?oc=5
+- **Source:** Communications of the ACM
+- **Published:** 2026-12-02T17:26:38+00:00
 
-## Starforge Raises €6.6 Million To Design Modular Fusion Reactors For Factory Production - Pulse 2.0
+## NVIDIA Backs ARPA-H Medical Robotics, DOE Fusion & Quantum Goals - ExecutiveBiz
 
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRU50bUgtd1hGMG8zSk1kQVdla2FubXRsZTdWOUVpUl8xXzNqRW1EWVNxUDdjV3BUZUlnR2FTZ0VxbUdUbnFZU1owOXBNcVNVNkYtR2tTR0h3c0VLb2dRSXl4TE9keHZEbkR4blR0OW10Tmw3dkROcHZzYzduTFdFZGI3MERHSG1UNW5MMjVKOTVvODdoZGJsa1VyMjhSUUxYdnRRd1g4ZmZPUQ?oc=5
-- **Source:** Pulse 2.0
-- **Published:** 2026-11-30T15:19:02+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxObEFVTERfUjhuQy15Yktzb29GVkNMZEpFaFhCRkRDNEFVU1MyX0NzckRmWTM1Rl9Ycy01NXVmR1VFcFM3dU9LUzI5N214aXZ6MUNydmtJeGNzYmN1UUFTNHdaemltRjkzUHctcnlBejB4QjhxRnhwUkh1Q21iaUxNZmtyRjhwR3VveE53?oc=5
+- **Source:** ExecutiveBiz
+- **Published:** 2026-12-02T16:46:05+00:00
 
-## Taiwan Reopens Door To Nuclear With Vote To End ‘Nuclear-Free Homeland’ - NucNet
+## The Making of a Record-Breaking Magnet - Berkeley Lab News Center (.gov)
 
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHpiakRZd1lNdGhoX0ludkgxWHh1akZVRlZLOWVZOS14b0tCWWx1TnlwNXlHczdfYTJQUkQyZXNGQW9qcnBpRW5NU3lkTlZ0RzM1emVtYUc2RFBnRFpEUVNNTzBoWS1CXzRQeC02aDhFTnlWeHZJT0F2SGhIblRscUF4WnEwU0NVWFpOVDBDOURqMGlFZDV0S0lMUC16N2ExOHAwd3JQY0IzVDA?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0wzWG5TUV9yS3cwVzBuMnUtN2p5OF9pdHBoQWU3R01EVHQzWFFUTDhTVVk1ekpRQWZNaWZaTFJuMDBZTmxFM2lZWmNoaWk0RHVVSEZ3QW5oMFlxZENraG41RlRRUWdUZkdYUmhoS01fUHJLdWsteXFUaWZUbFRoTFBVdw?oc=5
+- **Source:** Berkeley Lab News Center (.gov)
+- **Published:** 2026-12-02T16:37:50+00:00
+
+## EU plans fusion safety rules by 2030, two new testing facilities - MLex
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHkzWmdJVDJyNWhKQlpKbURocG5tbXJTSGxnSEFDX1JLVWo5a3I5ZllPUE5NVFFBcWVjeFBNdkt4QWZfT2FicjhlUFk3ZDZXRjBmWHQ4ZjFNS2hfZ2RtOHFqSm5VOEhtQWhmbVdaLXRrVkR1RVNPOHF6c2ZVRndMd2czbkpDdUJGQW5fQWNiM2lKSWh5eUdUWms5ODl3dnhJMWx0anI4WVhNX1puVlZybmc1WdIBWkFVX3lxTE5JSS1wWldheXlESnhOcURkdkd5dV9xa3NDTHpwRC1yeVRZZlE5SE1rNW9IOWlobFBSWnMwaUtsYXA5a0hMWHlBS0Z0bmMxRDM3OThId21uYXlvdw?oc=5
+- **Source:** MLex
+- **Published:** 2026-12-02T16:34:49+00:00
+
+## Half a kilo of fuel to power Brussels for a day? Europe sets its sights on nuclear fusion - EU Perspectives
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFN2V2F0bGxoV3VJZGozZ1ZzNWtyNmpib21yZ2NidENuNjhzdHdnNFoydG9MM1Q5d1ZSMDZDTU5taEdKUmdJLXUxTGpNVFpLZjVtZTJ3ZW1vWm1oU2xRY1pSRGo4WG1jLVNMdGZBUGVJZ2J5TERfV0RGLVVEQ20zMmp3N3JHeGo1d3Jtdg?oc=5
+- **Source:** EU Perspectives
+- **Published:** 2026-12-02T16:25:02+00:00
+
+## Commission sets out EU path to develop fusion energy - PubAffairs Bruxelles
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQbjRyVkVESDhkTTE0YzJnX2hvd0RMd1dnY0l1QkpTWVlvZjltVjE0dWJYMXJWQjNlNzdkV3E4LWFxR3JDMG92OFlreWpsNDZPRlJubFRDYjZ0b0FXZDVhQy1Wd0VIRjJqSm5kU2tubkFWTzJnNW5seXJuU20yemlpdVl5cm5jWkhEVG9LcEt1QVZwN1d0TlVCSVd2X3VpdjRQdnhkZzBHMWFxa3l2?oc=5
+- **Source:** PubAffairs Bruxelles
+- **Published:** 2026-12-02T16:21:57+00:00
+
+## Zap Energy clears two milestones for fusion plasma performance - EurekAlert!
+
+- **URL:** https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSMUlnLWVQQVVWY2lnQWtfdFNsT09ma0J0OTlEY29Cd0pRd2I2SFhmRzZBdWNqbzdkNy1qQXQ1alQwOVI2eGhxVUJvU1BDSWtHNWRSMUVmTzJHcjF3?oc=5
+- **Source:** EurekAlert!
+- **Published:** 2026-12-02T16:19:39+00:00
+
+## The EU wants to commercialize fusion technology for the construction of power plants - LIGA.net
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNaHlHaFhCaDNwSEpYQUYxd2Rad2tfUVloVnotZklwdG9La2phay1IU3NtRVZxZmVXeFZselhkN3Fhb003aTJwdUhsZUo4QVRXWTZOSGdCbzNMeG93VmJpSnhuTDdFVHZsMmN6eGZPOUFVZFZ5ajc0eFh4RGtZcll0QW5PWjg4MWJsRW95OGFqWE11cDR4OTlfM0x4YlJXUDlYNkFPeDNoZWlqdVoxWnZWeDVEdXRvcTlyQ01jStIBwgFBVV95cUxOblQ1Sm9xQllZVjhBR01ObzAtU1hxcmpSdGdlTFA0SGVxSFRYVHVFdGM0RjNFbFhhSlpKR2ZQSTBZVGF1bURpOVFBYlU1LUhyNU9hZTAzNVpUU2J4a3FRQ2JsVTY0YUc4YzRuY3Q4YkZLN09qeEdPQWp1NFFvaWNBWkh0ODg2b3N1ckxDRmoxNzJrMGtYakU3c2NNaXhYc2M2QzZVcG9idWhaNzZMSlJ0VFNMcmtXMVFuWi0wMl8xbFI3UQ?oc=5
+- **Source:** LIGA.net
+- **Published:** 2026-12-02T16:08:13+00:00
+
+## Brussels sets 2034 as the horizon for building the first nuclear fusion power plants - Demócrata
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekFKLXJfRmdlUjNsN21Sc0NqM2V1VmdkSnJSNnVJQkQzR01pbjNwaVNiN2RtRWZnV0JzQ3BhMlZnemZzLVZPSTZpTWZPOTNQWVV3V1VMTEFWQ0t1b3RZcDdJS0ZvVTlZVUZwTHppV2ZOdjNvdU9oajZQbUt4bllLanlPUTRrWjY3WkplNHJVTUJVSnJoNjFIVE9RZHZGa2VxZG1qc0MtUERvMWdYZ2dfOXk3eDJrblRhRFBGdC14cThjd9IBwgFBVV95cUxOekFKLXJfRmdlUjNsN21Sc0NqM2V1VmdkSnJSNnVJQkQzR01pbjNwaVNiN2RtRWZnV0JzQ3BhMlZnemZzLVZPSTZpTWZPOTNQWVV3V1VMTEFWQ0t1b3RZcDdJS0ZvVTlZVUZwTHppV2ZOdjNvdU9oajZQbUt4bllLanlPUTRrWjY3WkplNHJVTUJVSnJoNjFIVE9RZHZGa2VxZG1qc0MtUERvMWdYZ2dfOXk3eDJrblRhRFBGdC14cThjdw?oc=5
+- **Source:** Demócrata
+- **Published:** 2026-12-02T15:52:21+00:00
+
+## Kyoto Fusioneering Makes the Case for Fusion at Southeast U.S.-Japan Joint Meeting in Nashville - KYOTO FUSIONEERING
+
+- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTFByUnRZYm92dkdZVExyMVVvNGNQR21TQVdtV0ZjSW1NOTB1QjMyc01aT184Y20xV1FNaFg3ejgxYkljMjRrOWw1QzlFYmtmRlhMWjJ1SUVTcXZ2X2N5aGg0czR4QQ?oc=5
+- **Source:** KYOTO FUSIONEERING
+- **Published:** 2026-12-02T15:40:30+00:00
+
+## EU Unveils Nuclear Fusion Commercialization Strategy, Aims to Build Industrial Base by 2034; Also Backs Japan-Europe Joint Research - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9PenZGMVV6ZWJTbnVhMzJzSTZDYUFBX25HVlktdHp5ZER3blNqWUFJWUFiSmlfTlpVWGpZSEpoTGZXamN1NVUtdGVJM1lIR2FYVWVnS3FfTGV1QmRyWlFSdlM4QVJ5U3JIZ05EWTVQTHU1NnFqNUE?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-02T15:05:00+00:00
+
+## Europe’s energy future lies in fusion. The EU has a strategy, but not the money - Eunews
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNZnpQeXRFVHIySDMxeTM0TEVyNnZERTl3R0RfMnhDcXJZMW5Sa3F0d2dWRS1NVF9IUE1SbXFjR3NFTktMS1liTWNuWnI0MVNRbnY2ZGx1VU1nMllEQy00c0ZndmV3d1VnLXIwOElZZTFmUHdNNDczbEw5bzFBbHZPdjZZNl9abDYtQXJ2aDNVTjZMTnRteVplblkxc3Brb0hXbmxfNWR1dmd2NEhMR3YyTUd6cw?oc=5
+- **Source:** Eunews
+- **Published:** 2026-12-02T14:57:52+00:00
+
+## New motorola edge 70 fusion brings big energy and bold clarity - Lifestyle & Tech
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV3g3cmFVVlFBX3B3LXRUY25RSjc2b0Rad1duMHhrdnY4UUtOX1RuVXp5S01ibVlxaVJRc1lKR3pud2hkR25SaFJURUJmQ0pMazhINlk3S2hzRXBpUUYtMlVySzZPajVEUTczY2ptMzJlOEhlUE4yZXNCNnN2OC1sVjU5em85cnVGNFZOaXR1WWlENFZpWURuU3FEbnhkVlRaV0tUclBzNWNpYlZ0bDlMZHVxWlY4TzZmczgyRlBLaVM?oc=5
+- **Source:** Lifestyle & Tech
+- **Published:** 2026-12-02T14:53:57+00:00
+
+## Inside a warehouse in Everett, Washington, detectors saturated the instant a 150 million degree tritium pulse fired, and engineers say the overload itself proved fusion had occurred - Energies Media
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkJUblhvWHNZdFZEQ0ZtbW80RnI1eXc2bXIzYXZPdlYzWUpMd1E1UkFadW9VZGFKNEpBc1ViLUcweDBVcHBRVXV0eF9PcE5sUlItV2ZETmZMNTNJdkhvXy0zUlQtLXdZM0ZGRk1QcUNJcmk5YXN4QjNZQ3E2NEpXOG95Xy12eVZ2cnc?oc=5
+- **Source:** Energies Media
+- **Published:** 2026-12-02T14:50:00+00:00
+
+## Brussels presents the EU strategy on nuclear fusion - FASI.eu
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXBBaGZ2TVBlU2lRVUdOVnR1QzY5a1JJc3liTG8zUXJOZXZyOVZocWQyQ2x4N291M0N0TmVLSDZvVFBNNG9yMTNlQnVBVWZCRFlQeFNnOExtRUo4R0JWUVloMTh4aENWODUwcUtEa3lKcWxXQnZKYlRIaWhySENNb2xZMlljNHQ2WmtDQmRmRURROC1mY0NzdVplbTRhR0lkaWdr?oc=5
+- **Source:** FASI.eu
+- **Published:** 2026-12-02T14:44:48+00:00
+
+## Swapping copper foil for carbon fabric could lift lithium-ion battery energy density 25% - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVhYYkpPbHdTbHQtbXFNUzkwUjBydG1DbGV1cnd1cjZRVzJMVHcwaWJUb3psUjRZZ0EtZ0pIRVA0RFhobExhOEREMi1FZDdnMFVGZEQxanJkQUU0MC1pX2RaN3dPTzN2NDc4N1BPaWpwTU1NQTl1OWF4bHFMb2lMMTVRdVFuZHdO?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-02T14:05:00+00:00
+
+## Europe Backs New Fusion Facilities In Bid To Harness ‘One Of Most Promising Energy Technologies Of Future’ - NucNet
+
+- **URL:** https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2ltcWxYaGNwSUJpc0VnZ3NHd0RiY1ZKWERBZUZvUTBiaVd2aWQ1ODVraFkwSUtOd19tOVZtcUZNZG5SNGl2RVowSFVOOXpvdHV5NkJaWi1hTWVoSm9xSjVHSzBnaXZ5SWwwblBXRG5FVl90ZFZfdjI4VmRtci1TZzdXR25hUU5zU3JCazRlS05KZ1JFazhXLWVzV1pkZk5rS1lCSTNfeWpEWkdpaEc4MVN6Sjk3V252Y3pvYjFLeWEwcWFNY0lmSlR4a0phWUNWYW5OWldHd1Z4dw?oc=5
 - **Source:** NucNet
-- **Published:** 2026-11-30T14:12:42+00:00
+- **Published:** 2026-12-02T13:33:17+00:00
 
-## Perovskite-silicon solar cells for satellites hit 29% efficiency in space sunlight model - Interesting Engineering
+## Russia Takes Managerial Roles at ITER Project - Wisevoter
 
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlk3UnFuOG1oVTFqNGloR05XT2JDVWVfNktNQS1Uam5vdVRYWjNxdFFHclgxem5raXFXM0xZb1VpTEFla2F4MnJvTElDYWE4UWpyR1hfekdLSDN2Y1hWZGI0VV9OYnJOdnIyX0paLUg3c1F5X1NpQzcyQTlaVFNjdm1SMXhUQmdnMUE2X1NqRQ?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-11-30T13:55:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3NTSTFGSm5YZHBHM3ctbGhRZlZYOUZqbjQ3WHRid2ViZERhZDE5TVJhcnlvX2VfQ1JfLTdfZEtsbEJ0WHBjUjZIVGNwYVZDZlNodThFTk5hYXo3NVpZLXNVMFhIMUpUQXJxYUtDdmp1OUpldkx0WkVLbUNoT3F3N3VEYlNGRTBLbXc?oc=5
+- **Source:** Wisevoter
+- **Published:** 2026-12-02T13:30:20+00:00
 
-## 40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering
+## FIA Welcomes First-Ever EU Fusion Strategy: Time To Build Europe's Next Clean Energy Industry - Fusion Industry Association
 
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-11-30T13:05:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ0F4eFdnWTRDcmM2TUhDblRUeFRRdTJGVXQ2bVNrZVdrOHRrUlVkR0dfSWZTMVYtVUZNUnY2b3pRWWROSFhuMjEtUlQ0V01Kb3d2S2toRmdNdkVEWVJ5Q0hBSXdCTnpSaG1MNzFRZ01nczVfeFZiNEJCZ21XcTFaa3BYakNnZEJYdk9JazhCMnZiOGpHVXRMY1p3cmRmWE11TC0ySG9MVm5oNkVMUElINFgzM3FPU3VxRm9kQU9JNEVQMENFTmNreDF3THlzRHc?oc=5
+- **Source:** Fusion Industry Association
+- **Published:** 2026-12-02T12:53:54+00:00
 
-## Japan unites 57 firms to develop nuclear fusion reactor by the 2030s - FlipItMoney
+## European Commission sets fusion commercialization strategy for EU energy sector - Traders Union
 
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0hDaHlEdmhuU2ZyaWVtMjdKNVRHRjBWUk8xNnpqa2lDY19nalhyMUdYY0NTdS01M1BIQlR6YkxxbE55RS1NVmQ0clZ6YXRseHRoRi15Vm52VzU2LWp2WlVvR3Nsb2VQN2tqS2JFR3BWUGQ0OUpmZ2lBWm9FbzFkSlVPSGJEbXlDbG92aXBwOXpOOGQ0YWxUek9Jaw?oc=5
-- **Source:** FlipItMoney
-- **Published:** 2026-11-30T12:52:18+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaXY2UmZOOWRmamt0Y2phZURpMFkzSTdyemVIVGx1QXBTbDF5cllHTmZOOWxUVVpva1o5TTIxcVJvcm96MmpqUkUyN3phWDY1QTM2TE1FVTFRc1BsV1FmOHpqMnhjeUpVNjRqcDYzV1BPUW5SZ0N2d0Jhdi0xampaYmtTRENkR0ZzUExYdTVFTmIzVFVtckQ2UVB2ZTFBeGEzcEp3RW5KMTE?oc=5
+- **Source:** Traders Union
+- **Published:** 2026-12-02T12:27:28+00:00
 
-## 'I'm so embarrassed': Trump Media superfans turn as company faces 'world of trouble' - Raw Story
+## The EU aspires to build nuclear fusion power plants in 2034 - Diari ARA
 
-- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTFBnem1HNVM4VkExc0ItQ1VhM09WbWZnazAyZjZ3T3FXTHhNUGprclhlazZCeU4xN2g4bjUtWi1mMTczVGVTM1pTaVhqeEZpdi0wUllpS3gwbFQ1VWoxSkVENDFUdl80bVQtTzBYUzJVWdIBb0FVX3lxTFBnem1HNVM4VkExc0ItQ1VhM09WbWZnazAyZjZ3T3FXTHhNUGprclhlazZCeU4xN2g4bjUtWi1mMTczVGVTM1pTaVhqeEZpdi0wUllpS3gwbFQ1VWoxSkVENDFUdl80bVQtTzBYUzJVWQ?oc=5
-- **Source:** Raw Story
-- **Published:** 2026-11-30T12:50:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxPeVR1c1pLRFdrTmJPNmhUQmtxbXRub001eW5ELWdDOHdZUk83UDZveFphVTFPSnhBNDhxVUN3WVZMekRKdURFSTRFM0l1OExTUURfRmNobkEtNFlUZ180a1F5RTJNVk5NcnhFbUVCZnllR1NNaTVSV0lOTTRoeHJBRk5JR2xHUUliQm9SMjE2RnRnYmxNUFN5Mi1WMExKckRuelRNaw?oc=5
+- **Source:** Diari ARA
+- **Published:** 2026-12-02T12:23:54+00:00
 
-## Why Does Helium-3 at the Topaz Project of Pulsar Helium (TSXV:PLSR) Matter, and What Has Been Confirmed So Far? - kalkine.ca
+## EU aims to strengthen Europe's energy independence with fusion energy - Yahoo
 
-- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR3NLcUplazRBV1N0T3M3cHdrMFdDOUZtQy1RNUZabFZaWU4wYUhWU29JNVJMeWZxZWNzUDZ6cUZVdDNuT2hER2R0aUx4bTBMR0VvaVBEZ0JJNjNPay00S2ttTFNLNk9UcFMtdFE1U2pKSTZBTkRQcW5Ub1laM2VtQkNxc2Vnd05zNlBVekFLLTdVb3pEUFlxcXBmcTMtSWxnbFpxZmJMYWU3b2pnNmphTmRFYXFHc0l0UG1INDNRNUh2ZlpvNlVRVzBiRnJDYUV1ak9n?oc=5
-- **Source:** kalkine.ca
-- **Published:** 2026-11-30T12:30:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHJuODRlZWFPTm1UcmNRNVJ3eHgwMUhTYXo0bGVoZGdTaWRGSTZveHVrUjBTTF9sUVhtamdqMHJ4Y0x2VHNtaVJFOUdhRVd5XzRmam9VWW9KblNFZTktUjB5N09ULU1HTGktZTdQdXpjVWdVMnNpckVESVlYS1JFZmZVVUtSclA4VTVVZ091Rm9pX1NxSTJr?oc=5
+- **Source:** Yahoo
+- **Published:** 2026-12-02T12:18:51+00:00
 
-## Oxfordshire welcomes its new AI overlords - Oxford Clarion
+## EU research and innovation for fusion energy - research-and-innovation.ec.europa.eu
 
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE0tS2pJek9GVEVGMVJUMFBvTmt0aDFIeTB0Vnl1NnlKWlVnaW9zdWRvM3AzRV9KWlZYb3JkVjExMXN1UU8zN2tWWHhMRkRhSVNYbmh4Tzd3VWpKdFAtVGFRZnEzazJNWXFlSlg2WU9xcXAwOENHSFE?oc=5
-- **Source:** Oxford Clarion
-- **Published:** 2026-11-30T12:12:06+00:00
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzJzQ0QwT3NPWEl4UGZXQnNBdm9DRWZzeU4ydjhoRV8tWUo5SlpzTmlpWjdQMEJDbkRzd1NpLXpfRHNER0tuX1ZmVjg5MDBsdkhfdkVTVk1tN21WUEJrNUxzUWpNejJOS2x4Mmk4WlpJc1ZjaTZiY3FQdk9fTThnYVlQNnNpWjlRN2xPcTk5LWRZdHFrcDZmOUhMaXpQei1OQ0RsTmVLak91STctRnc?oc=5
+- **Source:** research-and-innovation.ec.europa.eu
+- **Published:** 2026-12-02T12:00:00+00:00
 
-## Japan brings 57 companies together to build nuclear fusion reactor by the 2030s - The Times of India
+## Fusion Energy Aims to Strengthen Europe's Energy Independence - blue News
 
-- **URL:** https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcVBZckRhbG5BN25JSkI4Y0JMdU9kT1YwUFpPdm5fdGJxeGJTakN0cS1wUmV5MEo0Tlo3ZEZKa0JkLXVXNm5FYTBOS1JJNDIycEhFY2Q5T1pQSkltSUtRcGNReUlpaC1nUU02MDlIR2FnWHc3UDAyUmNoNlNwTUxQcDdBZFFQRzFia01rcVR0X3RNYmJDSllEay13dWFPTnpqZmVzQkhUWXk4YlptSi1PNFdwcndIUV94RTRFQTFwdHR4MVBCMlduWWIwZ2FSM3JIYWFaM19mX0c3NTVwOWNLM3JENEtrVXNDY1VwT1liMlhkTGfSAfgBQVVfeXFMUDVqR192a3dVRTl4R09qY3RUcHJVdmFETndxLVZodG5ITWY2dFA1Qm1IYjR3Q2lESUlUN3E1RHlwVU1BWlZURmstQmRRR29DTnZKZGMwVUFaMk5yVVpZS2d4ZXItWTVFT2FiYnVEYmoxdk11SU5iZ2hpaGc2cVJEWDY1Y2NIQ1EycVJDQ3Jyc3haQTUxa3RDTEFpaEl4cnlzUm5FSUtKRGtUX3NkaDdXeVpfZF9sNlBpS1F2ZHBWcm5ma01WRmNHYk81SHIySERPLW5IV1dtT2g2ODlZZDdjOWl4VEdRUWRVanhZSGNGbGRwUGR3NzZTbjU?oc=5
-- **Source:** The Times of India
-- **Published:** 2026-11-30T11:48:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxQTEtEVGVjTGJUOVpGV09KbjU5blBDbXpBS1BJelVab0YtUm5FSVphWDNWNUJZY19BV0tPemYzcFhlUFk1cGhWdWVoSW5jTTV1UkNSWmhIVC1zZUhsamhMbmhlVDVwbzVtMWRzTGVUNkVQRzhka1A4ZmpjV1dFMThpMHhjcHMydFJ1anBMV01iaG1lS0VFb3pIa3pubktFQ0R6amVIaXlB?oc=5
+- **Source:** blue News
+- **Published:** 2026-12-02T11:27:27+00:00
 
-## Iter Completes Most Challenging Lift Yet With 1,400-Tonne Tokamak Module - NucNet
+## Brussels sets 2034 to prepare the first nuclear fusion power plants in the EU - Demócrata
 
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHRoWV82X2xOVXl6dWdDTUZVaDJnWlpHSkd1V1VEWk5XcU5WY2VuWnQ3OXpmRGpYMm1Jb0ZIN0FjdUJWNThrMVNyNWJReDdpd1VUWXlmeWtSbG1VWHFHYUEyQkszR2xfM3NYWHJPZF9KWUlhUThQY1JQV19CYlV1S2sydDhYSVpNOEc1aXNZZTFsNnpDaXFNWktuNzFGZmpya1lDdHRWdmEzUEgybmZj?oc=5
-- **Source:** NucNet
-- **Published:** 2026-11-30T11:42:39+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxNTzFqcEhPNTBoZFF2dmNpWjlTTHFjQ3pfaG9qaTVFMjBYTXBqM1JpaHNMNnY1Vi1nVVUtbHI0Um9hRTFaRUxXb3VXMldicjZGSllQY0FBWFkzdkI2Wm41YlJWVk1JZlZnQ2h5S0tNREw2dXFfOHJPalZhTHRiUmI4SG1ySWo2VExTejF3czdUTjVPNXQ1Yl96aGF6ZUM0VTItQ0JhdVc5aWd1ZDFGcko1ZXJtWnBScUE1U0HSAboBQVVfeXFMTU8xanBITzUwaGRRdnZjaVo5U0xxY0N6X2hvamk1RTIwWE1wajNSaWhzTDZ2NVYtZ1VVLWxyNFJvYUUxWkVMV291VzJXYnI2RkpZUGNBQVhZM3ZCNlpuNWJSVlZNSWZWZ0NoeUtLTURMNnVxXzhyT2pWYUx0YlJiOEhtcklqNlRMU3oxd3M3VE41TzV0NWJfemhhemVDNFUyLUNCYXVXOWlndWQxRnJKNWVybVpwUnFBNVNB?oc=5
+- **Source:** Demócrata
+- **Published:** 2026-12-02T11:17:15+00:00
+
+## EU Sets Strategy for Commercial Fusion Power Plants - Wisevoter
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxPN05GOEZQajVTdUVDTWluSF8ydnVCOXQxZmR4QWlzWHl2dGtuTVlyMmpTQ2VuNDdlNVBxWjhqSnVPY3ZTXzdkWjJYc3NscjFGaVR2MjUtOUtkQm5rX1FMdUlwd0d6QUZvU2RLOVBzQUx2cTdkSDBOZlg3cXo2bHRDS1JPQ1JFZw?oc=5
+- **Source:** Wisevoter
+- **Published:** 2026-12-02T10:50:10+00:00
+
+## Swiss Plasma Model Tests Big Tech's Nuclear Fusion Ambitions - Dosya Haber
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxNVGVFdU9HalBERmdjVktNS29iNmlKTzY2ZHQ3Q0pYdkpRc25POWlzM0Q3UGREaEZQTDRETzFnV1FpLWxVby1KZDlVQ0pHdXB4bzloSUZnSERoYTFnY1ZlS2l4T2I4YTNhSEhsME1SeDVvUng5NHFPVll1NERnVXQ3OWhZbFNBT2dTQVdnekcxZmc4NXk5RTdXUzZoUFRaeDRFMlMyVjNB?oc=5
+- **Source:** Dosya Haber
+- **Published:** 2026-12-02T09:09:25+00:00
+
+## 2D simulations show nanowire arrays boost laser-driven proton-boron alpha yields - Bioengineer.org
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNHVTbXNqVDZscnBhc2Y2c3YxRl9RRlBTTTFTSU9lTEh4ZmRvZzZnNE1UT1N4bnJLVVNEOUVFTGJ5OFVhUF9PZ0dtYmlHVE13Vi1Bb3h4c3RKbmdPMWxrYldKUzdCaXV4UEs3dUtkMENUaTEzbFp2RmdTajZlMWZrNHZHeGxjdVY1aFNKbUZPdmxiSjVWRVBoUFp0cWtWTmY5aExuY25WZlQ?oc=5
+- **Source:** Bioengineer.org
+- **Published:** 2026-12-02T09:00:53+00:00

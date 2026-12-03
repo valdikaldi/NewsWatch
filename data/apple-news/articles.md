@@ -1,8 +1,152 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-02T05:28:23.193056+00:00 · 50 articles_
+_Last updated: 2026-12-03T06:27:28.509824+00:00 · 50 articles_
 
 ---
+
+## Apple faces ₹1,500 crore patent infringement suit over NameDrop feature by StayTouch parent GG Technologies - Storyboard18
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdS1FN05id3JPWDA3U2NXdTc2NXd6RV9YdERjb0Y2anQyUFNFTERFWXFTWm1adEREQzVSSmZONTgyTzgtOXc2WXRJMkk4LWVTN2RjdjdVXy1lMmVHTGZ4VV9hRVJ1TGdtZUszRFFJQTNGVkQzNWZkWS02TmVndXdpTnhxRFVyRVpyU2x4dldvckJkelIwWHg3dFVfcUg0ZzRURmNWdG9hWTk1NE44bzZzTkhMcFduU3F5MERaeEJKdklJRVMzWXZ0TGNWM0QwakdiMHhFNjhVUjhCMWZsNHY2RWlXWVVqcHVucmxnd2NKOHlaY1RzLW5aLWFoTmlMNHB4dE4tQjFvdmdleHfSAYsCQVVfeXFMTXUtRTdOYndyT1gwN1NjV3U3NjV3ekVfWHREY29GNmp0MlBTRUxERVlxU1ptWnREREM1UkpmTjU4Mk84LTl3Nll0STJJOC1lUzdkY3Y3VV8tZTJlR0xmeFVfYUVSdUxnbWVLM0RRSUEzRlZEMzVmZFktNk5lZ3V3aU54cURVckVaclNseHZXb3JCZHpSMFh4N3RVX3FINGc0VEZjVnRvYVk5NTROOG82c05ITHBXblNxeTBEWnhCSnZJSUVTM1l2dExjVjNEMGpHYjB4RTY4VVI4QjFmbDR2NkVpV1lVanB1bnJsZ3djSjh5WmNUcy1uWi1haE5pTDRweHROLUIxb3ZnZXh3?oc=5
+- **Source:** Storyboard18
+- **Published:** 2026-12-03T04:31:01+00:00
+
+## Voya RussellTM Large Cap Value Index Portfolio's Apple Inc(AAPL) Holding History - GuruFocus
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPYTU1QVZKck4zM1FWblJ4S19CZ1hFYmNFZkRGejRlRjBrYUhyX0dpdEZwckpvbUNweUNFXzkzdElXOUhJdUNmNEZNbUxyRjUxRER0UHBTUFVjWHdPcjNqUGR0bENLczk4YTV6LUM4a0NUMV80cjVsME80N1YzVmVIZ3RwbksxVENpc04yOUo1S1dsM3p4UnctQTVoWUlROC1iXzY1NjdvVQ?oc=5
+- **Source:** GuruFocus
+- **Published:** 2026-12-02T23:40:45+00:00
+
+## Apple loses bid to appeal class certification in multibillion-dollar Apple Pay antitrust case - MacDailyNews
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ1o0NXB5SjNRMzAwQlNqM1phbVliUktwdm5ldmx0V21pSXQtUFZsR3hHbXFKamtxM3Z5WDdVN0FHeWZtbVFqeUFPemxOczltanozTXEtMDRKT2NiTzVYLTJ1ZFduYnNaMDh0V3JaSl82MFFuXzgwRFJsVldjdDI3RlUwSTdaNHE5LTNOd1dJUUNHOW1lQ1JRb0hjR2oyX1ozVTBVbFAxVjVVUWxVYTM0TldCcWIyN1gtc0tIcDJYTzlIUDkweDBIME9R0gHPAUFVX3lxTE00cTNnYTRScWpXakNubGpUUTlFNlJxRkdxZHBNVlMwd1diRkdIRW95M2lBRUlLVElEUThXcTNGazRsbG1kSFVyb083WGxTLU9iNUh3ZnpVWnRsaUNQSEpoNV9uMzY2MTRrbW1mR09RWFZPeVAxNWdPMXZ3ZDRsZFBuWTVPdkVDdE5XbHE1YUZkT1pST3FHT0lqOFZ4OEhtNjluWDc2Z0R2X09rQVNZY2RDQ3VKRlg0d0laNnNSdEc1OGRBb0FJdVBxa2tvQjBRbw?oc=5
+- **Source:** MacDailyNews
+- **Published:** 2026-12-02T21:00:36+00:00
+
+## Apple Retailers Face iPhone Duo Repair-Part Shortages as Displays Crack - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE1jZVp0ZzQ0NE9hcjFRdUVDYlRKRzA3OEZ5VFlCMGQyS19Jc2JqelBaeEtlNVNaRFY2WDlJdC1WQWZCWndWZVphTTFtR2oxME50TWlFMDRfb21HX29LOG10TmJ3ejhQdDdSZW0tZ2N3?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-02T20:29:05+00:00
+
+## Apple Faces Shortage of iPhone Duo Screens After Displays Crack - Bloomberg.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTk1fVGNoWXFBY2lFMkdSNmJJMVczaFBtdVBfSW4xU3drZWlTdmRQanJzWUhPM3BPbllQaGlrLTNOMEFEWmRlSXJNYjJfSHR3YkZRVTR2UEVpTS05TXlqUEZUelJHVGNSZzlPVWY0SDE4TGltVkVqSklQOUlSTUlMTW0wWktXZGNVcHBGNVNMMmdGTm81ZEpkV0dkT1N2YTgtTllXZUNXT184MTNiT0NkX0NRbkZDUHJBTVZNbGdfTUVqRnEyTE9UbA?oc=5
+- **Source:** Bloomberg.com
+- **Published:** 2026-12-02T20:23:59+00:00
+
+## Warren Buffett ‘Believed in Apple When Others Didn’t’: Tim Cook, Tech Giant Pay Tribute to Oracle of Omaha - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMzllRGE0OHp2MmNsUXdCcFZnV0M1SUE5WnlwS25BdTU0UWRMbERsWTMyYXlBaWVjcENESEVNTm8yek5sT202bTBzUlJUNi1SRkw5d3hYYWp1RzFGTkd3Y1gyOEtpNFJXMWJadkJyN1VtaHctaEdwektiNURUTmFkS3YyZFNlWllfM2xIVEZpdVZONG90RVJMc1kyMjBDalZWWENuMV9MaUp5NWkxUFZlSEJueEtfaVVLSnJaYTZKX1o5TkZORUVUUTVXQ2FQTUdOUEJmc2hfb2R0MGZReEdyNTBjcnlkMjZ6SHc?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-02T19:53:14+00:00
+
+## Apple wins UK appeal over $502M patent case - AzerNews
+
+- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE05LWRJQWtOLXRseWU4bWF0X2ZQMk9NbmUzOEtidWdJcExfNjU1MWk2VVRjNWpaeFdES2ZVUzd0SmtXUHoxYmN3R2FfN1RVU25OZGd5TQ?oc=5
+- **Source:** AzerNews
+- **Published:** 2026-12-02T18:48:00+00:00
+
+## Apple Stock Is Up 5 Months Straight. Time to Take Profits? - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQdTU3Z04zWEcxUWN3cDlBMFF0MlhSSzlWa3dSZ3JmOFZGMWhMYTFFdnEzYUNtVDVjQkozckJCMTQxODN5NWY4aUctRnVXbHBSVkpxdjNTWkxCTGZ1a2c0LWNLbWdxN193R3lLTWlUN0NMNWMwazRPZ2lYaDhxNG4yYlBmOF9SUFRtWkM3eUtJdmJKemtobmFCb0M1NkVVWm9nMWc?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-02T17:42:00+00:00
+
+## Google Paid Apple to Stay Out of Search, Lawsuit Says - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzJxSHZpYzFlbjRXNWliTjM5UGk1UGt3TGpadE9PTXVENjVqV3pNSTZUTFdqWnJtT3lKalN4bElhWW90ejNmZGszUU11WHBuUmxBYmEyNXg3b1RnUHJERTE2MWJnWkljRlY3bF9NRFZydTQ4SGZVTnBLTTlWY19PS2N4Z2ktM1ZfTllaZVNPODNIMkVBRVMtOEJn?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-02T17:00:00+00:00
+
+## Apple Weighs Selling Hardware Through AI Chatbots, Job Listings Show - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFBJbXZpUzlldFE0ckt2M3B5VFE0NXhJN2VNMW9GQUM5WmZka0ZEZXhPbHRxN2FmaFN1VmpqSGpNN0dMNmpOdm5OYWxpMzNsbXVLUWpVbWhYbVhCRmRRYnY5a0J0cVNNZWtJU1BXWlV2NXJMWTFmX3c?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-02T16:55:00+00:00
+
+## Cherry Coke, Apple And AmEx: How Much You Could Have Made Following Warren Buffett's Biggest Bets - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUjVwSlpPRk9yZzdGbkVmaVBjaUJVU3JKbE9ubDFmY0FRRzF4TTR5YzRsdHIxeDdjSHpsYk1NRWU0UnI1eWdZOHpPR0FzbkN2QmJTc0VUam52ckJqS3F5T1UtT2JMS3VzMFd2WkViNmg0cGNPZHNER1k2RDJOWWdySW55QnQxNkRiNHVOMXV6RWFFb3JmRVEtY2IycmpheUxMdG1JTWJtTlRrT0RiNWl6bXQ1T1NSWkRldVFzZmo0VU0wRk5VVnRRTE44X2hITWJQSE9ScGhqakUzdkk1M1hN?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-02T16:30:44+00:00
+
+## Apple Explores Selling Hardware Through AI Chatbots - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxNRk5CMklqZWFvZmlNSERsRUR6cDRJYjFDTFJ0LVRkTzcxM2dIUHlLcTA5eVFKRXAzVWJ1Z0dZMzFpQnJpcnhuWmlib3NXXzFBVHdzYUJsWjFYVnBDWHdWZ0FRN1JRVlhZZ1JCcFdQcVNNY25udExaUkUwU2dUNzQzRlU0X0haN0hxMENnZ0pwLTZXbnNjRHo5Ui10MktHMXc1Rl90ZGM0cEIwdWQtWFNZ?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-02T16:17:08+00:00
+
+## If You Invested $100 In Apple Stock 10 Years Ago, You Would Have This Much Today - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQakRoWjYzWXdldmxNVEdEWV9EVUV1RHoybm4xSlRZZFdkaTRRNERjRUdhUGFLYzczNDRQbmpEN3N0Z2I1YlFGTlRHTW5aYzJwamJQdk43S0I0aWtIZUdLbFJ4ejlRdmdyUXhnbXFXcHpGcmhvR1JuVEFXblhmeE05NFI5a2c5RUEtVUtXNnE1NDBST1RUVzZWaTJsREpFTTdEYmFKRFpyb0NWMmtuTkNqOTJyQmRBQQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-02T15:30:16+00:00
+
+## Apple Wins UK Supreme Court Appeal Over $502M Patent Fee, Fresh Royalty Review Ordered - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcGkteDBsSGp0SGxyVVYwRnFMRW1XV3d0R0NNU2Y1M09Ec0xLUXdqQUxxTEUxVUFOT0tYM1FzZ0Q4YVREckFfX0o1UldLczZoZV9jU3VrZ2JxWDFMZTVVYXUzSHZvUFpkbnNtSDdmQUU1RWFQV3RiRDBremRmRFozTjZKTkQ3R2JVQVQ3YUY2RnJERDBraElwdkxNRzhGZWctV3JLRjdsQ015cHVmTUhxbEZQSXpsS2t2S1pLenlNQTJacGE0TTQ0Skk0RVdEVGl3bDNfSkFHYTlDcmRxc2c?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-02T13:59:23+00:00
+
+## Apple: The Most Expensive Safe Haven In Big Tech - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2VIdklnTktWUzRYZXdoZk1hOGx5aktZSGRCMDN5LWVyal9PZWdCZGlSTGFiV2RUQi1VcEhvLTg3eGZmRVJvODNxSVhXSjRUOGpHVkZPck1uUmxNLTRUNHBVODV0UXM0S2luUEZ2RUNnSEZMMllqVVBraS04RHU1bjVocVlzdHMtdWNpRW1lTmM3QQ?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-02T13:30:30+00:00
+
+## Apple HomeView Setup: A Practical Guide for iPhone and iPad - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LR1ZYdmpnSlQ5TW5lS0Z5YThDbmVVZnpvYk1jVGwwdF9rUU5wZ0tIZGJGZnVMejBXM3Q4Z0l5bm9iRXo4QUlZWm5oejQ1MWZoTDc3OEg3dnRIM0JOdS1OMnlRVm14UdIBa0FVX3lxTE82UzBacFY1UGZ6YTYzUUhVenA4bVF5NWptRzd2TnpJZlZrdEFTSGllSE1QenNlTU4wVmQyWUEzbUV0Yk1BaU1FX2R2Qi1mTkR1a0NVSmJhalFQUGVMRU5mOUxkbW1UcnBoa2Zv?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-02T12:30:58+00:00
+
+## Apple Wins UK Top Court Case Overturning $502 Million Patent Fee - Bloomberg.com
+
+- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVk0VVhDYmx0NXh5RFd6dE1XdjNVbjFOci1rWFNZNGlXWGNEODZsZVdic1g3TUNZRjlhTWpDdjg5V21VOTZkUi1jclcwMk53QWMwUmlGelJFN3ZaRjJzQkpPQmdoOXBPVDlEWkpNOERwb2xndFFweFlDV25Qd1U2Y1loVmVCUU1IMXVUQ2doaVlpNnpQTzJBTzVUejVKRENHdldtb19xdDlQMHFzdDdjdFNKS3Q?oc=5
+- **Source:** Bloomberg.com
+- **Published:** 2026-12-02T12:23:19+00:00
+
+## Apple overturns $502M UK patent payment order in Optis dispute (AAPL:NASDAQ) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNSUJSSml0MkFtZ2EwSE92Qzk5Q21iOHk5c1RTdWFrU2pPZ04wN1VTYVpESnhTZXFwcWlmaS1HWUJYVTFUUVJhYnBhNnRSLVlWRVRrZy1FLVFfZDQ3SzJPZTBpbzZwcDJKa0tJaHVTNDl4RXRyWTBFUFRPZEhrRGNTY09MMHI4ZmlTeWtjd1NCeG9yNi1HUGkxV1JRa1AtTUFr?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-02T11:39:57+00:00
+
+## StayTouch files ₹1,500 crore patent suit in Bombay High Court against Apple over NameDrop app - Bar and Bench
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGJjNjBVakpocjdNaVdDbTNEVk1HSTFWaURGMnpMWVRKMlJvaVd6OWxTSDZvcnNWVzZVZE1KUDhIcjc3WlNOZG9UTURDV1lJNFc3MUJxSUdyaWZ3MmlVTjh2Ynpkd1ljY1VwTmMtYlF2d3RkUEk1ajhvd0Z3dzNjbUNQS3pmV2JRMVE0YkRmY3hKdWtMT2R3OFdDVW5uTFVUZGZsTG5zaEJBaWMtWTlyQk5SWlFteE1fU0F4UHV5NjVZZ9IBzwFBVV95cUxPNWNvalJ4Q0dTc2VmUlNXMGlQQTJESlpUaV9GMl9PVzcxMkEyYVFHUDNmUFBpYU5IWEdORjM4bDJNMThqcUFHZk9Ic0F3Mng1UFhUbkpSMm9ubjNIZlM0VlJNeVpCMGw1Nk02clJPMTZ0NzNYYW8wcGlMUGJibkFYeHEyV3NvcF9tR090Nkl5VWczbnRKS0lacFRQSFpfeXRRYm12OXdWY2dwY3ZuYkhvbWMtM0t3SnpiUnRKdXdCX3lQNEZ4enFHcDBUd0lVcGM?oc=5
+- **Source:** Bar and Bench
+- **Published:** 2026-12-02T09:30:16+00:00
+
+## Apple Moves to Capture AI Shopping Boom, Seeks to Sell iPhones Through Chatbots and Agents: Report - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmFBVk9HazRwaWVpVUhadW9oSjFmaGZTY0hRWTdTbXhKWTFjMy1Zd2s0ZjY4SWpCS3FMazM1c0JPUzNpbGJ3U041R2QxODktSlpVNGNyWW5RbFVSMWYwZTZ6bGRVOE8wTDFGOVVYVlJwMzgzNEtuYW9kVWgwVFcxNWRXb3VnOWcxR2l6MFp6aThrc1B4ZEsxSEtzVndWLXc5eHNRM3pvYUZDU0d6ekRhYlhSeE1Ud1BMMmY1VTNPclhtYmZrcU1sbmxUMDJ0SDVTU1BnN1FGYlhCa09DZEVSNnYzaw?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-02T08:38:02+00:00
+
+## Key facts: Apple OpenAI Claims; Burry Flags Value; Weighs AI Sales - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTndVbENVemRudWR3UW9UX0RVUnNEVFVlcTR3OU5Wbi00cmNodjhUSWF2dC1ZUV9ZMmRhdUtRWG1WTERRNEkzXzlwSzBTcHZGeDZzV3BUZnlkd01GSWJtYjZhV19ySzFzX0NIVUVXaFIxeUxJbThwRFhNQmloYWVZVHNMWVoyYWNURHNYNW0xbkFIbDkwUDc1MFBDY0dUSGRsTkRmMkRkQ09UQnI2OEY0bVdQWWgzY0FZS0JQQk81MEVoTm8?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-02T08:00:00+00:00
+
+## Apple eyes AI chatbots as a new channel to sell its products - report (AAPL:NASDAQ) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWZrbnl6SXgtWjV3YURtRm5hQktxM01WajdWOTlHWFlaSFFPM1QzUjlpQk5YWHg5M0FKRW9TdVdCNkNwSWZtZHJqT3otRWd0N0cweUU3NktFUE9PUGo0QTNON0lpWEp4al9NLTRxc2tTVmdRTFMzU0tKQk5hNlhNYlhCOWd5SzR0X1FiWHlnU3hoTE9hWjkxdG5ZR1RUa1JQSXZReEpTbE1LeWc?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-02T07:11:24+00:00
+
+## Apple accuses OpenAI of turning former Employees into Insider Threats - Cybersecurity Insiders
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPczZQZlpNVm9oWUxGaFRuakI0Ry1EZjM5cE4zbnBsUjA5bWVfOGJEaTBrMjFiYm1kZ21jclZfa2ZRM3NNdWRtZEl3WnVkUmFudGdIR0RZMFRVb1huUHc0R05BQzVIZ0thaVJmVzdoTjQ3XzBtQ0pqRktGOGUyRDM5QkxVUVRrN3dYeVhNa3J2TDBJV2M3X2JUTnd2YzNKZlVMejlwVDJxN1JNRXdPeWc?oc=5
+- **Source:** Cybersecurity Insiders
+- **Published:** 2026-12-02T06:40:42+00:00
+
+## HSBC rolls out Apple Pay for credit card customers in India - Reuters
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPYks4WXdvdUpEbGpKcl82TjVmU1JHaGJNanAzMmpKUkhXZFBNUEZDSWxCd3hjWkMwb0JwMXA2STlpZVVfY2hILVJibkYzWUh6bHZvUm5ScjlGZ3lpcWVrNDNZUlozR25aaERINmxXSFVySVNjNS1rRDl1cE55bGpOWmY4WktTWlBHUjRzS3RkQjliTFQ2U0JONEdzWS1DNExHV1E?oc=5
+- **Source:** Reuters
+- **Published:** 2026-12-02T06:30:00+00:00
 
 ## Warren Buffett's top 5 Berkshire Hathaway bets in 2026: Apple, Coca-Cola, Alphabet lead $335.5 billion portfolio - ET Now
 
@@ -159,147 +303,3 @@ _Last updated: 2026-12-02T05:28:23.193056+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lZ0Q1THlYT3JyRFpzNmt5N2VJNkl2RkV0MUUxaVRmNGR6WWhCMkFyaHRROFVBbnVsOUxBenI1V3M1ZTRpaW5qSURQVlMxRUgweENhUThTcGQyUQ?oc=5
 - **Source:** Quantisnow
 - **Published:** 2026-12-01T07:12:20+00:00
-
-## Form 4 Apple Inc: Sabih Khan (COO) For: 25 November By Investing.com - Investing.com Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOTS1FZGh1OVFJY0xPeEkzODFEOEF0cGNNM3J2eGtKS1N1MnlyeXVyNkFkd19PVnNSLXpraWVXNVEwbHZBYTVEa3VvMjI1ZGY3X1FMUDM4ejdqVURVNjJzSjlJR0lnY0V3dXNoVnVBV3VFaUJ2ajU4MkJBR1J2VEt2TjUtZ1p6ZmlLWXM0b2E2c25GQV9oY1d3aS1UdDJTUDNITW5YOTFMZi1rM2VR?oc=5
-- **Source:** Investing.com Canada
-- **Published:** 2026-12-01T06:42:08+00:00
-
-## Apple alleges OpenAI stole 481 trade secrets in talent raid (AAPL:NASDAQ) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxPeXExeEN5bWZaS2lRVV9KcjBLOWxobDFzMnNpZjBZVjZTd250SGxHUlQwSzRjNHhpLVhiM29FaHowT3JCbFJ3QWpKZmVfRFUwdG9KU2V6X012WHlkdGtjYURhSGdlWUM4Z0hIbkdubDUwaXNjUWdTVmpTZGJ3d3BQblY2LU1ya1N1THlpU1JIODIwNmFjcmhXRlJRdHFXQQ?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-01T05:00:26+00:00
-
-## OpenAI Says Apple Uses Suits To Curb Employee Movement - Law360
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTJuZldBVmhVVzNBOFFfbGZfTl9kdHJtdFFodnBqWkJlTDByR2Q2MVh5bVlfQTR2cHYtVU9wZGF1STdCNjYxZHNvc2paeE8ycEJQd0QxMHNGX1h1dGMwSGZqVXdPMEo4NENVdTFKczliMzJjTEpfOEROeU9ZT3NDT0ZmdGhzRFRvUXAyRTQteFlVSEtZZi03VUo1YXFBRV83TkZhM2dzX0hJcnZPdUhSU3VIZ3VVd9IBckFVX3lxTE9JamlrcnQzaVJHNVlaTnhkWXUxYXlaMnFUR1NnbkhIaW93cHoweDdxSUlFWEJiaEZwUWRsN21pRHc0VTdXTGJSWGhiOUtsU0tzMU01UE94RjZvc2wwZmx2NUpZLWhJcFpBUHBiTWQ1dnpxZw?oc=5
-- **Source:** Law360
-- **Published:** 2026-12-01T04:02:07+00:00
-
-## Apple Alleges 481 Secrets Stolen by OpenAI Are ‘Tip’ of Iceberg - Bloomberg.com
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPOE9WRnNvT1hjWFVYZnYtOGhnLTdHLWpvTUNacC1kWkhPV0Q1bGdvRDRMcDRNdWhldmFoTGVNNXBRNVhwVllaTTVHcktDcXhoMXQ2eXVTVjJxaTlhMHpGVHFIYXkyTHZqZjJMMlVsd3k0QjdfSkkzeWdadlQ0UDQ2UmhHTWtMQlVQWjd2bEFGYkhyNmUyczV4Ym5NTVFEWFk5LVNMTkM2S1dUdkFTTUI4aWhR?oc=5
-- **Source:** Bloomberg.com
-- **Published:** 2026-12-01T00:51:00+00:00
-
-## Michael Burry Shorts Apple, Costco, JPMorgan and Seven Other Blue Chips in 'Generals' Bet - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFBNWHNKSG5yWV83Y0dUMmY2NE82YnBfemZKNmJ2SXpjVHplSGRmYUJSUzQ5eElZc3hMdEVncUgtWFpJQ2Z3Y3VZT1JjVkl6aEQ2MEw0WGhDMUdqSWJHSUdWdXB0a1oyWU1saFhScnlqRlFXWllvU1E?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-01T00:25:00+00:00
-
-## Contempt for Violating an Injunction's "Spirit": Apple v. Epic and the 1885 Molitor Patent Case - Patently-O
-
-- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3IwNGNHWVJLWW1PaE55akRWaktEdjJaUDltQ1dKeUlDVEZOaUpmdFBhcGppM1dhOGVaZmg0VlZneFg5MThUbEVEQmJxUktkVjRUcndHUXVXajdwTk5VN3BqTkI0TEIzdFJQRTk5dnNfRzNKUWhjb0Z5bGdrc28wZFd4Qko2VUE2ME9URlZWU1dyblpqSFlWODVqLUtNdnBReVB2V2pfNkxGN1NjX3VVZktodGdMOG54Y2tXZTFIaEcybXNDRzU1clh1MzY?oc=5
-- **Source:** Patently-O
-- **Published:** 2026-12-01T00:17:00+00:00
-
-## Form 4 Apple Inc: Sabih Khan (COO) For: 25 November By Investing.com - Investing.com South Africa
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUY4bFY5ZDdibG00TEtNOV95UDdtX09wWnotSGhXbXhRYzdYalpuVWNTTHVvYTVET0FoT3VGZDRreE1DOEVYR1ZrU09XenZwdHJwTzFCNGhlUUF6d19wdDNJN2lCbWpaekZWNTVkYTRPLXg3ZGVqNVZhclBvZjg5SXJGM0VnblF0NzdzQlNMWTdiYjdrZ2lpZmoteGJESzBMNld2MnNkb1kzYXFP?oc=5
-- **Source:** Investing.com South Africa
-- **Published:** 2026-12-01T00:09:23+00:00
-
-## Here's Why Michael Burry Bet Against Apple, Costco and 8 Other Stocks - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxNRi1peWNyXzBXS3g4aVRwdjJpRzZkTTBYX2pydzFsLUVuTm0wdFQzdEwtZmxhSVFCTHVGb1JIUVUyVGlpalo2STRBUTl3UjNjeDNVU2xCeVhLVnhlcVJUVmRpMjY5THEtQXh0N2J5NjJEWFYzN01oNFp6R2ZaejdDMlpvRUduUUV2amxPeDBDVEotTmRDOUJVRE5panVQS2FieWtvS2tUMFlWam04UERIcG1zUDk5eE5sQmR3bDk4LUFhWTI0dFlkdl9GVzVQdw?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-01T00:01:07+00:00
-
-## Apple (AAPL) COO Sabih Khan sold shares on Nov. 25 and again on Nov. 27. - Stock Titan
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0s4SVBLMDZLT2RKR0dkMGVTZy1lQl84RDdlQVM5Z1RWQlY2aUFDemxadkZkOWFOOVFNbWlCOUFfUEplbXMtdV93ZE5zVk4tZ0dVbFRCWmJLOWlVTjVxMjhPQk5ocXlzdW42MnYzNzZwYjZHaFlGU1FHbGZ5elpDbXA4M2Y1VWtZQ2dkOGJZeHg5RWJEcHJmb0JHMlZxbmFraldFamZB?oc=5
-- **Source:** Stock Titan
-- **Published:** 2026-11-30T23:31:15+00:00
-
-## What’s Next for Apple (NASDAQ:AAPL) As AI Competition Heats Up? - Kalkine Media
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGduQWljTktNOVVValZSdXJidVUzU2hYb09lOVY0bnlHSE01UUY5UkkxNjFXRUtpM1doZnVUWDFKamhOU2hoNVRHTGZhM2FyLUx2V3RvSy0xWTdyaEtwWGVGd185S3gyN0FiZzRRbDJON25qd0NiYTVnUVoyeXBWWVFOcm1BQlotUlpCcXlTYjVZZEV6ajY2VGFLOS1EYm5Mcjczek9rVQ?oc=5
-- **Source:** Kalkine Media
-- **Published:** 2026-11-30T23:22:00+00:00
-
-## AAPL: Apple defined, key history, primary product lineup - 9to5Mac
-
-- **URL:** https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YT25nRDV2WDBrbkJNcGEtUTVaMXUwRUZiQjFPWURPanYxM0RaRE9yblZHZFJMbmpWT2FmaXhCanlyWFNwM2ZF?oc=5
-- **Source:** 9to5Mac
-- **Published:** 2026-11-30T23:18:38+00:00
-
-## Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzdEVVVvNDVLX3ZMSEdCSWdSWE44bFBtY2hLOHAwMkNpRDdES29CcjV5RVFaenlEUUVoLV9HZGFHaGFWMHpvRGlUZHpkNnJFeWJxVUpXaHlHMWMyUnpEdHBEMk1tRmZPVVZpa3YtVklFczZfVEVQeGNwM2VNYXhSUGU1NlVxNkZ2ZHVSMGtIWFBRNl83MDBSeA?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-11-30T22:45:14+00:00
-
-## Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other 'Safe' Stocks He Calls the 'Generals' - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWZuS19HM1lJb3Z6RHBDR1JwRzZiV0h1cXNtbUpZb0pLNzU4OTdpUlJHTjc5bVA1Z21wOUZ6d1ZLTTNVTDRfaTNRNkgxYVFLSXVpazRtXy1JdE1tV3htR1NyblVGYzNRSTBJNmlydFVVN3p0RlI5MmJBWGhXbTE1SnhDekl5bzhHcml2cThaX2g1c0t4ZGxrc1BPZ25QTG8zS0t0NHJn?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-11-30T21:01:56+00:00
-
-## EXCLUSIVE: Ryan Detrick Picks Favorite Magnificent Seven Stock for 2027 – ‘Become More of a Defensive Play’ - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbjlwMk9LYVdXay16SndBWVRfcUFRdERZR0tlWHNHZUZDU3Z0OW5VQlQyMDd0N3g3bFFxcmxiMmNGUHZxdGdhb2ZQc0lmdzNvenBIa2lwX29jajl0bzRUTGZfZEVWVVZvNVpFVlZvX0RDRlRYVE9pOG0tY0F1UkMxZmtJQ21nWWlSOWhrMXRNY3JVWEJ1SHNjT3U0bllOSWoxT0ZlZ3MtZmU0YWxaZy1jVlA0Y2l0UnV6cnpkR3JJNVhfeG5RS2xFUTYyR0NuWl9CN1A5b2dpdi1GU0NFY1M3cVI4NGExY1JWU0dzSFFn?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-11-30T20:31:45+00:00
-
-## Form 4 Apple Inc For: 30 November By Investing.com - Investing.com South Africa
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFlYVENvSE52UGNaa2psQWJ2MVVaU1FoRzVWc3RXRzMxSnBIZFpIUmpxUExMa3RIOWZhLTRfWmFDODJvSnBfZlJabUVtc3otZk8yQ0dXVkczRWd5M2xtWXo0TVdrNmtzcDl5VjJDODI3T0IyS0RQODFwV1JhemN5SHAyOVgyeDJUQWtocWpSMDFfVTNucVlnXw?oc=5
-- **Source:** Investing.com South Africa
-- **Published:** 2026-11-30T19:14:18+00:00
-
-## AAPL vs GOOGL - Quantisnow
-
-- **URL:** https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zd2ZENzY3U183Rll3T09GZVRRMWtVa2Q0b2FxQUpXd2VjMXVoazJ2c1Rza1I5TGFwRUdLcThrNEN1LUh1Y2tzMDRMVXZJUzJnU3NXcFF0aVdvMFZU?oc=5
-- **Source:** Quantisnow
-- **Published:** 2026-11-30T18:08:39+00:00
-
-## Apple Teams Up With News Publishers to Improve Siri AI Responses - Bloomberg.com
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEdTQVV1VUFFZUtiU0h4YUVwaUFqMXZucHZDQmZUelNIZGg5MHg0Mm8xMUVZRmwwNDEyNFdwMEVjZUtkLXZaclYyOVM5RjVZZ045YkduOWJ4c2U0M1M0em5qNERIZ2pqM1d0MjUtRy05WnFOVDN5cG52OHdtSzRNel9FZE9Gd29tUjRPQ2N2NndUUkFPdGgzeVhhZk9ockxlMGE1VjlmTVBoVVhuNllKamVwQ3I4dw?oc=5
-- **Source:** Bloomberg.com
-- **Published:** 2026-11-30T16:48:33+00:00
-
-## Apple iPhone Duo lead time increases, JPMorgan finds (AAPL:NASDAQ) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDFhTl9tOHN1LWxfSXc1c3U0a3FpWENnanFFNDFld3Q1ME43MlFwZUY3Y1BCeEEyMTZmc3JBSWxhZUFXTnhLN29CdmJvenF2WnpvYU1FaVc2RXhZbEJDT2VCaUNwMXBzQWNfUWVkckxWaUFyUFNER2VpM3RDdmFBOF9KalJsQ0ZBb256ZUJNTV9JRE0?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-11-30T16:42:59+00:00
-
-## Apple partners with array of news agencies to provide content for Siri AI - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNOURmMHNXUlY4ZkJjamljVElvR3F3bVMzem5RSG9COVVweVFGSDd5VTREeWctX2VLN21VUlZuOWNVSE4zVDVmbkNCM1MzTS11RVZlelJKZ0hyYWI3WnNqbWxfcy1rVmk0RnZZVnlvaENnZU5CWHdSRjdSdHNheURlYjk0MURkZjFrb3FGZGNGdkNRWjZ6WGZyU2RSUkEtbmRtYTA4bTdNQlpvdEtJRU5kMw?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-11-30T16:39:10+00:00
-
-## Apple taps news publishers to power responses from Siri AI - Reuters
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlVnVzJMUkRoRkM5VFVBYWxSMGFNa2hlU0NTeDNxMzlNSHV6VWJoZHRDYnhneTE2NlNtNDlIS0NaN2lNN2RvOTJ2WGhIZ3l3RVF2dkt0bzQwWE15SENqMDc0SmYzcDhaTVYxNVRpMFp4YzcyX095dmFYcHdzMmdQV1U4SEJRTGhrZHMxUXZDN19TVEVZcmRkWFQyTTVGMy1tSUZPSUhCaDc4dTNLbWhtSg?oc=5
-- **Source:** Reuters
-- **Published:** 2026-11-30T15:38:53+00:00
-
-## Apple Inc: Partnerships Allow Siri AI to Refe - Moomoo
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUtoZ2M2VDlXbXpnMkxqXzJoQ094QXhmeWp1NmdCNWtaWkZETkJVMnNkSXFJd3hVSHdHNmVDcjVfcnBETDRBem1HRXZjR012MnFKV3JJZWw5bG1meW0waFV6eHNrYjN2THo4R1RuY2N1eEJ0ckkxM0ZBMDl6SExfbUVBNDI2alAwbWFlNE4yMkxuSmd2Wmd2WHpZd0haZjd5TUJ0UzlXNA?oc=5
-- **Source:** Moomoo
-- **Published:** 2026-11-30T14:22:53+00:00
-
-## Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag - Bloomberg.com
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3R0TFNRcVkxV0ZQSXRLZVhfWGN4VTdJNy13aXJWeWhyRkV1SVlSM3RGUHVDVEZMTi1HTlNMT3FpUm5talI0V0o3enVQLURxUFlBT0lLY245elI3ZFlFVzRzVzFSeGdRcXllX3dPaDRsME1xZF9Qby1sQnZJbzdxMlpCYWRjRFgyb3F3SmdQcDZEVTV1MEFlZ2MzbkpDeTdwZkNyTGk0ZGJXdlM3TTB2TQ?oc=5
-- **Source:** Bloomberg.com
-- **Published:** 2026-11-30T13:51:07+00:00
-
-## Apple expands Product (RED) portfolio with HomePod mini 2, Apple Watch, more (AAPL:NASDAQ) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPR1pIQmJDYkRicmozempiU1NwQVVEZ25OZDVwWF9kMUxad3NPZHdZM1dCbmV0UEVrT0lVMXBEVV9JRmZEUFNUdG81RWtNVWplLUdmWllldkhPS0VIcW9VdmotSE5iTWp5TjYzcVZGZTRRcDFLQ043dFdVRFc0VWxLVEVTRUZkSnhPekIxM0xFVkZ6UmdqbW1NVEZzUmpMZDRRNmpUUXB1SnJ2TTZXSHFz?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-11-30T13:28:41+00:00
-
-## Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next? - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTVRUi1uRUpDdXVLZEJ2NWxpbWFZRVg3SFVWXzlFczNueVFzOXpKWThaSnI3aHRJLWJ2Sk1aS1lSMWVNUUpudV83NjN5RDZ2c1pWMmZCZ1hjRXY2YkFLTFRzYzY0bnZPNnVhTU1ZNFRFcFMzejJiWVp3ZWMyTUNEdkZhZ2lNZjRMVUpDSzNQd2Z5YlBCV04w?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-11-30T12:56:21+00:00
