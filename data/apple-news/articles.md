@@ -1,8 +1,74 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-05T00:42:14.659831+00:00 · 50 articles_
+_Last updated: 2026-12-05T12:59:18.602862+00:00 · 50 articles_
 
 ---
+
+## Tim Cook Schedule & whereabouts - finance.biggo.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZHl4OG9LRndmcE1Ob0h2UkJ5VHIwWGJHUTV5MmJKamRZOEZjZDM2YjZMVHFCUTJRNnZJUWUtZWZ1R3FHbkdiNi1YQ1FINHc3cEhpNEVPM3piUjlHd0J4cDd2TWY?oc=5
+- **Source:** finance.biggo.com
+- **Published:** 2026-12-05T10:49:28+00:00
+
+## Apple stock: UK Supreme Court orders fresh patent fee review - AD HOC NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxQN3pvbDdQN0t5a2NrNGhEdVdvbkZHQzdOT0Y3UnVVNXY0U2xjU3dTaTdqMnhHU1pCQWYyWnJMLVdOMEd3a2R5b3RxOHQ0WXdQdkJZbmpQYlVRYWZTNy1wNzJaZWoySU1hczU4RUpQX1NvQXFmb0J0dnFvRWxMOUdEOXg5X2hzRm9TaFI1ZHNwUFQxemRyRGF2UVB0UC1Hck9QS200WXZvLUZ6NGItazgyOUlmbDYtRHNFUGNydFItVQ?oc=5
+- **Source:** AD HOC NEWS
+- **Published:** 2026-12-05T09:30:08+00:00
+
+## Bill Gates Warns AI Poses Unprecedented Risks - Apple (NASDAQ:AAPL), Microsoft (NASDAQ:MSFT) - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVVZM0dIX09Xcjh6bko0Mk5CN1prOVlINDlNMWZtcF9uaEN4WkxvbnZlejk3c296RzBsZUZkc3Q3U1FzQ1RPaER1Vm4tTEM1ejZJSWFGR0pseV9BdWxia1NSb2E2TlhnQTBjTEZ1VWEwcVNGRXN5WVpnRDRtUVNJQlVWeGxDVGpwV1lOeTQwSE1CclVFZXRrNThGb3dsOWhXckNLV2dn?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-05T08:43:19+00:00
+
+## TSMC, Trump report inconsistent investment figures in Arizona fab - Taiwan News
+
+- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dTg4NjhCb1hPMkE3ZGc5Tmhhc3cwQnE5TDFFYzIyNzJQMDVkVjhDTUJsOUR4WVJLTEp4YVpWUXpIdEhLc3FtY0VZY2RfUFlfV2ZOeEFFV3U?oc=5
+- **Source:** Taiwan News
+- **Published:** 2026-12-05T06:37:00+00:00
+
+## Apple-led technology alliance: 7 major companies push for updated encryption and data protection standards - صوت الإمارات
+
+- **URL:** https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeTJSWkJZTXBkT2NWV3Z4NmMtTHQ1X052dklGNU9pVnhTWnRMS3VxZjdYc3hTbXlZSzZEd2dyd0RHRXRwbHRiLUQyU1BwN2ZObUJqQWgycmdRbGNNSU9QWVFzUnZmYUpUTUx5V2FvZmdhT2NMbzN1blRwRHpQTjNQbElVdERMWkJWUENvemU1TURRLWtFQjROZnRldUttREd4dFB3RGZJZ21ZVk8xRzFqb3RsY1JXdFVoLWxtOGs2SjhpdnJhTEFEeVlFQVFwckRYR2J3YVVRazRPTDB6RThOVVd5SWRmNnhpY1Fic2FQcGFtNUU3WnBTNFlONVg5Zw?oc=5
+- **Source:** صوت الإمارات
+- **Published:** 2026-12-05T05:46:13+00:00
+
+## Apple is nearing a new generation of its processors... the M7, expected in 2027 - صوت الإمارات
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAJBVV95cUxOMk1wRTlXcjdvcEFtRWxBZV83bU5ieWtxYlZKVjBCVGZHZ3NsTHhMQlJEVDJDOGlnUVZId2xPYzFQWVVSY2NYdTBSbklyWldld3Y2ZXNaZXVCMVdWa0FYYmhhRGdtd0sxV2VpNWFkNm5Pd2VZNGF4QTAteF85cm9lMVBNdkw2djh6TW1CMzNDVEFiSHRFWkNCYi1LV2tyeDVHWUlSbk9ibEk4T3NtUGxDR1JNT0VwUDBjbHhodWJ6aXVpNEMzcnVfbUt6ZEFoeTJ1MnhCUy1hZzVwaFN3ZGdTSUlobVV4TkRkV20zSzduM2U2bmljcDl1YUVzaklwcUJZZjNaS1BkU0NtMGJCQ1VCcWdXUlhZd2JCTUxwX0dzNWZWbzU5c0tfYQ?oc=5
+- **Source:** صوت الإمارات
+- **Published:** 2026-12-05T05:41:02+00:00
+
+## Tesla Futures Margins - CME Group
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFB5TVIwaXh0dC1DcURnNnZGbjFuSFgxVDNjOVBCOTQ5MHM5YUJvU09YVU5fSEd5Umo4cmZWUjNwSG9OUjlKZnpBRDdHLWRyRm5NVElmLUhlVGFDZHVvSUhpbDZ2VXEwZ2VQTVZRbUtHQ3B3YVhaWUl6dlRUYXdyZw?oc=5
+- **Source:** CME Group
+- **Published:** 2026-12-05T04:18:52+00:00
+
+## Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmtuaEFpbWlIREhfVzU5NGl2dWFqam94MUptcFRIdWUxbG5yMkxxOHNPX3NZdWxlTUZmczZfN1ZqN245OGxHTnlUWHQ4QkZhY0VPYUVSMDZ3azJxcldxMlh3YWtXX093THpJcDdVMUxrUWFHekdhVHE2VTRSdE9fc0wxOVVWREF2WWVV?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-05T03:28:11+00:00
+
+## Meta Could Build an iPhone and Samsung Rival as AI Push Revives Smartwatches and Other Shelved Gadgets - www.techtimes.co.uk
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxQanBWTHBDYUdKMGJ4RXFZSkQxZ0tKejhjVUQxTHBKSC1LcTg0MEI5c2hITVkxajdCaHhEQ1ZjdU9sTjhYaThUeE1qV0szUHhhWjhZOE5hWHFTOXNZYnI2TXJHMkNSb3FpOFZPZmtGWUFTMVo3Uzg4SnpHbi0zejVTRG5FMWUwbGc?oc=5
+- **Source:** www.techtimes.co.uk
+- **Published:** 2026-12-05T03:26:33+00:00
+
+## Could Your Browser's Encryption Be at Risk? Google, Mozilla Accelerate Security Changes After NSA Warning - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVFwdXVDeDI3cjdRNzVXNGpKQzlpN1pkVjluSnZCVFZKamhTSmpWckliNmtpTURkVU1JOWtpUFRoaWFUODgyTHZfM1FWUmxiVkRjdXRDbmJNNGpFeVlzMjd3aGdBTDVYX2llaEpXa2s4MUV6b3hzLUtlNnAwOWZOeTI1LWhQRHp6dWIzVkJ4TVQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-05T02:51:48+00:00
+
+## TSMC to invest $100B more in US chip infrastructure - SiliconANGLE
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXhVdFVfU2l2bGJsRzlCYS1WMGJwTGxZZXFmWTRGelIwYXlWSXVWSzJtd3hQNTQ5b19qR2hQMGlrcHdSdWthZ3FlbXAxbmlabGZPOVQ3YmlXbk8xU2VRMWU0MWI0QXQzc3hWc1ZDWTdvcmhNbURXN3VoMmJwcU8ydWJOYmNtc1Z2a3NsRDR2bjVzckx2?oc=5
+- **Source:** SiliconANGLE
+- **Published:** 2026-12-05T01:40:00+00:00
 
 ## GHM Stock News Today: Latest Updates & Live Price | MEXC - MEXC
 
@@ -237,69 +303,3 @@ _Last updated: 2026-12-05T00:42:14.659831+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE1ZRFRNMlJGOVhRZW1aNDNGbGV5S1lJQWlaT2FNR1hVR3g1YnlURWhmb1pfMVRXZUp0RnpEMlZCZlI0djNOUmRwNktiamRXUmFFMWN1NTJ3OFBCd2tkZGdzbWxsWnRIUThnYlR4NGw0QVJsd9IBckFVX3lxTE1ZRFRNMlJGOVhRZW1aNDNGbGV5S1lJQWlaT2FNR1hVR3g1YnlURWhmb1pfMVRXZUp0RnpEMlZCZlI0djNOUmRwNktiamRXUmFFMWN1NTJ3OFBCd2tkZGdzbWxsWnRIUThnYlR4NGw0QVJsdw?oc=5
 - **Source:** AppleMagazine
 - **Published:** 2026-12-03T17:29:24+00:00
-
-## Score a $25 Gift Card at Jewelry Retailer Gorjana When You Pay Using Apple Pay - MacTrast
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNcXloQnBIOVNJZENMMHlKcGV5Y2s3a2dNemZDU3RMRkJGMWw0OGh4SUtPRXhJNGFEeEdURmh5bTZZdUE2d0VORzNjTmFKWlJmbVotVFowNnh4Sklhd0hVUVY3dmVuVE1qdUkxQlFGZ1hmclpMbmY4bWhnN0ZET1FheVEzRzBMOG14dDhZbzYtSUFSUVlxaTctTjd30gGfAUFVX3lxTE9Ga1Y5U0ZoYTlpaHZpSHYtdzVxNE5JdWRqZVVIem9SR0d5SUR4eGNKRHJjV0tmS2p3akpQUTNFeWpNTHlRUzBGUUdCdDRnLTFUb0hYOTRhV3UzMldKMktLLWZmaTl4eVprUnowS1pTZFFtYzRlMEFWQkVPTHhuc0xyWHNuVFY5ZEcwR1JreFR6aTBab0ViYlh3ZnZ0WVJOYw?oc=5
-- **Source:** MacTrast
-- **Published:** 2026-12-03T17:14:12+00:00
-
-## Anthropic, Apple Join Call to Overhaul Encryption on AI Risk - Bloomberg.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5
-- **Source:** Bloomberg.com
-- **Published:** 2026-12-03T16:42:13+00:00
-
-## Meta Says ‘One-Sided Rivalry’ With Apple Is Thawing Amid AI Challenges - Bloomberg.com
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxORURjRmIwZWhpVm9haXBBWU15RTAzTUpZdEtldkpBRlN6VkVnWjBzc3V4clVnQlpFc1VOTWJlSEhCcG5pWkJrTzlGMUJBd2VsRnZoSG55QW8yNnZBWmd6ODhyU2c1NHR6ODZLR0s3WmFKOEcxSldYNGtKODhCSFZTNmFrQ2R1anFleklhZWtXUzB0eEdWSGZsenh6cFc1MFZVR2NzNGxnMUtPR1p2TVIyRlpQd3NXM1QtY09fSWFqZDRMVDFac2xn?oc=5
-- **Source:** Bloomberg.com
-- **Published:** 2026-12-03T16:25:46+00:00
-
-## Apple Is Facing Another ‘Crackgate.’ Is Its $5 Trillion Valuation Beginning to Crack, Too? - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxNSjdSQzc3LURvaFVmSEZBTXgwSjN3UXN3N2tjenJQd29DTUZ3Z2tPT25Ddlo2OGJQclA4bDFTRkJRS0hsZmhPZVFxTnM4VE9XSms1YVJORFI2aDZNcFJEb05fM1dYakRkSVlOcEZ0dElhckFxRW95UlFoYjN3SGE0Y01ueEVQRm1IMm5MdXVxVmwyN2NPQkxTakh3dkdVa3VyWEthUExaWWYtQ0pJN2N4UEVwODJBYkFhSTAzNGc2bTNDeWZwZmJJ?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-03T16:15:00+00:00
-
-## Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOWThTblZPblFnS0RsOTBWbUhqMVJGSWZ4VU1hRGFocU5XUVMyV3VuNTZEYW4wTTN3U1B0OEFYUnFXVXp0UTl4ZHdZbzVWMi14TFNqNnkxMElCb0wwREpEd3lVMFRGcUNsTlYyX1A0NnJCaVp6QmFRRW1kVjF6QkZoMXFkR3dlSTByRDEzODhqdUtxbTBoVXA3MHdCcDA?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-03T15:19:28+00:00
-
-## Micron Technology Inc Stock (MU) Moved Up by 4.00% on Dec 3: A Full Analysis - TradingKey
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQk9sX01fWS02VVNiekVoNmRlWXFEYzBpQUpabzIydXhtc1VxUUlEXzNPdC1kQlF4YXRLeUZhdDNnZy01bEtGSklkVTYzZ1E4ZW1HNWJxdGxMaXJhRktING1hZnczOGhhSjJEb1N3dEtjVlBScjVJM2tMMGtlUHhjNE9KbFJRTGZq?oc=5
-- **Source:** TradingKey
-- **Published:** 2026-12-03T15:15:29+00:00
-
-## 2026 App Store Award Winners: Apple Names Its Best Apps and Games - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vVHhXMXA3WFBYaWE5MktTZ0hIUGpIWnVyVENHSi04dExnamlGaXIyOExFWlRCRU9Zcjk1UTdGdVIyRUtEZkxMZlNfbWdWZW9tQUppbUNxdDZjcktGWENqNldCcUdvd9IBa0FVX3lxTE02bEtwVm9GMjhNT0NWY00wLWhhWkJodm9oTkF6TzNzTk1BZS05dUFzSGtXMlNGZjhoVzF2ejFYYXVYNGJFa21oTHM5NlJVWWVkQ19ya2JjN1dqb1BldVRUVGc2UzhFNTNEZDlj?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-03T15:12:47+00:00
-
-## Apple stock: shares slip 1.59% below Wednesday's Xetra close - AD HOC NEWS
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxQbWVHcDVNWUlKanJuSWxiUUtsWHhVdjRvNHNFbUFFYy1JSkN5OWdwcm5qV1RsSnpvWDk0MWtGdU1NanBCUkZaM28zT2ZORjVCNXJvZTlJRkRPWGJWcVhSMlhtejRaR3ZWa2RQakJnaHlUYThvU3ozQ1NGUUpmTDI3eldBNkh0S0dlTTdlSVZoclpUOXM4ODMyQkRuR3JfTGJyQllWTTdRNDNpaEN5cUlJOUhYXzJwSDFNNVNCSDdB?oc=5
-- **Source:** AD HOC NEWS
-- **Published:** 2026-12-03T15:12:40+00:00
-
-## Apple Watch Shipments Fall 8% in New Smartwatch Market Report - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE9tMWJfaTdjUGRXOE5ERW9CX3NCeXExUFo0Qml0d3lSMHpqWTM3eGlfb3RqRzFkRGt2SXFidUZyR184Y3Z3ZjlFT2N5VDZyLVB1VmIxX1NaLVkxWUNkeHVJVWsyaHhLaFNXLS1kNNIBbEFVX3lxTE9tMWJfaTdjUGRXOE5ERW9CX3NCeXExUFo0Qml0d3lSMHpqWTM3eGlfb3RqRzFkRGt2SXFidUZyR184Y3Z3ZjlFT2N5VDZyLVB1VmIxX1NaLVkxWUNkeHVJVWsyaHhLaFNXLS1kNA?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-03T15:11:08+00:00
-
-## Can MP's Strategic Partnerships Fuel Its Rare Earth Ambitions? - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2xkTnQ3Y29PUFhWb1A1SDljaGNneW8tQXM3Nm1Na0lfZzRMNU8xU2hpYXJTZUszbHZDckRNcTVOYlBKOGhiOWxSaWp5OEpjWVhYUWFFOEp6NzBHazZPY3V2elpXMU5kbGxxcFFvVHhkUjVWU2tlOWhzV2RlRzR0OFZ0Y1pGQU1EX25aaUVxZ09rSGtJUEhhdnhWUTRGeU14VGRmXzhrMk1VQ1pqUV81UWZuYTlVVmti?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-03T15:10:00+00:00
-
-## Qtonic Quantum Corp Adds Retired General Who Helped Run the... - Quantisnow
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHlldy03b0haSzN1TzIzM1pab0NGd0NoSFhVRlBNQVNXdjFpX09YVnRsM2pnM1RHYXd4TDg2eHpMSi1KZ2NiVjRjam5tTFdGdUppWWdDWDFDNDJwdnhMV0FpbUhNODA3Qkc1QlN5U2V4UlJHdG42a3dMbURBcmUtR256cnc1ZDk1b281N1UtdzNEcWtZV01xSWdJOFd3bzA?oc=5
-- **Source:** Quantisnow
-- **Published:** 2026-12-03T15:04:48+00:00
