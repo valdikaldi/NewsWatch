@@ -1,5 +1,278 @@
 [
   {
+    "id": "54474674c18d",
+    "title": "Post-quantum certificate changes coming to Microsoft Edge - Windows Blog",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmV5bEF5LWNHb2hMOG9hQlpyWHc0LUtyc3dWdG85U2t5aWx5YXlDV1NXT1hTay1NMVJVT3NabjBEYVNBOEFNaWtHLVFsUDk1ZlhuLTZ2VzIwQ1cxYUFFRVVFc3M5aTliN0QtNWFlYjF6NnZCOVdSZDhjTXBtX3VCOHBoaWt5STYtbWtjMjlLdnZJWGMzMU1JX1dsTFZuaE9qeGtydTQ5Umk?oc=5",
+    "source": "Windows Blog",
+    "published": "2026-12-05T00:30:16+00:00"
+  },
+  {
+    "id": "71361eced6de",
+    "title": "Researchers Detail Three Zero-Click Data Theft Paths in Microsoft 365 Copilot - CDO Magazine",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmJwRXlHSDlFdW9HOGJZdTNGanp2a3RKdEhMMVptdVU1YV9pYm5yc2p4YktUWHlWUTFud2V3X3JnOHUxU3ZTaDJ0SEc3OW0ydDc5emx5TmNLdmdxZUllR1JUXzVXQWdUTjZScng3Q1FOWVJPN0NHcE1reklLUDRmQnpkRWg5Ui1uelFKN210NEV1WUFuUUdsWllEdzdYc2Y3Y295UmN5OS1LX2hvU2Y3Sw?oc=5",
+    "source": "CDO Magazine",
+    "published": "2026-12-04T23:48:00+00:00"
+  },
+  {
+    "id": "e77b2fb55285",
+    "title": "Legal aid groups try out AI with help from Microsoft - The Wenatchee World",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTjNncC10RFNTQ0FDWkEwY2JISnMtQkprNVVjQ1lWa1FZTkF5UEhhUTJYLV9XTVVpdW5pdzh4bVl2bVNna2Qtb1E3cnhuLTJqVVc0Z0Nya0lnX3YwTE94cGttWF9KQTVWcGRPRndxX2ZUWGFpRXNxV01MUVZLbWpzQnoyTWYxN0JrVVNJZmdHU2JNWDFCTHlKOGlNeXI2aElaUXc1MHhLenZtSFd6ZU5RQXRIMFNxUGd0YmlRcm1JRTEyRm5GT2hBV3ZXS0hTWF9DbzRuTXZ5azVuVXBHZmY5QkNn?oc=5",
+    "source": "The Wenatchee World",
+    "published": "2026-12-04T23:27:31+00:00"
+  },
+  {
+    "id": "d35a27065121",
+    "title": "Microsoft study finds LLMs struggle to spot their own mistakes - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXN2RTUDVUWHRVMU0yZzlGeUxCSGgxLVYwMGhtZ1drLTF0U1QyczhlbHpXNkJjNnZEVUJMbm1kOWhaWWFIME1OZ1g2RmNwQ0F0YXhtanhIdzU3Y3JUWkdVcFRGX2JMSHZxSjNVNG43MWVYbW9iUlRn?oc=5",
+    "source": "Crypto Briefing",
+    "published": "2026-12-04T23:08:17+00:00"
+  },
+  {
+    "id": "9f94f45ffe68",
+    "title": "News | Trump signs energy permitting bill into law; Huang hearings raise export control questions; Microsoft plans large Colorado data campus - CoStar",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQkg3a3F3TFJJbzBqUFpmdWs2bmdkMlUyOEFBeFVveW51ZWJ3ZzZ6MDZVY3ktUkJYbXF1U0NMUHFHbXhESWpsZzNSNGxsOGtIa192eXY0RTVBaFZmMTFNT3FMS2o0STdnaFdfM0IzYXBPeFRldHlzenZPYVlHVGtlaFo1TFNnS0k5SW05NHdTV0pwLWt5UUkzdDFjU1drSjJYMDdZQWxvTHdHSHlKMnVmbjdQV2JsQXVTbS1HbFhqME15alVpY1hfa1ZsdzBMRW4wWDJtVw?oc=5",
+    "source": "CoStar",
+    "published": "2026-12-04T23:04:12+00:00"
+  },
+  {
+    "id": "0c75d0ed901c",
+    "title": "Vineland, New Jersey residents sue DataOne, Nebius and Microsoft over data center noise - 6abc Philadelphia",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd09EZXJhU25DLU01Y21CS2lvcTVxMXU4SlJ0bTc1MjNzdk9XNU9ZU2xGNWYwZXllNTVEWFNsMDlLd1FRUndBMXE2bE5qMDFqS1hHQTUzcVlvdUdabDhJU2EtazlQNjUwNkk1dTM2YVJjNU5aZjA0RElrcGdhd2xBNVNvaEVxQmpnbzR4TEJ6am9hQlZLckk0WUR3ZHdCbThZYlhMa3RBbHFMd0pH0gGyAUFVX3lxTE1uRGk5M19zak5aM3dud3hOdVZoZzhRMkUzQlZMeVdIM3BfcVBEckgtcFZ6cW43UXBwWTRJazN5ci02UVJoUGpIdW9aTFhSdTd4SE1pd0N4RkkwR0ctUW5WdUxQbGRPNkQtX2czZkdsMDdBWFNFRGFNUFFfUkhwbnBQTHFFNjlCeDkwQWpvRlZ5V2lVU2N6RkNiT3RjdWw0ZXRKMklJbVkzbEM2WnFTZFoyalE?oc=5",
+    "source": "6abc Philadelphia",
+    "published": "2026-12-04T22:43:39+00:00"
+  },
+  {
+    "id": "28d0ee51f04f",
+    "title": "Suit threatens $17B Nebius, Microsoft and DataOne Vineland data center - Blockspace Media",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDF2Rm1JOXpkTDVtRHFpOFBNaThlRjJxcGYyeFk2UVd2TUlJb3lkV1JNcHRXWGxXWEVxSXJyZWxhb2NtM181UmFOWTFRN055eVNaeHBXSW5jcEU2SUpyWXlQRmo3Ty1BM2E1aC1ZX3lnN25OREQ4ZW9PUlptb21JQU9PRmd4TmxtelZPbEpQcjBodjZMU3l1OVJYVGEzM0Q2LVE?oc=5",
+    "source": "Blockspace Media",
+    "published": "2026-12-04T22:38:14+00:00"
+  },
+  {
+    "id": "bb5b22b133f3",
+    "title": "Vineland residents sue DataOne, Nebius and Microsoft over data center noise - 6abc Philadelphia",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WQ0YyLTFJVXhERkpxSVRVbzI4NHpYdTNkdmpVdWt3dzNaS25oR214QXg4ZjMwa09xWUIzaHNWNnRMWjlSU3ZZSW5mWEE?oc=5",
+    "source": "6abc Philadelphia",
+    "published": "2026-12-04T22:36:20+00:00"
+  },
+  {
+    "id": "034895b1fa85",
+    "title": "Microsoft Office 2024 Professional Plus Drops to $39.97 - TechPowerUp",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGJLcXNmV0RMUDlRVm5OTVBZclNoTVAxYzBOaVVMQ093TTBxdERjVWUwejhRcXk2NHJnV3VlR0tINktOUVdaTzJzRkplVXFxX21nc2E2b1ZZSTdUSjFqQVlza0lNSDRMZW5wVkU5WTNGNTVQNUxKSW85N3Q4RVdra2IzTHlZTU9UcFVEbkNPN2xSRTZlVFRhUdIBngFBVV95cUxOcGdxWW92ZTY3eHQyOTE2RFhPZ0w0ZXRVQzhMN1QyVEdCUVd4ZENjWV9MRHptU0ZfeUtDWlVjbXd3LUhQZWVBcUtlN1IxeEVZTlNaaEhqdXRvSk9FMlUyLVRxakFzV0FEcHJ1bnZTODVaT0I4WXRDNUgxUjN3RFdQQllJWmk4QkYyTzdiMDhzdzVLVjhLUlg3eGxqQTFCdw?oc=5",
+    "source": "TechPowerUp",
+    "published": "2026-12-04T22:16:06+00:00"
+  },
+  {
+    "id": "03ba925cfbb3",
+    "title": "Get Microsoft 365 for free right now – 3 easy ways - ZDNET",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuX2sxV251enVuRmN2MGFHVHp1c3EwLUVSaU5xMjBRRGxjUGNvTVhBVWs3cmk0MkJKV1gtVTFmMXdVVVJLTTZSUVVzbGNWaWFQQnFoWng3aGlDTnZmbGZXamVEb0IyQXJvQkZSYQ?oc=5",
+    "source": "ZDNET",
+    "published": "2026-12-04T22:02:55+00:00"
+  },
+  {
+    "id": "e880a0e531af",
+    "title": "AI News for the Week of December 4; Updates from Efekta Education, Salesforce, Microsoft & More - Solutions Review",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVBIVnV3aGdTTmE2Z2xNVjBmQkZHNTFNcjdETVlJc1lvV1VjQTJiVmRncGVxNTR6WXRYWFF3dUFYTGNIc3hMYk5QQWFCcVhia2ZJamVQX0s0cWJ3UVhxczhRVUVQcFgyTFRTZHJ5d1hNWjNNTUdJcHowcVViQ21rdTdxZjFJd3pwN1psS2FPNFpFSXFVV2tSM1JMZmNTQ1pQX1psTnBOLWRlWVZGT2lmeVRZbGttSlJVUFZN?oc=5",
+    "source": "Solutions Review",
+    "published": "2026-12-04T22:00:22+00:00"
+  },
+  {
+    "id": "93e37e052a5d",
+    "title": "Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance Singapore",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiNU1JZVotUjB3Um5rQmItVmlTbjFFa19vcWdDMlNPVUx4V1R2dGc1NXZiZmdFMEE0enNtYW4tclROdEJYUkZVT2J4MkVJa1VKQ3c?oc=5",
+    "source": "Yahoo Finance Singapore",
+    "published": "2026-12-04T21:45:04+00:00"
+  },
+  {
+    "id": "058fdc0f4d67",
+    "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you've been wishing for - Windows Blog",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3RXUEdEeFp2ZzVEd3VUNXU1UktJOTc5Rzlvb0hJa3NIc0dTanZ1MWtIWDZWbUpvZ1owU0JFWmMtOEJYZGFkMUo5Y0lkMGdlQkxfZDBmRnlrLTlDZHlXWW1SNERnRXR3VEpzT0tjbFpwRmluYU11MXVBclYxREtvSTBLLW83ZjRrTnliNnZSc0JnVlhTRV9tQmJqS3VJaTFpdlVzSTJlb3I3RUhKMHJaVDZqYkZ3ZkVWQWRzMFVxMDJiQ3luM2hyRUNFdU84Q0pCY0FxdUdqb1cwdlNUbllR?oc=5",
+    "source": "Windows Blog",
+    "published": "2026-12-04T21:44:04+00:00"
+  },
+  {
+    "id": "273594b8498d",
+    "title": "NJ families sue over noisy Microsoft-linked data center - The Independent",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1JWWXlDbUlTVks3WUtscFNiQmJwb3JtQU11Y0pfNl9rWVdpLW9wYzR5VUppQWVMbTZDd2kxbGpIMWk2c1J3VlRoNUdjeWgtbF9nOWVvUDJtUU1IMXlEb1NYYTBNeGwyaDdzWnlmMHM1WkJURmxxak1QcHcxSUlRaTFtWGt0SWRERzQzVTB3U295Q1JMNmV0N3NRUXo3eTQ1TGI0V0dsZGZaNEJWSDdycnd3?oc=5",
+    "source": "The Independent",
+    "published": "2026-12-04T21:34:00+00:00"
+  },
+  {
+    "id": "2d0568a88cab",
+    "title": "Azure API Management CVE-2026-139934 Incorrect Authorization Exploited: Rotate Credentials Now - Rescana",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTNzUnp5a1NTS191T2VIT2dOR2ZOMTM2UHJ6Wm5ka19xVFJnYUNuWDNaRkh6M05TTTV4ODBkSGM1UGk3a3hkTmNjSzVTRmVHbFgxSzc3VDZuRmJiMFJTU2RWT01uZXVkMzBaNVBKeVBrbHdhQzhhckxsbnpKYWVzNnNFSmdJM1BNZmhpUkc2Um42TVlLNnJGTDZpb0tLSVdIZmt3QlFXMmwxQzBiQ09ybmJRTklUWWJXeldBa2lWVQ?oc=5",
+    "source": "Rescana",
+    "published": "2026-12-04T21:11:00+00:00"
+  },
+  {
+    "id": "4ec9789237a5",
+    "title": "Bill Gates urges new Congress make AI top priority in 7 specific steps - KOKH",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcHRmcGZWalFZV2VLS3hRRUtyUDlfY2xIeERYc0YwWXdkSTN6WldVNHRaeko3ZHpDbE9DYlg3aFY1b214VEVPa3U4MV9ZNEIxYV9STGxDT2lINnpzWG42aVVYYlNSMk9zRlgzTzFkaXI5dmY4LS1scmxBREdFZWlUdDVNcjd5U2Y1ME81ajRKWHlNMTl0N0FGQU5zYndtMGJBbmI2ZnJ0OTFEd2FRRHpaQjN4TUZ2QjR5RDNFSjViMjZqTnJrUmJPeTdaSWpKR2NkT1BoT2wzMVRNTGZVbXN3bk9SaEtPUQ?oc=5",
+    "source": "KOKH",
+    "published": "2026-12-04T21:05:36+00:00"
+  },
+  {
+    "id": "fb1e5122ce76",
+    "title": "Microsoft is finally fixing Windows app updates - MakeUseOf",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoNGhuU3FQazFfa0pfTVY1QllkTEFxd1dLU3BaQTB5SHQ4X0pNY2tmUWZwajU5aFNwUXZmdHB3aG0weksxbkZsVW85dGEwdk1CaENYSDJWb1hNTXNRTUlMZXBLdThHXy1iaTlOMVVWRFhJQ1czeDB0Sl84bVVBLUU?oc=5",
+    "source": "MakeUseOf",
+    "published": "2026-12-04T20:30:17+00:00"
+  },
+  {
+    "id": "3e7e642d11a7",
+    "title": "Word, Excel, PowerPoint, and more are yours for just $40 - Mashable",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sV3lXWVNXOHJEX3oyY0xMNDZQNHFRUENHV2lDNDVWWGVpeGpidFkydXdPQkNGZHJSbmU0U1N2TzUtRFdxS09EaXBqNTF3ZmExQXpFM0NpeDIwMUpMa0dzanJxT1pBb09PQjNQRGszZHZ6emQ1NWJfYjNQYXE?oc=5",
+    "source": "Mashable",
+    "published": "2026-12-04T20:25:29+00:00"
+  },
+  {
+    "id": "bc91dc57ceb7",
+    "title": "NVIDIA Corp., Microsoft Share Losses Lead Dow's 325-Point Drop - Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdnVOaExsejNvMnNQOW02eWgtUTNURlBLZjlNcXJnWWotb3I4MWIwaGxpVmJsc1dPbXhfYmlIX05FY2xtNkdQOS1aZHFrY05KaU96aEoxRzVzalNqTXpCaVVRMzNMZFVCWk80NmV3ajh3TkRQMGg4NTJLUzBvcFZzVXFaUmY2VlVlZnNpNTA2NGR5dTdpUHJSRVc3bEk5b2Ro?oc=5",
+    "source": "Moomoo",
+    "published": "2026-12-04T19:57:00+00:00"
+  },
+  {
+    "id": "c512caaff53f",
+    "title": "Microsoft Shares Slide as OpenAI Revenue Growth Stalls Near $50 Billion - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PV2tUaHZlZUdaTHVvSVk3Nzg4SUZnNzQyckVmWnAzTVJMM2lwNHZjM2R3T2xHT1ZCM0x6VkFiZGNCNWFFc183Z3BndDVPbGpUOEpaNVJlc21NNFBJZ1lRNnczMkw2OENvZGluN2g3Z09aZkRtRXc?oc=5",
+    "source": "BigGo Finance",
+    "published": "2026-12-04T19:35:00+00:00"
+  },
+  {
+    "id": "951ce4819438",
+    "title": "Microsoft and Chevron Sign 20-Year Power Deal For Texas Data Center - EnergyNow.com",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5",
+    "source": "EnergyNow.com",
+    "published": "2026-12-04T19:33:40+00:00"
+  },
+  {
+    "id": "e374abff9ed3",
+    "title": "Microsoft marks FireWire and legacy USB drivers as obsolete - PCWorld",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWDBZR3EwVXJHajhoVUNteVZtekNRejY5SVRDWElPRkxZOGpZMEg5aEVsRTJDdlo4bzhXWGw3cGRsb2dNVUxTdHVHWEdjcTJMRU5FZHFqZFBEbHlQemJyVzk0N2ZwRHlDeFhfMjQ4bkpxdGxsWDhTWEpPZTJDcUtYbm15eTN2aF8tOHR3ZU5SVjJnMlh1ZHVLSlQ1QVJGdnhESENUM0o1dnBhYUh4bWNnNTUwb2dzZktiX1IxUEM3ZElaRDN1MEN3ZXJydE05WkxWSm52aDZTOHV6ZDB2Zzljd21NSQ?oc=5",
+    "source": "PCWorld",
+    "published": "2026-12-04T19:32:18+00:00"
+  },
+  {
+    "id": "6a9f947844b9",
+    "title": "Satya Nadella leads major overhaul of Microsoft in 2026 - The Business Journals",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjNHcDdKQ0NZRkhuVEJZUXlJNUg5V1hEUW1KZkRGVzFES1J6S3c2b0l4S3N6dVpYQ0xXaHVsdmEwc3pHX1h3cWNoa01GT1IxS0NCeE13a2xWd1NQV0dWRzEtMlptYXlDekR4Wmx1cHFueEl6Z3Qyc2dSOW5CMUdNRzdGRk5pS09HU1REdzJjbjhZeGFU?oc=5",
+    "source": "The Business Journals",
+    "published": "2026-12-04T19:32:00+00:00"
+  },
+  {
+    "id": "aeb145a769a0",
+    "title": "Microsoft and Adani Group partner on data center in Dholera, India - Data Center Dynamics",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcHF4NjB5UzdYZkdYd1lXOHNrUXA1c2pwWDZiV1FmZTFYZUxkbG1La1Jsdm84dDg5NHZVU0RfNjRLMjRNSHhMcGpoYmZwVDdIRjFNLUZPSTl1Z3E5TWxpZHFuVldGT3FuSTZCTkU4MEZqdzRKTjF2QnlMb25FRk5RSE5wRDIyRk5hOFl6VVhIZHpXbjNCTEtuSUp6WDd2bVlJckVXMnpyTWpua2dyelE?oc=5",
+    "source": "Data Center Dynamics",
+    "published": "2026-12-04T19:30:15+00:00"
+  },
+  {
+    "id": "2f8ea31ab96b",
+    "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUm5iYlNJdWxmSUozRTZmM0tJa2lzSmlJUlpQS04zcDR6ZGFyUlJIdmt6anhGX2FCZDc4UnBqMm9LYjJpNnQ3RFhIVTM0VG5KbF91RW1XcHZuZXRwWUtRZWx4T25MNHNJVWRCdTFHZk5BajAzVXNRR2R6eHE1TlNEN21xVFYzS0xoTzM3U2ViRGZTVnkzSzcxSjMwck5TLUdZZ2hTaWU3VksxNW4tMVpfelpkRkw5d19Ra2tyc2xJeWdfSm5KalF4RHJ3?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-04T19:25:19+00:00"
+  },
+  {
+    "id": "9aefdb2b86c9",
+    "title": "Microsoft Stock Plunges: What's Going On? - Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnRYVWVWMHVfcFVuRXR5aFRnb05iQXVIRl9kTlNrUWt4cmdSQ1dkQ1hQLVlCTHY1SFBLeTFVOXhsTEFQbEItSDNtbFBUc004ZkZVTHBZUGQ5UkVKVGhiLW93M3dOLWxBS2dfcGE4WmJUaWlXOWQzOUJfYnNsLUpWampDOTZnSm5tMEFoV0kzaFcwRktJdEpPVVl5MkU1WTlr?oc=5",
+    "source": "Benzinga",
+    "published": "2026-12-04T19:16:50+00:00"
+  },
+  {
+    "id": "0ab1e08c4aea",
+    "title": "Billionaire Paul Tudor Jones' Firm Cut Its Microsoft Shares 93.9% and Opened New SK hynix and Iridium Positions - 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc0VIV2g3NVJVcWRHTG4tRlNaazlUM2pRclJTYi1Gd24tYi1NRk5FU2RNSFpBWGJjWlpiZUp2VmlGaVo1QXZLV1pET0x4YndZeUdTMUROaGJDZ29Vc1hDZl82NDhPTEZEUFVuQmRKdmxZUVZQWGNCTFRneTZfYU9TVmYybVZpTm14Y2lfSE9yblc3LXRkT1A4N1ZPaEdLUEpNWDNzR0x6eGtrVkJBUWlJeWs2RDhPMENrN3FmX0swQndQbHNqa1MtaXd2LWZ6QVdQWWMxQ0J2MldyZ2NFZEtZMU5lZThMSGFp?oc=5",
+    "source": "24/7 Wall St.",
+    "published": "2026-12-04T18:37:00+00:00"
+  },
+  {
+    "id": "26a4189bd222",
+    "title": "Tech IT announces Wi-Fi upgrades, switch to Microsoft - The Daily Toreador",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWhRN3lEQW1tazl4ODc3SnJiNXZrcGJoV2drYnZsQ043Uk5mdEs5bnhDYVVTTmVxUlRSelhIbjJuM2NRdnpJVUVNLUQwdDVubG9VOVItX0JtaHNBRVgxRzVRWkhfcVktcG81ZjJ2NHF5RHZ0UWRSMUJ3SDNLVHIxdGsxQWJVak5BY0liRHJYTVJzcUNObW5MdVJELTl4dms0?oc=5",
+    "source": "The Daily Toreador",
+    "published": "2026-12-04T18:13:44+00:00"
+  },
+  {
+    "id": "88d31e89112d",
+    "title": "Opera urges CADE to escalate Microsoft probe - Global Competition Review",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjFaNEIzay1aVTV6NW1DMmpFNUFiUk5EUlV4eVlGWWQ4TVkxVW5QdEtoRHNIUUlHX2pmS1RJQWdIR21mUWRXSG1GU1ZmQXNVd2hkRTlEbGdQT3VYVWI4bTVHblVCZjBCd2hXeV95blJVYUgtNEZOZjRqY05EYkNPZHBXWWNXNmJyZ1lud2tn?oc=5",
+    "source": "Global Competition Review",
+    "published": "2026-12-04T17:39:05+00:00"
+  },
+  {
+    "id": "8476363a0ab8",
+    "title": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOenU1YmRERTE5OG8xVEN0RFM2UUtLWmhtcXNYdmNnS2IxMW91LU9JSU1SQ1NRbnlzeWVLSS1PalZ6TkFQc1NLTHozNG1EZE1NRnNOTlppQXlDZHQ2Y0dpNU9mQUlLanlwZWhXcFNENHZKb1JFZk5RelhfdWp3VGVkYVRqc2xPWm5EOEl1czJpdWhGSEVZNTV5Nm1PbGQ0dw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-04T17:33:17+00:00"
+  },
+  {
+    "id": "413c8ce58de5",
+    "title": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings - 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYndNblo2UjZWQllfcDBCUVR3cHJjM0ExMDdEY2ZIdVFTNmpsVXhXLUJqM3ZoQ2pyOE1hblpjTTFJbjltWk13TExHeTYwSEYwNDc0d3B0bzlySUQxTUhHLTR5WGNBU2lyblBwdmpFMDhGOF94aG5kM01BLUUyeXB1OF9KbHAwNXczbDRzOWNkZ2RpVGpvS0VlRGJ6TE45cWVDVHozZW9IMkJBUEZJWUZxamxJNDE2S0VDSllnYXZobDlxX0pDZUUxV3JqcEdqYmZLRmxrSklSZVotQlo0RW05NmdIVm9mQ2J4UWpVUkgwQ0JCSmV6WXhMRVRqOU55dw?oc=5",
+    "source": "24/7 Wall St.",
+    "published": "2026-12-04T17:33:00+00:00"
+  },
+  {
+    "id": "d2118ab9a595",
+    "title": "Amazon and Microsoft might soon be forced to significantly change the way they do business in Europe - TechRadar",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVEh3bUhaMlRCa1BCU2puUHpLdlI5akp6d3E4MVJ6NkUwcWZXaHBuSTBNWnh1bHJIdlNBamwyMUxJMlp4ZHNKR216MEY4cEdsVEM3RU9JeGp0bjFxUVpRbXZNWXZCX19pQWRNb3lwSm9fZnhSM2tNdGp6dVNNb3JuSnFlSjRtamZocFpRYVBkRGJ5UWx2TElsZlRrNWw0SkZVWU5Fb21vODh2SVRZQ1V1bkhsazh5QXR4V3pub2Y2S0xoNVhKcm00Xzh3?oc=5",
+    "source": "TechRadar",
+    "published": "2026-12-04T17:20:00+00:00"
+  },
+  {
+    "id": "8d14e52f8b2d",
+    "title": "Neighbors Of Vineland Data Center Sue Microsoft Site Operators Over Noise - News12 | New Jersey",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdzM2ZVhKbXptQ0k1Y0NwRm52a3VUdThWeUM5WGl6MnlhbmFhUklwYmJfWVZ5cmFvSkVlenZBS1R2eE82MlFLM1VQQzNTaWVjLUpOWnA3VTFLZU1IRy1wRS0wMkNCT09YQWlEWmFTcEUyZWU2YmU5aTVOaEJFVF8tZEE1SFREVVlMbFRkV3VyNXlaWElZSHhKQUN1SzhxUzE3LXp1R3lFR1dnaE96NjE3V0lzbmVWa2tlNHV4N01aMUIwZ0EtZ0szYXJoTTVuR1ZBcGc?oc=5",
+    "source": "News12 | New Jersey",
+    "published": "2026-12-04T17:18:11+00:00"
+  },
+  {
+    "id": "25a028b683dc",
+    "title": "Neighbors of Vineland data center sue Microsoft, site operators over noise - News12 | New Jersey",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTm5IMllRM0ZPb3EyeUtYbmcxVzg2TC1YZnQ3S25jbEdBdmVkUnBwellJZjRTdkNRZTl4bk41TXFnSHEyajFkeUdxTG5wbV9zSWZNTC1aRzZuVHRjb0ZaQ041RXZEU210NzZsZlJQQzBnV2xhRmRjYmxsMnlnYkJpR0pRa1VPQzZId25TRVgyTk1Hd3U3NGtWUWZKWEc1ZnloYnp6WQ?oc=5",
+    "source": "News12 | New Jersey",
+    "published": "2026-12-04T17:18:11+00:00"
+  },
+  {
+    "id": "50570d7ae374",
+    "title": "From Pitch to Profit: Selling Veeam Intelligent ResOps for Microsoft 365 - Redmond Channel Partner",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUFHQWR2Z1BSLTU4WUhNcjlUbk5jcHB1SG40Qy0tX0FfVjBQMG5CczlDZ195UFR2V20ySUdnZ3A5MGllS3RHbU9yWDI3NnI2ZENCSi1yT2NaLVRBN0ppcWMtVlhCVGhBNmJVbTEzLVlIbGhvRVRYYkNaSXdUTlFjcG1rMnVfMW9SZV91UmdIeEFRTUhRNXRvMW1icVQ0ajdhQmFvTFNoVTNKUWcxcmNTZmJRTXdQQ2Q5VEE?oc=5",
+    "source": "Redmond Channel Partner",
+    "published": "2026-12-04T17:16:20+00:00"
+  },
+  {
+    "id": "28ee04e728a7",
+    "title": "A Microsoft Teams update is stopping some users from joining meetings - The Next Web",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZU1WN1hZU3VmcGZ6b2ZFbC1CZklfWW8taFZ6NXZ4NjY3X3RyOEFtYXYyM1hCcmQ2ZHhKRHk0U3dUVFFpNzhnb2tHdkVWOVVPQm1rRmV6b1F1d1FNSE5hZE1aaGpFSVF0UV9oVzdnU1M0Qnl4cUhqN251YWVvY0VZQTBnRFY5LXJl?oc=5",
+    "source": "The Next Web",
+    "published": "2026-12-04T17:02:07+00:00"
+  },
+  {
+    "id": "20643a90661a",
+    "title": "NFL Week 13 predictions by Microsoft Copilot AI for every game - Central Oregon Daily",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMGlaMEFnQTNCWGtzaDhIYlJOek1UWUhmVXhBencxQmJ2WkhmNV9QVHhHQTdabzNoUXlyOExldG1VcHFUZFB6RS1FSGZRem1ZUXpUbmJ5LVpFQjF3QVVwam1kM2JvRWsxSDk0cjFXdERza0lnY2xoZWdHOENWVjlYcEZMZVljYy15YWJhenpqQzBfRWlPSHNpbm1lSU8tazZyb051dWFoODc2WWhield5dENWdFBGcnBrWE1YTE5RN3R0QWRUTlB2UHk4OExGdWhQXy1yR2hCNklsVDctdXFvdlUxS3pRektFV2c?oc=5",
+    "source": "Central Oregon Daily",
+    "published": "2026-12-04T17:00:30+00:00"
+  },
+  {
+    "id": "07b4cadfac3c",
+    "title": "Vineland Residents Sue Microsoft Over Data Center Noise - Gadget Review",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcTRyTUwzS3A5Y2ozaDJLbmEyeC1teUN6N1N1M2dPeEV3VWRCbElBV2doWEVsc2hwa1ZpSl9LTENNbG1nRlBJT1JCbjUtUUZsWFFoLWt0R0RRa2hXdXJ4U3hXNmpRMEVFbTl0bGNidDh1Q1RpdWJoTmRYZWJfX19OYlpjV2M4SlZPQkhTMA?oc=5",
+    "source": "Gadget Review",
+    "published": "2026-12-04T16:53:41+00:00"
+  },
+  {
+    "id": "8babdc247848",
+    "title": "Vineland Residents Sue Microsoft Over Data Center Noise - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlBmYVRKcnVTZmlKeENlLWp2TzUtLTNBdFlPdzd6ZTFxM0YtMzRCelJYZVNRWUE1YjVkeVVrM2pvaUxaWmJUQUxzejByYThTeUpFcUNjQVVhbFRISXBnYXFnWG4wdUxyOWhaYmdOWE50b0EtWExWUFE0b1ZiX2JpMDFzS2lPMmRRTTV1dVNCNjRRdHVCOWc?oc=5",
+    "source": "Yahoo",
+    "published": "2026-12-04T16:53:41+00:00"
+  },
+  {
     "id": "6a98bef44066",
     "title": "Microsoft's M12 makes strategic investment in Model ML - The Paypers",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYlFFdF9pcHhRUzJRVldGZUlPc0ZxS0lNSXA3cmhkQ1hYdWpZX1ZJamx3d3ZqNld6RkVZTDNIQXNrY3VGZmctR2Z2bFIzNFFKR1hKY3U5dUtNOXBtcGlNV3hIeEJLOG1QcXdwNmRuZk5UcWl4ejNPNGJFbXlRYU13M3pxNE1KZHJTNUt5ZzE0b3NQWVAtZG84dE9JcTRTbktaT0E?oc=5",
@@ -75,278 +348,5 @@
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbFRYOEtLNG5CUVFodG4yZm94N1RUeF9pWjRuRkdGNTNoRDBBWFVNSy1FaktDN0FVTHJ6OFV3TjRYbHlKOVRIY0V6MjhnUE0yNWhoRFJ4OEEtSi1QZ0xHMVN1NHM2VTNtSXdlcXBiS3dGcmR1bm1hSFlya3VhREhyX19lYkdOVUdOUlhhRngyQTNaMDdZaF9ZUGxsWnJneTRvaDkzRzRPWS0zTFZrT1NhX2l2UFRIN3NpdXhKVg?oc=5",
     "source": "GeekWire",
     "published": "2026-12-04T15:24:34+00:00"
-  },
-  {
-    "id": "007d8b448675",
-    "title": "Microsoft shares drop on OpenAI miss and cost concerns - StreetInsider",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmNBNW01MENCb1dERWpFRmJLOWNuRlBzUVlhMU9CWU1VQkx4clMyY1piaGFlenJieU5yanJsLXZUUmNwT3QwNXJhRXQ4S0dVQlJ3X3JPT3dxTlE4ZHh1NDluN2ZiTXVsZms3a1BhamttVl9YWmxqcFVEZzN1M3NTNmlTUXJyRnRBek9wbzdIRklDc1dSU05sTFc5NlhQcW43YkJoU2R0N1NNZG1Y?oc=5",
-    "source": "StreetInsider",
-    "published": "2026-12-04T15:16:23+00:00"
-  },
-  {
-    "id": "6b57312b7388",
-    "title": "Why is Microsoft stock sliding today? - Investing.com",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakpCUlZxaFFINzlwcjB6U1YwUWJiM0g1elRvdTJGSjVVYnhEX2tYcnE3R3gzeHhQMUNuSnFNd0lvaTNxNUx2Um9ndE1xZS1lM01uOTRuWHlVbEI0eGNwcjI5MmlpWGdnenNySDBDU1VUWjB5NGc5TGp6R2ROeGpZUUFIMW5kTzhmd1JfZnFLOTRmaDJPZnZLNkFaVDdZRVk?oc=5",
-    "source": "Investing.com",
-    "published": "2026-12-04T15:08:10+00:00"
-  },
-  {
-    "id": "386087f131f1",
-    "title": "Device Code Phishing Attack Abused Entra ID Device Registrations - Petri IT Knowledgebase",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zT0RRR0VhUDZUVjhNdEdkV3NCUThHTVJIa3hyOUxFNUdURDV4dkN3VnFJbGhYblhsM28tb2pJZE8xZno2ZVlWT2xjdUNuSEJoRE5YZGN4WVExTGhMQzd4bGJTN0lUMVVtWGJtZFJ6VkZjRU9uNy1SVQ?oc=5",
-    "source": "Petri IT Knowledgebase",
-    "published": "2026-12-04T15:02:37+00:00"
-  },
-  {
-    "id": "65d1ffc92dc0",
-    "title": "Microsoft’s new trivia time-waster is actually worth your time - PCWorld",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzVoZGpqTGFpQ1FabUkzXzUzMzdncUN5dFZFQy1tUF9ZU3dPSGUzUlBtT2FUZnh3NWdFT0VfTFg3c1lFRGlNZ092UlAtMUVkNjlJbmx1Z2NDdWFhWC1VRWhKQVNiRVFxWVBQYTkxSFJscGVXOUlnSG9TWUNXNU5Rd3RoQnNLSHlVa3dNajdOY1k1NzR5TjZsMElqNkNrN3FzM3ByTUNGa19UQQ?oc=5",
-    "source": "PCWorld",
-    "published": "2026-12-04T15:00:56+00:00"
-  },
-  {
-    "id": "926eb4c75212",
-    "title": "Microsoft plans large data center campus in Aurora, proposed ahead of moratorium - The Business Journals",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkRMVFU1U2FqOGFNc0JtR0lPMTA1MVMyOTdsdGJzNk1ZTnA3YzRLUnl3aGMxQ2tuc21oUzJ0c0FESkdUZElodUtmSTI4M2hSdm14NHJRenpoczFSb0N6NjU1Q2RnWVIyeHhITmhmT0M5MkwyYTdhRWdqQVVwcFZhM2FQeU9JdEpKOFk1aGtIeUE0UUUzZEoyOA?oc=5",
-    "source": "The Business Journals",
-    "published": "2026-12-04T14:53:00+00:00"
-  },
-  {
-    "id": "4271dbc7965d",
-    "title": "Microsoft Entra ID SMS sign-in vulnerability poses security risks - MSSP Alert",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHJNWUZfYzB1NnlhZTFQY1FlNGpxWkZLdkphMUdOR2Q4Qy1OeEJPYVBpV1RvTzN6RnpXSk1sRkh5c1NZTUltRXhPd3o0Vmk4TnppMXZrVDg2Qm9wME5TblRYeG9hR09nTnFZeTZiMVgySy1Qclk1WDBLazBiSDJUc0RpeE5ncjgxYjNLRXp4TEg2eWxBVHAtUnZ2aUtvdw?oc=5",
-    "source": "MSSP Alert",
-    "published": "2026-12-04T14:48:22+00:00"
-  },
-  {
-    "id": "8a9f288e2f9b",
-    "title": "Microsoft Makes Every Xbox a Developer's Kit via XRAD — With a Few Restrictions - Hackster.io",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYmNFSDV2YmdjVndwY29RdGZEQjRhUEEwcWRsQ2hqZnZnZEZ0ZWhiVFFrWHRLZzExMEQ4WUZlZW5ITlZTUDhnUFE0ekFzVWtaaEwwLWo1cVRWR0g0WUxrMW9Sd0VWNjhqbVd5RnZ2RTZXbHVuZEhkdlVQMVJoNlFJcXJycHRkelFuUmo2cTBsclpqZFQ2MExFMU5QeW5zXzVaWHVFUnpzc0g2SmtOMVJ0UU9NeXkwZWJ3M2tJ?oc=5",
-    "source": "Hackster.io",
-    "published": "2026-12-04T14:39:14+00:00"
-  },
-  {
-    "id": "339d0de08b73",
-    "title": "Microsoft Confirms Windows 11 Updates Can Trigger Endless Boot Loops - CyberSecurityNews",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LN1o2MGZNR2xDOEpBQzZKY0tOVEdOQXBabUN4SUhzMVZsLXdpX3NfOWtjS0MzM19IVXgzX1drSktlZmxiMnNlRlVXTzFCdmNiQndoTldnWXdYa3hLRk9oTE5OM0hMMTlUeTZxN1ZR0gFzQVVfeXFMUHpJeUk3VDNkYmRMSWl4RHpGT2JvUHpzdTBiMnhqdENDTVJWc3E1T3dpenNwT2hxelo4ZHZyYUlXSnNWTjhKS1dUZXRQc2tBWlBoekJyNXFMVzZCalMyNzRQRVFGd2FIMDdkVlM2bEJtYWhGRQ?oc=5",
-    "source": "CyberSecurityNews",
-    "published": "2026-12-04T14:31:20+00:00"
-  },
-  {
-    "id": "4c2a9b492ae3",
-    "title": "Microsoft's CyberStrikeAI ISP Breach: Seven Minutes In - OrcaRouter",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnh1SVIxQ3dHV0NnMmloMGJtcG42R1VaOXhqNDVTRk15VVd1c1BMX3JDQVpDUzhJc0NqLUxFcmhUaFAxbjZiOXJzYUJtUXFGMTg3STJLalg2SHh0RWN4YV92RTBxZkMtejFXUWF3TnFrN3ZwUXJibmtlMU1jQ1NSc1QxbVVpTXBXTTNWbVln?oc=5",
-    "source": "OrcaRouter",
-    "published": "2026-12-04T14:27:26+00:00"
-  },
-  {
-    "id": "4ee0b88beb73",
-    "title": "Microsoft buyout for 60,000 staff: Satya Nadella says not every team has 'got the memo' on AI change - شبكة تواصل الإخبارية",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqU0Z0ZWc2ZmhzNEwtYWtCXzdHaFlXeWRlaEdqZ05OQWRuREZzOGVGdjNOZVBMcDAwODRNYTZ6U0JkOU8zX2NMZEV2QU0tUXloTFNB?oc=5",
-    "source": "شبكة تواصل الإخبارية",
-    "published": "2026-12-04T14:24:03+00:00"
-  },
-  {
-    "id": "9e7b3a07374b",
-    "title": "Microsoft, Oracle, Nvidia, CoreWeave, Anthropic, Veeva, and More Stocks That Explain Today’s Market - Barron's",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5",
-    "source": "Barron's",
-    "published": "2026-12-04T14:15:00+00:00"
-  },
-  {
-    "id": "7abca5a718ab",
-    "title": "Microsoft Deprecates FireWire and USB Drivers: What Windows Users Need to Know - TechRepublic",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcTUwX1ZsYmxCS0dzYXY4bHFsdmhSNVdtdVFQY3poUTJHaERLOUZVNmpnYWFkTEhhanJXVjZIS3JRdHpTZWFPd0xsZnVKaHkzckRWYnRwYmFKRnh3Qjl4aFcweTU2TmZDOEhBa3RuSzJ1cnFnV2lzWFIwWjR1aHUzLUpGOEZyUElmbWVfVHA1ZXRoRW8?oc=5",
-    "source": "TechRepublic",
-    "published": "2026-12-04T14:10:30+00:00"
-  },
-  {
-    "id": "d3c8a2b74382",
-    "title": "Microsoft Teams is finally getting a button to pause screen sharing - Yahoo Tech",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONEt6d3phcy1Bek5uRlRXNF9IQkpocTlXaDlGUXhQTy1oVGpOa0doQl9KcmlqZDdGOTEyUUk4Uk8tWGVkOG9iZ2NVOVA3cERickcwZlJQOVIzQ1VvU0xJbExaenBmUmwxeXlFSjRCSW5Ib3dxNXNvUl95U2N1RnFnRU9kRXZuR19oQXRWcnB1blk0c0xRbEoyczU2SGM?oc=5",
-    "source": "Yahoo Tech",
-    "published": "2026-12-04T14:01:16+00:00"
-  },
-  {
-    "id": "ee1eb41530cd",
-    "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks - The Register",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeC1fcTdCemJFRW5sNExvYWo4TnU4OHpqQlpDdnNNTmJ2WnlZWkVmQ2R0MHVkekVXX3V0Q29YdkYtR2ZZSkxVdGpVblBZMGYydGlBM291TkxvVmgtUWNoMklhM25kYWRrdk9IS0lTSE9Mem9jUVR4SG5TM3cwOGYwQWVLYUE2aE9hMm5MUFc1S0dMYml4a2FySmhhUnVFbExXQmp5cDF4eEZSLTdLT0xleTQ3Vm4tTlY4b2l0eUxFbWpGVmt4N0hqd2tkakhqdFRDLXc?oc=5",
-    "source": "The Register",
-    "published": "2026-12-04T14:01:00+00:00"
-  },
-  {
-    "id": "62e26daddc2c",
-    "title": "Legal aid groups try out AI with help from Microsoft - The Seattle Times",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX29CVVdyUUMyVEVSMDZoaEVCWGUtUUFrZURSQ0hiM2NxaUpjOU1Ec2pWTmtSQlRDZk4yeWRaNzBLdEFmYmFPZUhKRGIxUXBtTms2ZmhwZUFHYmdQZzhPcG91cDlxd0RBeUVCczNaZUhxRllDRmUwdlRjQndtcDhtWDEyT2FORjU2SHdyb094Q1lYV003clhxOW9ZN2NEVTh3TkRB?oc=5",
-    "source": "The Seattle Times",
-    "published": "2026-12-04T14:00:00+00:00"
-  },
-  {
-    "id": "5e18cef7550b",
-    "title": "Dividend Roundup: Mastercard, Microsoft, Deere, UnitedHealth Group, and more - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVGFVc0VBZE5iclhpUnVHNVVfQ0RtSGdTd3F2dl9yQVA1YjlNU3VBNUFQMElzaTNscDBkSzJKZEFlT2l2YWFpUEVTcjdLUjZOZWhubEFzc0txWXFIN1h5dGlBZ3NJR3ROZnBOVDlpOFd5dXBsQmhkNG9MYm5QSnRjT3AxUjFoN0w2RkQzSjRhR21IZ1Y1QmNocjg5VVo1UFA4UzE3UFlma2h4dTA2d0xNd3hjY25EYXU3bm8wU2EyV3Nzd0FPQUFubnBHd181eUU?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-04T13:53:50+00:00"
-  },
-  {
-    "id": "3443b6959c54",
-    "title": "Dividend Roundup: Mastercard, Microsoft, Deere, UnitedHealth Group, and more - Seeking Alpha",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGo4N1o0UjNxWDFiZDdLS2dObUJfZEc4OXZCbVJVdVJQdzNmVk50TEtRMUJPcGZOV25IS3d2cW5aS0pBVWdnOWFoZzlWRDIxUWxyYkRiOEVFQVd5MGpFam9rUHRrVWhjQmJnTWVQVDA4a3lyRUphWUpyV09hbl9TNm9OeTlXVU13WkNKSzZ3QVdSLXhUSWdKaWxBY2ZmNklhUVZlWVFhdGZYVUlLR1E?oc=5",
-    "source": "Seeking Alpha",
-    "published": "2026-12-04T13:53:50+00:00"
-  },
-  {
-    "id": "a052321031bb",
-    "title": "60,000 Microsoft employees can leave with a package. Why are so few expected to go? - The Indian Express",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU25PVktDOG1fZUFRUERQWXhUaTRiSk5vSG93RUF0enk0NmxBN194cmF1alRDOXZHZDZaQnZkU3ByelZhS0JDTHRDUWw1cG5sazZFd3dLSkpLWW5veklfNWpqNTNhTXBWT2NOd3dfQXNsRDVUdmE2dENHN3BSdzdnMEVCM0phRGtHbXVadlYwRTRPRUctRGphY3cxd0hacThPRkpjM3FBQkQxT1ZNN3cycE5GQWhCR18tOUtXQ0FUamVRMWYzUUJzXzF0ZFFjNVNGaGRlNkNKMErSAd8BQVVfeXFMUDVvc0tJa3BJQ0N0UlJvLVdFVU8zSXphS3BaZnRuUU5YYkZKeU1mZklRX2xoNkxJUHhpVHN3RTBPUThVd0ZTTmpWME1ETUJwWlZQR1FHOU1pbVUtMFg3V2ctTDhmM24tMExxaTFWTUtTcFFQdVd4ZnBFX2pJVWdZTlYzMnk5YjBoUzE2MDJjaE8tNkdtTUNjem1OSURjTHRfOTYyUlUxWGMwWHlnOGZJWG1Zcjl4dEpNcjRtZnNmS0lDUWxVdTdPNEVWWWNRa0tUWFE2NFYxc1VVbVFJZVJ5NA?oc=5",
-    "source": "The Indian Express",
-    "published": "2026-12-04T13:23:35+00:00"
-  },
-  {
-    "id": "7c415f6e0e77",
-    "title": "Anthropic Joins Nasdaq-100: Impact on Nvidia, Microsoft, Amazon & AI Stocks - Coinpaper",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRnI0RXpORnFLalZzT0t0b1d5dUtOYkhhZmN4MVdCdWFGdV9uS1hCV0R2RXg4MnBDbDJPT2w4Y1dRVEwwSnlmbDE5cXlNNDhZVEpSOXNWSXBWVG0zUmVwYi1xcXJkcUNON1IwNWQwV0YxUUpBbTM0RnViU2RnbzlsNnZfeWQ0WEk4SWd1LW90Yzk0QkdQRUNkcW9Da1gwamV4YkdmVA?oc=5",
-    "source": "Coinpaper",
-    "published": "2026-12-04T13:20:15+00:00"
-  },
-  {
-    "id": "a3eda2ad8bb2",
-    "title": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space? - The Globe and Mail",
-    "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOUTg3S2h3UjkyTnlVSDFqWEFEMEJKdjVUMFd4WXFqSTc1ZnF5bkZyb2d4QkUyYnJKMzF1UzZUSWVadzBUM2tZYjFLVVFrRFhoZHM5Y2Qwak5ZYlJkckhUczBXWUpaTWRYLVFWRlUtMkdMemxBd1c4NzBkMVgxZkxicVpnbEtHeUJGZ3JLVlJna0JMRXh4TGRVY21GT0FXVDJaQUN2SHhqRnRrWTFNaF9LU2sxNk4tN1lZaGxBb3U3YVI3UDRoLS1qby16VWJ2V3k5UUgwdTNYcUpObm1GREFDcnlrUDg1UEVITHpJTWt2OG5oMF9XbnRFOGpZdUhHbEZ3U1FENXFyRVlXeEt6clQwOVNYMGZac0FYQXRQdERZR1lDWmNRS1NIMF9FeHQxZzVJRkVab0tBRjgxMlpYaktBQXZpaF9WMTFQTzJmcGMweVJZNlZMdVM4cm4zU2FOQQ?oc=5",
-    "source": "The Globe and Mail",
-    "published": "2026-12-04T13:13:57+00:00"
-  },
-  {
-    "id": "ac4e85950233",
-    "title": "Linux's KDE Plasma is what Windows 11 would be if Microsoft actually cared - How-To Geek",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3ZyTkJpZ0E3LVB1YmVRUlRhdDM5VlowVHpKQ1lmUzc4SWdRRFVBcjVCSWRUZFBnbnpmMGFkY0s1NTdkUXVHc2tXcUxLR1hnc0tXY0lNTFI3OU1BcE5ZT1diTThSQkRVVkNMUVV6VXI1aDZlTVNicWxjRFhCOTkxWVlVcEZ5MF94WFE2UkFSeGlvRTJKNjFOT3k3N01xb05a?oc=5",
-    "source": "How-To Geek",
-    "published": "2026-12-04T13:00:16+00:00"
-  },
-  {
-    "id": "520bc1f015c4",
-    "title": "OpenAI, Google, Amazon, Microsoft Back Push For Stronger Digital Security Standards - indica News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVWc4ZDZOYTdJSHBKUk53QTBJMm5DamVHZEs3Nk1ickVoMFF2TURvUlI5UUcySHRIY01iQUFRUHpDakRKb182ak5ib3N5LXkzUVBFLXI2M2NMaHVFdWJRYl8zZzVTNTVLeFBNRTROd0JucEJDRlkzOGVPQUxOSzVEalliWV9mU1hLREtrX3AtRER3NWhBVlVROTlDR3JjSm5qRExydDBCQQ?oc=5",
-    "source": "indica News",
-    "published": "2026-12-04T12:54:12+00:00"
-  },
-  {
-    "id": "3b6583cc31a1",
-    "title": "If you use Photoshop Elements, the latest Windows update may bork your PC – here's how to fix it - PC Gamer",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNME1wZFFTOXhxbFN2QzhjUXNqWlJxakZ6enFhZlJ1cmlRSFFMeVM1ckx4bDBzN0JkRThMcGdGUWhjZklmZFVHc0tlS0JRRzVRNEp3YlEwVzV1ZUhxTW1meXBpNm8tajlLdk53Nm0tZU9JUTg3OC1JZW9IYi1IOWcwMTdkNm5lTUNwbzBoSHFjR2hyVUh0TjVuUUtnQlRrejJvejVjV1pKc2tJTEZGSUx4MktqcnlZRy1CSWk4aDROOWZ3X05Pd21jRUk5aXJkUE4wWnNkZU92UzhwRG1rdGJPTkQxTDVSTTZGUE9JUVk4SU9ESlVEb24yWFZ3UG1BYXlhV0M0?oc=5",
-    "source": "PC Gamer",
-    "published": "2026-12-04T12:53:18+00:00"
-  },
-  {
-    "id": "e3819cd5c687",
-    "title": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space? - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVEVTLWpaVWVLYWlxRWYwX3Z3U1FFYWU0WHlrMTdCMFFuN0dGd0Y0aGFZWUd2X1E1djQxanF2RHY1Q0Mza2tDcXJFRGhXMDRvZ0JhNFZGQVZMeUt1dS1BeDE1ZDJoakdjTTZoMy00aWFVU3RsN0NKUlBmeUJzTVhfaW50a0wwZ2hwN2JkX0g2N1NOVU1FOXVuVG1FLXZtNU8zS2N4RUd3?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-04T12:50:02+00:00"
-  },
-  {
-    "id": "3b77cac3f9a2",
-    "title": "Microsoft tracks Windows 11 boot failures to a CD burner driver and old Adobe software - Club386",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQlVFeHE5RGRiOExXVWIxdEVzakVwVEpzU2EyRlVFanFvZnFodVh5RGV0MFE4a184cUJiNGNtbGlzZURLVHpLWG9rUWlpM2N6cXBrTURwZ2ZvLUlSbjI2WTlhS3RuS2FyTUJLVjFlSTRXdUJFMm9nRVB1R3d1QzR3eg?oc=5",
-    "source": "Club386",
-    "published": "2026-12-04T12:48:03+00:00"
-  },
-  {
-    "id": "0e5e4d9a42da",
-    "title": "Microsoft to take over major King's Cross building - IT Pro",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2ZMeGlaSWFTVlFtR2dpUC1QMjQ5cDF3bkdrLUptRVlic2tEVnZucWhocU9hMDRvczZybTFHYlFYRDlINTRNanpkdTRDMjJqdm8zbjBqc1dMbUlnN1VjVVRjdlVocXRrWG92Q3pTVGdTU3dCWFFBSWxQWTRPSFZjdzdhVlZQbmgxOHR3T3QzeVA3dTY1Wi0xaWdBa19ZakczRkt4ag?oc=5",
-    "source": "IT Pro",
-    "published": "2026-12-04T12:47:51+00:00"
-  },
-  {
-    "id": "65df3ab7c976",
-    "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations - Help Net Security",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnVoQmthWkZkVXdOMEZaOGNEX1RrYW1SVEZEOFd0ZXVNSi1rUXZOaG82bE12SHNZZ21sMDVLYnlLWnJzcXRNMjhTZXVFT3Q2VkxfbE5yVVNIWjF5M19lM0h1WThmaWNfU3ExWUpseGJVTzk4anVwMzVRbmcwaElWRkppU1dZaFk3VmE4?oc=5",
-    "source": "Help Net Security",
-    "published": "2026-12-04T12:41:06+00:00"
-  },
-  {
-    "id": "f0ddbc19741d",
-    "title": "QuickTime paved the way for today's video streaming 35 years ago - AppleInsider",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTVl1b3NLR0lQOHZodnc4dDQxd0hsVkViLVVORk5LWHlvc1BlRGo5NDBrY3FMejRtN3AzbWNVNmZqWUZYVjE5alAzbENlbUVQeF9JV1F1bVAyQjhfbUp4Y2czbDJTd2Z1UGhoSHhJUkdzdWlRUXlldWFTN2RIM1RmdnFJVkJ3NE9oWmxMUDE5MDNHRjl6V2pVeHZkZXRmZThFNU55TXZSTzB1QQ?oc=5",
-    "source": "AppleInsider",
-    "published": "2026-12-04T12:34:00+00:00"
-  },
-  {
-    "id": "dbd33eadee8d",
-    "title": "Microsoft To Fix Bing AI Mode Ad Targeting Issues - Search Engine Roundtable",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hWV9fXzlMTDM5ODR3Uk1hZmVRLWFNd284TnJWRU56TlhPMUttUmY2bXdzRF9IMVc5bU14V1IxVWVPbkQ1dFlKNWRNejlINlpLSHdXX2NyUGtXbkVoUjhxYjJfYWgxRFZDbldWUnVKNG0zdlJJ?oc=5",
-    "source": "Search Engine Roundtable",
-    "published": "2026-12-04T12:31:00+00:00"
-  },
-  {
-    "id": "f3bbf3e1332a",
-    "title": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space? - The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRkk2Q3U1V1pYSmg2b0R5VllfTklFbHhkaEZ1YlBiQUNFOE5CRlVIMldZYVQtQk5pVEE0c1V5X0FWRVlZYkh4b01DcnhrSzJIVUdfczgtOFBZOWxncU4wRjl5OUVxWU9Kd3N1b0h6NV9CM1h4RVgxRWx4WC1RdWFUQlNDR3JXczhSbVFhczUwWnBIbFQydXBkS3FRWlBJME1RWXZZM3o0SEtkeVhfdEhEVGY5c2ZxaTk5NUpNY2NIY2xSNWhIT2VfRkdLSHRhVWc?oc=5",
-    "source": "The Motley Fool",
-    "published": "2026-12-04T12:30:02+00:00"
-  },
-  {
-    "id": "b85c9f7b1dcb",
-    "title": "Microsoft's Project Helix Dev Kits Slated for Early 2027 as Xbox Cuts Certification to One Day - BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdGNFOVFGUVVsdFp1R2ZmcWd5QUtKYWktNTRiUVVER2NlMU9RWm52ZXB0SVg2XzNfdEIxcmJoWW93UV9Ub0puaGl2c1pHTktsM1RIYW1HaURRUFhlU3UxN3BNZ1dManFIWXJyQng3MXg0c1haX1E?oc=5",
-    "source": "BigGo Finance",
-    "published": "2026-12-04T12:25:00+00:00"
-  },
-  {
-    "id": "63d90b19e7fe",
-    "title": "Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQREtiWGRwVFlCODlnQXhJcmZxUU1EM2VUQ0FxeG1iUGtONGxNOGV3by13S2pGcEExNlE0cUgyYWp3TktnRjRsdUdqVk9haDl4X2hVQVVDQ295d3hGZmZXR1FxcTNwYS1qNHoxSVI3aXYzR2M1MW1SWUNBZnpEejZJZE5JbXFHY2o5RTQ4dG1fVC12c1VVOFJseFUzUHR1d04tVGQ1Q293cHVxcVU2eFBiS3o3N1pfSHJxZkxmVHpMS0YwSW90MG91ZGJUWGVLUzgzOUZDX3c0LUs1Rkk?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-04T12:12:29+00:00"
-  },
-  {
-    "id": "d4e80ffbbe13",
-    "title": "Kanerika Becomes First Microsoft Open Mirroring Partner to Support QAD ERP, Bringing Live ERP Data into Microsoft Fabric - AiThority",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUjRFVFVhVUNXR1hyY3lBdFBQNU8zY0xoLWhnNVZHeVBia3Nreld3Z1U5UVhKSnNfZk1JdkppT1MyalVvdjRmZUhZNExwQkhTZS1SUk4zMzV5VW9KelNrT3RhWmZTRjc3UldNcThSb0wzVkFzWnhJNWp5RUZyLThGX1d5YTI4eE0ySUs0X095b3FlTnk3ZkY0V0VYRktzdVl1YTNneVkzdWdyQmJST1A1U2lZOUwtamhwc0taM0dKVXU1Wk42VzBXd2V6azJQSDVXZE42ZEpwMFBCM0NOZEhYLQ?oc=5",
-    "source": "AiThority",
-    "published": "2026-12-04T12:12:20+00:00"
-  },
-  {
-    "id": "350e6c1f6885",
-    "title": "'Affected devices might restart repeatedly' or may not boot at all: Microsoft admits Windows 11's latest update has a nasty bug — here's how to avoid boot failures - Yahoo Tech",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc0xJVVp0RjIyc29FOUNwZXZFdnFZYUNSUXZvSFVnSFJkQ0ltSDEtZVkxaTJDaTAxSHQ2UE9IUHA4SUdETW5WQUNGRlJKVVN4TGI5RUQzbjBab2VpMGU0RndWQWpoTmppd054aDZQNG9kVHZlY1ZwanFIWGNpZlE3eW5Ta0dENUZPTFVONHBDZ19MRV9pTDNGWC1faU1adFk?oc=5",
-    "source": "Yahoo Tech",
-    "published": "2026-12-04T12:12:16+00:00"
-  },
-  {
-    "id": "f5752f1f64da",
-    "title": "Snowflake Stocks Fall 4.6% Despite Raised Guidance and Bigger Microsoft Deal - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY05vVi1MWjZDclRXZWdoODBYOVctaTFGTHl4aGVpSkg3S2pPRFRncW5ZOWdQNklQT0FpdDI4ZTBQcHM5ak5pbFN6UjB0VnhaMVprRUpsMnR1VHVkV0ZEcFdyU1R0WU8xV1BxY0lJeUxqUXBIUVNCTmFGU0RPcWRSZTVvc2tsLVU0RWc0SW44RTk2YjVUNzd6OVNMVm1KQlA3Y1dYYkVwemlwUzhDa3lRTnB3dmxWWjkxaGtydEFWTEtrd0hVcFlqUTBiazlsTkZh?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-04T12:11:47+00:00"
-  },
-  {
-    "id": "9d6f50a29e5d",
-    "title": "I've used Excel for decades, and XLOOKUP is still the best thing Microsoft ever added to it - How-To Geek",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU1BtRENjc05EYzEzSHJSMUVMU2JOZmNYLXFDeHVTbmpDelpkNFlFWWlreVJqVHZ3MWp3R1JMMU5tQnJGN0k5OS1HQ0JMQXZYanZKU1VLZzZHcUVRS3VpdW1wZjlmSjd1ZUlmRS1PeXdpU2ZJdGE2cTY2V2szcEgyNGtoRXMzdFU4blBhNVBPNlZHWFppZnJpd2JB?oc=5",
-    "source": "How-To Geek",
-    "published": "2026-12-04T12:00:16+00:00"
-  },
-  {
-    "id": "1e6bcc823742",
-    "title": "Microsoft Is Killing Your Favorite Way to Inflate Your Gamerscore - ExtremeTech",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQk9zQmQxSFZWamNNSENuSDBHWHlmWllfc2VnOHJUeUJNZWtTUlBLWmZaUzRTNFJMRkNnSFBlWWJ4NmVBVEtLM0ljOE9wYk9iOXdoVVVkQkx3RUlaX244WnVSUkdaOWV1bmNNS05MYjctZDRQQ3Q2ZHBqZXFBSWxCRmZfam1WUGtRd2p1MGVpejZoSXAyMTY0X2s0ejROdW84M2c?oc=5",
-    "source": "ExtremeTech",
-    "published": "2026-12-04T12:00:00+00:00"
-  },
-  {
-    "id": "65571dc2990e",
-    "title": "Microsoft proposes data center campus in Aurora, Colorado - Data Center Dynamics",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlpLcFBucHN0aHBaTDAtNjg1T2QxbXBYcDZDVEJ0Y1gwcFV6NUpoUzExd0laT3pDRWJ3TV94b0xRRG5QUnFNR3JGOXdnYkJpVkhQaVhZcTduYlluVmNSRDBFQUpONHBBclFORUtiNFdxaThUM0FNZ195SUlVaG1leGV5OGxhOVRWUE0zN1dyckJJa2ljdGFIazZ5NmVRd3cwNEE?oc=5",
-    "source": "Data Center Dynamics",
-    "published": "2026-12-04T11:27:35+00:00"
-  },
-  {
-    "id": "f0972c6f6be2",
-    "title": "The NSA says it's time to move to more advanced encryption as AI and quantum are coming for us - PC Gamer",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOXJXMjkxWU15V0d5Zk0xQWVBZ0hnR1FDV2hpZ0Qza1NjOEp2aHpLeVpOcTFYRldlZVlqNEF4Vk16Zm9xcmV3c2tWcnpqeHhKSDZGaXhldFRGS3VxMmotUk1hcndReTU2bWJtQUZUODdxekRrMzJmdV9McEp1V3hWSjBFODc3bC1ZdG9ndXdROXdZdGtrZkdaOGNVWUVUaDAzOXhxTnJWTGtLTEtzNmhSSUF0Q2xFZzJFYjJmalUyTVBQNGdkdUFFRE1KYnlYMWJTVVhWN3pzY0x3VmRjcFpSNGFDSThMTHJudzJ3?oc=5",
-    "source": "PC Gamer",
-    "published": "2026-12-04T11:26:44+00:00"
   }
 ]

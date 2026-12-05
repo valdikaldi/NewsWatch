@@ -1,8 +1,68 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-04T16:40:45.471868+00:00 · 50 articles_
+_Last updated: 2026-12-05T00:42:16.013642+00:00 · 50 articles_
 
 ---
+
+## Iceland (W) v Portugal (W) Odds - FanDuel Sportsbook
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQVdGWk1GZk9fdjRGb0NuY0dlRXktQzBBc25FdUpHdHg0eUlYNFdONnZtTXJ3aTduR1h0UlFOZWhBQmtVUWZEbC1SSUNERFZIYXpIb3Q2ekpJWWEtZ1o0a0JPa05DX2Y2MmQ0ZHlDbVplNVFMNkpkYUdYek9Bc1dwQ2s0QjQ3Nk4yYVlURWIyYkpNNGNaT3YwRXZfWHRVNUtOcHZReF9RM2FBSms?oc=5
+- **Source:** FanDuel Sportsbook
+- **Published:** 2026-12-04T21:52:37+00:00
+
+## You Can Observe a Lot by Watching - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb01DbjZxNTU5QW44T0dvTm43U3lka0h1cmk0R3B2cGpFZzZKOUl1YXV5aHpSNWJ2VU8zVVE1UHBrREVzemg5bUZZN0ZHb1I2aGk1aGJQSFJpSTJMUTA5OFNEUmoyWUlOVWZReFUtSzZISHpxZnA0M2VkQV9RYTc3c0I2M29PSWdhc3VF?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-04T21:19:52+00:00
+
+## Iceland’s Giant Yule Cat Comes for Anyone Without New Clothes at Christmas, and a Single Sock Can Save You - Creepy Catalog
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGFHYmNzR2FnNWJLZ1hOSnJaN0g0NkQ4WVRVdWVtNjdWNFhiZ0tHaklDc3pPTmo3X1RZRGZKbTRldFZ6Q08yY21uVGU0WkdJUkpjQzdtdnMxWDNuTzRUY1JTZGg0OUNGeERlUFU1WUtNRVpWbl9ZNWdKZTNBQVlVZjQtaU9PdmZGcFVhYmlPNjhWZWp5RXN5RjRrYlhpcno1TUxDZG5uamljQWFHNmtVbWpXT1pvTm9sUlVxNUpHb3F5RktnZW40cC1IZw?oc=5
+- **Source:** Creepy Catalog
+- **Published:** 2026-12-04T20:50:10+00:00
+
+## Americans Bring Hundreds of Uncrustables to Icelandic Boy - NTD News
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxORjBpczZ0XzBJMS1xVXYwZjA5TjZjbVZuNWY0elAzUG80RXBvc2h1N0FlVXpHcU1HX1JRM2daazVyVThRajNteVJoYjFIb0x4WjRIdEJSR29GSHozRHRCdVZRbVB3cVBhT0lSWXQ2MGRLanVTTGZSOHI2MW5OSFBKMUVTY3RVbklPZkwya0VVRlNscUN1?oc=5
+- **Source:** NTD News
+- **Published:** 2026-12-04T19:50:59+00:00
+
+## Why do historians debate whether the Icelanders’ sagas are reliable historical sources? - Britannica
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQdm9iNEZNSE9YWUVnanZxcEtyeVRRNXdDczNLTE9OdlZPMGdlN2FVMHA4T2NaaWs4OEx3VjM4SU9NNExCRDVCc2YyOUJTc2hBbWpfSjk5MmNKelp3b0xFaVVWNTVDSlNaNUp4SWFQVEEwZEFOMXBRTEl5bEdnQjJTQTVpY1Bvd0NMZnFQRGRVU0trcDBpVHdPQ0c5b0VqbVdWaGxBWFZJRlpfN2NINUlnTWo0RTVCZms?oc=5
+- **Source:** Britannica
+- **Published:** 2026-12-04T19:24:07+00:00
+
+## Iceland Commits Over ISK 500 Million to Specialist Doctor Training - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWmx6ajlod29id2FxdWptZDRLMTJLZS1xVXlYQTdKTzgzd2QxMmduTzh3SVZfM0t2ZjFzUmhWNjlXeDB0aElWSzlQZjJ5U1kyUC14b0RlOUw5bGlRTHNXaVNsSENpcmNPYkxjYVdYVHNESW1QVDFIZ0lVSmNITFpXREdkSmJGcE5JLWZ3?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-04T19:00:45+00:00
+
+## The 50 Best Things to Do in Reykjavík, Iceland - Yahoo
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmZGV3RHN09hd0M4Q2llWnd6Q3lwd2RjVFFJZDNqRDJhY0NfNFpVcjdNZmdkb1ZnSjh5RFFTbE5xNThRZ2ZORzlhbEtGdGhWdkFDTEFrRF90MHlJVVFkdXNTV2V0YlVVNHdBMlBnLUc2Z1M4Z3E5OTNEOG5QdXdBZGc5dHJVc2c4Y2I5X2tFa1FjMkJE?oc=5
+- **Source:** Yahoo
+- **Published:** 2026-12-04T17:54:50+00:00
+
+## Weak mag. 2.2 earthquake - Iceland: 8.9 km NNW of Geysir on Friday, Dec 4, 2026, at 05:10 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGZ1M2Uwd3JER2hLRlhkY0U3UXhJclRiYXVQQlV6S0JRV2owc3c2VDRoaENQSzRDMnNYSWV4ZTNoWUkwLVROaFVYQnlGbmVaaUZPVlhjQ3R1UUNlUUdDLVBqcU9hVVNYYkdEN2ZGaTM0cVdXNDBHVzFjcndTOWZLWG5Ub0o2S1NNbzJOZW8ySjRHSTBjVUdDNndnNWQ5enpFZ1VEeUNLT2RuNkJGWkFnMDBaMDliak5qLUE?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-04T17:20:49+00:00
+
+## Earthquakes in or Near Reykjavik, Capital Region, Iceland: Past Two Weeks - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa0UycHVOdjRDOFFkdEN4RkpPQ3BSM3hTSlhKUmhIaXhyak9uMFRTOEcxSUtiTlNETkMzR3RDSUVmdWRRQkdJcUVYNmV1N0FCZzUyX29aM0RUUUQ4Q3ZuTWJ4WjNnQUVSaTRZWUlWU3gxV0xwdzlWRWR1ZDBpcDdxZlFUTTZMYkx5UEktQlVmV2VKY0dIb0Z0aWpDRGJkZGVydGRKc09nUndXTE95c09yRU9qQ2hIdm41OUltQ2JVQzVwNmpwNE9PQWZFWllCTm1qeG1fM2VzRU41MWUwcHB4RkNPZ0RaOFl6VDFyam9n?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-04T17:14:59+00:00
+
+## Twelve Books Shortlisted for Fjöruverðlaunin Award - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQWjBZenFCalRiUU1zdVlJRU11T19RaEl0RERlWUl5b0VOeV84UkVWZk9Kd3I4M0tGbXhfa21scmZBc0N2c3FOdWJPejQ2VnQ4bFB5dUdJWXEwQmlxQXlaS1R2a2thLUJVSGFZdWw0UVN5anhDYUw3MkxBeEh5U0tUSQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-04T17:00:33+00:00
 
 ## Unusual passengers from Iceland land in New York - mbl.is
 
@@ -243,63 +303,3 @@ _Last updated: 2026-12-04T16:40:45.471868+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6akFZNGZWQmJydnc3aU9NSHZ1MUxvWXVCd3pwTU5OZzhXdTdaOXRUSFJmT09CUzhObmxKYWV4ZjFSVFJYc3lmWGlITWxnbm9jWWxQWklFTTNlLUFJbWg40gFcQVVfeXFMTXA4NzZIamItQTNaaU94bzF0N0pvcUZJcHozU1pmQjdIR3JQSWkwT0YtdVkyVHBrMVlEeWNMaUJXa3VsUmtxQUV5dDFLVW9EaFp3Mm1VLXdGRTdDUlk?oc=5
 - **Source:** Modern Ghana
 - **Published:** 2026-12-03T17:00:00+00:00
-
-## Icelandic Manufacturer Unveils Fastest Racing Bike - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQVdNb2tnSGY0SEEyTWhJaGlIUWNXbUNjWEJGVmp0cjYzWXgxRHE3Y1o0U1NjVEZVbWZGNUtXVDdWb2tpcmZDSmFLakE4SS1zSWxydVg5YkFCcExiSGo0VGN3M2E5MFJHZmE0bXd2UE9lNmhldm5OcnlvdGx1X3BSbjhsdHZIX1dpOXNkanVUZjV5MEJoZ3ZWMThDY1JjYXFyRjVzc0dlMnR6UQ?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-03T16:45:59+00:00
-
-## Why Americans are bringing Uncrustables to Iceland - CNN
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNVTQ3NmRVNEU2MzFGVldHWE16bVN6dUFHS09qemdOQm1nX2NTSlY0UGpESWNtSDdyTERoVWVsWWl0cjlQWmhld0xOcTNTVDJwNDFjNnJhVXQ3dG44UEpZX3lkRHJaTk1vUDM0S2tRYndOakpjcWpBUzlIQjhYYkdBcmFKcUs4TTlTc2w5UkxKaVU5RHpKQlU5UmRMaWlfS3phV05JNw?oc=5
-- **Source:** CNN
-- **Published:** 2026-12-03T16:30:00+00:00
-
-## Weak mag. 2.1 earthquake - 7.6 km ESE of Bárðarbunga on Thursday, Dec 3, 2026, at 03:15 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXBTQVdRZ3JSRFMtZTV1RWZXSk9GbEtCNk94Q3AzZlotaG5JY01HdEpWS0JFQ3lzQjVzMGhaSDlsX2FpS29FLW9uUHF6QTlMSEVrazRGOGN6dGZvdm1FM3pGdWpDcnRNWVZBZUs1YUwtSWJPYi1uTTFzSWpNZENzWGYwNHJHcWE1VVlkWXY1bTcxMUVvM3BEVzFHUnFCeFc1dzhVblV3am45eGlzYkJjQzM3d3RTRWpKbnd2RkJxYzM?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-03T15:33:20+00:00
-
-## Watch Bulgaria vs Iceland - TOD
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3lYd2VsYnpjYm96WThPVTVRMTM0dThlM0pZRFJtX0R3Z0hGbEI4Ynh1SlRSQkZHQVQwZWZvNS1idS1vQ2daTWxBWjR5dm43NkF3QzZTTHY1RkhITG0yaExxeEN1NF9heG9fLUNFa25WTkRmaThuMXZBNWhuNWl0bFN0dXBOMUZ4Vk5tcG9wUXJna0h5Q24xYTJ3?oc=5
-- **Source:** TOD
-- **Published:** 2026-12-03T15:27:18+00:00
-
-## Iceland U17 Goals Stats 2026 (UEFA U17 Championship): Over 2.5, BTTS and Clean Sheets | All Football - 懂球帝
-
-- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE13cm41ak1yX3R2VjgxNVk0cFlHc1B1NjdTdjhJdUlVVGIxSGpJLUZuQXI2UzQtWUM1VU5fckdPN2UxZWJHOW9IY1FaTTBKZzh6di1nakdBU1ZxbDl1RVN6WVJfTQ?oc=5
-- **Source:** 懂球帝
-- **Published:** 2026-12-03T15:17:41+00:00
-
-## French Ambassador Explores Digital Sovereignty With Iceland - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0tSdnBIU193c2swNkEzeGZNNXloNjdGVHNBRVRHeWdiOFRaX1ZJZ0gzd2dxdWhVa28zMGJqdWZuZUVYNG12dDdRVUROWnFUY0otb05rbmZRUVhmVUlaSzhxaXFIT3NiLWJaejUxSWlTR1UwMHJzOTdHUFNaQk11Rk9PS1hCQXdB?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-03T15:00:28+00:00
-
-## Flights to Iceland: Delta Adds Daily Boston to Reykjavik - The Aviation Hub
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQNms0c3BwbnRNQjlCNWMzTDdYUE1EeHVBRlFTeE9naC1wRUZLeVdIeXZtLU8tOHduZzBfeDViaU1uLTZ2cUd0Q1pUSl91VlRCWGZkYl9pTm41WUlJSk9tTUxPUVFIM3ZTSXZyMzIycTRoOEZaUEZLMTJ3VkhPTXJqOG56cnlxb2RUSGRDb0xvWjNabC04RUdaWFpR?oc=5
-- **Source:** The Aviation Hub
-- **Published:** 2026-12-03T15:00:00+00:00
-
-## Bjarnólfur Lárusson - Teammates | Page 5 - Transfermarkt
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxQaHh1ZE1JVFBGc1prVjhRWmtJcV9QaUgydXlHMnpWUHhidVBwamYyTktLa05CaUtILXJOdEVKZ2h4dFFId01XcDQ0MzltR3RpQmlicGN0eFdWS2ZIcF9rc3EwTnBEb0V0amgybGFuZHhNMlFlVEZ5MWk4M19vNWJaRVExajN0cDhNckhNQmt6MFdKdw?oc=5
-- **Source:** Transfermarkt
-- **Published:** 2026-12-03T14:07:42+00:00
-
-## The World’s First Electrostate - People's Policy Project
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOeWRIdmxMMTM2OHd1RGZBQW1tcE50VjdsQXh5MkF5dXItMC1iYUYtbnkwR3ZrMkJlN3kzNGtiNE0tQ0YtNDgyUTRpRUVwZ29DVEdael84c2t2TnZIRzREdHZGenlsLUFPdGh0ZUxxYUZxdHQ3VFdUV1I5XzhoWXA5blM1ZzM?oc=5
-- **Source:** People's Policy Project
-- **Published:** 2026-12-03T14:05:58+00:00
-
-## Diana Gomes with “good sensations” believes World Cup qualification is still within Portugal’s reach - portugoal.net
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxPd1Nib1dCUjZtRmZBN3ItRUwxaTZzSFZfZjQ3QTA5V1UxVW5zeVVhMVNXSFlXRWF5M3VjSDdiTmg5MlhXWVh2X3hGMTBnc3l2cWU1ZzB3RHZYeEVlUjN2WXdkdHhobThYcEFMalhUQkNYYTlidjRSazJfM1NqcWFMSm1LVVFXTjlIYXpoaVU3bWVrNWl1QXVjV05tSlhWYmFFazQ1WVVuVTNmSlhzbHVCcTNoaFRBVFhDYWV0bGlTUXdsVzdQ?oc=5
-- **Source:** portugoal.net
-- **Published:** 2026-12-03T13:47:38+00:00

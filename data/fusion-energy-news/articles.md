@@ -1,8 +1,74 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-04T16:40:45.895493+00:00 · 50 articles_
+_Last updated: 2026-12-05T00:42:16.964270+00:00 · 50 articles_
 
 ---
+
+## EU nations divided on parenthood rules as 9 states signal own pact - Howl.Link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpQlQwNFBZV3lmUVVlWUZGaW93b1I1ZUxaZW5iVGVrenNIbk9zNlkyVEoyeWhiNkpRQW0w?oc=5
+- **Source:** Howl.Link
+- **Published:** 2026-12-04T22:13:00+00:00
+
+## Beijing targets CNY1T green, low-carbon industry by 2030 - Borneo Bulletin
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNN19RX0czZktod0JzM1pmdGhxeE1MQ0RGbG9WaUlwWE1LU2d5SDU1RzZEc0VSZk5xSU9PWkZVNGZBOWlJRDNsYmZjN09SZ09xRmlpcDRnYmQydmlQandPX0ZfR1lqNC1pSlZWVVZrbW9VZEh3c29uMm03NXRhYk9TX3RjRVNDMW43VktCQ0pHaw?oc=5
+- **Source:** Borneo Bulletin
+- **Published:** 2026-12-04T21:10:15+00:00
+
+## Scientists Plugged a Power Plant Into an Underwater Volcano—And Created a Brand-New Source of Electricity - Popular Mechanics
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXZjT1JxVFcxdG1xT3lOa0dIeC13M04xeGw5MTdHT002NlBFMXVwOU5rVGx3Y3IzTTk5NW5TVWNCMUswdDkxVDBlLTJrOVhPcHpaTmpmVGxoTmhIZWl5aFlpV2Z4U2hlcHVSSm5BYVNrbXFSOERvamFUeDBnZzZMOVFRR29nX3FEV2FTalZKZXY3dUczMXFHM1oxaTVQRWMwcWdsVGtUQmRVMzRzNkZROXFpakxuSUZkM1E?oc=5
+- **Source:** Popular Mechanics
+- **Published:** 2026-12-04T21:06:00+00:00
+
+## EU strikes €217m fishing deal with Mauritania amid stock reassessment - Howl.Link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKeTJuUVhxelpCampQTk5MQVJUSEdxTnA5Wjd6MC1EU256S00tc0pWMVBPY0x2TkhNSEdZ?oc=5
+- **Source:** Howl.Link
+- **Published:** 2026-12-04T21:03:14+00:00
+
+## EU injects €2.3b into France’s defence as first step in €15b plan - Howl.Link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTFBEeVJVdUNuSU9fTlZ4OHRXbGRDU01pajNnNFJMenhaS0dlNHd3R3E3UUM0ME9ScHVQR1pj?oc=5
+- **Source:** Howl.Link
+- **Published:** 2026-12-04T21:01:38+00:00
+
+## World’s first plug-in-ready microreactor gets DOE approval for 150-hour full-power test - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFRQRklUcUxlUlBCc1BPS1dlVVVmUGhMdjJfLVRhU1hXRGtmajUxNWZkT0JHTW1CY1hsMHFWdm1XRE5SU0R3NktLREhzdU1jbmRlQnNMazVWM3N6d1Rqa0pwWk5Tb3lkUnNSNzJwUWd0QUs0bm9VQ2w4WGU0MW5XaEFjZ1JjZHBlVUVWag?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-04T20:37:00+00:00
+
+## EU seeks public input on key digital law amid mixed outcomes - Howl.Link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Pa1ZSelRySXJ4dVN5VW13em5fSTl1Y0cyM082dERvQ3pJbnV0NmZBZ0E3QzJQNXR0WGcw?oc=5
+- **Source:** Howl.Link
+- **Published:** 2026-12-04T19:49:16+00:00
+
+## Zap reaches DOE milestones for plasma pressure and stability - American Nuclear Society -- ANS
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNbjRkZEZzajBKOFBiRU1xNWJwY3IybDZGWGowdTFjS1ZGdXk4Z3FmcDVRUzF6N2VYQk92Sk9PTG43LXdudHN5aXF4MzFDNUpUTGphbXZIcW9sZnVJcmo4Z0dmMU5fNEJEMHRzaUhxeXRmQ0VKSFdyMFNIVzVhc2VsLWlhdWFvVUFEeWtuel9wOHUxYjlucXlQSUhMUG5TakVa?oc=5
+- **Source:** American Nuclear Society -- ANS
+- **Published:** 2026-12-04T19:36:12+00:00
+
+## $1.2 Billion Southern Clarion County Nuclear Power Plant Project Proposed, Says Pennsylvania Rep - Construction Review
+
+- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxOajlaTF9fbmNuU2JqUHlGNlZOLVB2UDhic3pFYUo5enVoV3kzRkYwQlE2OE5CdGhBV1p5bGc1VTUxRjd5N2I2aGV3Z21ESElIYkFLcVpGalRBUnVQajhTaWtfSWUzSU5hRHI0dWpEcHI3anpBMUprSEE4THh0a3JSaFNObEZKLU9QY1ZYUmNNb3haUFlyS2E3a3VlNGNveU1yYk9BNTVFZDMxME1NeWt0MDJIVE5NTU9GZXh1YmNoX2FCTFhQTFhzVDBPd08?oc=5
+- **Source:** Construction Review
+- **Published:** 2026-12-04T19:01:03+00:00
+
+## Billionaires Got Nearly $4 Trillion Richer This Year and Have Some Wild Plans for the Future, Including AI and the 'Fountain of Youth' - ZME Science
+
+- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTE01NTQ1UnAzQjRDR1pFZWdIcThnOWtNeUROdUlmSG1FdWJZbmJkUDRsd2NiXzBna0t1ZzZYdXFLcnZ6WGVTazJXMGlBNlhuUTFSS1hwQjVhWTZQMm5qZ3FfSXNZYU8wR3BoOEFVNmFUTjFpdXpS?oc=5
+- **Source:** ZME Science
+- **Published:** 2026-12-04T18:56:01+00:00
+
+## New prediction says SPARC fusion reactor needs more heating power than planned - The Cool Down
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxQcnhtLS1YOVVkVVlyMlRRWS1HQ0Z0NEVjX0J4ajlReklyeUZWa0l1LUdqY21KVVhBY3RFNGUtbzZMMkpKQk1pckU0d0ludkJjenRMN09VMlp2VkhIVjFVc1hSX3VDRm5UeXMwSElmY2Z4SkpGdVdwZzR6bjRzY2V1WFgzaU85cHM?oc=5
+- **Source:** The Cool Down
+- **Published:** 2026-12-04T16:56:00+00:00
 
 ## Solid-state laser firing 10 times a second could power US fusion plant - Interesting Engineering
 
@@ -237,69 +303,3 @@ _Last updated: 2026-12-04T16:40:45.895493+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxQNWZmNWNvNUtkNWVTdTJLNHp5Um5tMXBFTkJFdE9kMEk4WEduZkpmUll6Nm9RZTM5RDdGU0xwZF9lYmZTMzNESVRTY1FwcC0zNGN5bUxVNXVqY2NZd0c5b05YMl9lWEpkTEtnZ3Y3RFZ5N01xdy1tNmhOSjdfdkpyVllRc1ljemxLVDVkNUtLQmtLZDAzY3NGTlcxRTVKVWJXR3cxNGJkY0tKdFBFNEVkR1RJWmNXcURSTVgzeW9kWHNLY2QxbU1vdXpTZndyb1XSAdQBQVVfeXFMT3dOOEdUaDBSQzJhUlZ1VjVwZk90RURQeW9Sc3VQcDJ1MG9CNDVDSnB0aVpFZERwVE1LaUNISzZucXIwUlA2SWVUdXgzYVJManFMZTJKQkpnMW1TTDVEM2twSkxLR21RNVJ6TzNuY3NKMVR3eENZa0lVcU1TNGsyU0tFNHZlQnNTa0xOZGMxeXBvMUtRYzNuZTdHMHN6dG5HdldjUmFqLTBnNVM3OXlhSktnbjh5bTN4d3dVYzhyeGdYRld6YjJxdElsRldGdUktbzJpay0?oc=5
 - **Source:** ET Entrepreneur
 - **Published:** 2026-12-03T14:07:09+00:00
-
-## Inertia Builds Laser Fusion System in Livermore - Wisevoter
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOVE9rVHRXXzVFQWhZQklBeGdkUVBnQWdFYjVFQ1VEUzBHMmZWRWx0ZUF5Z0dsVHRKeVFaa2FSSDE3ZklXckVtSjNBM05PX3VLeWVMdExMWm5ST0Yzc3lISGl0TUxZYms5SDZMZUFUSHlYNUFTSkM2YkVXeHJVRUdORnpBRkRHVWY3RGxtclVLLVp0NTQ?oc=5
-- **Source:** Wisevoter
-- **Published:** 2026-12-03T14:05:21+00:00
-
-## Trump Media (NASDAQ: DJT) Clears $883.5M In Debt Using Bitcoin Financing Ahead Of Landmark Fusion Merger Vote - Foreign Policy Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeHlLNy1WQ1VNUVA2TGI3Tk13SlFBUDg3bGNNZnNzRGRrMHpSOWN5a19aUHU3YUFCeXhuOFNmRnNScG5IVGt1MDlmWDFkc3B6Ukc4MnJQdjZ5Y2xqYzN3a201VzdPMlBqcThxS2o0cGNnSG1MZDRWMzlfT1RfUmZLU0djSmlTX1lhclFsYWF4QkdrQ1g4MVg3dVN2bFY2cWtvWmNlMThnYndhUm1hN2U3Qmd4YlEwLWhpNk1OVWUyYjRKSmhtLVdhem5lX1hON2hRS0RObzZ2WTJsSXVKYkEtY1JSRVpBaGVvWFE?oc=5
-- **Source:** Foreign Policy Journal
-- **Published:** 2026-12-03T13:53:00+00:00
-
-## NVIDIA Details US Computing Projects in Fusion, Robotics and Quantum Error Correction - HPCwire
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxNbFdrV09ha3YxRklKXzR6MDJFc0cwV0xONGlnRF9oY0UtVEtraVZ4LVQtREFLWmdRcUZIZ1lRdTVRaEkySENkaTE5U2o5TFNHMzFvQkVOZHl4THhTeGdaNHhyckJmV2V5ZWdwRVhuRTlidC1YbDNWdzU0Mjg5VnlYUFBCalUwNGI4T1drb2FkY1VOa0tpU2tsUWFxZnZ2WE1YTEZkVzZEMzJsY1EzbVJPM1p4cU9xV1F6VUp0bnRfZw?oc=5
-- **Source:** HPCwire
-- **Published:** 2026-12-03T13:27:01+00:00
-
-## X-Energy Scores UK Government Endorsement for Landmark Nuclear Project - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQUHpOcTIxZ1dHWlE5TXFKN0JBbG1CWnpfWUhnNmp0MlltM3J1R1Zxdy04bi10bElfMDlFN29fcTlSbFhQWnIwaWVIYWhKVUQ3bkE4VEtXNmZWOENqUzVxQ2tqVzFuV1E1TGZGajV1X1dZUkVxNW1Hd1dCdE1LNEwtX2l0OTJnaDFSOF8wenJoQVd4VkxUTmZXeU9SXzVMWUJsVFhyaE5JUnhZc1NTR3pfenU1cmhTS01sYjluWW55TEtiX0E2Qmc?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-03T13:18:10+00:00
-
-## Inertia Enterprises bets its fusion plant on 1,000 lasers built from off-the-shelf parts - Crypto Briefing
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFBOckUzR094M1BteTg5NGdwVlhMUE5aanRWdEotQVZMQXZBTld5ZW1aaWFLNmVCWk9sU3Z0NDdvQlFya2ZJVkVwbFN0Z3dsZDQwNjFyMjYzSU9yRnFuMGx1dU05UWtMeHV4eGxYZkNVaFBNSkJjWVpmd3BtYVFpdw?oc=5
-- **Source:** Crypto Briefing
-- **Published:** 2026-12-03T13:06:46+00:00
-
-## LLNL and Inertia Enterprises Partner to Develop Next-Generation Laser for Fusion Energy - Newswise
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU1JTZExGLUNpUm9halJrVXh6Q2RBUExWT21ZRWVvWW9SaVh0TmlPRy1RS0NhODZnNnRZNmVyekNnYnhjLVdkY2pzOWs1ZDY0Tm5rZWZsODBLcmdHZndjc2ZGbW5ubXR4YjQ5RjFuTlNmNnd6eWdKdktWV0dnMDl6bmh5d29vSG51YVpaTFpGT1BBdks4NVJyTV9GWmd5OWVPVUMyOTJPcFVEX1ZZTlFFQl9DZ3R4Wm1xTzlmMTZEUDPSAcABQVVfeXFMT1NSU2RMRi1DaVJvYWpSa1V4ekNkQVBMVk9tWUVlb1lvUmlYdE5pT0ctUUtDYTg2ZzZ0WTZlcnpDZ2J4Yy1XZGNqczlrNWQ2NE5ua2VmbDgwS3JnR2Z3Y3NmRm1ubm10eGI0OUYxbk5TZjZ3enlnSnZLVldHZzA5em5oeXdvb0hudWFaWkxaRk9QQXZLODVSck1fRlpneTllT1VDMjkyT3BVRF9WWU5RRUJfQ2d0eFptcU85ZjE2RFAz?oc=5
-- **Source:** Newswise
-- **Published:** 2026-12-03T13:00:00+00:00
-
-## Exclusive: Inertia Enterprises needs 100M laser diodes for a single fusion power plant — here’s how it will build one - TechCrunch
-
-- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRkJySUtSWFd2X2xjcWh6RGhiRXhpUFI2UjBucVZCZDMtWHNhUnZ1c0paNlVfQ2M0cE9jbG8wM3dfQ3U0RzNrUUdwVTdrQk1ncnFUSUNmM25fWFRnenczMTVudFl6WVNSTkoyTHNZUi1iZ2VCRnZVR0FPN1V2YTZHb1pydDhPczlHU1QzUzBqbjB3endaUEw5Y3RkaVZqb2hEUllzRXpjV3h0cUViUXFnZ08zNDJYbDhQYnlza3RxVG52N3Y4N3poeHFoWU1LWVdGRFdjZw?oc=5
-- **Source:** TechCrunch
-- **Published:** 2026-12-03T13:00:00+00:00
-
-## Inertia and LLNL Address Key DOE Roadmap Fusion Challenge, - GlobeNewswire
-
-- **URL:** https://news.google.com/rss/articles/CBMipwJBVV95cUxPbEVGc0x1ZGpXOXhpZ2xoTnRabmszWHBtQlVHaTZQOFJmTlN6Q2NOaHhPX1JsaTRjMUNrc0xMRnA0aTgweDY4aHJUdEV0SUJwc1JjU2owVHlFUVQtWU43NUR6WTk3Z1lzWGliMV8xa29XMW5QUlNQNGlBam81cnotd0VlV1B3YVVUUzFQSHNPanduTVFSc1ZWem53b1Y4TnFQSkdqS0tBSko0V2RKelBLQ0swUFQwU2dJa19rMlBkdjRmUVBseDdraXJCRzloMUdBcklzVXc0djhZSVBtQzVUYUZSbnJNVDJuY3FiQkxESzdtR0hUTXhBT1B6VWhJc2E1RjltZHN2cWJ2LXdYTHF2N19kemdXWjRDMWI4NEtwX3h6b0lSMUFN?oc=5
-- **Source:** GlobeNewswire
-- **Published:** 2026-12-03T13:00:00+00:00
-
-## European Commission includes PPPs in fusion strategy - Partnerships Bulletin
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxPSlBUM0lMTGhLUDlxalAwcmZnOERLRWdjNHdtYzhKRE9pSUtnal9kMVBLcko5UmVxNTExb0ZnRThveHdGZDlLNEd5VEYxclZWd1pINEtTRzZsZk5GNld3aFBiWjBtUmNYQWZ1WTJiWDNwRXJhRHNYNkNJam00dk5LVnpWMlZmN1oydG1XbktGX3pIMWZ4OVZUUXEySU9Ud211WG1hdA?oc=5
-- **Source:** Partnerships Bulletin
-- **Published:** 2026-12-03T12:35:08+00:00
-
-## Beijing plans trillion-yuan green, low-carbon industry by 2030 - Xinhua
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE1JenB0LUZyYVdsZzJROS02eG9Md1pGeVdjLXBPbDZVaGtEaFpkbEdJWXhwMkFDdjloa3Y2WVJjczA0eW5BeG9zNWlSSWdLUnhxSmZSVzZPNC0ydU14RkVUSHdJcm1NdEt4blBwSnFKVHVwMjBPQnpsTktmN1M?oc=5
-- **Source:** Xinhua
-- **Published:** 2026-12-03T12:26:15+00:00
-
-## Italy's Suprema raises €25M to scale superconductor tape for fusion and AI - Dealroom
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWlobXRJeDFDNDNnZTF4eWJPMXBRT2RkbG9oLWc1aW1tMEVZdDlZSFIyVC1FNzk2QkdMZ0pkY2x3bDRGWlNCcGU3RXZBUjlmemEyV09wRkVCR18wOF9GclVfVzN0bDBIcWthYVBqN29CbVRYY2FvajF2dkdWOXFrTGl0RGJoajA3VVowT3JlQi1VQmNibDdPOUxmX3VkU24zLVRfU0J5akR5UnM?oc=5
-- **Source:** Dealroom
-- **Published:** 2026-12-03T12:25:43+00:00

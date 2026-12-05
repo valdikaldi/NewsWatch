@@ -1,8 +1,92 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-04T16:40:44.551017+00:00 · 50 articles_
+_Last updated: 2026-12-05T00:42:14.659831+00:00 · 50 articles_
 
 ---
+
+## GHM Stock News Today: Latest Updates & Live Price | MEXC - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fbzJXODExbDN2MFVZYzRfejhIWEZkUHZXZHl2UWJkSFQ0eW1NMXFWV1ZheXRwNFJfRVYxeXFRejdCNlprYjhUVE0yOEE?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-05T00:38:58+00:00
+
+## Snap Inc. stock underperforms Friday when compared to competitors - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXBMLUliTGpyaHhabHlZcmV0Z0tKNGxKQmNZNnRqTk8yU2E5cWNCaUhOX25MSEpQeVQzLURwYVdfMktwMWY3bjcyWWF4dzNqbGtjeHZQQXY4czdhbFhpVlpfSEpObUowTTlzdG1QelpfN0dkbG41eDZQWEFMMXBIdHFwdWg1LWgtUDdDVE13U2VNQm1TbmhKWmV0dzd5YkQzdzF5TkI5bGZMbXpnZ01pME9VZ1AxTTNFRmE4aUlGQUZBUQ?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-04T22:31:00+00:00
+
+## Best Buy Co. Inc. stock outperforms competitors on strong trading day - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxObnB2akRSSFJzLWhxYXBaeG1MNlpCbVYtMDJSdTNJYl9rS1FWNDRBTlFvUWNiemtJUkNabDVjVEFVanFuanVublJIdVNPNjF1d2xLQ1lmYy1YVFJWbUNNeG1tMDdVVEkwa1hZaEY1S1VlT2x6aElpUGJobTRZLTJXRUFtY001S3I2Rm9lMm9rMXM3VnF2Vkk1RGxwYzF4UnhyTnNCb1MzOFA1S2lFWXV1OFJFV1hLeWh1eDRGa0s2ZWNYYVBPXzN3ZkNvZFJCY0ZKMllVR01nRkhIZ3BLN3c?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-04T22:06:00+00:00
+
+## Warren Buffett Dies, Payrolls Turn Negative, Bitcoin Sinks: This Week On Wall Street - Apple (NASDAQ:AAPL - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxQU2Q3cW5oRHA1X0ZrS2ZCR1dZUGxhNXZfYmVQOEZyMzlJWFp4Y01KNW1MRjVrcm1iM1lsYUZ0MWFmS1gtc3V4V25qY1JEQzFWcG1ZX1ZXTl9kSndJMGh2bUNKZjdvYnRDV2JoeElNb1ZQZmRPRWpqSHEtcHE2S3lLangzS09yZlpDOGpKZ1RGU1NmZDNGczBySWVHVWhIU1FISm9seF9rZGMyN3FGTUJNaGZZZjA5dG5ic051MkxmVFZDN2JBQTNHeThvR2hHYkQ4eFlHYW9rX0lSbGhpVllR?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-04T21:52:54+00:00
+
+## Verizon Communications Inc. stock outperforms competitors on strong trading day - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMDFsdDhyWjhTejZqQUc1am5jRTJOVENhZnFqa3ZZakloY1I2aHFQVTg3bHhLU1FkVlpDcE1mem9oTDE1OS1QaER6VC1mNGU2dHBQLXltQTQwMXFwM0NPNkdlOURlbkx5U2g1V3pxVW1XSHItcGlMVmVwbnRjdmFJck5BNU1Oa25FazRfSmI0UHZ0b1ZuakdqbFlZUkZKLWtkdi1jLWwwWmZWRGx4YW9pUnFDU0s1UEFtcmdXLVp5NmhRZUlLeDNLb2RhRWZITFBIcU1lUDRMS3pZdUw5eWhqUjlLMjAyUW9QS0ZEdQ?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-04T21:34:00+00:00
+
+## Apple at $5 Trillion: Ternus Must Find Next Growth Engine - Business Upturn
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxPN196Wi1fSmRDdWNKMENjdHRsSzN6eFZEeVhzSDdLekVtSnd4SXEwVHdMWmJnbXdnOG5hVC1IYzN6UGt5VkFPLURZZFI0R0tza3FrVmZuV1pIWlFQbGdKVTJjMXF4WklPcUZBVVdtTE5UdGRmaE1XYzBucGl5d29FWDQ0X2RlNTdsSm9uUVRmYVFWNDAtX0FyZmdfQXRrWXJFWmRtcGJTSjFTeXgyWEJfejNPYjJrRWo1Rmd0ZnNLSXR0bFIzeUJxLUhWaw?oc=5
+- **Source:** Business Upturn
+- **Published:** 2026-12-04T21:14:00+00:00
+
+## Apple Says Over 400,000 Apps Are Optimized For IPhone Duo - Nasdaq
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQWkltTk9jV3NjaFRVcGk5S1ViRDNMQTZXQ0hqYXdvTTBSV1JtYU1XbWxGT2NGT1RYbEY5cXhrVnJtWF9FNV83MU45Vk85S21rdkVLUGI5YXVGZ0VnSTFiMlBsbWx6N3Y4R3FHV1Q3SWo3TjRKMkt1cnkzMnk2ZDFaeGxMbFlGVnpaekR3aQ?oc=5
+- **Source:** Nasdaq
+- **Published:** 2026-12-04T21:01:00+00:00
+
+## Apple Says Over 400,000 Apps Are Optimized For IPhone Duo - RTTNews
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQZnJUSFBNRFZVTVduQkN3SGY5QjRFN2lobFdyTlBwalFraGw0bERqV0k1QkdKdGFYQUVTRWtOQjRKTnFYRWx0MVM5UmUtOGIzazgxQmNvcnV4X3VLQVJoTU1hS2ZKT0hxeU5vYjFrU0EtenNGZE9wbkkwY0VXTnJSVk9zOUhSSnZLaDlnVjZXMlRMYXROaDYxUjVtUVpnZw?oc=5
+- **Source:** RTTNews
+- **Published:** 2026-12-04T21:01:00+00:00
+
+## Bank Of Montreal (BMO): Autocallable notes tied to Apple, Berkshire and Coca-Cola due 2031 - Quantisnow
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2J1QkF4ZkxkWWxLZ0dMemVwNGRUaUhYNGVoSElPcEQxVHhTQWpWV2hZdXVOZzEzbWVWQ0l3OWRHMDcwRVRtVmY5bGM2dkhJRWxqcENhS2pfNWFfV05meGY3V1Qxd2ViN2hFazJMc1MwZjhwNTl1aG9mYmF5b0JGVDRfaG4xbXFT?oc=5
+- **Source:** Quantisnow
+- **Published:** 2026-12-04T20:54:45+00:00
+
+## Could Meta Take On the iPhone? Its CTO Says He’d Consider a Phone-Like Device - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNUd4VjNDdFdoU1dPTFlheWxDQlZQSGI5QktFc0ZYUUhWdFhNN3h4WlRYS2p5QVhqeEZMYnBIZk9zNHRZbk5KVWpQS0dMajRIRV9iQW94U01FWjVIVVZsVFloQ1BRZUVzeklCSjJtOWxaR29NbVd1VHhTb21QTGRLVXllNGJDMVYwZ3FZbEFCb1oxbnJfYUxyRS1MQWgyLS01cXJ2Zi1wX2phYjl2U2ZLUlJTRHVUQ0VySmdnMC1yZkxkdFUtM0lQWUwzM1psNm5uY1dwMVhtVzZ4WlNUU0FrM0ZJVGk2OWk5WFE?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-04T19:22:00+00:00
+
+## Why Is Galaxy Digital Stock Falling Friday? - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnBabERwdDJ6WGdUSC1DbEdJUHdfWGM1bHhhVk5IX25JLTc2ZlRKZGM5Rm5saVFSR0JjTVY0UFFkV0RTUFg1TEJINGQ3UHN3M2ZFSDlDVTEzcnp4WlBid3R3bTdWdTR2Q0VoeEMzeDM5YUZva0lDTWhNbmswM2hVa1BJbWNISmpMM3NqWnFXZGpHSXcyUVVKTHhiamtaUmlGUXRhVlpoOC0?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-04T17:36:05+00:00
+
+## Apple to Launch AirPods Pro 4 With Cameras - Wisevoter
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxNUDlSdUdaSnFMcG54Zl9kWGRrdm1tTGhIeklFZnJwU21ZQmNNRXcxZnVOUEEwZmFQd2N2V0RCX2RmNG9KMUVGY2twSEw4WFp4Q0ZKNHJMcllwS0l5ajJ2VWRSMG94eXBUWURpTG94QVE0dHIyUmZ2V0gyd3U4WXhRZw?oc=5
+- **Source:** Wisevoter
+- **Published:** 2026-12-04T17:25:00+00:00
+
+## EU antitrust chief Ribera backs digital tax on Big Tech, calls it 'peanuts' - Reuters
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGRzc3oxdU5aMjBRV1dOYXFCa1VNaDJRUkhFcXdXLURCTVVjdVhtSFJ5ZmZJOHh4V0FxT0FGRHBHcTF1dmhTSjlpUUtSRDlmNW5YckVLWFdkcm1YazQwWUd6WmVaanZMM0tKRE4wbEd6X3BKOTZEdjN3czU4TG4wcnBjd0ZHUkhaeDdTczdBN1FnaVppZGFvdE1QbVlINXMyX1BpaFJLRVhLSTN4bTVPdjVNVEVFeTl3T1pYNl9tMWdlZzJsVDZrcjB3?oc=5
+- **Source:** Reuters
+- **Published:** 2026-12-04T17:00:09+00:00
+
+## Apple's Former Design Chief Is Building Meta's iPhone Rival - Apple (NASDAQ:AAPL), Meta Platforms (NASDAQ - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFBWZ1RicjJXeElxMWJ3a1VzSkozd2hhYlpITk5DRl9qUUxyaE1tZU9xbnR5R1ZLc2hnMXg1aWljcFY2ZHNPakEwRGs3UkdhcC15SG80VGZaUUhpVk1VQThHQVhtUTNrZlQ1cXVJaThmeWR3TWFjUzEtdGpjaWlxdmxHVTZENXFqMnE5bEdMT1A2V0x3dklpRDMwbkgxTE50cnV1d1NUT044U1NH?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-04T16:41:27+00:00
 
 ## Apple stock: Bank of America reiterates Buy rating - AD HOC NEWS
 
@@ -219,87 +303,3 @@ _Last updated: 2026-12-04T16:40:44.551017+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHlldy03b0haSzN1TzIzM1pab0NGd0NoSFhVRlBNQVNXdjFpX09YVnRsM2pnM1RHYXd4TDg2eHpMSi1KZ2NiVjRjam5tTFdGdUppWWdDWDFDNDJwdnhMV0FpbUhNODA3Qkc1QlN5U2V4UlJHdG42a3dMbURBcmUtR256cnc1ZDk1b281N1UtdzNEcWtZV01xSWdJOFd3bzA?oc=5
 - **Source:** Quantisnow
 - **Published:** 2026-12-03T15:04:48+00:00
-
-## Apple stock price prediction: Mixed signals indicate limited volatility near resistance - Traders Union
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxPYXAtMHlGM2ZzQjF0c3ZCSDJBR3A4ajFCdmhDSHhHNUFyRnBoVGswb1J6VDBOZWNwYS1GbjV1elQ4OUdycmI5UldmUjAyTGJPZlhjYTVlaXBJX2ZkLTBMcFVsSi1BeF9PQzhUdVVPZUxYVmxvazZQam1QTXcxMEVRM01QQ0N6YkNPWEE?oc=5
-- **Source:** Traders Union
-- **Published:** 2026-12-03T14:36:39+00:00
-
-## Apple's six cultural impact winners include a story on dementia and caregiving - Stock Titan
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3QyengwUVZleDJ3NHF4YS1XRUtNMWZGLVFWc0Y1dVctYzMyd09YbUh3Z2VjY1pfc25QOXozMm9kV0xIMWx2Wmw5S1RsSDE0Y3FqNXBUd2FGOHhIYlN2VjZtMkQzVC0tSGRvSGU2TVl4TS1zVmU5aXdtbGhpbWlSQXNscGc5Q3lWUEwtWkJ3QTQ0UEJxaDVDNlAzcFpDR2lGakRpMA?oc=5
-- **Source:** Stock Titan
-- **Published:** 2026-12-03T14:00:00+00:00
-
-## Apple’s Global Smartphone Revenue Share Rises To 50% In Q3 Even As iPhone Shipments Fall, Reports Counterpoint Research - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMiigJBVV95cUxNUzNJNkNqVjB0WUxieDRjclBOYUQ5dGRoaFJfblRlc2tkdUhTQUx3SzZLLW9waE9zTmdGZDkwUjhUN3dBejJYUkZqZGlXTVIzSU80dzRwZHhVZWdfVUptQWRHcnJjaERSdGtWZU95Wi1YOVNkckhzWWF5NUdWME1GRGRUMWYya2tFUkU5dlprM2ktOVc2OU14cExoTHdmRXRTSmtsN2VUWXJSQkRkU0ZZX0V3cDRNbmNhbEFUU2RFNUJGOHZLaVhIRktFemc3ckxUTzhsb3ZUY2dXX3FoVzVUalp2RnVPaEZxaGtZNXNyT0lXZF84Sm1XcGY0cDFpaW92Xzl2ZXVqUjRIZw?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-03T13:55:30+00:00
-
-## Anthropic, Apple Join Call For Encryption Overhaul On AI Threat - NDTV Profit
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPZG81OURBZlI2TEVzanZpRFRLSEdJWklRTERBZ0t2eF9ybkZTZFBaQi1FRHpFaV84Q3FzWjRDT2xfeFlnZFdyTmF0eHhRWnJ1QW1HWVF2dVcyTGpINFFNVE5UNUczWi0wVXFzRFJTbjlTTmVJNWppV2dBX3FSX2lXNzZwS3owZVh1V2tLSmpJUTY1ZHBoOWVYcml0SzBXcl9sT1dhZi1ZM3FrOVlVUnc?oc=5
-- **Source:** NDTV Profit
-- **Published:** 2026-12-03T13:39:23+00:00
-
-## The Federal Circuit Sua Sponte Hands Apple And Amazon A Collateral Estoppel Defense, Courtesy Of Ziklag’s Netflix Appeal - Legal 500
-
-- **URL:** https://news.google.com/rss/articles/CBMinAJBVV95cUxQMGZLaTdfV2d5VTNKZXpIanZxb1k1YWd5bWhfWGQwc1pjcDd6RWN6eG91Y3I2dE9FQlZnY0N2UXdlWldlWWlvekpNMnFESTl3WlZDbWxVNjFDeExTMFVISlVxTHdYV3ZERnJXV2JyQjV3YXZjQm52NjlJNGNMZm83WF9hM3Z1amt4UXFMQU1WRGpiVTFyejhuUDRDMXdvUlROSm5ZQ2pYLXlENXE0TWlrbmcyZ3Z0TnFsVjN2ZDdBRnYwNElMWGcwTXJlQW8tWk4tcDNUT0FsR1FzMjZDdTl6c3pzMGEyLVY2RWJnNEd1ZnVlTEZQU0Job3JfZ2FBeFNMU25rR25WX09NVGtIRTBxd0F6NGxTcU5QdjBGNQ?oc=5
-- **Source:** Legal 500
-- **Published:** 2026-12-03T13:36:36+00:00
-
-## Apple Post-Quantum Encryption Push Gains New Industry Support - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE8yalZaSlR1cU9Jb24zSXFyT1NCV3VXMWZQQl92dldXWElYaWxlMDRGOTBMN2hYWWs2OHdKYi1YRUIxN181ZGFBU0pvUmp4X1Eyd1BJMU1nYzE1aFFFY1ZtQnpxSG9wWEdoM0ZsRGpn0gFzQVVfeXFMT0k4RnVYbXVVMTZJeGY2aGRWV2U3STJtS0xPbUg2Q1oya3dCMjZNOFF2V2huckNnNTFwOFRvV0d1Zzh2dWpPbFZOMnZCSE1OT0N0NDU0OW5QNkRpby1YbW1ZRi1qMEtZRTlPdzVxWWExMDgyTQ?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-03T13:23:56+00:00
-
-## Split 9th Circuit Won’t Consider Class Cert In Apple Tap-And-Pay Monopoly Case - Mealey's
-
-- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLTlLVmZVbkZrRkVIMmIzUUpLTEpGQjF5NkRfSXc5VmRiWjBsMU9yb1lrVGRmOUVjM2tmcmsteGN6dUV5Nmp5elVNTHpOaW90VGxxRGdOMXF3TGR5elktUml6aEFtTzI3blZxRnBNUGpscXNHUkpLMzM0Z2NlVTBXOE42MXN3VjVOeDU0UUo5NUt2T1c5QTYtUm9UQ19NM3AyOVMyaXY5ZWxMMEVORVFYd0dzRTFXVWh3M0ZKWDJhbEhud3lWRjE2WURHQXp2ZDZ3OGJZRW1FcVlsci03UnluaXBDb9IBYkFVX3lxTE5lNTVWVTA2VHktNW40eS1XMTZVcGt0VHBNcUkzRUc3Y2pYY0U0YjlTZ0dLdXF5dXlRbl9GSzE3NGRJR09KbW1xV1BKc0pxN0ZFWnlnM3NYbFZ2bjgtWmtrakp3?oc=5
-- **Source:** Mealey's
-- **Published:** 2026-12-03T13:06:52+00:00
-
-## Split 9th Circuit Won’t Consider Class Cert In Apple Tap-And-Pay Monopoly Case - Mealey's
-
-- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lNTVWVTA2VHktNW40eS1XMTZVcGt0VHBNcUkzRUc3Y2pYY0U0YjlTZ0dLdXF5dXlRbl9GSzE3NGRJR09KbW1xV1BKc0pxN0ZFWnlnM3NYbFZ2bjgtWmtrakp30gFiQVVfeXFMTmU1NVZVMDZUeS01bjR5LVcxNlVwa3RUcE1xSTNFRzdjalhjRTRiOVNnR0t1cXl1eVFuX0ZLMTc0ZElHT0ptbXFXUEpzSnE3RkVaeWczc1hsVnZuOC1aa2tqSnc?oc=5
-- **Source:** Mealey's
-- **Published:** 2026-12-03T13:06:00+00:00
-
-## APPLE INC (AAPL-USD.SW) options chain - Yahoo Finance UK
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdU9ueXFaaUtwY3pCamtGWU5Gbno2dktFb0k3ZXZ4ZDVpZVhQelhJSkF1TlZaaGpLajJ5OU9XT0lUa3dKbEJ3Qkd2QjBOZ0VPaFh2N1FwUEQtcXpkM08zM1NfZFoxUQ?oc=5
-- **Source:** Yahoo Finance UK
-- **Published:** 2026-12-03T12:57:34+00:00
-
-## APPLE INC (AAPL-USD.SW) analyst ratings, estimates and forecasts - Yahoo Finance UK
-
-- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11SFhnanh1d1F5MmR1T0lCbG1GV1F0dWJDX0NFbGJvVVpUcFEzNWk4OWRCS1NjeXkySllPZ2xIOUR6WTFSYlUtdzhjQWQzVHItSkpfeXBVMzZLRjRjM2x4aUFZVU1WWm8?oc=5
-- **Source:** Yahoo Finance UK
-- **Published:** 2026-12-03T12:55:02+00:00
-
-## Apple Alleges OpenAI Stole at Least 481 Trade Secrets - www.marketscreener.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWnZ6OU8xTHNnbkZ1enJzaDUxdV9tOHhJQk0wVWMxUmh5MUhpaWY0dlZOdEdrR3ZvUkZVcnI4X0tuMmlLc1A2eWc3QW90bFBRQTlVTmdJQzBJbHc2ZVo1OHZBTFBZbG9pWUREbG45Um5nRXc0VmFZZDhTWXZNeEVSd0VvSWlmWHE1eXdaVlc0d1RYVGhwSl9tQ2FacVFVOVJfb0F5MFoxOVhZQQ?oc=5
-- **Source:** www.marketscreener.com
-- **Published:** 2026-12-03T12:49:38+00:00
-
-## New Apple Accessibility Film Captures the Everyday Chaos of Parenthood - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTFBNTGFDeFRqaVZMMjJWMTB6RTU0VmlVS3Y5bHFSSUVpQkFzTEVOMlIxTTJPSlFxOEFfYWRDVUxCek96aWQ3WHpJVWE1aUFwYzkyVlMtQ0hUeVpLQzZEVEVCR3VScmFVall2MTRqQ0thb03SAXBBVV95cUxQTUxhQ3hUamlWTDIyVjEwekU1NFZpVUt2OWxxUklFaUJBc0xFTjJSMU0yT0pRcThBX2FkQ1VMQnpPemlkN1h6SVVhNWlBcGM5MlZTLUNIVHlaS0M2RFRFQkd1UnJhVWpZdjE0akNLYW9N?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-03T12:46:08+00:00
-
-## DUOL vs MSFT - Quantisnow
-
-- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WVnRzWjB2MVFvd0R5d2ozcFNjbHMyRnc3WS1FeXd2c19pREd5cjhnUDFQZUdiZWk2ektUSXVnSTFEV0hienp4LTVGbno5d1hQenFZRVo5QmliRG8?oc=5
-- **Source:** Quantisnow
-- **Published:** 2026-12-03T11:52:54+00:00
-
-## RIM’s tablet computer said to use Crusher tank technology - National Post
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQSHRTb21iTkZyN2kweWhNWmEybEI5eU1uS0RxenZUOHBMeElva1RDMFMwY2l1RE5tR2xaaV9JbkFYSjJ4SnQ3eTJVdDV0bFBoYk52U2JuSVhnYVZsbVJNejB5QmRPYWJUcXhFSVBDWmY2aG82TWZLYnVPZU1FYVZuRTIwb3puT1UwZkRKeHRWQ20?oc=5
-- **Source:** National Post
-- **Published:** 2026-12-03T08:39:17+00:00
