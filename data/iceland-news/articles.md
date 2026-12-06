@@ -1,8 +1,80 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-06T12:56:08.036930+00:00 · 50 articles_
+_Last updated: 2026-12-06T21:38:34.485233+00:00 · 50 articles_
 
 ---
+
+## Missing Dalvík Cat Found Beneath a New Street - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxOUi1PbHZYZVlIZFFwb0k1SVpPZjJ5bG1OYm1Gbk9aU0ctcjB4VXk4SVNpV1d3aXAwZTFvVzlSUDQ2NTNLVEI5X1pPUHExOTdqcHpqdkVYS2hWQW1uSHdJSV8xTjVyclRiTEJ3Tm8wUDhDX3hHZkN4dnY4SHRXX2k1b0hnakNLdw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-06T19:30:00+00:00
+
+## Doctor seeks millions in compensation following dismissal from Landspítali - mbl.is
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3RnVmkxNS1rbnItbXhpejVuSnhQeWJMVzR4YVZfNGdRamoyNkh0WmJvQldGQjFEZnNBV0VsbWRfaGxGY1M5T2l6RGxwVFVzVUNCeUV3aEEybkU4QmlCS0Z5aUpoUzRNMjNBRUxpeHhkLVh2eHEzMV9BajBFVFhsODNIUjJ5YnVXaXRoWERvT2hxOXJCVjVQY002RUFwTmNLWkk4T3J1LVFNUWNjbUM4cg?oc=5
+- **Source:** mbl.is
+- **Published:** 2026-12-06T18:46:00+00:00
+
+## Bulgaria drawn in group with Slovenia and Iceland for Euro 2028 ᐉ News from Fakti.bg - Sport - Fakti.bg
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQZXY2SUtzNVZ2a0xTbVI2bzA5VDh3cHRQSEVNZEdxalVCUUpyWUtndUxPazIwVDM2bWtKTWpHNU9xcTNSZFR1TnozbXhOc2FMTG9IZFI3ckVialdaY3Z3TXMwRktwYmJVd2ZKQ0lhZDhKMklTNGJ4LUs3QldJR1lkVFpvRUU0by1Tc0RjRmpiRVJnSzVFWWJWQU1zazFYa0d2dFJB?oc=5
+- **Source:** Fakti.bg
+- **Published:** 2026-12-06T18:08:00+00:00
+
+## What to Do This Week | Christmas Markets, Party Screenings and More - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ3lkWGNvY0NWOTBJZ2hQMEZvNEtrOXZJRWFyYzdSM1RwcTdLZ25CR195OUY2X3ZFOHFIbXVfY0R4YUxzTUU5NVM5Q3NuZUhKSm1FOFJiaFNDNlUzLUVBTUF0bVhDVXFFRWZoVWdGVi1EUC1HSW13RGlrUWxwcHRwaXlQQzA3bDB5c0RtMkFYRDljTnpBSkpTQlJHZUNzem5xMkE?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-06T18:00:07+00:00
+
+## Nscale-ByteDance funding risk: What the BIS rule means - NeoTeo
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNSlZqWlVaeER2RzJlaWhaR2pqbHExZGhpS3BkZ21rTDRaV2dKRTNQSUhvVmhtWjVMOXBHRXZyaGw4RUQ3MlE1Y0Z4TVItclhiUTlCbklvaVh2RkZwZzliSTdpVTdObkRqSmxEU1VMR0tyOXdVWi1xSHlUMW94RTM2YnVjTVhiQ1lFTmNmQ2oxdXpiZw?oc=5
+- **Source:** NeoTeo
+- **Published:** 2026-12-06T17:29:12+00:00
+
+## Genre Keyword: Children's TV Show Adaptation (Iceland) - Box Office Mojo
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxQQVlURUMtUWV6c3RvdFh2OHU5dHA4VzZVdGxnaGFzaFBSc3hOeG50aExqUkc3akZQT2k5M1V1ZVRJNWZ4MFJFVGVqcm1nWGljRzhyMnZlTXk4eXBHbWhvc2N2LS0wRG8xdHpmcEZNTVphelNYemFFNGFWTGVzbGN1NVY1QzE?oc=5
+- **Source:** Box Office Mojo
+- **Published:** 2026-12-06T17:12:53+00:00
+
+## Iceland’s Blood Bank Seeks New Donors as Numbers Fall - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE5CX2E4Qy1vRG9XN3Frc0F4aDRKdkhaLVRBalNzOC1ZZVlpQ1ZxcU11MDc4MUk0Q0ZlX25fa3BYNlZydWhSdTFlZmlTdTQzZERlQmlsb0U3MVAzUlJ3Yjlhc0gtYnk0TEY4Q3FqWXpDU3J6ODRZc2ZUWVRvNXBvUQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-06T16:30:00+00:00
+
+## Landspítali Warns ISK 3 Billion Gap Could Mean Layoffs - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxPUC1HNm1fRG4ta2JISUwwVnlubm9BUFVVb25iWjRfVG1ZdTVidE1jNFFzX3BCLVZ3cWhkbDlUN3pVMmdQNDVFTkhFTXJrNHBlQmZEU00zS3JiUWM3RE00YVpNYm9aVkttbndVNDE3S3NnWTRZdHFKdU9SNmE1eUxYTUhYQTY?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-06T14:30:00+00:00
+
+## “All pilots have worked every scheduled shift” - mbl.is
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPdVBJMzRLN0JUZWhweGtCSW85MWl6WlVCbDk4T2xUaTZTdEFERVo2RnVhNVVha1JlX2l2bnc4R1dfaWZIMVNpVFNOdmNRc080X1lYUVFzcDUwbE90UFQ0MldBemdnWFgxemdmUlRnTEhCZEppVjBUVzlxLXcxdlo5czFvY2xNdnZYd0VtZDl1VFpHUQ?oc=5
+- **Source:** mbl.is
+- **Published:** 2026-12-06T14:30:00+00:00
+
+## iceland%2525252525252525252520srl - Football.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTFBtb3k0LVhMcDV6QmZGdWNiTVprR3E1aVlva0VuS1ViQlRvYlFISUs4SVNzTVBVS0txSHFZZVFLU0kzMVhMV2xLRkdJT002eG1ycmdfRWliZzh4d0wtbTVjTzJSS1dZYXpWVVcwWWU1ZWdnQnpQZmw0YmJn?oc=5
+- **Source:** Football.com
+- **Published:** 2026-12-06T14:05:36+00:00
+
+## Photos: Christmas train ushers in the festive season - mbl.is
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNamdFcFR4UWl4bXZKeUN4N0NGXzF4MXYwMWdRLVhuM3pUdUc1cFdMb0ZnY1Q2elA1akczSVNMZjhSQUhWZXlmZy0tTDZycmNwTlBQVFVnanYxQ3dkZDZ3eEVxUTVaeVA1UjVtY0RjRUs1Y3NKMUsyT2o0WVVESXRoRE9idFVOVjZHc0tWVUQ2UmVOZTlfZGVkNTNrUQ?oc=5
+- **Source:** mbl.is
+- **Published:** 2026-12-06T13:30:00+00:00
+
+## Mag. 2.3 quake - Iceland: 15.8 km ENE of Eldeyjarboði on Sunday, Dec 6, 2026, at 09:25 am (Reykjavik time) - just now - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFRfT0Y3dTl0VjVKczZKOUpZRzdNVjlaZXhjVGN2dEl6RWliSmM3UVV5RUVxRG1Zb18yTXduR1I4c04yY2hnemFMUXBTMWkyS3BWcFBMa2NnTVBOdHc4bTJsMGQzQWo0S0ZLXzlNUVV1MElkdXJGS0NNYXdsYUU4d2V6elJqYmxVQXhfaDlsZWpJR2lwUnVhMWFTdHZ4Z3llQ1hVVmpGd2lLQVhfd1ROcmFZdjNNQ21WSG1uMG9jcWtrYzQ?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-06T13:22:59+00:00
 
 ## Icelandair Seeks ISK 632 Million From Pilots’ Union - Iceland Review
 
@@ -231,75 +303,3 @@ _Last updated: 2026-12-06T12:56:08.036930+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFBHSGpIQWhLV3NVT3dQLVU5VG5PUEhzb0dnT3FneE45VlZOUDAzYnZmUzQwdDFNblRwVktyUkxPdXg5NjVyODhyenc3SGJ0S2hld1FRUEtDa2hOdXhOd0l1aFA5MGpKb1laanFDbDhhVTVOTnhqcjJvTEFlNUtjdw?oc=5
 - **Source:** football365.fr
 - **Published:** 2026-12-05T14:29:12+00:00
-
-## Discover the film locations for Supergirl (2026), around the Cairngorms in the Scottish Highlands and in Iceland. - The Worldwide Guide To Movie Locations
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1USUEwakZRMEFZQ09IMEw1eFVfdVBtRUhDZ3dJaWhlNlUtelFfQ1B4OXN2UVhTY0V5SzJpSmNJNXB3UFVlZE1UZ3hwVmJ5ZVk3bzRkVXE3aWxkREhEQVpHWVdvMFV0Zw?oc=5
-- **Source:** The Worldwide Guide To Movie Locations
-- **Published:** 2026-12-05T14:25:26+00:00
-
-## A Journey Through Iceland’s Volcanic Interior - Yahoo
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTZBN2pud1JkajJHcDNhRXN1dDFXT1RMTGVmMXQzMEtYTDNtcEkzSFU1SkI1S05QSmJHRGIyY0NNd3BIbG5VSWRjYVdlV1BWU0NfaTh1MVZJQjhjMGFSOXl6di1RM2RlSUVFQ1IzWjByWUJzYU5KdHVvVlFqUkoycm5EZ1EtRG9ydThYV2c0SGg?oc=5
-- **Source:** Yahoo
-- **Published:** 2026-12-05T14:01:11+00:00
-
-## Veðurstofa Íslands | Icelandic Meteorological Office - Veðurstofa Íslands
-
-- **URL:** https://news.google.com/rss/articles/CBMiPEFVX3lxTE8zdk9WTXUwY3NRTHdmTTNHVXZIWW1ZYV9PSUJEU0xfQUw5aHJXR2dPd0xCdFFmMmxHQkY0Zw?oc=5
-- **Source:** Veðurstofa Íslands
-- **Published:** 2026-12-05T13:55:22+00:00
-
-## NY Times: How Iceland Raced To Save Sailors From Icy Waters - LOOSE CANNON | Peter Swanson
-
-- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE50eXdBeEpySWctTGxZZTZSbXdteENHbmlRUjZqRlRRS1JyTm9ON0RpNDg0eDMzak9aZ2NKN3ZxQUhveWJrWURRMWhVZFZHeU9qamViVGQ4WG41OXRPNDJrdWhkSUFtcGx0Zkx4VXM5ZFY2RnFCcmtwZg?oc=5
-- **Source:** LOOSE CANNON | Peter Swanson
-- **Published:** 2026-12-05T13:55:13+00:00
-
-## Iceland Corners & Cards Stats 2020/21 (UEFA Nations League): Corners per Game, Yellow Cards, Shots | All Football - 懂球帝
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyYThEWVMxY3lhOURZaHFoV2hfVWNNbkpvYlo5ODJCSzZyTF9ka2pPa0RYU21wVGZ2aTRrdWUzZ2hqZnZIQ0hvQnhuT3pLRHJ5cVAyZkNLM0ZERVRPclZFMzRIaHBSUQ?oc=5
-- **Source:** 懂球帝
-- **Published:** 2026-12-05T13:42:21+00:00
-
-## I explored Iceland’s ‘wild East’ with beer baths, reindeer parks and direct easyJet flights - The Sun
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDJxb3d6bTJrVVFucFN2TTllMmI3YVVHWDhTWDJ2RFlkNEgycVd1MTl6RDJ1LVhNd0VNR2ZzVFplMHdyVEJTRmlxeHliOTVUZEh5c1VOUmJzNWhuSUxzVnRIdWpwZWVBWndURGliZ0dQTThDUkNFVmI0QjJoOUpUWUdIb2dZbGc?oc=5
-- **Source:** The Sun
-- **Published:** 2026-12-05T13:00:00+00:00
-
-## Women's World Cup qualification play-off: Bronze set for 150th England cap against Ukraine - BBC
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wSVlsYUhtbVJBN2pDS2cyMzJZR3hQaFdTSUdmMDdlRF9yTUNKNnVEeGV5aXJacVFVdzN4YzRDOVgxNU5nYW1CeXFRbjZEMF9UTEZFOTF4X1p6R1d0MDFLNzk0QUJaZw?oc=5
-- **Source:** BBC
-- **Published:** 2026-12-05T11:06:24+00:00
-
-## EU Starts Sharing Airline Passenger Data With Switzerland and Iceland - Rus Tourism News
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQakRtNXljRkhLVnRkVGhpeXV0elYtMVZSQjFKVl9KNExJS0tuY29DeEhVcEwwbzQ4emJod0NlYWpkZE9YelNlSk9OZWRobHNkRVJBWnZWaGxCNUgzWEhwWmhGOFd4Mm9ndnpiSmJ6S3pMYmk1T1gxcXRzMXdZcWFEdXNvWThhN3pGZGZRVkJfUzN4aDUtT1g5MjNpZDZpOTFwdlBMUE1sa3ZXOFotNEJuQUFR?oc=5
-- **Source:** Rus Tourism News
-- **Published:** 2026-12-05T10:31:01+00:00
-
-## Swap grey British skies for a chance to see the northern lights in Iceland - NationalWorld
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcy1GdS00TzFwN1FVUmllUjZTT1ZrX2ZKaWdobzdSc2VId0ZrR2xLWnZLcjdQRkcyZGVodEhBNEl5QU03LUdLMFVLNHItNnY2cWlVc0RRdFptNkw4LUQ1b2I1WUJJc3EwQ0FGdFVfdjhEQk8yVnZhVkpmZGVBUTdac1NPci1SVi1qV0RERWpfSUJkYWQyU3pRVlRQbjBRSGRnOEs4RUlsbnU?oc=5
-- **Source:** NationalWorld
-- **Published:** 2026-12-05T08:33:45+00:00
-
-## Alts moving beyond the headwinds - UBS
-
-- **URL:** https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWnREWFE3Z2dIcmttaTlMdE9yQlRMck1jbW00ZWJsSGpQNWR4dlJlanNPZFhBMkhYM1BwZGNPcGF2dWVYOFJWa20zSk9pdmV5S05zRDIyNFZEa09UTGsyV3pmTGFSYUJVVlZIRS1sVHV5aVdwMngwcnp6WlJTRUYwS18xUTNVdDc2YS1fOVJEdUhPRHVPcjFOMHd4YldVOVlHYTU3d3UwWHhaMzlUMGlraGVBUENlNkEtTjEzZmc4NVVkY19iMFhBbVhUWTBqMnJmVnU2ajVHcndadw?oc=5
-- **Source:** UBS
-- **Published:** 2026-12-05T07:58:28+00:00
-
-## US real estate outlook – Edition December 2026 - UBS
-
-- **URL:** https://news.google.com/rss/articles/CBMihAJBVV95cUxQUW5FNmYwbkc0cF9Xem1Tc2E5YkZwZ21fUHlhRGUwRjlBaXlFaklMMHBWek5yWWYxa0llczV1V2JDNFhQNFhMMXBrNDlhcExoVDRkT25fcTRQUHJlTzRfcnJ6YXk5OHV2VkpvMXNSWHVTd0ktclJISDdxTHBXVGpGUWFOajBZOWdBU0h6U1dMWENxamtpWmNLTnFmVmRPWDJTVUg4TzBIQXE1eWdRUmwxNkJHQXBkLVN3RUJLZFYwRF9FR2tOWTZ2RFc1UGY0bVItZjhoWndTZ0V2T0ZESkNlNWVYQkphVjh5WGxzSmx6Rm1tM2IyNktYeUpnb2hyZUY0dFN0VA?oc=5
-- **Source:** UBS
-- **Published:** 2026-12-05T07:58:28+00:00
-
-## What interviewing the powerful can teach investors - UBS
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPNFhYWV9ZTlRndWF0QjRwLTNjN19FQmNEdTRmMkJJb3gxblU3eU4tdXNEVV9lZTFiSmxGT29Qa3NDSmtzWHh3dUdGZWd3Q0ZIc1BDMzc4cUZPLS0wSlJCVll3SlBVbUdBRUJUdThaTzJqTGZ2b0x0a291TUlPZUxkUUlCLWMyZ2Q4ZzFQQ3llVVQ2M1VwNUlmMWJaWUxRSXAtQ1JTUlpoa19ZblJZMEE?oc=5
-- **Source:** UBS
-- **Published:** 2026-12-05T07:58:26+00:00

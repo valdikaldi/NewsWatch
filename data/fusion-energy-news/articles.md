@@ -1,8 +1,38 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-06T12:56:08.443202+00:00 · 50 articles_
+_Last updated: 2026-12-06T21:38:35.961369+00:00 · 50 articles_
 
 ---
+
+## Chief economist says Trump loans 'look like disguised bribes to secure favors' - Raw Story
+
+- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTFBidHE2VTdGRFRCdG85WmgwODZ0T1p1NlRrU19IM1d0dnh5WWxrOUJmeDhNOV9oVzd3WEg0MWlVcy1iU01JeEwwTXNSdE1IMDJ3UXlPQ3l0TVhZRVJuYUFZRjU3emFvWWFTZVhlY3RpWDZZUdIBckFVX3lxTFBidHE2VTdGRFRCdG85WmgwODZ0T1p1NlRrU19IM1d0dnh5WWxrOUJmeDhNOV9oVzd3WEg0MWlVcy1iU01JeEwwTXNSdE1IMDJ3UXlPQ3l0TVhZRVJuYUFZRjU3emFvWWFTZVhlY3RpWDZZUQ?oc=5
+- **Source:** Raw Story
+- **Published:** 2026-12-06T19:33:00+00:00
+
+## Soft Life, Heartbreak, Gratitude: 9 new releases taking stock across Afropop, R&B, gospel - The Lagos Review
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXBxQjFzdVVPRFY0cmQwdmllTTN0b1VyaUhvTjdCenhNSGhBdHpJZE1Cd0o5eXFJQTlrXzUzQlFFbFBOUVlhbXYyYnVyX3pNdTZyWnVBenl3MzNRbXFjcmI4M0N2TmZ1OWhDZ015RnVOcmF5WVZqRlliZmRMeHFLclZ2dVIycGFQd3dUa2gtYXc4SFJtY0hZaHJsazBIdjIzQXpQcmhDRDZSRkZ4SnRV?oc=5
+- **Source:** The Lagos Review
+- **Published:** 2026-12-06T19:20:39+00:00
+
+## General Fusion Group (Nasdaq:GFUZ) - Stock Analysis - Simply Wall St
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxPdHR5cUNXNkJpN3BjYnEwVEU4QUxJcndiN0F4T09mQ3lWdzY5ZmlFRVpHUFVfb2Z4b3cxQWRMMlhEajB6MTgzcTZGNU9XSnlxcWQ5TGJaOTR6dFBic1ZLcjlQRGJtclI3ZDdOS3IzdUtzdmlCVkFXNC03Um1KUll5QTN2TXc?oc=5
+- **Source:** Simply Wall St
+- **Published:** 2026-12-06T17:41:09+00:00
+
+## Tritium, the scarce fuel that conditions nuclear fusion - Foro3D
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxQcm81RVBKeTlnT2lhMVFGUFg1QVpUVzUzSVhKOG1kcEVVcWtwbzV2eWhfWVdXSzhhZ0VnUUJ4SklJc0hETmtNMlhzMkQ2bXo5UDNZWWN2RWNHdVphSjM0OGRwYkFQOVhKLS15MndfWUFoSDhXbDJSaXZfUmdBU1o2QUdod3N2TXBWOHlQaXZ6N1gwbnlPU0xDVl9wdG5IcVJoSnl1Yzh0T0NrbkhMR2c?oc=5
+- **Source:** Foro3D
+- **Published:** 2026-12-06T14:49:06+00:00
+
+## New Theory Solves 44-Year-Old Fusion Puzzle and Predicts Tokamak Heating Needs - SSBCrack
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmtYVXNRdDdfS1FxXzdYVlJPYkNxWlcyX2dHS3B4MENmOWxlVVFVZmdzdGZsbVMwWW9mczE0QlZlZkZ5VUs2cDBUZHV3Y01IRzhWRzZOeFU2bm5OejZzaXY1SkNWLU5Za29BbktUeGp6QXRqemdKeDhXNEV2S2ljTUNzb3YtcW5fWDlTM3lTX0w1Tm5vUWw2NmVCQ0VIWDJ4ejNyUE84SEQ?oc=5
+- **Source:** SSBCrack
+- **Published:** 2026-12-06T14:30:17+00:00
 
 ## FOCUS: BOJ's expected Dec. rate hike increasingly aimed at defending yen - Japan Wire by Kyodo News
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-06T12:56:08.443202+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTGNhdmdMb3NUSEczTmZmRHBOaWdPV0tJcFQ4MEt2LUJtTi10YWRweGpvNXJwWVRxSjZYMzQ1U0tDRXlud0hyU2ZoSW9ZZnlfNFdsWURpNnA3TmFqamxSUEZrNVRuUFo3VlFINmM1eXQxSDg5VXE3dEpta1hHODJLajdwcGpSNVRnajNCYV93ZkhJRkxBSU52Uk9XZTFobUZtQVpNT2NjWHFuNW1vMnhrcnpXdDBsenM1N0R6UlBkLXZ6OEc4OVhxY2xqQnA4S0w0dHEycG5GRWJFQWNBa0dIYVhXTE5YbzQydk92TDNLaHI?oc=5
 - **Source:** Business Wire
 - **Published:** 2026-12-04T13:00:00+00:00
-
-## Helium Refrigerator Market to Reach USD 390 Million by 2032 - openPR.com
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVpTWEsxc2oxZkktZUIwb0tkc1V6ZmFhYnFsZXlzY1MteHJyckFPaG5aOVNSdXEwSU5ERHZ6Tmd0NlRzVFZKV2RyS0lrbXZUdXRYMWZHRVVIdTVMOWF0OG1lYVBqcGJfWkdpWGUwUGZzcVR5S0dwMWRueVA4RWg4NzB2ODhBaGFEakk3RGluZUhfcktKbG00Q3o0SQ?oc=5
-- **Source:** openPR.com
-- **Published:** 2026-12-04T12:47:12+00:00
-
-## LLNL, Interia Enterprise Team Up on Next-Gen Fusion Laser | Business | Dec 2026 - Photonics Spectra
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWpHamRpVk14SWQzSUZGd09fRkFFU2NDaFk1eTg3c0huODhsQ2taUVdaeHBVSHctSzU0Wk5PWjhoU0k2b0YxQkdLbXVkN2lTYlZhV3UyOWJZNXE3eG5PYzdQYnhnb1FHVU5zdTZiQ1lBTXNTQVQzZHIxa3N4ZUR0Uk5VTTJNTjhGcTdxV1N3b1V5Zw?oc=5
-- **Source:** Photonics Spectra
-- **Published:** 2026-12-04T12:00:00+00:00
-
-## Newcleo Signs Up To EU Maritime Alliance As Bloc Eyes Marine Reactor Development - NucNet
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUlXUi0wWlR6RWxBaFlHQUJkQUZ2QWQweEVGZ3FVOUJmMTFkR3VhWTJUa09IUjFvMUpfV2NCMTJucXhieVhIdTlMTzlRX0RNNG9qMjV1TmY4NXhVYXhQSHZ0OWJzQ2FCekFZaHlOV0xMVGNjcXpkQjFEbHR3UHcyS24wZ3hvX3M5WGZHLUQwc2gzSmZmaXFTaEZBRV9iQnFZWDJrbkctOXktVDNUWm5ZbTA0STliSG51SGc?oc=5
-- **Source:** NucNet
-- **Published:** 2026-12-04T11:28:36+00:00
-
-## Yomiuri: 57 Firms Unite in Japan to Fast-Track Progress in Nuclear Fusion - MarketWatch
-
-- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxOSWw0SFJEblJtVXU4dERBSWxmb3lOOUVwNHlfRi10QncyZW1jbzRnRlZ6YzlVSnBBUk9rZm9ISkU2emJSM3RFdjF3UGdpQnczUEFOLThMb3plbkplQVpWdVMxMy0wNVduVDZFRjRxQ3o2VUtxNWRiVDZqZmNlUHhKUjJDQWVDVmlnWF9sMFlEb3AyUGxaSjJ5VVgxMVF6dndVZFlzb1FEQ2FpZ21IMFRzLVhKYWloRDJpU3FXNDByRHU0QnlZOTlKV0NoS2U?oc=5
-- **Source:** MarketWatch
-- **Published:** 2026-12-04T10:55:00+00:00
-
-## Is UK Atomic Energy Authority (UKAEA) about to be sucked into Trump’s alleged swamp of corruption? - Bylines Network
-
-- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVEFLSGtyUV9UZXRYZVViSVNDR0NBOGNCYnFEbl94LTAtY0c0TlZFYmw5QU9CQVFJemNQRVhYWXlWanh4THd1U0IwbWI4bmwwMFVSb2xzS1QwWGllbkhQa1hHOGhOdGtKU1kyaXNmYUlMLXlhLXg0OFgwMUdQNWdqeGNxb0R2bHI2emNzYVZ1ajF5UzVnZzNZb0VlNkZKUFVYaHU5OHpvSjJ0N1JpYXFMMzZwLXc1U2dXZ3phV3NNNUUwSnBZeVdSd1ZHM04xM3V5VmNN?oc=5
-- **Source:** Bylines Network
-- **Published:** 2026-12-04T10:24:46+00:00

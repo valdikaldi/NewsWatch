@@ -1,8 +1,44 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-06T12:56:06.984157+00:00 · 50 articles_
+_Last updated: 2026-12-06T21:38:31.139410+00:00 · 50 articles_
 
 ---
+
+## The Apple device you want is already sold out - Macworld
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxQRmthWUM5ZmUwYUQ1RnV1Rk4zQmxfS0UxUXBfTlk2dktzalNTSzNiN2pBcWVlWWtLbFFuekI2bTk5bUJoOWZ0QjBzRG5oWHZyZzNKV25hRXZyR19xd0F6ckhOYmlVdi1PUlBMWEJTTlNQX2NvLVVOcHViZjg1OXBPakhOMXNhbEdUdGpJeEZRQVg3YUk1dk9jc29sNE5vNkpoX2tXSkVR?oc=5
+- **Source:** Macworld
+- **Published:** 2026-12-06T21:22:32+00:00
+
+## Apple weighs an 'App Store for AI agents' to adapt iOS without eroding core revenue, Bloomberg reports - MLQ.ai
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOaTVKekNtX2dCb2I3R1FubVlaVE15U1Z5dHRJZVhtY0NoS00waExVclZqd0RqT0tlNlgxTVVnWFVlWjNmQVg4LTNhb1dtU1VWNUtMbWZ6dHA4VU1feXBJOHB4eFp5aGZFc1F3Z0haUDJ0Y3pneS1aOVdhZTAxNThQNTZNTXdpMHZCNzNwcDE4QmdxN2lvSTVKYjAteFFkN3pRNFlOOFdPTHQ4UXAzdXFIR0xMeGtWRlVLdGJzdw?oc=5
+- **Source:** MLQ.ai
+- **Published:** 2026-12-06T16:37:09+00:00
+
+## Apple Needs to Reinvent iOS for AI, Not Replace the iPhone - Bloomberg
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWo5Nm41OVY3UzE2bU9zbUxUOVRWeUlCQUlldzkxaDRZanZnN3poeHFRcU9mTFptb3RTdDVaQ3N6WTM3dGM1aFF4YjF5eExnWC1zajdXTEV1MEctVlRHLThPZFpyeWJDRmRUNXJMektkMGJaci1uZFBVLUFObVRNZlRxeVREY3lUejNENVJobHJNX09pcl9KU01qeDJMZlExOWNyaGNTNDBnd29mUGlVVTNZTkZmblpKRVgwamtpM1d2OGYtd1J1WHJtQ0JlUQ?oc=5
+- **Source:** Bloomberg
+- **Published:** 2026-12-06T15:00:01+00:00
+
+## Bloomberg’s Mark Gurman Says Apple Is a Year Behind on AI Agents - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmcyWmktTFBWbVFXX09rUmtsZGFwVlVuX19kNTdxQzVBUGw0aUV3V1BodVBQTS1vaG85ZzNFc0ZoMXdMVmxTUkgzYTdMRHZjVEJhRFk0cTZqazg2RGpFYW5qdmZGV1pnZnhCa0FqVXZPangxZ1phYmtrZGI4ZUVBMGYxSklCTDkxOHJEUjZPU0phdkVRWnVXbGVhTzEyc3BLTTNrbjJaUzgxYW8?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-06T14:47:00+00:00
+
+## Dan Ives Calls Nvidia Scrutiny A ‘Dark Day’ For Jensen Huang, Sees Leadership Changes Ahead — Tech Bull Says This Stock Is His ‘Single Best Buy’ - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMipAJBVV95cUxOdTEzbVgyRGxQUm9WMjlzR0NNRTJlY0ZhS0xhMWVDczJua0hCZEszWmllMlJSU29NTXBvTW9Tc2JvN3lWUEtVcmlnbnc2a2N5TFlMdjN1clNldEotMUM0MS1oYlZ6Uk5RM3NHSkpSdDh3MlZHcjBCT2VVd0JhbkNiMnFLbHFlYVFhd1J4dVFCcm52NzMtZmxtaGRIZ2pyeDJTSG1ITHJwencybFRZQjdNS0pqVGNObDBKNEd3RnZjd19rS0gtR1h0aTk5Y0NJeHZNUFFlWjhXeDF3b1QzaTNlSVVYbG9ZTWJoR3g3OTJGV2trYXktVVl6MkFtNXVHek8xaE1QUEpaUWJwcXhaSUNaV0FOT2xDdTRZMnRtQjZsdGdmM2ZF?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-06T13:19:52+00:00
+
+## Meta's iPhone Challenge, Nvidia's Stock Rout and AI's Growing Headaches: This Week in Tech - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUtwV1A3RVhNOWZwZU9kTnhIaHJxZkpWMnViV0o3TzhBc18zUVRVRjh6RzVxSGIyUTVCTVRNYnVnUm4yTTBuU2h1bDRZc29UclRZUzJvZ21fbjVIeEI2YVdWeVNfMm9FRE5ZM0tYMmpXbEZBV0JTY1FHUVVxWVRyRHBiRzJiQQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-06T13:00:06+00:00
 
 ## Apple News: Meta Rivalry, AI Shopping Push and Michael Burry's Bearish Bets - Apple (NASDAQ:AAPL) - Benzinga
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-06T12:56:06.984157+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGRzc3oxdU5aMjBRV1dOYXFCa1VNaDJRUkhFcXdXLURCTVVjdVhtSFJ5ZmZJOHh4V0FxT0FGRHBHcTF1dmhTSjlpUUtSRDlmNW5YckVLWFdkcm1YazQwWUd6WmVaanZMM0tKRE4wbEd6X3BKOTZEdjN3czU4TG4wcnBjd0ZHUkhaeDdTczdBN1FnaVppZGFvdE1QbVlINXMyX1BpaFJLRVhLSTN4bTVPdjVNVEVFeTl3T1pYNl9tMWdlZzJsVDZrcjB3?oc=5
 - **Source:** Reuters
 - **Published:** 2026-12-04T17:00:09+00:00
-
-## Apple's Former Design Chief Is Building Meta's iPhone Rival - Apple (NASDAQ:AAPL), Meta Platforms (NASDAQ - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFBWZ1RicjJXeElxMWJ3a1VzSkozd2hhYlpITk5DRl9qUUxyaE1tZU9xbnR5R1ZLc2hnMXg1aWljcFY2ZHNPakEwRGs3UkdhcC15SG80VGZaUUhpVk1VQThHQVhtUTNrZlQ1cXVJaThmeWR3TWFjUzEtdGpjaWlxdmxHVTZENXFqMnE5bEdMT1A2V0x3dklpRDMwbkgxTE50cnV1d1NUT044U1NH?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-04T16:41:27+00:00
-
-## Apple stock: Bank of America reiterates Buy rating - AD HOC NEWS
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQZzNkaENKUVRiTVFzSTFBZ1lQLVRUdTRXU1VxUmpqZHk3OFpwV1pXZU1IYlRZQl9OYlBYcnpZVWtrWFNKcU1hVGJ0M2UxZXVhSklLVGNiNHAzdEpxNlg2OVA4cFpON3E0aEM5NW5BSUJIUElLRVp1bjFpTUt1NENfMVZnaGt1RWFROExESHZid3dOODBEZUhtMjZtZUhzX2I3eFpVZVZLcTNfWFA5Y0xQT0xB?oc=5
-- **Source:** AD HOC NEWS
-- **Published:** 2026-12-04T15:19:44+00:00
-
-## Apple stock declines amid sustained seller pressure and downward price move - Traders Union
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNM1dCbEJ2eXNldHNfWVNYZzJFeU41WXItdVMxU3hjWWZKWDVta3ZKUWt2aTVqQnk2cHhxZlNuOXFaZDFXRl95YUlMcXBlWHR4U1VLSlBDSzlST3d0djU1dTNCMTB5NXdmVHVfTDhQVXp4bDQzODVEdGtPTUUtY0pJSXBMLUN2eEJSMHQ5VDRGMkE?oc=5
-- **Source:** Traders Union
-- **Published:** 2026-12-04T14:40:41+00:00
-
-## The new Apple stuff no one wants is all sold out - Macworld
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWstYXpzVUJIcExjYkFaaW00WDB6MTNLbUVodllWODRfWTNKQkJDbWtIYXU2Y2FlWVJFMkRQd3pQV0QxVVdXTC1KLVlEanhoT05YTk9lRGxibHpTLW9zaUdXQnI4MzhqaDAwWjNqUk94cTkyb18xTjRJaXB3SkFlb3BycnlBYUg4X3M0OFJzaVRfeG9tbHJ6UDBn?oc=5
-- **Source:** Macworld
-- **Published:** 2026-12-04T12:18:48+00:00
-
-## Democrats Take the Gavel in January With Apple and Meta in Sight—The Hidden Trap Retail Bulls Are Ignoring - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNk5BREViaXF4VUxYc2laMDdnSjY5VGtWSDBiZ2UtMy1XVnlkWmhOS0RYenJTaUpkTkhkX1BwV1dheUtxd192aVBES2EybWNWUlNsdzhHUGxjbTlvWXdOa001M3k4dGpBVDRMSnBUSjdjaVVtRENpbXQ2ZENLbk82SWFaVlYxV3JSN3B3QVkzM1NJUk5STUp3dmhqYmVBdldtZEwzTGxZT3kwWlNST2xlMjZWUnlURlZPaEYtNGFVT2FRS3VfcTM2X3NhOHcwcUUtT3Faak1jLWtld2pnYWJZTFNmRjM?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-04T12:15:00+00:00
-
-## Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMi7gJBVV95cUxOLXU3RGJZcUozU1JQWUoyckFtdFNRRi1SV2V5eGYzd3QzZEV3cnA1cEZVMmJFSzRjME8ybFVtVHRpb1BVckxmeV9jX2xpZk1iV0hjWUo2LV95cWdZa1dqajRfQkFoejQtbmltb1dvZ0ZKRmZ6dnlSZy1zcjJ1NlRQVnd2Um4yZVB3QjMwOVRPTWJFX0JJcWYzRUxVSVpva1RUbnc4c0U4TFRUNExnSnBOeFVwMENMd0MwWVYtSW10N24xVTdqWmV0WW1rZWxkdVo4emNjbVNRUlVydDlsS0FiWVUzRFNKRzFBamZacWFSZWxXOGNnX3E0WVlHQzRUb0kxUFUtMVFBNmpodDFZSTcwM0t1ekdFNmRNUW5teGh5YlZmY05Xam9uVm9WaS04NW5CZkhkV3BBdm1PRHdSaTBvdFFnSzNTZktscGk3bVdXTTdkR0JsZjltd2lpb2xqMmdrNGU4QzRaa194bm9BU2c?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-04T12:00:57+00:00
