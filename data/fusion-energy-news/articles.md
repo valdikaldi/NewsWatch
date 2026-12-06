@@ -1,8 +1,32 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-05T21:44:41.192778+00:00 · 50 articles_
+_Last updated: 2026-12-06T02:59:50.692992+00:00 · 50 articles_
 
 ---
+
+## Trump Media's Bitcoin Loan Faces a $200 Million Risk - BeInCrypto
+
+- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE9NRnctcG1rdlhsanRaXzN1TnFxWkRmNWVxT2RSOE5oX3RXZ0ViTDNjcnJCREpWMU5aMTJPUXJxVFNpTlo2dlhpUGhZV2dzcC1oWGhqZ3FBNUc2VjN3MV9NUVc3aU9IandCSFE?oc=5
+- **Source:** BeInCrypto
+- **Published:** 2026-12-06T01:21:57+00:00
+
+## Backyard Power Tycoon codes (December 2026) - GGRecon
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnpzVUFxMjdzVmJIX3NnVHFDcnBrS3o5TmRoWXp2RkdvYUJWRjYzUE5iZWRsR3BILWtDaDFFbWZMczZjaEw4cEpLT0JMempYVmJ3TE1lZDZVdXh2N3czZXJBcURzY1B6Q0ZITEdlRUdxR2tPZXJveWFzWm5EdHJSS3kzeFZfd3RfU3pBTFpYbzU3eUlac3c?oc=5
+- **Source:** GGRecon
+- **Published:** 2026-12-06T01:19:57+00:00
+
+## Experiment Finds Evidence of Preserved Nuclear Spin in Laser-Accelerated Helium-3 - Bioengineer.org
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYUVmZjd5bWsyaWdfVzdWR0pMWU9nQnJ1d3NkUjdndUxsRVdOVHdjdGhjRFQ2NDgzYmxmRS1mcEVraFRWeXZLMmloOXhSMXVhb3E2d3pWM09CZndwVnFHOFpwWGd3bDlIX09DTXBETzdZWUVvRlZoVnhvNWl3VmFWRmFYZElIZG1Gb092ZDhGY3ExLWpXZXdtWTVVMU1RWF9DTDNaamoyT0Uydw?oc=5
+- **Source:** Bioengineer.org
+- **Published:** 2026-12-06T00:45:42+00:00
+
+## Half a kilo of fuel to power Brussels for a day? Europe sets its sights on nuclear fusion - EU Perspectives
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFN2V2F0bGxoV3VJZGozZ1ZzNWtyNmpib21yZ2NidENuNjhzdHdnNFoydG9MM1Q5d1ZSMDZDTU5taEdKUmdJLXUxTGpNVFpLZjVtZTJ3ZW1vWm1oU2xRY1pSRGo4WG1jLVNMdGZBUGVJZ2J5TERfV0RGLVVEQ20zMmp3N3JHeGo1d3Jtdg?oc=5
+- **Source:** EU Perspectives
+- **Published:** 2026-12-05T22:48:55+00:00
 
 ## Nuclear fusion breakthrough could help unlock the power of the Sun on Earth - Science Daily
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-05T21:44:41.192778+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3hvWTdQVEFKXzVhaGlCTUZOZkhfWHpfZ21jOVhTZUVza1dJU2xoeC1aSWY1OThiUmQ5bTZJT2xmUUJDMHJ6MG0ycjZiYk9ndzN5UlRrVGZMU0pSV3hoOWxDbDRSdGZyMUU5aFJyNUxoR2ZKaWtyTXFNaGxGTzhHbllxU200NGpvaWVwZGhQZWw5NWVMVU1oclpTaTU1Q250a1g5dWFRZ05ZdWlMWFd1TmEyZGNEcUs3X2I1aFR6THZXa1N0?oc=5
 - **Source:** Beatportal
 - **Published:** 2026-12-04T09:23:51+00:00
-
-## Better Fuel Utilisation: Emerging nuclear technologies to improve efficiency and reduce radioactive waste - Powerline Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbElIUnZ4cUs2eDZsU2ZQM1lfRFNaMGpRZHZFakhQOGZ1UlpTVnZuNmgtSjY2cFJ4alE1bkpNa1FPTWJhcEV3RW5qclIyNnZWdW5BNy1WaTVUVVc5elFKV184Q09tZklFS21vN0FpOEVXNDR0MldtRUotSWJGblpXcnMwV1dnbVI4S3N3WVpYc2dwRUE4R1dEQUxZc1N3OVEyYjRtakNnWkJ0ZFpqZ3ZlblhEN0M4Vms5S1piTXhrYm4tOVBxWWpucWhBbkdkLUQ1V0k1NzJNUi1CMUtKWmU0?oc=5
-- **Source:** Powerline Magazine
-- **Published:** 2026-12-04T08:03:11+00:00
-
-## There are now 3,300 billionaires. The 'moonshot billionaires' betting on AI are getting richer twice as fast - Fortune
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlMtU2E5OEh5T0Z0UWY1TTE0WmdRUXFBcjI0eFV5Y3VQajcwX1kyTkJ4UUtRUU00R3JwTnFZTENKRWh1bGVZZGtld2U0X2plMkZ2a0VqNk9EOV9sVW93VEVmVVpOQVhuZDQyOUNQVUlCTS1ZS1hRRDlUTzgxbnpvb1RxNHdDcFk?oc=5
-- **Source:** Fortune
-- **Published:** 2026-12-04T08:00:00+00:00
-
-## Federal Research and Development (R&D) Funding: FY2027 Appropriations - Every CRS Report
-
-- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQbWVWRE93ckZIcWtrVUl1SDJvUUxOdjdEbXJ3ckM3bW9OSFlFLVZ5d2NDa0F3TElCR0NnOHRDX0w3amdBTXVWSFlXYWRLTnhpcFR0MXdTY09YR09KZFcw?oc=5
-- **Source:** Every CRS Report
-- **Published:** 2026-12-04T07:19:38+00:00
-
-## ITER begins operations at its magnet cold test facility - American Nuclear Society -- ANS
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3ZBTVFmTXhNMzhfYXlteGh1Tm9pbTNMYWE2M0tvR0IxY3VEUFZLRW5aeS1jRG8ydUpIOXR3bE84ZENWUFdiYy01b3ByMGVvQjJrcHBISjNuR01aYWJPbHJWZnk4cWxKZlZfdS1HaTRTZDc2OUp1bUpUWlA0UkpLNkY3VWZ0azlVeFY0bHBTcHBIYkJPZXhPZFBn?oc=5
-- **Source:** American Nuclear Society -- ANS
-- **Published:** 2026-12-04T07:15:36+00:00

@@ -1,8 +1,38 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-05T21:44:40.673341+00:00 · 50 articles_
+_Last updated: 2026-12-06T02:59:50.349664+00:00 · 50 articles_
 
 ---
+
+## Minor mag. 1.8 earthquake - Iceland: 3.5 km NW of Eldey on Sunday, Dec 6, 2026, at 12:47 am (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3dmX3NQSXNLNnZNZHJUUFN0NW1PSXNZRUl6ckF6aFloM21xOG1NZ0Y3cGJoRjdHOUJ0anFONy1TRjM0Zkl5eWQyS1BGUTF1MjdULWlHbGtmMEhQVmd1ODVUX2doa2tuU0toVmRJekhQR1lsVFVzZDlDc0Njd0E1V3hCSTZGcF93MUswZ3R4TEcxT2V5RU1BT2xxNjdSb0tEVFNuZTF2dWVIRl92Mm5tMDN5WFFGWTA?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-06T00:47:14+00:00
+
+## Women's European Qualifiers play-off round 2: England, Iceland, Italy, Netherlands, Norway, Republic of Ireland, Sweden qualify; Austria into inter-confederation play-offs - UEFA.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR3FFVU5QZEx1YTlnY1dadDBuNWtwY2x4bXhCVkhWX0JIdS1GSFRqUmEzNEN6RHJIejFWeFVIbXlKUFMwTHNEWFd1RkUxMnhZZ2x1NmNESFN3UU03SDBVbEVObnNqZGJhSzRqai1vOHk5VmFZWjNvRlp0YnpRWU85LVlxa3laSnFEQTZlSVRET3NRTTVFSjZ0X2hHb0V6RnRBU21vVE45SzF2SlhOX05LSU12RmpUQUtJNUlRNFh3OEZvUFJ1SFhfREhDYVNNTHJwNnpnTGlqc2FDMVBMOUl1Ug?oc=5
+- **Source:** UEFA.com
+- **Published:** 2026-12-05T23:59:29+00:00
+
+## Minor mag. 1.5 earthquake - 9.2 km NNW of Álftavatn on Saturday, Dec 5, 2026, at 05:42 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxOUzVjeVBZZUVxbXpGWlNIWFVUYXdJZi1qQ0JEVDRRb3JYTHZjMi1SNU9EdnU1VEJXLWJwT3RPTzRyaDRyZVJsTk5zVlp1UlpyNkhQcGNuN2dtYzgyRERDTkFpeVZBSllmOUlZY0VUQUgxSDZlZEtRb3hoVllOTEdDb1hTa1BxTnlYdnVfT3hhelNMcGI0Zl9qU2gyRnZ0dHQyZG5maWdwZXA0eUtwTHIxSURyUDVkeWJ4djNvQm5n?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-05T23:39:51+00:00
+
+## Iceland qualifies for 1st Women's World Cup, joined by England, Italy - ESPN
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOZy1NZGcwaTU3c3h2Nmg5dUphS1BNSFBIbjk5WlZMY2pYODVteGlSS2pFbXRITUthTGFZa0NYbXdLb1ZyTDlsal9rRmwxejZwR2gzdjVPM1Bmc29mMk9NVnN5NzNmVS1HdmgxWkxFR2tQVE9ZMnZ6OTZkQm15TjBIUllDLUU5UEIxQWhlQ2dIVUNyVWdGNnROQ2EtQktIcXRuRVpMa2lWWEdjUC1K?oc=5
+- **Source:** ESPN
+- **Published:** 2026-12-05T23:31:00+00:00
+
+## Forecasts | Icelandic Meteorological Office - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzUG5pVVFwTlZQN2p4RkUxSDBxUE85VWRXLUdHNVg2Uld2eUxBNUkwRGcxNmxpY1gySDhrS3JYZU1mQWF0LW55a0lmSQ?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-12-05T23:15:40+00:00
 
 ## England seal Women's World Cup berth, Iceland reach finals for first time - Reuters
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-05T21:44:40.673341+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb01DbjZxNTU5QW44T0dvTm43U3lka0h1cmk0R3B2cGpFZzZKOUl1YXV5aHpSNWJ2VU8zVVE1UHBrREVzemg5bUZZN0ZHb1I2aGk1aGJQSFJpSTJMUTA5OFNEUmoyWUlOVWZReFUtSzZISHpxZnA0M2VkQV9RYTc3c0I2M29PSWdhc3VF?oc=5
 - **Source:** Iceland Review
 - **Published:** 2026-12-04T21:19:52+00:00
-
-## Iceland’s Giant Yule Cat Comes for Anyone Without New Clothes at Christmas, and a Single Sock Can Save You - Creepy Catalog
-
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGFHYmNzR2FnNWJLZ1hOSnJaN0g0NkQ4WVRVdWVtNjdWNFhiZ0tHaklDc3pPTmo3X1RZRGZKbTRldFZ6Q08yY21uVGU0WkdJUkpjQzdtdnMxWDNuTzRUY1JTZGg0OUNGeERlUFU1WUtNRVpWbl9ZNWdKZTNBQVlVZjQtaU9PdmZGcFVhYmlPNjhWZWp5RXN5RjRrYlhpcno1TUxDZG5uamljQWFHNmtVbWpXT1pvTm9sUlVxNUpHb3F5RktnZW40cC1IZw?oc=5
-- **Source:** Creepy Catalog
-- **Published:** 2026-12-04T20:50:10+00:00
-
-## Americans Bring Hundreds of Uncrustables to Icelandic Boy - NTD News
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxORjBpczZ0XzBJMS1xVXYwZjA5TjZjbVZuNWY0elAzUG80RXBvc2h1N0FlVXpHcU1HX1JRM2daazVyVThRajNteVJoYjFIb0x4WjRIdEJSR29GSHozRHRCdVZRbVB3cVBhT0lSWXQ2MGRLanVTTGZSOHI2MW5OSFBKMUVTY3RVbklPZkwya0VVRlNscUN1?oc=5
-- **Source:** NTD News
-- **Published:** 2026-12-04T19:50:59+00:00
-
-## Why do historians debate whether the Icelanders’ sagas are reliable historical sources? - Britannica
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQdm9iNEZNSE9YWUVnanZxcEtyeVRRNXdDczNLTE9OdlZPMGdlN2FVMHA4T2NaaWs4OEx3VjM4SU9NNExCRDVCc2YyOUJTc2hBbWpfSjk5MmNKelp3b0xFaVVWNTVDSlNaNUp4SWFQVEEwZEFOMXBRTEl5bEdnQjJTQTVpY1Bvd0NMZnFQRGRVU0trcDBpVHdPQ0c5b0VqbVdWaGxBWFZJRlpfN2NINUlnTWo0RTVCZms?oc=5
-- **Source:** Britannica
-- **Published:** 2026-12-04T19:24:07+00:00
-
-## Iceland Commits Over ISK 500 Million to Specialist Doctor Training - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWmx6ajlod29id2FxdWptZDRLMTJLZS1xVXlYQTdKTzgzd2QxMmduTzh3SVZfM0t2ZjFzUmhWNjlXeDB0aElWSzlQZjJ5U1kyUC14b0RlOUw5bGlRTHNXaVNsSENpcmNPYkxjYVdYVHNESW1QVDFIZ0lVSmNITFpXREdkSmJGcE5JLWZ3?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-04T19:00:45+00:00
-
-## The 50 Best Things to Do in Reykjavík, Iceland - Yahoo
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmZGV3RHN09hd0M4Q2llWnd6Q3lwd2RjVFFJZDNqRDJhY0NfNFpVcjdNZmdkb1ZnSjh5RFFTbE5xNThRZ2ZORzlhbEtGdGhWdkFDTEFrRF90MHlJVVFkdXNTV2V0YlVVNHdBMlBnLUc2Z1M4Z3E5OTNEOG5QdXdBZGc5dHJVc2c4Y2I5X2tFa1FjMkJE?oc=5
-- **Source:** Yahoo
-- **Published:** 2026-12-04T17:54:50+00:00

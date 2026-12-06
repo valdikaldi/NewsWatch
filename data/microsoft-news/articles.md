@@ -1,8 +1,62 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-12-05T21:44:40.123849+00:00 · 50 articles_
+_Last updated: 2026-12-06T02:59:49.965755+00:00 · 50 articles_
 
 ---
+
+## Federal Lawsuit Over Generators Puts Nebius Group's (NASDAQ: NBIS) $17.4 Billion Microsoft Deal At Risk - Foreign Policy Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGVOZXJqdUJaeGJDamlZNVFsdF80ZkxYY091MHFoZGw5Y2RPR056TFhIMkpzTXNhbmRISXh5RExnZ2V1V0NLeG9CUnJneENIZWh2eUEwS1NkYWNxakQ3RFdzUTh0YVNUMEJOejVRekhHWXBhMmdLWWVmQzBYNEV3dkZ6ME9XMF9PSEx6Tko1MHJ2bXUzTWUyVUFiNW9Oa0FhTldVaE0yYWxYZG85ak9PRGVRa0RsWGtnRVg0Z1YzUXlUWWtQT29qUnJVdVNrdUxudzZ1VzZvYlR6VVpGZXRmMg?oc=5
+- **Source:** Foreign Policy Journal
+- **Published:** 2026-12-06T02:27:27+00:00
+
+## Bay Area photographer who took the ‘most viewed’ picture of all time dies at 84 - San Francisco Chronicle
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDAybGtmaU1ZeEI5bmdZczMyMzJDOGd1Q09HVEdtUlEyTlJ3dmZwd3Z6dmkwR1RucW1ia1RBYnRFck9qakJXbXVtVEpNcWFOeVFnWmpFeXBENVVJRnZsOHA3eTZjN3pkNFhsOWJUcjNTUXhUaGtzSVZkOFdXX09hRzZUY1hVUEJjajhQbw?oc=5
+- **Source:** San Francisco Chronicle
+- **Published:** 2026-12-06T02:25:13+00:00
+
+## Apple, Google and Microsoft issue a rare warning on encryption - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOdlFoWi1vc1E0SVJWT3B3SmsyRmVGUmRSMEI5SEcwd3FnOV9QV0hubTZMalhQbEZZenZKY3VTd0NqRUhJU0JNdHpiTElKbGRRQm15WjBpR3ZRMGNSd2pXYXlvNzBZYWpUZk53clRnZUhDVFQ3bGZUS014a1hzU0NCY1lfVDVQME5vOGdyZnZrdkNZTjNDc1ZOS2pNQWFyZw?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-06T02:03:00+00:00
+
+## Get Microsoft 365 for free right now – 3 easy ways - ZDNET
+
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTFBuX2sxV251enVuRmN2MGFHVHp1c3EwLUVSaU5xMjBRRGxjUGNvTVhBVWs3cmk0MkJKV1gtVTFmMXdVVVJLTTZSUVVzbGNWaWFQQnFoWng3aGlDTnZmbGZXamVEb0IyQXJvQkZSYQ?oc=5
+- **Source:** ZDNET
+- **Published:** 2026-12-06T01:02:57+00:00
+
+## Apple, Google and Microsoft push for urgent encryption upgrades — Canada’s bank watchdog sets no deadline - InsuranceNewsNet
+
+- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxOajB1bDUtcTJqRU4xekJsWU9fQnFGVmNkU1JqUVRqY3NfNnN3Ml9va3dELV9NTldZbDR4bFJ3bDNXXzNTRTU2LUJOYWNOYllvcmxreWN3TW84S3dRdV9ISmhPcmFwNEFYMFMtbEMzNU4xM2RiVUxtQXlRcmpEbjE0R1ZqcVU4My1hR1prMTVFZ3BMTVRnVmVCMUZuRjZXX2tjOGh3VlJEczJqVXBjR0tqQ0tWc0hVTW83eTNqVDZBS0xFTnh2UDFyVkc2czJlQjI3TzhpMmlB?oc=5
+- **Source:** InsuranceNewsNet
+- **Published:** 2026-12-05T23:07:05+00:00
+
+## MSFT Stonks: Top Microsoft Meme Coins by Market Cap - Coingecko
+
+- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHekpoeUpnWGg2N2RCZWJkc3hHVVI3a1hISEM5QWRWUjFPRlJNNHJCeWRBTXVtd0lMWGJqak52SVJnUDN1SzJjZE1NbDhRdGJsVlNxXzJ3YWo?oc=5
+- **Source:** Coingecko
+- **Published:** 2026-12-05T23:02:24+00:00
+
+## Cloud giants sit on $2.63 trillion in unfilled contracts - Crypto Briefing
+
+- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTFBLSVF5UXQ5MXBFYkh4cV9YSHcwQ3ZYb1RrOXVOeWo0bzg2Y3pmWjJrQXUyTVNqRTFHYTFUWlc3dzd3OWdsUm9vTnplYk5KZ3c3Z3N4MjIxVDZuWVBMYkdZYkw2VlRrTVJITFB5cHdtdDJsOWlxTHUtRzFObw?oc=5
+- **Source:** Crypto Briefing
+- **Published:** 2026-12-05T22:19:33+00:00
+
+## Microsoft (NASDAQ: MSFT) AI Billing Data Points To A Consumption-Model Shift That Could Unlock Massive Long-Term Returns - Foreign Policy Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRTE1VVd3SHQyOS0yb1ZtQjluNEwyamRGRmtlakpVamtHdTBYY3pVS2xUQ3FJVHAzanZkeXhGMjFPWnNaZEJCc29rZnUwaFpWZ2VaUU5DNVJjWkE1ZVM3eEhFZ1ZEbk92alRCNzA1cUxnTXdfUnlfdW1mdVk1NWgyZ3JnYlBaSk40VENuODBnbXNGTjNKN3FqR2hjRXRnUWx4MnI4amZndDNmYjdoWHg5Y1FoeHhXT3kzYTVBUUVOS1JJZXZoVXNJYkktRTE5THV1d0ZsYmNpbkdXUDEzNVNyT0tTMU9KcFhtNG9jZ1pZa1dyaTRTaUtJMTBn?oc=5
+- **Source:** Foreign Policy Journal
+- **Published:** 2026-12-05T22:05:00+00:00
+
+## Copilot Business Without Microsoft 365: US Terms - NeoTeo
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE53YXpoT1c3VkxjSzlxQzVNUzFSNkVkcFh6OVJyV0FVWW0yMUcyaUE5UzdUVjd2bzRobklsaXA2eFRhZ0x2VmhLNFFjZjRHUkZtZGdwNm1OdnBoT09VdTdHbDMyRnFvOXpkLVVfVGdaRjdMZU9fTmQtMlNmM0JENWFucHNPN3l6VFBrVTZmU3E4MUoz?oc=5
+- **Source:** NeoTeo
+- **Published:** 2026-12-05T22:03:53+00:00
 
 ## Global Cybersecurity Preparedness & IT Resilience: Lessons from Major Technology Outages - Beinsure
 
@@ -249,57 +303,3 @@ _Last updated: 2026-12-05T21:44:40.123849+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5BdHJiWjI0cFBZNVNaUDAyTUlsWEFVVkg3cC1xQzRuNEVwNUhMSHlPaU51ZGpBNEZ4OFpfaHpTeTBpbjFVNnhRSUUtUVp5d184M1YwY1otZGJtMDNzTTllSnkwTnNMOHhPdGJLdlRxd1lNcUc3SkE?oc=5
 - **Source:** BigGo Finance
 - **Published:** 2026-12-05T14:25:00+00:00
-
-## Call Microsoft, Amazon, Dell and AMD Before Crying Willful Blindness at Nvidia - The South Shore Press
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVFNRamdTSE92b3Fqc2ZFemptUlBJTjhTN1lET192NjI4NTQteFBaMlI5cnpKZnhkZnBLWXBQeDlXTzk1bXExaGFvbkw1QndQcWoyVjUwUEI0Z00tckxHMk55eFBiUnBYTml2UXZKckpjdWFSU0tjNk9FcXJSbnZXRFdlY2hTb3llNVMzVHhiZmZoa0gyWXRoMjdLbHA4akxoekx6TjJxa1BWU0tXbDA0ejhPSWxyY2xvY3NqUzBHVXVFTm8?oc=5
-- **Source:** The South Shore Press
-- **Published:** 2026-12-05T14:21:24+00:00
-
-## Windows 11 Beta rebuilds recovery tools with every update - Notebookcheck
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQYUg0cWo5N05NZmJBTHNUZFhSTGktUW5McFgyb0xhVHRUUEVieWE4dXRTT1JMNmc2UFFfNVZWcUp2aUtUTHdMU1Rzd2xzQ3JfSnFBRWp3UDRWVm5Da1NIRnV4MnhKZVNkYS14eFJ6R2MtMjhva2swdGpzeXl3YlVhbDhmRmJxWXRrQWU2Wkp5RTg0c2FMVjZ0X1NpRGl0QnlwMWZ6bg?oc=5
-- **Source:** Notebookcheck
-- **Published:** 2026-12-05T14:06:00+00:00
-
-## Why Microsoft Discontinued Skype After Spending $8.5 Billion On It - AOL.com
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOenpPT1VhY3pWUXkxRzAwRTVoUnVNUk9FRlVWMlk3em16bjZ6ZldGQ1h5Q1VkWDZTY1NjTW5lckx3bUZLX25Kc0hXeFVYaDNacHp1Uk9qWWZJLWFIdUZidDZuT3NnWGc0bTVtdVBsZGh4cTJRVV9KVnNPaHRzdHpBejNFQVpFYm9iZkZfRC13?oc=5
-- **Source:** AOL.com
-- **Published:** 2026-12-05T14:05:00+00:00
-
-## Excel world title changes hands with less than a minute on the clock - The Register
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEVOa3p1VEMzMkJzQlhMZVhHT3Z3MFA3QkFnOXFmb3NRbVVnSzhoVHltNUJwSUVVY2tCeHk0TW0xLWgtbGJzSVBRVEY0UlRtMlppU0xrLTduVFNxWkl4OVJXQzlXUXZnSjlZcUN4NFAyTlRCWHY4Rk9vRWs3VFlPeGdVWG5ma0xGeVYwNUoxdUh5QVBLeU40czEzdllKNXJmVjJWaTdqc3ZlVW9Wa2IzbFQ1NjY0ZEwzeUlNUXk4VGg?oc=5
-- **Source:** The Register
-- **Published:** 2026-12-05T14:00:00+00:00
-
-## Microsoft and FAA Outages Raise Cyber Preparedness Concerns Across the US - Aktualita.co
-
-- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTFA4QXR0WFNyWkxpUUFiY2NUSm1XX296SjNnYjJJLV9VRmNXOGpsX2J0bkIxYUhFMk44SDNjN081LXhIN1FGLXg4aUxGdjFxbnNXRm1kcFBPWF9YcHlOczdSclZpMHBvMUZsWjJXNlI5eDlfV3ZZTEZv?oc=5
-- **Source:** Aktualita.co
-- **Published:** 2026-12-05T13:25:30+00:00
-
-## 3 Reasons Microsoft Could Be a Millionaire-Maker Stock -- and 1 Reason It Might Not - Nasdaq
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxOX2NNQ1Z3VUdaVEZBNDF1b2c2REtUZ19adWhkaXJaR2pYbTdFOTJraWxwX01aeG9QbDlSelotQ3RCdjdPOGdZd0U3aF96VFRiX3YyczNuVWR6S1NSanNoVm5MR19FeE5yRTlGS2V6bEh3cmZiMHhrTTZEbERfWTJNY2NwVmllbTlpb3FSWTZFUEVmeFB3c0JzSXUxN2tuclhHeXFJc3JzWW0ybDVhWTdN?oc=5
-- **Source:** Nasdaq
-- **Published:** 2026-12-05T13:25:00+00:00
-
-## Windows 11 26H2 is the first Windows 11 version I'd recommend to Windows 10 holdouts - How-To Geek
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQeWotSW9rTm1PbUo0T3RleEcxUWVfaXo0Sl9mSFdpX2p2N2V2SnZDbV9ieDZ0TFlXOU9wTnhZMUlqUjgzVnl5TVgxYi16eWN3QjQ1V1lrUUZNbmNRRTNVUUFQV21XNi1BdWxhU2JkTGpZa01JcVMzeXliZm9lTVVMRERfSjdJaXdIV0tCeUI5WWtJbkhZVFVUUQ?oc=5
-- **Source:** How-To Geek
-- **Published:** 2026-12-05T13:00:16+00:00
-
-## Benzinga Bulls and Bears: Snowflake, BlackBerry, Salesforce - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbHhhckFiV0loYVNCOGZFSHVnMjFGcThYVVdHdkFZYjVKbEQ5UGRJYnoyRjl0RzJyTFVlalBxbHZMZ2pXQlZObEx5NzBDNlpsN0F2Y2hEZWljbk9DcWVRcW1oS2Z1QlFSS3ZIU0ZNcU5ENkVHVU11TWFDTXBHNTY0bmRra2NNdEV4S2Y4NVRSSHpxaU5nZXZaVEhZWUV0TkZhYkRvQlJpSVVCYzRqSG5ERFpOTEVob3JiX3dR?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-05T13:00:06+00:00
-
-## Apple, Google and Microsoft push for quantum-resistant encryption — OSFI gives Canadian banks no deadline to comply - Yahoo! Finance Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxPdVF6QmVnZTVBUUhBS3FTYnRHYmUxYUxQVEJzUGZaNElKY040QlczTEhKVzNIMHpiQ1FGXzdtODBZZk5NM2VKR2xQbGRRaEwxMkU2RmhvRHQ3REtxMTBYX3NVaXNUa0lKSnV0cnZjMEpxRGJZNEdYbFotemxLclpFWGcweVR5LWdjb2JTMA?oc=5
-- **Source:** Yahoo! Finance Canada
-- **Published:** 2026-12-05T12:30:00+00:00
