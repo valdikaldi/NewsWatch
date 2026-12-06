@@ -1,8 +1,14 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-06T02:59:50.692992+00:00 · 50 articles_
+_Last updated: 2026-12-06T12:56:08.443202+00:00 · 50 articles_
 
 ---
+
+## FOCUS: BOJ's expected Dec. rate hike increasingly aimed at defending yen - Japan Wire by Kyodo News
+
+- **URL:** https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfWVg4SGlhWmt1ZjlXUmV4d1ZKWWc4eW1zOU1BM0laOFRuTFJ3c1dDbEJJMXRRUkM0LVYydWF3MXROdFhyWDJ1eEswSHZzbnhDbzhvblQ0Z3d2Zw?oc=5
+- **Source:** Japan Wire by Kyodo News
+- **Published:** 2026-12-06T08:50:00+00:00
 
 ## Trump Media's Bitcoin Loan Faces a $200 Million Risk - BeInCrypto
 
@@ -297,9 +303,3 @@ _Last updated: 2026-12-06T02:59:50.692992+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVEFLSGtyUV9UZXRYZVViSVNDR0NBOGNCYnFEbl94LTAtY0c0TlZFYmw5QU9CQVFJemNQRVhYWXlWanh4THd1U0IwbWI4bmwwMFVSb2xzS1QwWGllbkhQa1hHOGhOdGtKU1kyaXNmYUlMLXlhLXg0OFgwMUdQNWdqeGNxb0R2bHI2emNzYVZ1ajF5UzVnZzNZb0VlNkZKUFVYaHU5OHpvSjJ0N1JpYXFMMzZwLXc1U2dXZ3phV3NNNUUwSnBZeVdSd1ZHM04xM3V5VmNN?oc=5
 - **Source:** Bylines Network
 - **Published:** 2026-12-04T10:24:46+00:00
-
-## Collective Euphoria: Aaron Decay Unites Raw Energy and Melancholy on "Body In Motion" - Beatportal
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3hvWTdQVEFKXzVhaGlCTUZOZkhfWHpfZ21jOVhTZUVza1dJU2xoeC1aSWY1OThiUmQ5bTZJT2xmUUJDMHJ6MG0ycjZiYk9ndzN5UlRrVGZMU0pSV3hoOWxDbDRSdGZyMUU5aFJyNUxoR2ZKaWtyTXFNaGxGTzhHbllxU200NGpvaWVwZGhQZWw5NWVMVU1oclpTaTU1Q250a1g5dWFRZ05ZdWlMWFd1TmEyZGNEcUs3X2I1aFR6THZXa1N0?oc=5
-- **Source:** Beatportal
-- **Published:** 2026-12-04T09:23:51+00:00

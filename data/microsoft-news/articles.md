@@ -1,8 +1,272 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-12-06T02:59:49.965755+00:00 · 50 articles_
+_Last updated: 2026-12-06T12:56:07.585836+00:00 · 50 articles_
 
 ---
+
+## OpenAI’s CFO Annualized Its Ad Revenue Off “One Day.” That’s a Problem for Microsoft’s Biggest AI Stake - TIKR.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxOci1RWkFfZ0dseGNseTNQckppTzdxeEY1NXFiN25OYTl2cFNCRUVpbVBNMk51VUI1eGNldHRfQ3JQZ1lLa1RBUWhZQzNwNThZaEFVSmlDajBlM1FrX25fRFNXN2lhTzdBNDE0WDRXTXZqam5NMW1HZFRlNHdJYzZLWWFZQXJWUHBLOFc4eFRiLUxwV2M4VWYtVmE3Z25ILTA4Rm95Y2FUT0NIMjJwU25VRzZncXpvSEljUm5UcHp3S0Y1Zw?oc=5
+- **Source:** TIKR.com
+- **Published:** 2026-12-06T12:38:55+00:00
+
+## Microsoft To Do is shutting down, and I’m done trusting cloud apps with my tasks - MakeUseOf
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHNKY3ROLXg0Z1ZSSXVKLTMxamE0b0NtRXg3ZGFtVFE0T1RXa2pZZk5TbjN5a2dwVGxrOXdWOTl0aFZTVVZQdXF0UWpreXVrQjZ5cHhnX0hCQ1NuY25VbWxqQ0ZIVDg5ZXZvTTlZWmlVWFFwc2R6RzF4YXhaUm1HNFFId3dkRmh5di1BVWJIaw?oc=5
+- **Source:** MakeUseOf
+- **Published:** 2026-12-06T12:30:17+00:00
+
+## Microsoft AI Unveils MAI-Transcribe-2.5 at $0.10 Per Hour - MLQ.ai
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXpsZTFVV2wzelAwbWFuQ3hGdnVqa1F0TTYzQjZKN0hEQmN0bHlxVTN0Q3RkeUlyWTJtU1hzdEhNSFhaZmlHME1obzFBcWhGb1NaODB2NkxvZFYteU1CVFFHcm5wSmRFbW94TTFtUVdLS25vYUNETnRPaG92SG16bA?oc=5
+- **Source:** MLQ.ai
+- **Published:** 2026-12-06T12:02:06+00:00
+
+## Neighbors say N.J.’s largest data center is ruining their lives. So they’re suing Microsoft. - NJ.com
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVpvd0lWNXlTN0lrTTdCdk9FM1BUUFA5SHRSTG8tNXRUMFdjb2s5azhVNE8ybWZfZV9KNVNfRmx6RzFwdjNiSm5BZzdDRl9SeHpHZTg1UXNyeDgwRG01WXhQUS16R25MS2txTWVTZ2xBWlowU2wtXzkwVFRjYmJ6NFR4bmFpNHM4cDFEUTh5V3hmbmRKYUdONko4N2xuaW51NjJVWGRzclRTVkhnR1VSM194cXNWZlVLMzVpTVF2ell4cHQ5RWc?oc=5
+- **Source:** NJ.com
+- **Published:** 2026-12-06T12:01:00+00:00
+
+## Microsoft's deprecated features list has 5 things I still use every week - MakeUseOf
+
+- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE04TTVDYUNNWV9ZTF9GTk04cGJQTVhzdkJGSkdGbHEtRWJGNFhDd1lmVXdWTXJiRXlEa0tCdVpxc3hhU0lmTEF6TnZYaklzWEdWQ1BoSm43Z1pHbjFMdTkxZlZ5T3prNG1JUlBFREZ3SkhoWXNZLVQ3UQ?oc=5
+- **Source:** MakeUseOf
+- **Published:** 2026-12-06T12:00:17+00:00
+
+## Own Windows 11 Pro for $9.97 (down from $199) and call it a day - 10TV
+
+- **URL:** https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLThseFBpekE0UlJLNURtUElLRmJ0QlRZanpNRl9XTmVBQkhrbEVxUVY2NmpPcmlBczg0aUhpUjZneEZ3c1JOSE1DNzE0WU9sSFc4VU5Db0V1VkRtUkE3VTAtcTNnbS1VbGhEaDdDcUlLQUNLNjFEbzhIOEV2eDlGZ09sRklCLVhVR2EyVi01TWRkMmJESXFfdkxqWVpIVGpXNWk4dTN5MGRrSzllWkRqM0tvNm9kLVNVSXhpdTJQSmRYdG1KZEIxb0paZFp1NWVxSlVadDk5NFFoMG9MLWlraHF1aHZENURYcTF1QzlzaUl2NFhTRF95cjhn?oc=5
+- **Source:** 10TV
+- **Published:** 2026-12-06T12:00:00+00:00
+
+## Snowflake (SNOW) Following Strong Earnings And Microsoft AI Deal, Is The Valuation Already Priced In - Simply Wall St
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxNVU93dlBMUTF6RE9fUWF3bzZGd2N3X3l6RW8tNmdyZW9fUWxGNDVhS28ybGRyTUpFSEtJM0VocjJucDkwSHFuaElYdG54MmlzZUpZb21oNVdHS0JOYlI5ajZKQ05nank2T0pjWmg3TmI2VUU3VVZ4dDhNd3hRelc2UnZ5SG9hUFpEWkx0WDJuUTJYbldlZllBTGxYY2tDWGRYUkFlOWhHd3dsc0JpLURHTEUxS1M0WWRmVDBQNUUzNVlkWFNE0gHKAUFVX3lxTFBZRzduTHNWdVRZUm03dHc3N3pPRnVxRnRCVWlIYkhmR0lfRmstemFSSWE4aGF1ZUNYdzlMazhpblQzVG1jVm5rNVZWMVY0RE4ySVpjNG11UDJWTFVBdEVyOTRzbk1qaU9aWDg2Yk8zbl9KOGVOV2lpYmpXUVA4VlpqR0RqNTk0cHdxb1o5MHRuQlNBanRzLVEtQ0RIVUY0S2ZreHFoVnA4UFQtd2xseFFoRnI3T2lwYjBDbVhFdWxTVk5vem1FTVFCOEE?oc=5
+- **Source:** Simply Wall St
+- **Published:** 2026-12-06T11:14:21+00:00
+
+## 40 Hidden Windows 11 Features Microsoft Isn't Telling You About - PCMag
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjduMU9NUFZoYWFNa0lJTXh3Vm5MZ3lyQXlKRGlBc2NXTmZLbmthTElndFhhSjhPOEZuQ2xuZmZjbmlEbG90MnVBVUNmMzBNdDE2SF9VODBMSTU4M2haT2FDMTlaWEtMWGRaaWlwTWZFZC1mSmVod1hsc01LSUlCRHd5d3huUTRTOUVKcUdkZng2WE4ta08yYkk3UQ?oc=5
+- **Source:** PCMag
+- **Published:** 2026-12-06T11:07:26+00:00
+
+## Havalandırma Kanalları Debi Ölçümü | Acar Hakan Bayramoğlu: descarga e instalación gratuitas en Windows - Microsoft
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjhVVWNNNlVsYXhKbTFxU09ESUpzNXl0Q2YwdkNhTE9QYXFBU2hUS2dNYU1lZGVMTFVrbzNhelFSQmkzSmZxSWR6TG01eEFIMmlQOVhfeWYzdmNjcnplazJtMG4wQldOcGZ2NVRzdm96bC1zbURFMU5NMGVmWmRDTFhXNGpENDlXZm4tNmRDdHh2MUhSN05EODh0M2Q0aTQ0bkxrNWY0QUFlMmVpNUw0cXZXSQ?oc=5
+- **Source:** Microsoft
+- **Published:** 2026-12-06T11:06:44+00:00
+
+## Microsoft’s Surface Laptop Ultra is a luxurious PC with a clumsy AI story - Fast Company
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVo1eDNHRXBOZTV2djVWRWtlUW01TEVMVW1QZGViT0tFQ3BDdC13RTRoRUxMcWRVbEVUc0tycFFWbEtJdEZ3bDF4anpHU010RzFMVUVNV2kzQnFzTlpuYWVQa3pubm8xd2xrQkJaNG5lNU1BQ1NxNmpMNlhtVTlqSXctUmZZYURCNUU3dnNrZS1ONGFfbzBJZFFPX25yd0w5UGlLVUxBZmVCMkdLWFE?oc=5
+- **Source:** Fast Company
+- **Published:** 2026-12-06T11:06:36+00:00
+
+## Microsoft Browsers Ship Post-quantum Crypto Algorithms Now - Quantum Zeitgeist
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQWGRjVGxQTXVWMk5tOEVhLUYtendqc3VsUndEZ1JyNG14VGtwMjJMWkNxVGw3ZUNnRFdCT0pZQzNhVW5JNWxwUHd1MzZRRGVkX0htQnV6amtscF9RamVDbEV6eEx0STFrNy1Td0JPT0ZiMkw1NTR4U3lYUFNPN0MzblhXRER6UQ?oc=5
+- **Source:** Quantum Zeitgeist
+- **Published:** 2026-12-06T10:31:19+00:00
+
+## Sunset Dash - Laadi tasuta alla ja mängi Windowsis - Microsoft
+
+- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE54c0YzWWJTZ2xXR0F5UnM1c3hGdTdnQmtuZGZITURsZi0wMDluSU5yelFaQzNsZmZkSW00LXBoby15NjI5eDRiNndYaGpoLTlBeHFnNEVHY3FJdjJfcnUtWFJIR2NXX3FXaGc?oc=5
+- **Source:** Microsoft
+- **Published:** 2026-12-06T10:21:38+00:00
+
+## Microsoft Copilot Flaws Could Have Exposed Confidential Enterprise Data - The 420.in
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE92UnNuZGgtanRpbWRBV0NBZS0xeVNlZkNIRVdxWHF2eENyTFBIcmdlLU0zaEUyTjEzeGl4cHp0bjIyaS1CRFdRakYtWHV3UDdPdmFPSlByU2ZfRWFVdjhrUW9HazFKcWY2anctYk5TRkJtVXJpQkhUYTRn?oc=5
+- **Source:** The 420.in
+- **Published:** 2026-12-06T10:21:07+00:00
+
+## Microsoft Office 2024 Professional Plus Drops to $39.97 - TechPowerUp
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGJLcXNmV0RMUDlRVm5OTVBZclNoTVAxYzBOaVVMQ093TTBxdERjVWUwejhRcXk2NHJnV3VlR0tINktOUVdaTzJzRkplVXFxX21nc2E2b1ZZSTdUSjFqQVlza0lNSDRMZW5wVkU5WTNGNTVQNUxKSW85N3Q4RVdra2IzTHlZTU9UcFVEbkNPN2xSRTZlVFRhUdIBngFBVV95cUxOcGdxWW92ZTY3eHQyOTE2RFhPZ0w0ZXRVQzhMN1QyVEdCUVd4ZENjWV9MRHptU0ZfeUtDWlVjbXd3LUhQZWVBcUtlN1IxeEVZTlNaaEhqdXRvSk9FMlUyLVRxakFzV0FEcHJ1bnZTODVaT0I4WXRDNUgxUjN3RFdQQllJWmk4QkYyTzdiMDhzdzVLVjhLUlg3eGxqQTFCdw?oc=5
+- **Source:** TechPowerUp
+- **Published:** 2026-12-06T10:18:50+00:00
+
+## Quantum Cryptography Warning Rattles Markets As Money Managers Flee Nvidia (NASDAQ: NVDA), Amazon (NASDAQ: AMZN) and Microsoft (NASDAQ: MSFT) - Foreign Policy Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMijAJBVV95cUxNRGFlRWhKdGNXYjJuRVhvZFRyTXR6Q09RWFJzcDQ5Z2VqaG1UaHd5S1N1RXVkR2UyakV5X3FCcGwwNnZnNEtobDNraU1JaWdEQ1JiWmxRLVp1cFZINV9MeC1neFFSeXdvTE1MLVNLNHhtclg4YkV2RUxHOFhlaktHaUY5TFgzNTZhRm5DaXZkQ3FZdmg3bXFpZ2ZJQnhyS0YzdkhGei1wZzgwem5IUllSR0VrOHhyRm0xZlZQMnJmcDkwYkZwVzdKQUJ6LTVhNWRXYmo1SzFhTnAzaUNRYk9WNVhIcUtLWFVUWHgxU2dhM183aHY2bE5lckl1b21pQkNRcHc3bm00MS1nOXE5?oc=5
+- **Source:** Foreign Policy Journal
+- **Published:** 2026-12-06T10:14:10+00:00
+
+## Just buy a Copilot+ PC, Microsoft tells Windows 10 users who decline Windows 11, even as RAM prices soar and it pitches cheap 8GB laptops to everyone else - Windows Latest
+
+- **URL:** https://news.google.com/rss/articles/CBMingJBVV95cUxPM3hTdWhzT1haUWZkU0dSZUR0SWI2MDFaQkVxSloxU192RWNlaElyVEZlak9nX2ZQWHFwWUNDbTJ6cXZJWE5Fam5NMmY5VXJKVjJoQ0lqalVHQVJSUzFCSGFTX1c0RFYwdzBKR0xrWEFBWUpyV0pydnE2NHd0QjllV0p2QlVaMFFIM3dRcjZ6aGR5NnFaTEI5Y1ZtTzZKS0RtejB0Q3dvVTFoWWtIMjQ4R3VWa2MyUUM2Q0gxRkw4d09tM1FWYW9tMVowQVZ5S1gyVEpWVElDVGd1bDlPSFNoREFTdkVXVnhBcG1RdDI1UHdSZk5EV1dkQk4xU3AwdU1FYURwNGZDcFMtM3l5YUNzMTZiTGdZVHVZMnBHSEh3?oc=5
+- **Source:** Windows Latest
+- **Published:** 2026-12-06T10:05:17+00:00
+
+## Microsoft introduces Asset Performance Ratings for Responsive Search Ads optimization - PPC Land
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2otQ3Zhbl9EZEh6N2FzdVpsN1RjOG94VlNaT3libEYzTkdEd2hWVGpod2dORXVTZEEtYTVNZy1tWDRKbndBcEJXUW9mNTNfSzBvY0U2QjlJZ0lrdkMtRVBjNU00aFVRRXVZdTNGeTBuOUR2cHlxSndBcUoxMGdQbWtVWGg5bDlwYjZ0Rm03ZUxuWHNCTElrclVJNmJwN0xwV2VJeA?oc=5
+- **Source:** PPC Land
+- **Published:** 2026-12-06T09:41:58+00:00
+
+## Microsoft's spare ad headlines find a second job as sitelinks - PPC Land
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNTTRQcTNlbWxiS2xOZHVJSy1lUW5uRnFPajRIVTEyOUZZV21KQ1I5Y21XQzNMVnFmcFMtX0Y2Y1JIRHJ5QmxvVUc1cFo3VnZ4dEdmMW1sUUpVZWlGdlYtWllxUmdkVUpyZXBFQnhTNUdpS2VLTVJTZXkxOEFKSlFQcW4tM1U?oc=5
+- **Source:** PPC Land
+- **Published:** 2026-12-06T09:39:47+00:00
+
+## Microsoft joins Apple in raising prices as fans await new 'Grand Theft Auto' game - ABC News - Breaking News, Latest News and Videos
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxOUnhiQmRWYjd1TW41Y3ZvZHlnSk56cWJEZ2J6LV9MY0dBMlB2enhncEVSTFo0NFJKUkVYN3lIQ2xIRzMyZXR1cGJzbnVvckcwemczaVNUaWZrYnhLZzdWWjVVYW1WcHAzSVRFSER3azhOQ2EzV1BfRWZsSVA3WjQ2MmVfbW9sOVhmRmVtLTktMlU0d1RBbFHSAZsBQVVfeXFMTXdvR3pRa3l3dkdDTV9VVExabGxESkh4OVZkOWJHQks1WHFaU2RaWnUwc3JKTllLN3kzTTFfQkhCc1JkOVBIeGNwellxV1VDX2RJLTE2YlNzUTZxcDdQWE80TzF2RzliLVBoOUZyV1hRMXl4MU1kVEllUlNxdlcyM1RTUjVMZEFzalE4THZ4WGNTdV9xeFhWX1ZyVkk?oc=5
+- **Source:** ABC News - Breaking News, Latest News and Videos
+- **Published:** 2026-12-06T09:13:41+00:00
+
+## OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT) - Simply Wall St
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVQ3ZDktU1B6R2VIOGhKVm5mamlXeEJuR3NwZnAyZGRZUDlJdFg1SkdJUzlHUGtfLWdRbFNKdFRVQ0dNeDVGVTVvTko0QmhPc1hRbTlJclU4YkxLS2lXSFNlWGhlNHQtTEp3dmI0LWJNYmZ4S19abUNQMFlpdE9IZElJNHhZVV9CdUwzSzhUdDNoUGREWGppN0F3NzJYXzgxLXlCYWZzWHY0SlZybVhhSFpBSV9XMVNfcVBPWVEwUEo3TEpIX2fSAcsBQVVfeXFMTjhmTi1VYkU5eW5KdHpvbDZSaWFrWGpRSl83MVI2UHJRa1J4ek92ZTRHYThhclljYlR5elhGMVI5YjJxNE8wOUZ6bFp1dkRJRG14SkxXRWROcE10YnA5U3djbXhLdTFSTDE4OWtxNS1YdExLbExMS1BhWTVNbnlwaHFmNkVJZnZnTnVjS21qZXNGSEp3YVYxaGNxVWlnSlJtdnVTOXd4aDJJM3dCbkJlazJCVG0tWFg5YVNYOWZ4VHFGNm9NUFlpZkJWQnc?oc=5
+- **Source:** Simply Wall St
+- **Published:** 2026-12-06T09:09:39+00:00
+
+## BitLocker Recovery Key Backup: 12 Steps, 70 Min - shattered.io
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1hKd3pqMHB2Z3UtOGw4R2dLYmtXYndNZnVRMkhHdVBVYkVITTVRYTNxNGJjMmhuZXFTcFprMDdXRWs1LXNZeVR4OTZ1Sl90NFZZbUxBQWdUTEM5NEYyTEZBbEtLUkNBNlg1Yk5uSExKZ05FcWh1clNpaDJCRkRId01lYmxvdkNXX0E?oc=5
+- **Source:** shattered.io
+- **Published:** 2026-12-06T08:32:42+00:00
+
+## Microsoft AI CEO Mustafa Suleyman warns of this specific type of AI agent, points to his 3 years old pred - The Times of India
+
+- **URL:** https://news.google.com/rss/articles/CBMi1gJBVV95cUxPUU1PeVJiVzlBd1M3YUx3OFpKS3BQSGk0Q2hrclFyZ2FVU3JkMnp2LUoza1R2Yk9LTHpxSHZxblFJM0t6Q2Njc3dQYTJVWENQc1dsWVVlY0tjYUtTNHpVQ01MN0FMY3pkamdNVTZGZDBvTFZOWnBvZlZjb183QUpicFI2ZndYMHRzM19fRlhra3pMSzdNdlNkcDkzUUxMNk1FLVI4MnBnZXA2R193d0N0WjNNUUlWVkV2S0NPNVJVbl81VmE2QklDMzhBMEkyVko5anpFRWtKWTBDckdzQnZYdzRQem5PMk9pblZoSjVIdk1lR1d4cWpHMWxoT01MME5ZTVJnbGJuSjZRTGRVZXp5YUk3cS1VT2wyYmxnVlpUZEFza2JuRVNOUnBkZE9QYmNSSzF3UHFpekw5aFZCRzgxYkVweWM0OV9UdEZJM0JWcmJBVTRxZFHSAdsCQVVfeXFMTVRpSWh6c2tvS3cydmV0LVVTc0E0VGFkLS1FaGdpVkRfajRocjBMZFNOZC10LWtDd2xnckZzU2phTE9PUEhvc3ZUcG9sMlRFUkN3WXlRSV9QV0VqR0ZzRmMyY09NekVoa0F5ck85NmN3MmNjaGRSd2QyeHhKYklOTGlWdl9pOHZQdUF5cExGbkpCQnVjczRTZ0lHaEVXdURKcG5GZUJxanhoRTVBNzhhT1BWSDRjNDVMdkdwNldDMkJoVVl5bGtMNFdOX1N5blNRUUJ4V2dqd2FHbW40OFVpUVNDTTJhS1dXVEdhVkJRZ2lzTmt1VlYtODczUndISHAwTjRKQUFnS19ORjVNMUtKZFgyOVY1QTRuNTJlWFpEVjFTVHZuOWlPZ0szanpkcFhPTHhTN1J0dW1QZTJoU2dNekJWMFdRVmlhczF0V2REbmhMYWl3b1RSUG5LQjg?oc=5
+- **Source:** The Times of India
+- **Published:** 2026-12-06T08:16:00+00:00
+
+## Cyber Week pricing is still on for Visual Studio Pro 2026 at $19.97, and it runs in Parallels - Macworld
+
+- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc1lOMjZLQml2Ml9wbm8tY0lsbVFNbVJkQmpmSE1iZzFOQmJTbWpwbzI3akdnVkNCRWZDS0w0eUZlZ3RQMW5YY1c1NjVOWnZmU09fdUY1SGxDNzdsZEh1VmE3RWRlMHNITS1FTEtObjkzM1djeFBTdXI4OHhKblFIRzZ0eFFlWXFhY2JlSzhERkM2MWJVNXFHcnhSbkpaQlNkaC1ickhaTE13VTY4MGc3NWU0ZHh5NG9ieTRnZFR4Ulk5Q0p0M1YzSVQ0WDUzQUZYQmZz?oc=5
+- **Source:** Macworld
+- **Published:** 2026-12-06T08:15:26+00:00
+
+## Microsoft Azure APIM Flaw Gets Dec. 7 Federal Secret-Rotation Mandate - MLQ.ai
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUtXX0FqVlhQYWdlX1k0cmJhVmJnTEYyTTdiYTVfNGJzVVdWZDJTNjYzQWVocnhyRjQ1Y0NZQWpxOVhuWjdrVEdHUXhwZVFmdXRRYXRkSGZwWnpqQXNxS25TUEgtLTYzbWZ0TTgwbmdxRWl6dnlrUmx3ZWRNOXZTM0ZGMzJmX2N4MGpCMEtkbHJhMnc?oc=5
+- **Source:** MLQ.ai
+- **Published:** 2026-12-06T08:02:06+00:00
+
+## Microsoft (NASDAQ:MSFT) Keeps Its Dividend Steady As AI Spending Fears Weigh - Kalkine Media
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQW80WE5MNkVoU1pHbG9XcVJjd0RoM2NOSEhvclhWMUk3VVFHM0d6eDFpZUR3ekhIQjd0MmpWNTJDU3dWQ1FyX1lnSkI5WnZ5cDR6U3E1VU9WckZBN2NxQmVpTlgzbkM5RTUybno0MGUwajZjNXlQUjA0cEFocUwxaTNEaUpBeFllSmJueGF5TkpERUUyQ1k2bmNuV3MyMFdFcVNUdk4zckJEMC04azhDcU1uSUU3Yk9NWGM0?oc=5
+- **Source:** Kalkine Media
+- **Published:** 2026-12-06T08:00:00+00:00
+
+## Microsoft exploring Mexico for energy to power data centers - PressReader
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPWU0wa2dSLWVrSWViS012R1NDTElucV8tbWo4NnBuS0x1TXVnUHZmWVpBSXlXbmZXZ1NfUnVsQ2xpVmNLY29jLUppVVNXQmFhUllidU1oUEpCYTAzcHRxQ2xKUHNMT2kyRnh1aHcxWXFmU2YwdnVaRUZUUjhSVnEtWjhn?oc=5
+- **Source:** PressReader
+- **Published:** 2026-12-06T07:46:48+00:00
+
+## Microsoft introduced next-generation rendering technologies to the Xbox One console back in 2013. - GameGPU
+
+- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUXhuWFNwRl9zWHRaampSa09FdDBKZzd3SVB1TjVKSVVzZnNVSzlYSGdkRVB1VGdoMVdBdm4zRzZpdGZ2azR0RXBTVlI4WnluYUJDWlFISi1zN0dLWHNRTnJxNnIydVZwWUJOWjV5ZVl6dzc1WHJVRFFMME1TSzF3UzRhVE5Ibm16U3BLUkpuWnRUNlY1VmJnaEgzU1F6RVVtV2RzdHY5Sy1YdDJ2d1piRUVDeWFMRUpaVm10WElvbWktQ0YyWU9TQ19hZU1aQmJMQ0E3ZzJ2bWE?oc=5
+- **Source:** GameGPU
+- **Published:** 2026-12-06T07:19:57+00:00
+
+## Touchpad Gesture for Windows 10/11 — Turn Your Trackpad into a Productivity Powerhouse - YouTube
+
+- **URL:** https://news.google.com/rss/articles/CBMiQkFVX3lxTE1PTzhveG9td0ZDWDRyVkJndnRyc2xXa0ZtMVhDUm5HOVB4dmtTZDZZUHA5MURXLTJjR1pldEYwazUydw?oc=5
+- **Source:** YouTube
+- **Published:** 2026-12-06T07:09:44+00:00
+
+## Microsoft pushes Office into AI agent era - Bangkok Post
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQWjFYMDNDRmoyZGxkaU1XRWl6UGVTS2hraUlZbVJMcXdiSnZFck9BSkZDeWRVX1lPcWFmREVTcjF1S3J6SlotVzVIYUVaTHVRNHk1Uk1iZG5WRGswTEdjZmttaGx6d3QtMlZxOEJBdWJlMm9va0lpNWlIM2RlR1BfVnV5SGNsYnNmd1dFbzNqaEs?oc=5
+- **Source:** Bangkok Post
+- **Published:** 2026-12-06T07:03:00+00:00
+
+## Liberty to sell major South African shopping malls, and Microsoft’s worst week in over 6 years - Daily Investor
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanpxMmlGazJpLTROaEdndERWMjlDRUVQcnpKaW5fNy1SM2pGazJCSnFGZW1NSGFKbkV0dV9vb1VPWEI0Y2hlaExRN05uY0JmS0ZrMWdHY1kzbHRwZVoyaWZIOWN5STZ6anhpV3JJU0JMdFlMa05wZkhNdkVHMThKSUo4RTB6bkt4c1UxLUVsZ1JKd2RpNU82OFZ3d2xvQVRTRlk2eHYxeTJWdW5fcG5IaktoM2YyVkxFQjd4VnhHXzFTRm5taWNVdVNfUmg4bDdK?oc=5
+- **Source:** Daily Investor
+- **Published:** 2026-12-06T07:00:00+00:00
+
+## Microsoft MAI Transcribe 2.5, 65 languages and $0.10 per hour of audio - Meteora Web
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXNVdjdxd1hKUENVVzJqRF81MWhKZmpBaUtQRmZmS082UTF1MkVPWmFZbk9UOXBpYVIxT2RXbHUzbkRaRmpVNmhqQWxNanlOa0pRdEUxbVNjRTkwTlJUZDQ1eElGZFpLNTZhMVlDc1UzWXNvNzJqMTVyZkZUWFh5TnJiYWxVSkdqNzdRNlB1V0FaNlZLUXJJ?oc=5
+- **Source:** Meteora Web
+- **Published:** 2026-12-06T06:36:20+00:00
+
+## New Outlook finally has a unified inbox as Microsoft pushes you off Outlook Classic, but I tried it and you can't easily tell which account an email came from - Windows Latest
+
+- **URL:** https://news.google.com/rss/articles/CBMipAJBVV95cUxQVjZiOWFMY0FqSl9SZFBtVE94cm9UZE9EeHdnSndiMVlIeVJqRkhMYWpBR3N3T1hVU2tyV25PV1ZDX011ZXN3QlloT0p0Q0pmcDA3RFF2aWQ3amlZZ095bHBLU01qZ2YxMjhCdVRBTFBsVE9WUlNrYWtsd3pMY3ZWZktVeFZEaTVySExEaGxXZEdnUnRGTjVkbGdGWmhLcmlRT0wxbWpkbXNwSjQtbzRzTUpDRWltSFJaNnlYMEZfV043M1BGcFMyUldObW5HcE40TG50djBkQTZjUERLRy1ZQ21odnowUUJCempfM3RlQmpaXy1pdXVvNkxIazAzMlFvckdVZGVXd3I3VHZsd1dmaldPb0xYN3hJeFJIMjBpNzhxSFh3?oc=5
+- **Source:** Windows Latest
+- **Published:** 2026-12-06T06:26:52+00:00
+
+## Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local at Ignite 2026 - news.lavx.hu
+
+- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQkRReTJBSEZCTGdYR1JOaTlFTDN0U2hKQk83VVpPNGNZbUg5QU1rZDVNdDBuSE1fNWJhbDZRQnNsLWpXaGxqQmhUMUZlZXpmeUNyWG9TRlBRd3BkcEUyOFlrQW44bC1vZ3F2RzctdG81SDNlT2ZmbzRVandWNE4tWFB6V2RXWnpnNXpxemRrQ185VmtOYjI1UXpxQkpoTmtNME91bDJfSlJUNllOeng2UkdKdlhuUFQ5NjFIZTF5LXFHVUw0Q0ZSeDNabzdKajZhVUE?oc=5
+- **Source:** news.lavx.hu
+- **Published:** 2026-12-06T06:17:36+00:00
+
+## Form 4 Microsoft Corporation For: 6 December By Investing.com - Investing.com India
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNS080R1U1OHdaMUJEbVR5bU1BRHJLeTVINFFrUHhSOG1DVDRrdlVoY1VMMGZ2N3AtTVFSZ1EwTXg4WFh5TnYyYzdpUjFoM2VURVFyYUhGNlJSOXdud0swSXMwNlV6WHN4ZUpJUDZuQlZLclpGOHBWRllsNVRleldTVXJTVm8xQV9PYUkyV1U0WHhRMjB0WFNDWE1jMmJJTHNXSFV5NmN2WQ?oc=5
+- **Source:** Investing.com India
+- **Published:** 2026-12-06T05:49:34+00:00
+
+## Form 4 Microsoft Corporation For: 6 December By Investing.com - Investing.com Canada
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3F1ME0yakg0bVlSZzhnazA2dHRZX202NlRLa2J6M2xDczBielItU3VLVW81QWpJNHVQbnQ5cTNOOG5OaEVvYjdPVnlfVVd3MnQzQUxpLXVRQ3RrR0tUTnpqeG52Q2tPTnlwODdyX0J0WmFSUjRWb2wyQUthUllrOHFLNERlc3hQYVhXaWM4bmZheFdia0xoNkRtTnMyVE9vR1FsUGc4NA?oc=5
+- **Source:** Investing.com Canada
+- **Published:** 2026-12-06T05:49:31+00:00
+
+## Sarasota’s Microsoft Bill Has Climbed 39% Since Commissioners Last Looked - Longboat Key News
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPSG1nbklweG5WZjNoMl9tNE5ZenFhdzJwUmhvZndIME1sN1lJZ1JpRldoRTAzSGszQUdCX1I0WWNfdU5RUDF0S2VEdGF5UUtmQkp3VFhCemFFSjhkcEFJT3pfcER4aU83dWdmTmwwRVpoYjZCVUlNOTRvb05xekZrYlVNYkpuZkhnZmFtVU1iZmxNS25UTnJZ?oc=5
+- **Source:** Longboat Key News
+- **Published:** 2026-12-06T05:32:18+00:00
+
+## Microsoft Edge to stop trusting certificates with ECDSA P-256 CA keys by March 15, 2027 - Mezha.net
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHdPbTNNTlBLYUtYanpscmNMX0lxWHhEVXV4T01tTWpvald4QWVHWG5DRU9lRlJKeDRMT0hJd3JPN1E5QjZKZ3V1M2ZyZVZxSVZnVjd4RnE1dkQ2bkZSSXJmVE1hTXZBQVNDcFYxcFg4OC1ONmtnWm1DczBRVXhWS2Vn?oc=5
+- **Source:** Mezha.net
+- **Published:** 2026-12-06T05:31:55+00:00
+
+## O'Leary's 5% Rule Meets the S&P 500: Apple, Nvidia and Microsoft Each Breach the Cap in a $1 Million Retirement Account - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFAzX0Z6amJKUmpXU3huX3RFamZLTmtPNmhTUmh3MnR2eDNFdWZOQWd5T293MnZwVzRYZjY5SC1hSTVBMnBBYm5oemZNN1diMVZCeF9VdXNkaTJDOEIyMDRXTjFqY1hMQVViT1VmV0hjUVBLdlBwR3c?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-06T05:05:00+00:00
+
+## Google and Microsoft Outage: 74 Countries, $7B Hit - shattered.io
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFBuREM3SWctQnd4cmRkYWlwdW5oN0RCVW5mMDFJXzFjNGFTNlpxQ2ZaVll4bV9WYzBrNS1jakk1VjVyNUt2VFVxR0o1MVpENVV4MHpvd0xjQkRZcGsxY1JYN2NJTFBkWmg4RU1Ca3pET0JsaU1GOThwcUJWRW0ydWVmUlJLNmQxbnhpUGZ6NA?oc=5
+- **Source:** shattered.io
+- **Published:** 2026-12-06T05:04:23+00:00
+
+## Microsoft's 60,000 employee buyout nears deadline - Inshorts
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXFuSC1HbUpOWTVhcUxBZnVfb3ZLYUFPbU1nUldUdGJ0dGU4T2w5eXNaNUhuZEIxdk5iWE04ZGVYbnM2a3p5dXE3enk2bUJ2NVd3YUMtMjRPWnRfQTExNjZ6NkRIdWY4bHZWSzVuR0xYaDdpX2NvOUNsU2xaenlFd0tGQlhPcjc3dHRrZnc1NFpFTlI2SVVN?oc=5
+- **Source:** Inshorts
+- **Published:** 2026-12-06T04:45:46+00:00
+
+## Microsoft’s Freehand outperforms traditional agent harnesses at lower cost - Crypto Briefing
+
+- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE12ZnVEd0RZUGRLeFhPMnJZbjF0TG4yNG1vZm5WdW5mUlZpN1B2NkdvV1kxOTdtWjdsc0UzUHFVT3kzQ1NqN0VhM0ZQN3JQd0tuSEpNd2UwMXBUZmpkTnY0YklnS3pKNndrV2tsbElIRk5XaHlMNGxUQjZWaw?oc=5
+- **Source:** Crypto Briefing
+- **Published:** 2026-12-06T04:20:40+00:00
+
+## What happens if Google and Microsoft go down at the same time? The global economy has mortgaged itself to a handful of servers - EL PAÍS English
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV3lBTGZZZnNHMUtzc3hnUFJKR09MUXY2bG9RdGVTTEhDT0k0ZVhfdERxNzR1Y2VTMG1IRTdmRmlnQnlIYTBUY1V0WnhjaFNPVkxlSDN3LXF0MmxBZ1ltNDg3VGlhZ1h0WW9XZzlVUUNLdkc5RHU2dlowV0RGd0ZwV2RBV01vWDZYZVBmOFBfS29sMTdpM3R6aTFCd1hldWZvZFkwMDdzanZBa1NGYkZkR3hSVDlsS1NwMFZudUFZOTE4anRmSHJZaTBfWWVLQ0s0ZmFXTklFdjFkbmtzTklvenZaTlpzVmFpUzVTckd1N2VhNm1fWi13T2VhZDJvNGZ6ajU5YnRSTERuN1nSAZ8CQVVfeXFMTUlPdDVkNW5OMGlNWXEtOFEtR3I0Z2FRNkZhSWY2SEk2NVozRWwxWXJZdGcxaFpjcU0ya0tTenZYMTdhSFEzaEVPWWNnTERNeUJfUG1IWjRwME8yMDBEMXhtOWd0dXVjenV6T0RiT3VZekhfRk9MaV8yS3ZJVE1Vem1saUoyaWFiZlJZbzdRYTk4MFprR2lVRGp1czdXVFVUazJQMHRtSW8tLXRyX2N5NldySmhVdl9xSm9OSjBYT2hwSWthOGRyeXY5eFYxbFAxS2pZN3Y1ZnN1dnlVdDlKOWgtSGF3eDBaOGFqODIyVVFGaDY1RG8xNU5Ya3kyMGFoMEh2eVhtV094N2FZU1o0VXdCSENtdnd1dmk2Qm5RazQ?oc=5
+- **Source:** EL PAÍS English
+- **Published:** 2026-12-06T04:00:00+00:00
+
+## Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got - The Times of India
+
+- **URL:** https://news.google.com/rss/articles/CBMi0gJBVV95cUxNcklvV0h3MUpDTVZaNnItTUN2Nk5lSUFaUUY5OGNwTXlhbmF4N29GaG1UMENkVmplYnMwX3RVMWUtWjVwejd0ZlJYTWNxZ0o2T0RFeVRBODBuSDd2X20zY0Z3TkI0SjRaQTVucjNtZ094bFRaQ0t0WGhwTlZPLS1hOVk1cDFzcWdDcGhUaWV2Qm5aOFRCeXZLQUZVTUxST0NCLWZzaUJHSlF4LUt0aXA2cHU5ZGg4QjhzS2gtUW44bjltcE44dV9XbDlJUVB6SHdLV3lIaWlPUFpMQzN1U0JxRjNCOTVLeGpvTGVMa19yWTl0WVdZT29MUWQzOVRzOER0dWctTTRnemVFWEtNaVpPdFhxTXgxS0tobkFrNXJBdnBULUwtSDB5VkdaajBNRUJxVzFCQTYyZFI1RWlySThjNjJ3eEZtQklTcURiNERMQjZuUdIB1wJBVV95cUxNOWoycV9ma0szRW1rOV81YnJsQm5obk9IZk1hOTdjdWh2YWxDWkcxY1VDSVdXTXIxV2djcUpJVXBQWmNMSG1LNzZRR3c5ZGNuVFp6WHVlcE0zVVZTNFE1aTRyYjJmUnBjOXdkcDNTLXlOUGZiRXY5UUxuRUpIV1pRcWJvaUlDSXpNaE9aNkpPaWl0Y0VMT1dsZEpwRVlrUlRHRlYwNXJaTDlVbmZ5Uk05djExWjJnd2YzUFdaUUVFYWZsb3IxaEdOYkYtTEp3X1hpTU9RSk1jYzN3Z082SUVlSE9VNzRrMEdoNWtDR2RVbWctdjVDSDA4NDgyQzYzWXg3R2ZqMzJzQlJCaXk5TTdMZUhXazhIcnJsUzFSNXlYZzBVZmtoM0VKY1ZlQm9Bckt1R0JoV1ZTTldWejNjcTQ0TTNXekp2M3pyc2dxc0drYmw5STNpYlBj?oc=5
+- **Source:** The Times of India
+- **Published:** 2026-12-06T03:48:00+00:00
+
+## I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind. - The Motley Fool
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNdXk5anJwczh4c0hWYWZna0w4UC16dTRJY1FhZkVqOENGUEZJME1jVHFQR1ZlVWxSTEdPbGZaRVZ6T24tRFpUZGM2eXU1em9HdnFsSFlmRUw4bGU1TXY5RFNqOUMxWXlUQmJZREx4WGViZVptOTFENDhuYXFQWDBrSUE5dElFS2J5a09feDE0WTlKbXNNeGxpYk44QjFUbnFoMU5DNndlckJ3YjlEUHBsVE5UQjEzdw?oc=5
+- **Source:** The Motley Fool
+- **Published:** 2026-12-06T03:07:00+00:00
 
 ## Federal Lawsuit Over Generators Puts Nebius Group's (NASDAQ: NBIS) $17.4 Billion Microsoft Deal At Risk - Foreign Policy Journal
 
@@ -39,267 +303,3 @@ _Last updated: 2026-12-06T02:59:49.965755+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHekpoeUpnWGg2N2RCZWJkc3hHVVI3a1hISEM5QWRWUjFPRlJNNHJCeWRBTXVtd0lMWGJqak52SVJnUDN1SzJjZE1NbDhRdGJsVlNxXzJ3YWo?oc=5
 - **Source:** Coingecko
 - **Published:** 2026-12-05T23:02:24+00:00
-
-## Cloud giants sit on $2.63 trillion in unfilled contracts - Crypto Briefing
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTFBLSVF5UXQ5MXBFYkh4cV9YSHcwQ3ZYb1RrOXVOeWo0bzg2Y3pmWjJrQXUyTVNqRTFHYTFUWlc3dzd3OWdsUm9vTnplYk5KZ3c3Z3N4MjIxVDZuWVBMYkdZYkw2VlRrTVJITFB5cHdtdDJsOWlxTHUtRzFObw?oc=5
-- **Source:** Crypto Briefing
-- **Published:** 2026-12-05T22:19:33+00:00
-
-## Microsoft (NASDAQ: MSFT) AI Billing Data Points To A Consumption-Model Shift That Could Unlock Massive Long-Term Returns - Foreign Policy Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRTE1VVd3SHQyOS0yb1ZtQjluNEwyamRGRmtlakpVamtHdTBYY3pVS2xUQ3FJVHAzanZkeXhGMjFPWnNaZEJCc29rZnUwaFpWZ2VaUU5DNVJjWkE1ZVM3eEhFZ1ZEbk92alRCNzA1cUxnTXdfUnlfdW1mdVk1NWgyZ3JnYlBaSk40VENuODBnbXNGTjNKN3FqR2hjRXRnUWx4MnI4amZndDNmYjdoWHg5Y1FoeHhXT3kzYTVBUUVOS1JJZXZoVXNJYkktRTE5THV1d0ZsYmNpbkdXUDEzNVNyT0tTMU9KcFhtNG9jZ1pZa1dyaTRTaUtJMTBn?oc=5
-- **Source:** Foreign Policy Journal
-- **Published:** 2026-12-05T22:05:00+00:00
-
-## Copilot Business Without Microsoft 365: US Terms - NeoTeo
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE53YXpoT1c3VkxjSzlxQzVNUzFSNkVkcFh6OVJyV0FVWW0yMUcyaUE5UzdUVjd2bzRobklsaXA2eFRhZ0x2VmhLNFFjZjRHUkZtZGdwNm1OdnBoT09VdTdHbDMyRnFvOXpkLVVfVGdaRjdMZU9fTmQtMlNmM0JENWFucHNPN3l6VFBrVTZmU3E4MUoz?oc=5
-- **Source:** NeoTeo
-- **Published:** 2026-12-05T22:03:53+00:00
-
-## Global Cybersecurity Preparedness & IT Resilience: Lessons from Major Technology Outages - Beinsure
-
-- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE5sRy1XSWo5YTJ2Xy1HdEV2cG9fck9OTlhFMUlqRzBQQlM1U0VtVDVqUldxRDJNX09pNzJwRUpRVUptS0ZiQkpJak5laUUxSFJobUFCTkdGLUVaSzJiQWVWMm5Cck52Unl6V0NaN3dkZzVXekNlUE9GZQ?oc=5
-- **Source:** Beinsure
-- **Published:** 2026-12-05T20:31:45+00:00
-
-## Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVcxTFZncE5VYkIweDBCRmQzYWZQSnhIZ0kwSWdWaFVZTzBmOFp2WnpqUk0yc0RrbW01SzdNSnJkLXVxTXNkWFZBSGc2R3hfMGpHeVU0THJlalctM3RaSEY5MHJGT0VxREVneDhIeXZsWWNYd3BxRzdUMkRrX01qRTlPZDhFeVhrZmRPY081S3pIb3lNTmxiTWZR?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-05T20:19:47+00:00
-
-## Microsoft stock drops 2–4%, losing $320 billion in market value - Crypto Briefing
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE9CT09iNi1KS1pWQVV6SDNsczFidm50eFlDTmRHUHRNS3E4ZlpvU1ZzUWFUWmdfSjNLUnZDZWsyMXRCSi0tT19ndFBadW1CeVhNd2lRMHhKRDhxNlByTG9wTnpMb19LY1ZOVTNVVW5zNmFXRHJxYW5VeTBR?oc=5
-- **Source:** Crypto Briefing
-- **Published:** 2026-12-05T20:08:26+00:00
-
-## Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - The Motley Fool
-
-- **URL:** https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSGZWa2RGVmlVYVFpNWxCYTRjM2V1QVFHMjVZQWgwbGNBSU1EakJ5TzN2VGlVNVhqTHRERDNGT3VzNTZsMk5IcXZad1VfV1d2UkM1dngxVC1uTXhkOEZDZ0NnTHF6RXBRVzdtQ19JbG03bXVSVXloVUZGM3lXUVBIU3lzWWNkN19UZ2ZBN1lZYnUtRGFQYTV3eUVHbWx6SUhycmpMUW5JWUN2UUpZZVRqVFJ5SUNwQXBfN1BvRGVaX2dRRjVVeHNRelNTSndneDhHaXZGamhUQnl3dw?oc=5
-- **Source:** The Motley Fool
-- **Published:** 2026-12-05T19:59:47+00:00
-
-## Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends? - TIKR.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVVIOGhWalpjT01nd1ZveHFUMmMweG15cWotbjBEbWlOMGZ0eUNwLXJYLS1xOEN0Rl9Vb3ZlM05QZWgwUEVER0E1aWxCS09xbE5BWHgxdi15MkozSlhQVXdBR0kycktkTGxCdFJ6ejhSMUJOT180QmRNODY2czFiaC1teVJlaFc3ekNJaEFIc19oaGE3WjNtRWQ3MEQwTjN1ZHVRRXRYdkIxby1URGN1OFM3T0gtSnl0UEZmRnJMYlFMR00?oc=5
-- **Source:** TIKR.com
-- **Published:** 2026-12-05T19:58:23+00:00
-
-## Microsoft is Modernizing File Access in Office for Windows - Thurrott.com
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlpDZWxiNl9zOU83MExPeWhHLXZpb2xVYjl5bzBXaXpiRHdVSlExSC0tYjZTZXF2TFk0RmxSYm1MMFNsQnZTUktHbmZEY0VQTTBoRVphU040MUdJU2RQMXY2WjN4NWN0eEVMcC1FQlVBeEJjOHBHeWtSMDBWMm5QSGJzM0VzZS0zdWVXWHJXTmNzN3kwTmw0RDVJaUJ3ODhDOVVDNUUtMENQMkN6U0M0?oc=5
-- **Source:** Thurrott.com
-- **Published:** 2026-12-05T19:48:48+00:00
-
-## Bing Puts Sponsored Product Carousels Inside AI Overviews - www.thekeyword.co
-
-- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5TOTdWbnNuc2lzRzdpeVlnTmRjQWowMHh6cmF1MVUwRVdDTDE5ZHo1dFZ0SnNqRlpqZWlvbllaOWNxY3ZjSjBvN0RLU3R4Nzc0d05HdFBrNk80ODZBd2NkS0kxY2FEWDJINjBSZWVNcEFnYWs?oc=5
-- **Source:** www.thekeyword.co
-- **Published:** 2026-12-05T19:36:07+00:00
-
-## Form 4 Microsoft Corporation For: 5 December By Investing.com - Investing.com India
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPWjhxdFJkQXVIZU9iQjY1ZUhVMXd1Sk9YLTR0Q21IN1RFVUZ5UHpoYWc5N1ltNDZOXzU3WnczZVJGaE1FVHAyNkpxUnRTS2lYSUp3MkRtSHZpeGpzV2xNeklad2x6dFpGbUUwVEtINlNkZi1tMjkxTG5PSVY2azNzeFZSVktZZHB4OFIzQy1EMWNhVS1zUlBySmRjRmN6dnRlZlRFaVJxWQ?oc=5
-- **Source:** Investing.com India
-- **Published:** 2026-12-05T18:49:20+00:00
-
-## 6 Products And Services Microsoft Discontinued In 2026 - Engadget
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxPUG11WnJEOWQySGd0Q0FLUUl5Z0RZaUdtLWs5ZXA3cDNzVDJtMHJ4VF9TZEUyTU5sdjJVeERJUDgzNFhob1ZUek1ldDdGdXlCcXFFb1pycWtfUWpiZFVlbmQ4Y25oeWR3NnZ5cVdrWFlPZXVKRjZaLWhMYnlDdXAxbkRjUjU0Zw?oc=5
-- **Source:** Engadget
-- **Published:** 2026-12-05T18:45:00+00:00
-
-## Nous Research says Hermes Enterprise is clocking in on Microsoft Teams and Azure - Digg
-
-- **URL:** https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XM2JmMHREblpQWFREUFhXUDJZVGlxUDExMk5UME1OTEVLOEpmcWNtQ0hHSG9wNUtBM3hpa2JWZW1Wdw?oc=5
-- **Source:** Digg
-- **Published:** 2026-12-05T18:24:23+00:00
-
-## Microsoft's AI ambitions are costing these families their sleep, lawsuit claims - Notebookcheck
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM1huZnRtYzF1ei1fVkJla2VBRmlkbUpJRnYzNGkyZTU0YkxIaHpLZ2RRUXBMSFJSSHcySUh1QnRmcFZmQ1lTTFEwSlA5UUFuY3RuTWtoMDNOUllSUzNQenZfWnRwdlBMdWhYSlRLUlJnWDhaUUVaZnU5a2t3VlMzZERaRGJ3U2tOMERtM1RKbkNieXR2bTFZQzN2QmE5R2daYlRLZ014bk5Iajc4TGFKLXdIbHk5MXZJQTNvNU5tckg?oc=5
-- **Source:** Notebookcheck
-- **Published:** 2026-12-05T18:24:00+00:00
-
-## Copilot can now build that app idea you’ve been sitting on, but there’s a catch - Digital Trends
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmFWRWpjb25PMXB5VWFfYmlFc1lRTld0ZTF3YzlWTXpZOThZZUh3MFRHazhnem8xNy0xODdsTGl2dk0yNU1iNl9BS01kaTd6dGhRa3ZFQUxua1VBZmxmbk1BcnUzVk5TY1pRdV9xZVNfeXVCVlF6RE9oWEpzY3U4Q1p0cExwREJ3Zk1YcDd1Y2pwSzg1ajBvcHdiLXhCeXRGanNPYjhpMlR1MkI2NHB5LUUwaVpISUwy?oc=5
-- **Source:** Digital Trends
-- **Published:** 2026-12-05T18:05:57+00:00
-
-## Carnell Tate's Biggest Catches vs. Jaguars | Film Review powered by Microsoft Surface - Tennessee Titans
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNbm0tTDdRbWk3M0pHRmJjdWx5ZHRoQTMtbVhFM25lUURCakZDNU42d0psd090cG9OOVV1UzZIbVl1dDhMQWo0bjJrVmhwYU9ZVU8xVmMtTTNSLTdyQ0p6dnFMc0ZRRGtMMkl1X0dQX1J3aDVSZ29HTWtMRmZFZVpwZnRoZ0NFU0M1MUwwNjdBVzhLSWZTR0llZGFkVk01c0hid1hXWVhGWkhkTUF6RHpUb1FWUXUtaE5naFQyWA?oc=5
-- **Source:** Tennessee Titans
-- **Published:** 2026-12-05T18:03:50+00:00
-
-## Now Airmen, Guardians, Civilians Can Access Microsoft 365 on Personal Phones - Air & Space Forces Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQREkzU2w3cThYc3ZGWmZORWhPUUF3eDZvU3NjQXRlb1pMb3ZlQUI4WjMzOHlCQWlxQ1hiaWFCTktVdzZhZW0xNlp6bnAyZGFHb3pCM2M2ZEdJOWFOYUF3bERCck5raElJYkNlTXUzU1lEZUFSLVhtRW1TVEtTQk5Kc2dzUUlPMlQ2QjR3bC1CN3NwQWdvemt6VjRHLVVGZjd1RXc?oc=5
-- **Source:** Air & Space Forces Magazine
-- **Published:** 2026-12-05T17:43:46+00:00
-
-## Charles O’Rear, the man behind Microsoft Windows XP desktop image titled Bliss, dies - New Age BD
-
-- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxOdm9xN25UMXNBVUpFd2FDNDNpc3lkNWRZQzItbUpuMk5WaW1jSXhnWXlUTVM0RDBYcHRpbDVyZkdJWkNCN2hjellvRFdIMGtBZDhuR2loQUFHdUNJc3M3RGpzYklxQUV4NDEwZm5KR0w2OGhXVmFxdTQtMDVKejVHMEJXLWZ6QjNBUnR0NDZXOE5yaDJQXzNpNVRQSXRVemdTTUFCWlk5U2l6aTFwWkpGUll5UU5vMlBnMzNGWlNqalU1N3RJYll0X0xMMGY?oc=5
-- **Source:** New Age BD
-- **Published:** 2026-12-05T17:41:00+00:00
-
-## New Jersey residents sue Microsoft and partners over AI data center’s nonstop noise - Superpower Daily
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0ZRNG53MUFKVFgxazY1T3dEc2s1UWVfTE94cW5VVXI5c2ZiRmhmNG9xMVdOMWtLR0o1THNBQWsyOGp3aTNOMTVpc3gzX0p5YmpWeXBLY1RHZmMyNGlwSml4T1pLOE1BT2YwSDlud3NnamtzM1NfcFc4RUNxcXR1WUF5SjlMdmhiamw2ZDlVUDZOanBELXlBeEFvbGhpNUN2SEtrR3FNdUR2MFI0VjhBYjlUY0tmSGZp?oc=5
-- **Source:** Superpower Daily
-- **Published:** 2026-12-05T17:40:26+00:00
-
-## I replaced Microsoft 365 with an office suite built using Claude, and it worked better than I expected - XDA
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU0ZmNmRYOTlmckN0Y3N1LWhJWHlGQnJDNGhvaEt2X25QSl8wY1lrQlNacGk2QzVxQV9SaHVtMjF1bUhKTExLWnV3aFE0WW5JRzVud2ZWNzBSZEg0SUVoYjJwdGxPNHl4ckVnb25rN3ZxY1c0OG85NmY0ZXhmaEk4Uy01U2w4WGdvQjFvMklENmVSVTRGbHI2NDdHbnNDQWpKOXUxb3d6eVRHbkVuanhja1hVWE5acmZLMUIw?oc=5
-- **Source:** XDA
-- **Published:** 2026-12-05T17:30:23+00:00
-
-## WeMM-Decision-27B vs Microsoft-Decision-1: 26B vs 9B - OrcaRouter
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE9LUEdpb3RRZjI2VDZLX05rb21RRENyRThoQ2JRcTNvR2FlVk1HSk9ZY1BiY2VJNUVkZjBlSHVBRndMcGxfa3ZRTkgwMHgwS010ZDk5V1pTN0dYaGZ3Z0tZZHdpYno0bm5uWElqTGp3clNYc3NZTHFNWi0yeWc?oc=5
-- **Source:** OrcaRouter
-- **Published:** 2026-12-05T17:16:41+00:00
-
-## Microsoft Stock Just Had Its Worst Week Since March 2020 - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOckUwV3pKNWJzcDRxYVB1RlZIMFhvLWNlY3ZkVGJFQnlhcUIyVy0tR0ltbEJodVRXUDZ1QmYyNV8tSnlxa3RWYjk0aE5NdGVidHJTTV9pZTBWbmJCc21sTGhjbFBwNDBPMEZEcHlSZjVmcnNiX0lRUFp1VjloN1ZNdGJFWkhtLVhhbXBNeTh1SjVjN2F3N25iWWxtYw?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-05T17:03:36+00:00
-
-## Microsoft Corporation (MSFT) - Yahoo! Finance Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ2lyTnFiQ1VwQ1BzWG41V0xKNFFQT0RYWk4wTzNYRS1tR3Rna3d6aGNhQnlRYzkwVzgteTZlb1hiNnVGU1FBQU5NaHJNTENsanhPY25ldlNKeWhhN0tEMHZDdWZfWEJQdnpzcW5ZOGVjeTF5d09ReVB6LUtzMFBaYWswZVhHUTlUcGZUbFpMMG40dw?oc=5
-- **Source:** Yahoo! Finance Canada
-- **Published:** 2026-12-05T16:57:15+00:00
-
-## Prediction: This Will Be Microsoft's Stock Price by the End of 2027 - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxOOHpQejBKODBXQXRlX1ZTQ2dKREFzLVV1alpSSWdkdnNTemFCLWVpc1RUMzkwZEdaaUpXZnFTMUc4QkxUeWhORlNTQmRyVUlJSFhNdjBPdURtc3VSVHZXVkhpVDNJcURhMlZoQ0VRWEhfSGhQc1l2ZUh3UDI0NVU3Vy02UTZnWGNwZEpoYjdZemhBOWRTQk04V2VYSVJXWFZ6Z0wybw?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-05T16:47:02+00:00
-
-## Prediction: This Will Be Microsoft's Stock Price by the End of 2027 - Nasdaq
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxPN0s4QXN2dkV1ZE1IM013akV2MDlPdzF2Z2J3TW4tT0I2MTJMUzI2MXdGa0pEMlBEME5TNm8yLWcwblZ5VmN2b01tczJPb2pmZ3M3WjdvcFZTNUFuaHQ0V0RTWVdhOFlIOFo1OTFEWjJQdFNtOVpwcTZtb2t1WVJMbk9jSkhEbFRFTnc?oc=5
-- **Source:** Nasdaq
-- **Published:** 2026-12-05T16:47:00+00:00
-
-## Prediction: This Will Be Microsoft's Stock Price by the End of 2027 - The Motley Fool
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPRmxwT1l6cmJFMFMwTWlSemMweF9JWndfNmxubVlOM0ZxZUxMdW5EX2drSWlSR3R5QkNoSE5ic1pES3Q3MndYNkFpMk1BZll4a2d2U3ZELVF5dDl3UVYwbk9vUXBLUlNkVzZDOFBUYkg3UWVGS2Q1R2M5b0s1bFZLTGtvLUIxX0IwOWRqLV90dVF6V0RqdXRqcWZfN3diRkk3N3U2LS1BQkdYeGhGbHc?oc=5
-- **Source:** The Motley Fool
-- **Published:** 2026-12-05T16:27:02+00:00
-
-## Why are Vineland residents suing Microsoft? They say an AI data center's noise runs day and night - Nacionale
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxQaW5PSTkwUzc4WGNMbXcyckNENjUtTE95VGxHZ3dqVVF6MlBrbnRHbHF2aWZDb3d6REM2OFk3Zkg3RDFETVBFcU1oNEN0UWwzOFZYVFR1bG1ab2JOYmlnemh3azVTSlU3MzNjV3NQZU5WblRHTE4wekNpa0txSURmQXFpT09rRlMyMGdRNFdhMWtOd3RMVWNfR3FSVktwMlNRQ296d1NreEhjU3N2RHU1b0lXQQ?oc=5
-- **Source:** Nacionale
-- **Published:** 2026-12-05T16:22:39+00:00
-
-## Microsoft 365 Family Storage Changed? 2 TB Shared and Renewal Rules Explained - Gizmo Times
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ1ZyTVNXZG16ZURRLVlhUU05SEVFWFlXRjhnc1dDNVN0M3JmY1FFT0s5bHJaeVFTN3UwcUVvdE40bVhrZzFYXzM1OGVFWEc4M1B6WHV2UWhtU1ZQbkNZWEJtWnRoTUpBcFlhUDhWNDVLal9pM1dBUWtTY0FVUlNieWwtcEZKazI1UEFLRGNENmlLSEE?oc=5
-- **Source:** Gizmo Times
-- **Published:** 2026-12-05T16:01:37+00:00
-
-## WeMM-Decision-35B-A3B vs Microsoft-Decision-1 Specs - OrcaRouter
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQREhjMmJVZEVWeDVpTDVGeUY1Mk02SG9URDBQYzlsS1BXY25WR0JnejFPQ25HYU5SWEhMZ19QWWItdWJ2bE1VeEJzY3VnekpXa1hRQjQ2SUxjaEpWN3NWNzZsZmlFaTctNEZZbmJuNmJEQVNlQWhPeUxxTGowaUh1RTN3?oc=5
-- **Source:** OrcaRouter
-- **Published:** 2026-12-05T15:40:21+00:00
-
-## I’ve watched Winhanced evolve for months. Version 1.0 finally feels like the Windows gaming experience I wanted - Windows Central
-
-- **URL:** https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcUllR3BIbGI1cmZzdWx0MXlHdC1FT2hhYjRKSnF3Tk1xNThUMWpXdWhLV1dBWk5ZQ0JWSnQ4QTl3SFk0SzVMRFhpbmZFZjBtb29vUENaS3RqUU9ZRXJaV3VhRmVRUGpMODIzMGFKX1BycC1wZVlONnNRdy1xeU9vRFA4XzJBRnZIeVF1NDVEbGtvTndTcGRTaElScGpFRTdiTUZnUTRXNWdRdnZ0RzM3YVlneXUzZFBEaDNYRHRlNXJKQnozNzNjTklPVXozcG5UUE03VTRzdFV4VTd6V1RKU3Q2OTE1aFk?oc=5
-- **Source:** Windows Central
-- **Published:** 2026-12-05T15:39:03+00:00
-
-## Microsoft sued over AI data center’s alleged round-the-clock racket - Digg
-
-- **URL:** https://news.google.com/rss/articles/CBMiREFVX3lxTE00QTJaalBMSjBBYmFJTGZBWDJ3X0x4RENaS2RSRlpuM2FydEFfY3NnbnlXd0d1amxTc1dCZGRNU3NVT3Uz?oc=5
-- **Source:** Digg
-- **Published:** 2026-12-05T15:38:36+00:00
-
-## Indie App Spotlight: Strapline puts Teams chats on a cellular Apple Watch - the5krunner
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE84LS1wUmRfN2RELXFSaFd4bFlaMUFfQW1scEZZZzBJR3pnYkE4cks2VTRQNU1BTGpPNWduQ3FkcW4tM1ZnTThzTzFCWmYtYnNXbW5OYmEzMm93cWE2WXphRVAwYVhTQlktWFJlNGtEN3FuMWZxXzkzaDIwNXh6dw?oc=5
-- **Source:** the5krunner
-- **Published:** 2026-12-05T15:36:33+00:00
-
-## ChessVox - Windows'ta ücretsiz indir ve yürüt - Microsoft
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oTDBpSmNOTUZ4OTk4RHF0c1dqbWdrMnV3U2ZXTjBtUVJOZnNQSS1PakFJMEdZRFRaeG9ZTEQzZjJ0ZWQwWjVtQjlnbExjYkpRcWxMMjNlTnJLbU9pWGZUMlhJLUJKdw?oc=5
-- **Source:** Microsoft
-- **Published:** 2026-12-05T15:36:22+00:00
-
-## How do you prepare for a cyber or tech outage? What experts advise after the Microsoft, FAA and Chase outages - Nacionale
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGt4WDBpa3VUVjkyWk0wbkw4dGxuR2p6VjVuUm9xamdMdFJMRlp2RWwxRkpXcGNaV1IxUVNMc2FVMDdZeEdxN3NTYnNib2EteUhkeUtsQ1pjak42VUF3b1k1T3JwWm5PMkh1MmZWRk5waG9YdTlDZk12RElHQmJwWms0UjY0VWM3VUZsM0ROajlQUnZVQmU3Ujd4Sm5kd09INjNlQzhPWFNxb2xYOUtqUklySko0QQ?oc=5
-- **Source:** Nacionale
-- **Published:** 2026-12-05T15:32:47+00:00
-
-## I replaced Microsoft Word with a lightweight writing app, and I'm not going back - How-To Geek
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOa3VOdmNhZ2pNR3F0OWhEc0FJZ3kyS201REVHdnBtOUdxRDhhZlNCLTliYmJFdzlVdFBMVS1SSXdzRnNYNDh5RDVhekpJWHNjdTdMbkRrSGFwNzcyMWRXR2VKeGFpYkROOFR4d1ZLZVRRM1NZR3dIMGNOdWhWM3ZoY1VxdEpsRTVScTVaUklDQzVXMmktREJIc1pR?oc=5
-- **Source:** How-To Geek
-- **Published:** 2026-12-05T15:30:15+00:00
-
-## Windows 11 updates have a DVD-era problem: some PCs won’t boot - Digg
-
-- **URL:** https://news.google.com/rss/articles/CBMiREFVX3lxTFBBeXZSeHY1ZDdWTkpwZmY5SG5ieVQzWW9VeHRRZHNmNlBqME1LS1FHSnd6M1Q3VnBNQ3AxMjdjcW5QY0ho?oc=5
-- **Source:** Digg
-- **Published:** 2026-12-05T15:23:37+00:00
-
-## Tired of OneDrive, Microsoft 365 Pushing Files to the Cloud? Here's How to Stop It - PCMag
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxQWFg1cDdWUEdBcHQ5d0JkQUdYZjhQdlEySFNOaWNKZGNJY09Bb1lxMENlT2R6ZHlnS212elp4ZXUta2FBemk5dTRVaXAyVFRQeU95Rm1kM0pTV3M4ZzAyYS1kbWxuOVZXX2pOSFBqUTFJWUtmdFV6RTU0c2hRZDZEeHFEcHN4SlpTdUlfR0dRRkZTaENsY2YxSXNNT18wekU?oc=5
-- **Source:** PCMag
-- **Published:** 2026-12-05T15:00:07+00:00
-
-## New Jersey Residents Sue Microsoft After AI Datacenter With Over 62 Gas Generators Operating The Entire Day Causes Their Home Walls To Shake At Night - Wccftech
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPYm8zVGJra3RLeTE5SlNVdzV1dnFoT3dqYUcxLWNnLTJKeWdvZ1ZoUEV2UWdNeEFXT1hubUQzUDJPNUt5SXF4TmRsS0p5V0VvdFlGSTN1OWtqb1BTSU0zdUxfaU0wVDIxR1VxWmdqMW9KUmxxSWtPZUJPSDZWYWwwRVBQcUNKaFVxenNQMHhVRmlDbHYzZWFYZ3NKakRfRHdYVnfSAacBQVVfeXFMTVdPcy1LRklnaVRicjMzWmQ3Vkt6UGZ5anE2emQ4ei1JQ2J1ZmxtNEd3blFFcWU0WWNwRTR3MlJreFVIMlIwRXJlQXVnZ1c3ZnR5ZURkc0wycHdXS0RDMVVLVVp1cG1na1I0Q1c0UGxxc3F6dlA4bVVJYVZtWUd5eExFeEFoTEFBTG9wS0NBVmw4RE1QbEVHclEyTFA1YXd1MlQ3REVINVk?oc=5
-- **Source:** Wccftech
-- **Published:** 2026-12-05T14:53:48+00:00
-
-## Cash, power supplies and printed documents: How to prepare for a major cyber outage - CP24
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxPMjNkN3RUQjlsMHBia2g0dUFaeldFMV83dzFqbDFocjQwRjdBem5uY3F1WG11alJ3TkZxZ3luYjZaRGNoVUNQSXRBeUZDUkRyd205UkNZYjQtMUxjeUVDZjZlMEgxb1hzb2t1Yml4MW1RUWJYMEdOWWFmNXI4WW9fd2NfU1lMZmpNQVp3dEQ2U2RoUzN5SHl6enpqa09ndFFZazF6aGItVjR4c2d6ZElwRUU5bTNTSnB5WEQ2NmFLTlY1RWZq?oc=5
-- **Source:** CP24
-- **Published:** 2026-12-05T14:50:19+00:00
-
-## Day 5- Fade the bounce on microsoft with a bear call credit spread - Moomoo
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPR2VYU21lZkNmMDhiUmpwSDhoMXlPNmpCN3IzOUlVcGZXV1FaTEhiVXpPejd2MzU2ZzNtWGM2VmtPOTU1SEF4aDllTnNEZ1NWNjIwd2VvcUVMS0J4b0xkU3J5c3VvSS1aR3B0a0trWE9PaS1yTXh5S0F2Um5aTmhuTm5ITG9ycFZSc083T29IaExQWFdyNFZtZE5TN1EydnB3c2c?oc=5
-- **Source:** Moomoo
-- **Published:** 2026-12-05T14:50:16+00:00
-
-## Extended Cyber Monday deal: Your weekend coding projects could use this $19.97 Microsoft software - Popular Science
-
-- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNVo4YU9iTXlibmNwUTM0ZnFRbmI4Qnk5djd5S1gxOFJBTUhjeng5d3hwZ3ZaRWx0M1dSOXRYaGctRmV2QlZmVUZGaTVMT3FaOEZlSUVld3ozRWxMTXVDTHMyREVvVFo1UXdlZDNTOHlyODZtV1pwVGVyejFJekNieHBLZU5vX2pmTk9LRG1TUjl4TEJqdlJQeEtyTUtVa1g1b05LS19zS3RDM2FzTk0wc2FBajA2TUF1VVYzSEF0WldLN3lTVTE5dGpYR0JKUUNxNTJVRE83b3VEY21HSDRv?oc=5
-- **Source:** Popular Science
-- **Published:** 2026-12-05T14:45:10+00:00
-
-## After 6 layoffs, including 2 at Microsoft, man says savings and retirement funds are nearly gone - Moneycontrol.com
-
-- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWxLS05aUDBQMVZpTWtfakdnbXktVTYtMVN0NTFOY1FieDE0NWJ6WjNJQzYyUGJPNTdvUDVwN3hvbzNQNzJzbUw0bmlnM2NaLXNmZ0dmeTc5RTloV0tYX1pWQXJiUnRiQ3pueWhoUWdvTktpdTgxY0VMLXdOdjZFUFRZY21hZWtKaWxLNmF3bnJEQnVXWFB0NGNvQXd5czVVWnlnU0tJMGRFTHNiR2g1UnJYYnJVQUhvc0ljeDBwRmRzOVJlOV9BNEk4S0VCMzhzSUYzQVpCdUR3TzluN1FvcGZyZ9IB6AFBVV95cUxNaUluOWRkRUFzMlBUT3FxVGRnUUw2b2JMOUJLUjBlanFGSklrTElGN205b3JVYVR6bmVoUFJ0Y1VwYlJILWVyb3VFWkRUcGtGbGF0Tmd4cUFtenhvbVNTT0lVT1d1VE9iOHBBNFBTTDNoaHhYRGFFRUx3WmpTb29yWFlOOHVndGVsVGdUSzhzckpieFRjb2lIelp6aUh3S3ZDZjVXTFQwNGlITm9tRTEyNkRzT0hTVG8xaUh3T1VGZXM2TTNCV0ljWE5QYS1pZHdpWkNDb2RhSVdjTjlvX1lRYlZyUFA3d29R?oc=5
-- **Source:** Moneycontrol.com
-- **Published:** 2026-12-05T14:35:14+00:00
-
-## I ditched Microsoft Word for this blazing-fast open source Office app - Android Police
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmlFUDRYLXZXY1ZBVWtNcFJNRGl0blV2ZlF2U3J0cDFpQmtkNjhNSEV5cmhRLTR0cVh3VVNoek5fX1NHLTdJSXhzaC00cUdMdVdGR21SRzRuTjFQZGVySmdDdUdQWFNMR3dhTVB6cm1hM3BReUM0ZW5ab3RHbXpwNDFCM3dkVmI4dUV0NXd1T2V3OUx2Mll6YTNDb0cxajRaa2c?oc=5
-- **Source:** Android Police
-- **Published:** 2026-12-05T14:30:10+00:00
-
-## Microsoft Rethinks Windows 11 Recovery: WinRE Rebuilt With Every Cumulative Update - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5BdHJiWjI0cFBZNVNaUDAyTUlsWEFVVkg3cC1xQzRuNEVwNUhMSHlPaU51ZGpBNEZ4OFpfaHpTeTBpbjFVNnhRSUUtUVp5d184M1YwY1otZGJtMDNzTTllSnkwTnNMOHhPdGJLdlRxd1lNcUc3SkE?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-05T14:25:00+00:00
