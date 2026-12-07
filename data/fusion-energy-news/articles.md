@@ -1,8 +1,26 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-06T21:38:35.961369+00:00 · 50 articles_
+_Last updated: 2026-12-07T03:01:59.610923+00:00 · 50 articles_
 
 ---
+
+## BLDP vs CETY stock comparison - side by side - Quantisnow
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkM251S2ZpdS0zLV9WaG9hM3NnVTdmY0VodzFaWi1rcXgzOUcwcDJXeGpXSjRDemZhSWkxRkY1Zm9UeVpmOF85LVZma0l0eE5LcFAweUVyMi1oekE?oc=5
+- **Source:** Quantisnow
+- **Published:** 2026-12-07T01:27:50+00:00
+
+## Seoul National University advances superconductivity and defense technologies - Chosunbiz
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmYzRm0yQ1k0MDAtZmhqQXRnQzlYLWVZSVFCbGdQSjZXVEF4d1dlVmlMcnNlZTItLVlxdWU5ZW83aTFCX3lvWHNKQ2VmVnVnZ01yMzdaeDg5TkRUQktIUTg0bEV0b0dIOUg2WDRlbU5aYkJlU0JZQlNUaXJScTc2ZndVSzhYNHdGNG9ubTN2c2VBMl9NVFHSAZYBQVVfeXFMTzJmM0ZtMkNZNDAwLWZoakF0Z0M5WC1lWUlRQmxnUEo2V1RBeHdXZVZpTHJzZWUyLS1ZcXVlOWVvN2kxQl95b1hzSkNlZlZ1Z2dNcjM3Wng4OU5EVEJLSFE4NGxFdG9HSDlINlg0ZW1OWmJCZVNCWUJTVGlyUnE3NmZ3VUs4WDR3RjRvbm0zdnNlQTJfTVRR?oc=5
+- **Source:** Chosunbiz
+- **Published:** 2026-12-07T01:00:00+00:00
+
+## EU Moves to Scrap Mandatory 90% Gas Storage Target - Wisevoter
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDh5MzFJTmhGbFQ2alRmSFh2bnFOMFRnLXRhWkxhV2dlMFFFSG5xYVZkWUdnOUlXSGd4b3VkVm41MWl4dVlTUXBfQVVmbk5NZWxzbHZuMEc2X3BFNTFDWXZGWVNtQnNPcUlHV3RHd3NzaHYtOS1kRDdZVFRDd2duZ0FB?oc=5
+- **Source:** Wisevoter
+- **Published:** 2026-12-06T22:14:00+00:00
 
 ## Chief economist says Trump loans 'look like disguised bribes to secure favors' - Raw Story
 
@@ -285,21 +303,3 @@ _Last updated: 2026-12-06T21:38:35.961369+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNclhaa3ZCdUROYzl6TjVjVERwcmpiR0t0NGpDRnJMaU9zbnJmQXZ5SHlWdDEzQ2QxZlg0c0lONXlFbVgzLTZxeU9Oa0g1ZXdUQzNibzRxekNOeXlnRDVtazNadE9kUDU2a3NpeDNuTnExbGdFYU02bVNvNkpDaXBIQzBzTmFqcmMzeEN4Vm13cEdUZXNtM3N4QVY4Q1VRVW9RS2ctV2UwOG95WDBqVmNHNXpWRkhhZWt0WFFJ?oc=5
 - **Source:** NucNet
 - **Published:** 2026-12-04T13:48:49+00:00
-
-## TerraWave Raises $22 Million for Laser Geothermal Drilling - Wisevoter
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHd3MmdDdDhTOEljNnI3VmI4QTlmWDBoYzZsUjZ3enprRHg5VTllOG9QOU9La0pBUTB4MGFLbTdQTm14YUVadENVei1NX3g4RjJxS29iLVhwbnl5aGJMS01RT2V0Nmx3S1A2UUNWNEZtWVZXellLTWd3YlViWTRvMWJ3SDJ4dFVlLUp5TWM2N0NJV3dXbVN3?oc=5
-- **Source:** Wisevoter
-- **Published:** 2026-12-04T13:30:47+00:00
-
-## Kyoto Fusioneering Joins FAST Alliance as a Key Consortium Member of a Leading Japanese Fusion Project - Morningstar
-
-- **URL:** https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZlZZcmFGd3A0WEdhMnNDR3d1amdRNEI3V2pwdUpreTJUcjJnQ1pfXzNpSlBPbGdlTFptZV9nODFSekVHVTJsWWZKdTdSdnNnRmRrM1ZpNFFqQUhERlVwNWxKcGtfQUtDam5IdXlNQUNEZnd4bTFhTDdpajY4YXhhMnQtS0x5TmpiX3F5dzc0c0EyQlNqbFR0QjVpUHF2ajlIMHJVQjhKUEtHd1RxcGZJRGtNVmozTzFfM0VYZV9iSkIwOVB2VFZ5RWRfRUo4MkVXcThlN1B6X2JGLTNOU2g2MElZMzlmZ3czQlJpZ2g2N2hpR3pPd3Q0?oc=5
-- **Source:** Morningstar
-- **Published:** 2026-12-04T13:00:00+00:00
-
-## Kyoto Fusioneering Joins FAST Alliance as a Key Consortium Member of a Leading Japanese Fusion Project - Business Wire
-
-- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTGNhdmdMb3NUSEczTmZmRHBOaWdPV0tJcFQ4MEt2LUJtTi10YWRweGpvNXJwWVRxSjZYMzQ1U0tDRXlud0hyU2ZoSW9ZZnlfNFdsWURpNnA3TmFqamxSUEZrNVRuUFo3VlFINmM1eXQxSDg5VXE3dEpta1hHODJLajdwcGpSNVRnajNCYV93ZkhJRkxBSU52Uk9XZTFobUZtQVpNT2NjWHFuNW1vMnhrcnpXdDBsenM1N0R6UlBkLXZ6OEc4OVhxY2xqQnA4S0w0dHEycG5GRWJFQWNBa0dIYVhXTE5YbzQydk92TDNLaHI?oc=5
-- **Source:** Business Wire
-- **Published:** 2026-12-04T13:00:00+00:00

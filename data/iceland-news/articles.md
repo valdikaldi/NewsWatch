@@ -1,8 +1,56 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-06T21:38:34.485233+00:00 · 50 articles_
+_Last updated: 2026-12-07T03:01:59.193334+00:00 · 50 articles_
 
 ---
+
+## Iceland - Hungary Live - European Championship: Handball Scores & Highlights - 07/12/2026 - TNT Sports
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQN0JiT3lVUVFqSF9EdEJWQjQtZ0NoNGNwOEZ0QnV2akVhWWI2MEFDYjlPTjlXb2hCajJ6OV9ZaDd2ampqNDdaQjNQdWxIaWhPWVBhSVRSNGdtbkpXM1NHNjdoWkl0TDFlNUppdTJjRjhFV21kRHhtTjUxbFpBU3FXUXdNb3ExQlpQeVY1VW9hamF0alZPc1c1djhnbjh4bHl6Zm8ycA?oc=5
+- **Source:** TNT Sports
+- **Published:** 2026-12-07T00:45:51+00:00
+
+## World Cup tickets booked: FCB Women shine on international stage - FC Bayern
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5
+- **Source:** FC Bayern
+- **Published:** 2026-12-07T00:42:18+00:00
+
+## Festi stock sets bill auction for December 9 financing step - AD HOC NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWhxbEtYcTd5QVRfbzVoZV9jZlRveW1QcWVTekFCdHVPYXNfNmhteHE0OGlHZl9ra0NyLXktZ2VoVnM2RkNRWTZIVlhBZ3l3bDhmWkxXZDJGVUtPR3dDTHJnMXNTdlRyYXM3N0lUUGNtYTZWVmxoTG9kZ2JRQ3pCU3dXR2gyZVEySFc3MVp5WEJ2Zjh1NHBsUmRaNDdUYVdtY1V1MzZLMHpGbHZnYS05dzF2cXc5WDY3Q2c?oc=5
+- **Source:** AD HOC NEWS
+- **Published:** 2026-12-07T00:20:23+00:00
+
+## Hagar stock: Buyback leaves company with 2.79% treasury stake - AD HOC NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGFVcjF0RDhmLUZmajEwWUFmOS1uRE1mYVZmdUJUem1JVDE3a3hfZG1WQXdMVEFZMzZ5U0NXbjB3Ukg0b3N4ZmQwZnlFeUs0MnJaTFpCbEJBeWlid0Z1cHFQaTNBaGJiajNMckh3VlZjdTlUcTd1TmlZMlB0Vk9zM2xERy05RF9LVUJ1QXZiUFgyckZOYXM0cmFvMTdLVVNVRDZyME13eEhJWk5KMDV6dzF0bi1BeS1uQ1E?oc=5
+- **Source:** AD HOC NEWS
+- **Published:** 2026-12-07T00:17:53+00:00
+
+## Minor mag. 0.8 earthquake - Iceland: 7.5 km SSW of Helgafell on Sunday, Dec 6, 2026, at 09:59 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlFZVExSajFwdnp5Y1V5Z2U0czFQU0MwN2hCUld3OEJsakYxakxab2hqVVFtY1QxWE1uVUNsdmRETG16aHlWQjFpUTRRMm1jNUtvc0g5cDJOOHdlZmVWWlIyWXB0eFRONDRORXlmc3JucFJjOWNKWk1MWlU2dGFtR1VZUGtGdWxuc1g1NXZqOG1wUVVwS2FYajlJd3ZhMDg0Q0VtcGJJSU5SX2dGa3VFaUtER0ktWTBMUmpGLUNB?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-06T23:38:06+00:00
+
+## Watch Bulgaria vs Iceland - TOD
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3lYd2VsYnpjYm96WThPVTVRMTM0dThlM0pZRFJtX0R3Z0hGbEI4Ynh1SlRSQkZHQVQwZWZvNS1idS1vQ2daTWxBWjR5dm43NkF3QzZTTHY1RkhITG0yaExxeEN1NF9heG9fLUNFa25WTkRmaThuMXZBNWhuNWl0bFN0dXBOMUZ4Vk5tcG9wUXJna0h5Q24xYTJ3?oc=5
+- **Source:** TOD
+- **Published:** 2026-12-06T23:05:17+00:00
+
+## Minor mag. 1.9 earthquake - 28.6 km SSE of Höfn_í_Hornafirði on Sunday, Dec 6, 2026, at 10:04 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxQLVM5TE0zMW1heXdOTVZEVGJBWTUyV1lMUURCYzRmZU8tMmFYYWFfV254cFFiZ0t3S2ppV1pCZVA0MFRQWk1yMmJtcXVTbWJSWTFkMXh2YUhUYmZ3RldRUEJHNU1jWUJyRnRhalF5WTFSS1VxYjA1YkllSU9FTXhRMmpEQzlLSU5OZnJzMm5ERnJNdkxBNXhDWkpCaWFhT0ZpZnJNNk52dGZKa24yeDFVSHY0eGhUbDhNN3JfdDY1eElLOEc4TmhRNEVCcw?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-06T22:16:51+00:00
+
+## FH Corners & Cards Stats 2023 (Icelandic Úrvalsdeild): Corners per Game, Yellow Cards, Shots | All Football - 懂球帝
+
+- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Lb2NJbjBXRFlINDZjYnRQdWRSNUItLWVWcmsxYVczZkt3eFBnaHhlSDRjYXdnVVB1SjJyaTFEbGlZQ0FMZTJ4LW0xaUwwc1M1b1M0SUxZTk04anZxRlpZZjZackRsdw?oc=5
+- **Source:** 懂球帝
+- **Published:** 2026-12-06T21:51:16+00:00
 
 ## Missing Dalvík Cat Found Beneath a New Street - Iceland Review
 
@@ -255,51 +303,3 @@ _Last updated: 2026-12-06T21:38:34.485233+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE9rbG9KaVdhVnRxYlJSZ0EzOHlBV0RSbEpUR0FTb0IwTmlPY0F4ME9IX2xNclpxVnV4UWlMeF9Ka05TMGZhNHRZZ0FPaEZjTW1BNWJuTkhuWExFdUhSYUc5eTdBekhVZUZ1N0ZEWEQxT3c2d0wzeDUwbllBX1dfbWc?oc=5
 - **Source:** Energies Media
 - **Published:** 2026-12-05T17:14:39+00:00
-
-## Iceland qualifies for Women’s World Cup for the first time and Sweden through - Herald Bulletin
-
-- **URL:** https://news.google.com/rss/articles/CBMijgJBVV95cUxQR2ZTQVo4Q01kUGZGVzdkLUZ4eHBPTmo3cEJHSHIwMFJzdmRfQlNlR0xVOGpES3V2TVN6SDJHT0xSazVBNGxEbG5fUklRRTV4cUc5SWhlWUpKSC1GaFpXTGVhSDcwVGlLcGtDMHBhSWZHY0lHOG1FY3otY1lWU2lFVjcyZFFzRzlvY1AzVTFzV2c1UWF0TVRiWUw3eEU5NUhNdWRxZ3BpakJQbFhsU3FzWW5mV0dQVmcyb1NuMFVBUVJZd0pIX254V3NHVHUxeVF6bjgwSm9kT2FzR2V2S2ZTTFc2VzZoZmx0M1plbUh4MGFLZWtfMFkxbXViYVU4RWZRa0dSeHNXVXRBWm9mNEE?oc=5
-- **Source:** Herald Bulletin
-- **Published:** 2026-12-05T17:14:22+00:00
-
-## Iceland qualifies for Women’s World Cup for the first time and Sweden through - ABC News - Breaking News, Latest News and Videos
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQZDUtWU9HaVhObEVKTy1tLXpkQTNfb1BMVTJpaExkRTZELTJSNVFvR2gycU5nZlZ1YnZlMzdweEo5ZEM5TlhJcU9jTHhwcEZEd3BVZHBKTF9vWTFQSlVQeVJRX2tVMDlDc0dubGlDOF84TWRackRTa2VZcEk5aE8yN1VhSF85SzVRbm44N1lhenlKZlBUNFNkdzJYbE5jZ9IBngFBVV95cUxQZDUtWU9HaVhObEVKTy1tLXpkQTNfb1BMVTJpaExkRTZELTJSNVFvR2gycU5nZlZ1YnZlMzdweEo5ZEM5TlhJcU9jTHhwcEZEd3BVZHBKTF9vWTFQSlVQeVJRX2tVMDlDc0dubGlDOF84TWRackRTa2VZcEk5aE8yN1VhSF85SzVRbm44N1lhenlKZlBUNFNkdzJYbE5jZw?oc=5
-- **Source:** ABC News - Breaking News, Latest News and Videos
-- **Published:** 2026-12-05T17:14:00+00:00
-
-## Icelandair cancels Baltimore flight due to crew shortage - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDFmcHRBMG1RbXNhYjIxc25PTVpIOFZKOG4tMGpsOW80b2UyS2FlcURpbElRQnlVTnBWbThFaTFpZ2NTZ0FKWDlOeFdWcjVfR1dEUGhaNnBZeDVEWGV5ejgzTUNKNldWbEtNTXVFMjMzaVVkOHRacWo1LUk3YkdHeDV4c3F2LWxVaC1rSHNOLWxMUHNiRU05WEZwYS12VHpBNWhjbDRCVEFmYmdqcmZNRlo0NVJ6czg?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-05T17:00:00+00:00
-
-## Iceland 3-1 Portugal (aggregate 5-2): FIFA 2027 Women’s World Cup dream over for Navegadoras - portugoal.net
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFYtV2NNb1JvWk5KWlV3T3RLYmdmdlVyVmhMWDIwaERjRGs5S2VSX1R1NzdGc1c4WmQyWDF5OGNuS2VoNmpjc2FyZXplSm1mc1d4OEN3SGdXQVA4d1ZTeUp3dGlRSUstaUhWUzcwMzZkclVlaExwekJqN1FVQ1Q3SVlMQ05WVFdPM29LeVBETW9PSWFxcGxObDg1bTNHUzFESUNTNV93WGpqZDdRLTNjeGFvOWtsZDl2T083X2R1X0I?oc=5
-- **Source:** portugoal.net
-- **Published:** 2026-12-05T16:32:24+00:00
-
-## LIVE: "Lions" against Iceland for a big step towards the main stage of the European Championship - vijesti.me
-
-- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMkozWTBMQ0EtWU5RV3FSTmhvUExUQmJRNy1CRVI4TWZOQ25vdnhWTkVRZm9iMDd0TnQyMUVnMFFpXzNkSTRJSnN4RjV3OGJsMUtFX3Y2OEs0TGk5YTNBWTRVZUpjeDFGbmV2WWtEbW96NV90WTFFcE4xSzVjMG5YQjFUNUF2bG9WOHk0VURiOTNBakNMRmVEdnM4QmMzM3BiSVJrQjdxN1AtczhGb0RDZlNJMVVOVnJpTmhBTTQ1RFQ0RzRWaUlraWZrQ0ZPVXpmWWNFQVZB0gHDAUFVX3lxTE9OM0RzY0c4cERCNUt5T2RObVI3UERzbVRnS3czVDRjQ0hMLWFTMTc1U0dNTXVpQ0RZUXVfSFFPWklhQmNPVnI1OU1ER09XeW1NVkJKSy1SV1llbHlqNS1WRElkUngta1JnV29YTHlnaGc5VXlLRm9ZTDJoTmd3alRiMEEyZ2s4blVReFpWZVRRTDFnTkg5bUF0N1E5U1VPc2xkMi1wWXIxellKVkVfbE5qMU8tb0RYbnE3aXZqU21PQW5CWQ?oc=5
-- **Source:** vijesti.me
-- **Published:** 2026-12-05T16:20:30+00:00
-
-## Högni Fjalarsson - Iceland - Player profile - U18 European Championship Men - DIVISION B | FIBA Basketball Events - FIBA
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxOT1ZNc0tQMWZGMG9yRUxyaUtCTG1HVXlPNjg1bjV6Q05ZLVd3Zkg1VEdaamxGLTJLVGxfM2NRQVdHM1VZc3BzZDB5Y2JTM24zbWZLRkVKUUdJekFnVnZ3SE94cmtJbGh0MURGR1JQWDZQUi12ZWEybVpEeXY2RHFtZ3ZJNjQtZVpveW1KMGJEUVNLMFhJWXFzbnhHWUZBM2NLWWxoLTdvUDdZY01ITlk3RkYwYzlOM0paRFVvWG9R?oc=5
-- **Source:** FIBA
-- **Published:** 2026-12-05T15:26:33+00:00
-
-## Minor mag. 1.4 earthquake - Iceland: 4.6 km NE of Bárðarbunga on Saturday, Dec 5, 2026, at 02:30 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxPTXpWU0M2QUU5SlFud3N6Vk1IbWZPXzIyOGNUMjBMaVFFQ0JpLTFGOGVpMDJBaERZYlRQeEJSS3dtY3NLY1pCNWIxNkNPSkIxclVIWFU1dTIxYlhDS3hpOWltV0ZZQ2cyQVdZN1dUX3dSZUFCTHhUaXdiTWpOX3RXR09RcVFrMDRvcExZblFCYWlKOUNsRV9rczhTVW1zWUM1b3Q1Y2loSUV2SHM3aUpTWTl4NEg5VklSVEktWGplYw?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-05T14:38:00+00:00
-
-## Islande vs Portugal - football365.fr
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFBHSGpIQWhLV3NVT3dQLVU5VG5PUEhzb0dnT3FneE45VlZOUDAzYnZmUzQwdDFNblRwVktyUkxPdXg5NjVyODhyenc3SGJ0S2hld1FRUEtDa2hOdXhOd0l1aFA5MGpKb1laanFDbDhhVTVOTnhqcjJvTEFlNUtjdw?oc=5
-- **Source:** football365.fr
-- **Published:** 2026-12-05T14:29:12+00:00
