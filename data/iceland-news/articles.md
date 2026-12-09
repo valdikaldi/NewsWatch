@@ -1,8 +1,74 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-08T17:46:38.725441+00:00 · 50 articles_
+_Last updated: 2026-12-09T03:20:23.036720+00:00 · 50 articles_
 
 ---
+
+## News: Icelandic Synth-Pop Sensation Daði Freyr Announces Debut Australian Tour - Backseat Mafia
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGpOaUk3eTZHNmxnU2RrTW1WaHdvUUtTRGllTTBUMTBGdWx4RnJKVWtLZ3p5cmVGZFNmQ0NQYzRDVS1MY1VGWEltdl9WSVJONTFXZFRnd2dyeG5JT09aTkR0eHhjSUliYVIzSXNhR28zM1d4bVZlalV4R0dtRFA0X3Z2X0MwQ05kY2NKdUFwT1ZzazBDTXVyVkJ0OUNqbFVtWkZYUUJIWWhYYnp4?oc=5
+- **Source:** Backseat Mafia
+- **Published:** 2026-12-08T23:43:31+00:00
+
+## Minor mag. 0.1 earthquake - Iceland: 6.1 km ENE of Hveragerði on Tuesday, Dec 8, 2026, at 10:33 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxOVWlvY2lpR3VxTkJpOVBfYkZLQk9BekVvTG1mNEFObHo2YzhDNXlsRGRtc29aa2p0MEtXNWprY1hNUktBLWl2Zl85M3N2S2RNQTZpTTBNZ0RHNFE4M0pLckU1U1RDcGZJaUFzSUFLUVBIS3BkaFVjZjRjVWpSUktjNUJWbHpjOHVNdlZxVmd1UU50V21FN3RvZFktTnNweW05ZGZjUUJGdldqV21ZSDZ4U0VFM1g5cnJYaGEwMzd3cw?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-08T23:35:08+00:00
+
+## Iceland's Eurovision star Daði Freyr announces first Australian tour - Aussievision
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZXlRenFUOFlCUXVOdnZiU1B6MHpxNm1DMVJKeTkza2hCN3NQdmhUemlORGkxajZJVENySTJJVW5DM1d3YXRDbEFYaDNZWFZILTRKcFVSbE1PcjBueW5oOUtqbGdaTlJvVFI3UzJwUWRUWlkxWWdRRGtHWWc5c1dra0tGX3l6dDJJcTlLVFVIbGJYY3FQYkxzcWxVclRvcnAtYzUwTG1HVEk3aFk?oc=5
+- **Source:** Aussievision
+- **Published:** 2026-12-08T23:24:45+00:00
+
+## Leaders hail China-Iceland ties on 55th anniversary - China Daily
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE5BaXpQZUlIVTFqbnRScWx6bmFpRkdYWGttWnUyM25tZVN6X1VpWnptd01EZm1LczIzQ3Q5VG9sc0kyMFowZUNCOF8wUXdJRVBPZDYxb1d0REl1anJLQUdUclNMeHhMdDVBTC1MbUVrWkpfWE5GQ0g0Tnh4bDlIQQ?oc=5
+- **Source:** China Daily
+- **Published:** 2026-12-08T23:04:49+00:00
+
+## Change to cost participation for nutritional products and special dietary foods - Ísland.is
+
+- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxPQUdESWNqNDRpVjU2SFQ0VHNJeFJwZGxwOEZhaV85bUQ3WHpmVDJJbzJvVkFDY0pxY25VRVlkSTFuTlZIOGZMaGg4cVJGLXJkTnZYM2lSZGxuUm1wRVJELW9kdmRxenR5YW5VYkNEMGZPVXVkUUhyREZfZjJLQ1gtUTN4dDI2REoyNFhXWGxwZGZ0LW93aUNzcEVxMXhRcU9pd0EzVWtTOXRMTHZTdmpLdW5iQTV5Q0E3WlRfeThOMy1XNExnRWNITENMTnY?oc=5
+- **Source:** Ísland.is
+- **Published:** 2026-12-08T22:42:30+00:00
+
+## Veðurstofa Íslands - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxPUHJVVWxVUG11NFlDQTVTOUtRUng5dmNrbHBkaUd6MXJ1MEsxNzNsdWhKOUR5NXBPQ1FzSFhPa1VGR0NCYzlTOUF0U2owWUFrWWZCNTJ2MUJuRE9OZmp3aHUzNXM2RFFqaHBCUnRGcHYxZ2NxMlBYTGhDeUtyQjMxaks5MnhWZw?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-12-08T21:10:09+00:00
+
+## Oil boom hope but fish fingers cost £20, Argentine wine ban & even an Iceland store — inside life on the Falklands today - The Sun
+
+- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTFBwaVR0UzUzbXNqLTRTakFwZkpxZ2tuY2JTYURjMktNZ01HTXpMSWU3MDR1cGhiR2VlalpEQ0ZHTVBuY2NvZEs1dk1uWkh0cFFEYUtDR3VNaHMyMHY5eG1CX09tc1FlUzNRZWJJMDNkTm9BaWFSbk1PVk82UQ?oc=5
+- **Source:** The Sun
+- **Published:** 2026-12-08T21:00:00+00:00
+
+## Iceland’s shoppers can get £200 in vouchers this Christmas - here's how - Daily Express
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0xlUnJCbHViSElhYlFwN1RlMDZuV0kxTVk1Ynp1eHdIYWFoeHp2dU9sYlZGc0taT3NwMXJWWGdJbk4yalZWRVBQTF9PZGd4eVRNZmtQcHN2Y0RmQXk3ZHdnSVJwczl2RVBOMW84eWNEUXN2OHZ6U0FqNUEyRFcxMW1nc0RzdmhVcmfSAY8BQVVfeXFMT1dpXzVoRXlvOXJaS3Y3bnBPQVBXSEVQN0NWZUpfOVVvQ1AwNjJnbzlkRk9QNHIzSTZ2a05vX0w5ckNmWmFlYndJaHpfc1ZFbDRJaGhENXhtbmQxVHVhNXFQT0xEa3E4OG5pX1oybXc3RmU4ZTRVeEtwYXhlVG1FRjBQU3MtaW9iOG1tWlpibUU?oc=5
+- **Source:** Daily Express
+- **Published:** 2026-12-08T20:54:00+00:00
+
+## Hoka and 66° North's Collection Draws from Iceland's Signature Details - Sole Retriever
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGFqak9OcDM3ZlpWaGNSc3VtdGRxTnJ1Vmx4bmRMNzJoS1REMTVmR3RjTHliaUU0Y3d2Y0FPOGpvWVIxWGV0OWpBb25YMEpFTUhpUkxKY2VjVWRpQzVmMmdsNXgtTEFGSjNqQ2x3Y1o4eVRBRDgxY0RVTEhHb2hqVGFmWmc1SzZXNzdHNmh2SktnXy12YlRnMmRyNGh0Z2RXYkd4Rlg3elItOWFUcHpsMjFSMnpKODg?oc=5
+- **Source:** Sole Retriever
+- **Published:** 2026-12-08T19:30:08+00:00
+
+## Iceland November Trade Deficit Reaches ISK 83.7 Billion - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTFBVY1p1aUtPd2FuMTFMNHdiWWt1U0EwbXRsdTJkc29UVWRWZ0pWdnNfTHlWWXo0SVB4dzlpYWV1Zm9NTVU2Zk5PUk5ISHRuNTlSY2Nma3htUmFCUmdZdTNjM2VzaHhielcyUm9MQVhSa2l5aExKY1E1MGZYYw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-08T19:00:23+00:00
+
+## Construction market collapsing - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ0JhSU9FVTZzOE5vZTU1b1JzbldhYnlucnZBNXRxZTRKZkNKcE5sUm5HWXJMTTFrazhLOHdLV3luUG9oenZzLS1rNXZFNXdoV3RUTFgtVmI2N3NEVnh0Q011azZPZGRoX3dLb2R3c01iRzRMNzEwYUMySEtDaC1VVkNFSlZQQTMzcHc?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-08T18:00:00+00:00
 
 ## Icelandair November Yield Rises 10% as Traffic Dips - Iceland Review
 
@@ -237,69 +303,3 @@ _Last updated: 2026-12-08T17:46:38.725441+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnpMbzlwRXhzdVFzZV94WFlkTzY3MHpuT0RoTlFnX3JUWXI2RG9QN0J1d0VMeWVRTHdBZkQ0UDZJcVBXdUxkcnNDZjZYaklpWV9xU21oYjVrb2gxU2FsMEVHRWV5a2wwd0xIXzJyUjJ4QjRkSnlQenJGZGFEMl9jdzBQVTV3dFRNSm1pV2pQazMwdmRSWDV3VnBSV1dWbUs5NG1oNHRXRnlVX3VBck9lM0hsOXpBZmNy?oc=5
 - **Source:** Volcano Discovery
 - **Published:** 2026-12-07T23:09:00+00:00
-
-## Discover the film locations for Supergirl (2026), around the Cairngorms in the Scottish Highlands and in Iceland. - The Worldwide Guide To Movie Locations
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1USUEwakZRMEFZQ09IMEw1eFVfdVBtRUhDZ3dJaWhlNlUtelFfQ1B4OXN2UVhTY0V5SzJpSmNJNXB3UFVlZE1UZ3hwVmJ5ZVk3bzRkVXE3aWxkREhEQVpHWVdvMFV0Zw?oc=5
-- **Source:** The Worldwide Guide To Movie Locations
-- **Published:** 2026-12-07T21:33:38+00:00
-
-## From Greece to Iceland Inside the Spectacular Filming Locations of The Odyssey - Rus Tourism News
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPSG50N20tTHV6Qi1ZMHNWc1hUUDRJZEE4RTd1Wjl4THg3T2h5RDBrMTBUREVlVUV5dWtiZXM5SEQ4dEJ0NGc0cjk5SFdWVkZnSllLTnFha2dkcDI1SHktS3NzSlQ1Q3BXM2FkSW1KbXRuUHVWeU1NYXpDek0zaVhsZWFfZ015cXhvaVQzTE5XcVpJRXJfZEJzYkNyVmZNUkN4bzZmdExSZEhreGFlNS1hTG5hUDRkVjJWNkZYb2ZR?oc=5
-- **Source:** Rus Tourism News
-- **Published:** 2026-12-07T21:32:26+00:00
-
-## Hungary advance with big win, sending Slovenia home - EHF EURO
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJ6ck5IYlJZX3ZxaTRGQ0xxcHQ0ODhQRGN1NXpnTkJ4Y1hVX3pRd0owNmRvdzhxNjl6akpwX3U1eGdEV0JEX3JVemgtUV9QQ3pMaGphVVZtZHIyRU5TUm5tUTZRZlNWUXVDUjdhSUw2MWx6ZXp2eUppZmNuWDZZbUtBWEd1TGIwX2RXOVJUQjF1YXpES1pF?oc=5
-- **Source:** EHF EURO
-- **Published:** 2026-12-07T20:46:52+00:00
-
-## Supermarket launches 5-day scheme with 60 chances to win up to £200 on a shop - The National Scot
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX2VJakpvN1BwdTFMSkdCeV9rdVVMdndvN1NNWTdRS0tXWDVtMGZfVXVrNnN6NmJRNElHR2ppaElzNjlFbldKaEpjVTZyaGlZcGFaU2NlOWI4NHoxQnFobFVMczNfMC1LVmFuSzhFWGxNQ1JtUFBRckE4N3N0enhNSDBZSFdQT1JOMjk5NUVJYjNvMWN1UXJ2b0prX0ZpQVpacEdabUdDWV9Gdw?oc=5
-- **Source:** The National Scot
-- **Published:** 2026-12-07T19:51:30+00:00
-
-## World Cup Ticket Sales for Iceland Fans Open December 21 - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxOQmRSNmZXYzZPNUNZb2JtQ0hTdHYyUnM4bXRoUWRVejAxU1p3MVNRM0dXTFFDclgwRzVEYlNPNXlFdVRPMW43c3NzdzZOeG5JYk01N1M2YnBmMWU0NXl6QXc4Z1FaUkEyRmlXUm15WGp5TjN4cHZHVWkzZnd2dG52ZlJ1bFlUTkpDdlE?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-07T19:00:52+00:00
-
-## I Just Got Back From Iceland, and These 15 Practical (But Chic) Items Came With - Who What Wear
-
-- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTFBWbzdxbWJzM3lWb04zQ1ZHd2xTYWpkYVVHaUVQUDVnZ0RseENGc1dKTzIxOTB2XzgzMTNmX05Ucmp3VDc3TXQ0NHBheFhTZ2gzb3Y0aEVDSEFIMnhNNVFqQUxROXN6M2hIUWw3d2s0S0d0ckI3dWhIZA?oc=5
-- **Source:** Who What Wear
-- **Published:** 2026-12-07T18:33:37+00:00
-
-## Fagradalsfjall Volcano, Reykjanes Peninsula, Iceland, Iceland: Facts & Information - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXd3VrZlNEaG1PM1loUWpKa01peU5KSWowdzZ2aFBtNkY3UmYxRm1XcUNuU202aUVIOEl0ZkRkZURRdmFZMVJ2MXZOVjhQNlMwSmFKcTBPdjlVaUYyN3dYelBB?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-07T18:27:08+00:00
-
-## Southern Tier powerlifter returns from Iceland with 2 medals, U.S. bench press record - WBNG
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUgtR3NVWVQ0TkVvZVE4cTRvYmhidUI1bWdlcnQ2M1ZZcEo3VjRYMEZ2bkxYYndEWG9iUlJRa28xTGF0cHotbUk0eF9kd184M3RlVW1mQ2VUbWpfUWF5dkJsY2NYM3ZfUjQ0eEVXSXNXTlJvQjQ5X01qUFk3TUU2ZEE4Q3Azc0IxTHFqcEZfdy1nV1diSjJpb3JxS1FxYk1zY1MxNEdwZXRfd2JXYW1z0gHDAUFVX3lxTE5sWVdmODlUUmkwUi1TSmRWVmRkMXpRTEhIX1poZFJPQXh6WThaY3U4RzNlNWVLUm04a3cwSkcwQlVSUnh6VU45dEJpT1J1RE1SNzRMOXNTdG1XS2ZfS05tUUdxSHkyUGNyT1FiVEhGTDBqLUx5UDhpSjMzWmFiOUd1dVQ4cXQ3RXNqWjFoS0FqZG9sZ0hLQVNMZ2NvdnRiYTVvU0QwMzB1TzNQTWw4X05MalVydFQ0elhHVUctZlhhZFA2VQ?oc=5
-- **Source:** WBNG
-- **Published:** 2026-12-07T18:12:00+00:00
-
-## Southern Tier powerlifter returns from Iceland with 2 medals, U.S. bench press record - NewsBreak: Local News & Alerts
-
-- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN1JuLUk2MXY4blM4LWw5YzJpdGJGR1d5OTVVcE9fZERMRjNxY2hSM0RucHduOUlPdmxaekVSOG5vc2t6Y1UwMk9yT21VYWQ0Ym82NW43NmgyZmdOTk1rRFQ4ZkRvbXhiVGlNUmJIZU1HX3BKRXEtVTBmZFR4U3BSVk43TnBGSnZsQTRYMnJEWGpINjFIZ2RLcHhWbUZ2eGFGZ3lLNnNhTUZLY0lza3dUZW9DbGRQZzRFQTcyeEwxV2dkVFVjV3NkYjR2UmZHVGh6SlE?oc=5
-- **Source:** NewsBreak: Local News & Alerts
-- **Published:** 2026-12-07T18:08:11+00:00
-
-## Southern Tier powerlifter returns from Iceland with 2 medals, U.S. bench press record - WBNG
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzZwZklmXzAtbm03azBFUjZ2SjhRLW44M3BIUlVId0s1TEgwUjFyamtlNi1jWWhmZzVDQnJBcF9yNjZjY1puVmNaRlBfRFlEVF9MeUg2MTF3MkpnQk9xbDFxU0V5R0haWTlrYURJa0Rfc1UzLUR3dUtCeWcwQzQ3eVA1UElZYUpxTXVYQ0lqek9mNUtIaXlLdjAtT0ZwdmRfWmxXQlRSMVFZVThsakJpTm1LMm9oaU0?oc=5
-- **Source:** WBNG
-- **Published:** 2026-12-07T18:08:00+00:00
-
-## Iceland Trade Deficit Widens, Raising Market Concerns - TipRanks
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxON01zWE9UWnpLalAzd1pUODdkMHNLZjJSeEd4QkUwMkpKLVpDMTVrQUJUMnMwQTY5OU1uOVJsR3pDY25BYUNCTTYyOUEtbndjV2ZjaWRETmZ3azlNeFBMSlBPaGwzdHVRTTdKcmJKR0x0d3hfd1REcmNWMnB5WWFMRklDdWlwdmxMQ1l6YUtmX045ZjhtLTRxc1lhME50blA2OVRhckx2OA?oc=5
-- **Source:** TipRanks
-- **Published:** 2026-12-07T18:02:21+00:00

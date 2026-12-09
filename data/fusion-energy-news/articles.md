@@ -1,8 +1,104 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-08T17:46:39.142319+00:00 · 50 articles_
+_Last updated: 2026-12-09T03:20:23.539584+00:00 · 50 articles_
 
 ---
+
+## Post-quantum chip could help small drones make battle decisions without a data link - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUpRUktPbjBUbG5VVDMxWGNSR2VxRmFnaEwyRDV3eWFmMkhJa1k0Vk9Ia0RmSVRPZS1HT3kwVlRkSTI0ejZnWTdGeTNWcURMRE9DdU5lU0RuN3ZxR0N1UWcxMzlkYmxZVUtQSWc5MjROZU0wWjkxeXVXUFJXbWtONWhVLUYzZC1iQWJGUUwyNUQ?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-09T03:00:00+00:00
+
+## Lockheed Martin completes 5th GPS IIIF satellite with 60x stronger anti-jam protection - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPMG1SMWhPT2FaSkxnUWdGWURkdG12aFZiZ0pQUUhGMElsT0pWQkpRTWVBaUYtQ1VvZlVpd1VYQlp6UENMWHJ5b0hRUVFEQm5weDh2eFBFVzNZRFhtZUhnekNxZHZwZHNZMmNlUGhCZ181MFZ2ZUJ5T056dWswT0ctcUFibmdNMDVGS09kbnFzR1M3eHh6MVE?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-09T02:43:00+00:00
+
+## NVIDIA cuPlasma fusion library joins DOE Genesis Mission - R&D World
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxOOFp2UHh2ZERDRlNoRTJFOUp4UjdwNnhJOVEwWjFyU3VVMXNiUmRGQUlCWE50U1hfNlpJeFRGdVBoVEtFTTFnYWM1TWk1c0gybFB0SmN1WTJ1SEdYMUMxd0otMldxVXM0RFZYd0pRNEx3MVlGclhrclBQdXhRWWRCalZObw?oc=5
+- **Source:** R&D World
+- **Published:** 2026-12-09T01:29:12+00:00
+
+## Naju Artificial Sun Project Wins 163.1 Billion Won in First-Year State Funding - Seoul Economic Daily
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxNM3BMWDZUaGpGazQzQk5lSW1YUHc0My1ZeDZ0Z1pDNmtnNEV6c0dMUVJXakp0QVpwWnY5TkQ0ZFVibTQyS3F1X2xsWm5OOTJTQ2pTdW51UGIzcHVsclRleTlrU2FDaExvSkw2R1Jnc3V3ZUJCWmE4MndTbHBfZWJXNmVCQlpiNE1SYzFSck04TkR1UDVSVVJhWnRNUVJ2cFV1Rmc?oc=5
+- **Source:** Seoul Economic Daily
+- **Published:** 2026-12-09T01:09:35+00:00
+
+## Tesla installs 372 Megapacks at Dutch port for massive 1.4 GWh storage project - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWdiQ1NmS2NMT0c0d3FmVmk4RUdoRFZqeWhaUmk5a1h0VnFlTHIwbVdkTzgwdGJKSGduTUdCalVXam5CVm43cUlMeUx6SS1xSG5VNmFxQWs0WjBXYzFFd1ZvLWlJSWcwY3Nhb0VQbFBWcUpLcGVuVG5tN0NXUXRvdm1MUlplTzBPMmNGSGUtQVpiQy1PMEE?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-09T00:05:00+00:00
+
+## ITER to Accelerate Fusion Experiments with AI... Targeting 2039 Operation - 재경일보
+
+- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wNGdJMTVaTTcyYlFCdHVRVjRPQWpibUVJbmhVaFV1OF9HV1ZtNFRxODVNUnpBRzlyUk9YczFvUDhUMlF6YmcyOXRTaU85ZmVLM0VUSW1FWWtTSXlXdk9xRkN3?oc=5
+- **Source:** 재경일보
+- **Published:** 2026-12-08T23:40:00+00:00
+
+## Low-carbon energy: market trends and risk insights - Allianz Commercial
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0U5YlhsT3hKNWZQVXFhSEQ4aGxXdkhkSU44SFFlaHB4NmFjZ3VoMUlzUkN1dWQzTm9udF9hay0wSDdXWlNGMk1wQmkzenF5M0s4dmJEcG56WGx6S3JHRkl0SlVpblpCaEVnSk1ZWjBfclNpajByZFNkeTVVdmdDYU9VeTQtZw?oc=5
+- **Source:** Allianz Commercial
+- **Published:** 2026-12-08T22:56:23+00:00
+
+## Could fusion be the world’s next major electricity source? - Clemson News
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxNYVhkeURrdlIwbjZpZmFPVlpjMEhXcHRjWHNTcGxQTDlXcVVmQVZhSVFEekxaMTJsRjJyRWNhbzNUQ1dWV21hOFk2T2NIdHVEYm14RXExNEdJS0JjY1ZxNldnVF8wSFVnTG40SU5Hazd6V0wxMW5zV0JsWEZqQXZlZjVVeWJNT3lhN3c?oc=5
+- **Source:** Clemson News
+- **Published:** 2026-12-08T20:53:50+00:00
+
+## Frontier supercomputer crushes speed record with nearly 40,000 GPUs - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2VLWkVjbGYwWDlPZnJuOXRjWnVaOFNQaFJpUF9FTzBScnBtMWFrOXV1LXJkdGVBQzNJZmJVYkNuYjhHZC1lamNmTDRaWkoxM1JPOHpnUTQwcnBIb1RVazFZNy1xU1pudU1LbTZ5a2JZbXMzMjUxUWl3X285azdKOWRmS1RCVVJ6dWJqSXBSMk8zQQ?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-08T20:01:00+00:00
+
+## Anthropic restricts Claude from developing new ways to break widely used encryption - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQYlZmLXAxS2hsSGRtbE1HMGN1NnUxbENCQ2Y4Q3pvSUlPb2I3Um5qcndmM2Z4eU9COVJOT0lWQ096LVZDMjg4bldJTlctUXNUamxtU1g1R1FrdlFZN3JqZW9Ibi1lZUFBaG1aNldvLWthNmhieFhVckVmOEtPdWlLdUw5T05TZzc2TnhRSE9rYngzdjA?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-08T19:59:00+00:00
+
+## Giant 466-mile gas pipeline to stretch 31 miles beneath Pacific, unlock new LNG route - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE9Lek1lMVFDdTlPWUdNNmp1WHoyWHhFODhadmlqa1BaT2NZUUUxenNPMV9FTHlmSGs5VUFiZTk4OUtyeXJmX1g2MUR4ZGhGZkF5RmVNNUVFN2QyTkF6MzJVQk9SWHdna3FRcWtqaWVQVkpNUXd6TlJESg?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-08T19:40:00+00:00
+
+## UKAEA wins £5m to build two fusion test rigs in Rotherham - Business Matters
+
+- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTE9aSGppdVZ1dFhJR0s1OWtVcEVndmd4UUpRc3kyV1plVGVHLTF5eE9wamxxaEp4LWY4SlRPMHVDenZCMmN3WmtzS2ZwM1YxYV9palBIT1dUYjhwQnRYdjVNQ2hfdnBjSVQ3RUs2U0pzRm1LRTVr?oc=5
+- **Source:** Business Matters
+- **Published:** 2026-12-08T19:18:29+00:00
+
+## Liberty Fusion and Pranos Fusion Sign MoU to Advance U.S.-India Fusion Energy Cooperation - StreetInsider
+
+- **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa0lJdVN5OWFTalZXN1Z2ckJGVHZxWVJaWFdrdTUydFZTcE1WVFpQR2wzYWVNWlQ3bS1CcDBNaFRGVHJtdmFHVFg5R09fZXhNajBUOHJFSzl2cmhsREZaWTdLdm9xQTRsb2F6R3lNT3hnVmZweEdpeG1rVDU2NVFpZjBZdXZ6ZF9mZFFJNHRVQUxCQWF0THVaUk5VVTlEcnpwR2xsTFBaQkNPbnVJSXJzNXJxaWVBbHVqM2pSbzhpSDgyZTZsZ2hYVGFRMnhuM1dvbktVM25DSmQ4MzdVeUg0Q3l3?oc=5
+- **Source:** StreetInsider
+- **Published:** 2026-12-08T18:44:06+00:00
+
+## LLNL puts high-performance computing to work at record-breaking SC26 - Lawrence Livermore National Laboratory (.gov)
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxNWmR3czl4aWlGek55NUZpUHA4TWNpcDZtRTIteFQ0T2pEWmV2LUJHbkVPZnlYTmdMcHFkejFtUm8yaVBWcGZ2UGRQRG5QWmpCNG03NHM2RU5qdVlQX000ck9mQmhIcmd1LW52emxKWW9QUUlVZVN6dExZMGdoNlc1dHR2MXM3R1NDVHNsQVhjSEpSNTIxUnF5MG9MT1g1QQ?oc=5
+- **Source:** Lawrence Livermore National Laboratory (.gov)
+- **Published:** 2026-12-08T18:28:40+00:00
+
+## Shanghai startup says its HH70 tokamak held plasma for 11,339 seconds - MLQ.ai
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQaGxjaEE3YkIyYTE0Q1g4NmtRcGdJbGR3VGVYaUZBSmt1d1NtU3ZUQ2pJd0Nfc01aNHh0a19lU1dLNk9mM3BsMTV3Q3pzSThzeF9yQUFMTFNYZ3dzS0Q3WmxwT01MTGVDY2F4RHlBN24zT1RndEoxTWNVT2hwb1VQWEtpeURScDUyOUU0SjVEUGpJN0U?oc=5
+- **Source:** MLQ.ai
+- **Published:** 2026-12-08T18:22:07+00:00
+
+## Everett’s Zap Energy reports two DOE-accepted fusion plasma milestones - Lynnwood Times
+
+- **URL:** https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YbUw0cVNCbGJtOXNjU05vdmRQZWNFZndDNDNjcEFDa2VXYnNadVdGZjVmOEV2ckRwMHFOWnY1dGJuMS1kMHVPVG1SZEhrdGNkWmNHZEl4cw?oc=5
+- **Source:** Lynnwood Times
+- **Published:** 2026-12-08T18:10:50+00:00
 
 ## China’s HH70 fusion reactor claims record 11,339-second plasma run - Interesting Engineering
 
@@ -207,99 +303,3 @@ _Last updated: 2026-12-08T17:46:39.142319+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiQkFVX3lxTFBVRldlVkdSdUhqV3BUd18tNmlzVXJVcEZyU0hZRWg1UTNxTi12UDN6bnl0dVRDUDVmSXJKT3hoZkRDZw?oc=5
 - **Source:** Digg
 - **Published:** 2026-12-08T00:51:24+00:00
-
-## DOE and NVIDIA Review Genesis Mission’s First Year: Hundreds of Projects From 5,000 Proposals - Pintu
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxPRFBDYmdTaERVZmJYeld4Q3ZtWTlrbkEtamttcDBzWkh1OG1ncTl0NnVlZUVQVV9tZTJaQ0cta1NxV05CbUk3cG1UemZxcmVUMFNZd2o1RU9SM3ZlZUxzMzZDUzRaNnplN1BVTlRsSldFYktabTlUZDlsamlOLW81a0xkRVFDZmNzMTl5ejkzYjNsdGFSb2ZMLUNoUzdIdw?oc=5
-- **Source:** Pintu
-- **Published:** 2026-12-08T00:15:08+00:00
-
-## Trump Media's $450 Million Bitcoin-Backed Loans Face Pressure as BTC Crashes - Coinpaper
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxObW5yVEpXOHhaSm1DTF91UzEyY2xTYUZOWWlXTjdWcGN3ZEJ2OE1ReE1HbFQ5V1lFVVNxZXh4NmFSX1NyNHFybTM0VDh2Q01LZ0VpaENlV3VmMUhrLUVrVVdDZVBoY2E0eFNLYzJJQUoxWFVwUDdSbXpCbHBIU1dja3ZHcktfSDVFMVhfNWl1NTl4ZVpmaU9TdmVsOUcxZVZLUVl2NWNR?oc=5
-- **Source:** Coinpaper
-- **Published:** 2026-12-07T22:02:20+00:00
-
-## Can Energy and Heat Travel at the Speed of Light? - Sherafy.com
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE1Sa2x5alFtRGdhSnFkaUZZeVk2bnVMQk1VVFZVSnhpWVJqM05jZ3lMSVRYektldWQ0SXMtZjRXMjV1dFV1ajRoZjZ5RFpEWHZpMzEzZDY3M002NlhvRU5TYnVFTzUyUnlTNzdUNS14c29HMGJXY3c?oc=5
-- **Source:** Sherafy.com
-- **Published:** 2026-12-07T22:02:19+00:00
-
-## Printed Aluminum Lattice Plays Secondary Role in Hybrid Ceramic-Steel Ballistic Tests - Bioengineer.org
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk42UElTLWVTblFDMkltZ2xrTU1Pc0htSklqb2o1WUpwaW1taWJlTzZOTjgxeHVvZVdPVzJHOUh5Tmpwa0VpMUFPaTRXYTlvQUQ0cjdKUXZRNUNaUDB6MUJSUDhfQWdFVUl0NjVNSU16c1doUERUUS05QUFZdFJmYTZxWWc4VDY3NDY2SFRWdGFlczdWc2JOa3lGdW9YbUhwcGRnNExSY0g4WHZpeU1F?oc=5
-- **Source:** Bioengineer.org
-- **Published:** 2026-12-07T20:47:46+00:00
-
-## US NRC Withdraws Final Rule On Westinghouse AP1000 Design Certification - NucNet
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVRhNXRqNUl0elQxNVpHaTR3TkFIYTdYTDFvOWZUd1V5UGR2dURPeU5kdnVOQmtjM1ljR0xpNXZLY0E4ZHhmTjczNTNHcVJOTTFGTld4ZGsyQXd2T1VCYTktWFJabVh2NUcwd1JjSVNjbVlnYk1WdjlTbHV5RlZYZ2dMN3FVeWdRS3loTV9SY2tRdEw5LU10MzIteW05Qy1nUFNiVUl2a3FPeld5dGc?oc=5
-- **Source:** NucNet
-- **Published:** 2026-12-07T20:33:04+00:00
-
-## Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRUtJMlFoNGYyZXo5THpKUG9CX09SZ3FYV29peTFzbWo5SDRuYUw3OEMyd1JVU2NMNlNCcFY3NkpTTy1jZ1JPUWlOdmg5VzUyZEpTLUwyNFdwZEpzUWZEbWl1RmxkYW1STktBMWpid3A0LVdBaHA3VHJZdU1VdU1yUnQ4V2E4SDJUQnRJTHJsc1p4M05oTVNkOVp0T0RvTjFYTXotRXF3bnVTc2RkR0M5UXNyckNhSm84NnpYbnM0cEZRZWJtV0RucDc3eEw2MndMcUhSNVBYYU9qc0F5cllFVTFVLWJxdHBjVGRkX2pBN0NJb1dj?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-07T20:03:00+00:00
-
-## University of Houston Expert Shares 10 Energy Trends to Watch in 2027 - University of Houston
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxOdjNHZEl3RjI5VW1BcUR2aTg3RjVDU2FmYWZ6UDRvUHdGbFpwTU1KTWpuQjVZYmF2ZlhvWXdjRU1zbGxrTW0xX2pGVHFGeXZUN3ZMb1o4aHB5eEtobVFwY180aTFlcnpYcWtBQTlyRFdaMWtTbm1qRElMeWxyRGFuVk9WQ3Y5VmY3QnJISg?oc=5
-- **Source:** University of Houston
-- **Published:** 2026-12-07T20:01:38+00:00
-
-## Germany Lifts Renewables to 59% of Its Electricity Consumption in 2026 - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOR3BLNGptelR6cGZJeDlOWWk3WUZwU3ozRTlkQW9sVWU4bkJFWFNOTV81OUVOMmRyZ0xHdHlOWHRmaTMwcnFiajctUkpPVEp2d0JGZWN6R1JTa2dQZ1BzREN5enRBRGw5N1pVeEw3Q3YwWV9YNXRQT2kzbEtfWlh2VmthMmxsOXNfVzBLdzhZUmxKbTFQaks5VnJxUQ?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-07T19:47:02+00:00
-
-## Bashar Gives Egyptian Mahraganat an Italian Twist on ‘SOLDI BALLANO’ - SceneNoise
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNT283Szk0QWd3NFNZM0pWTVBnZWIyQ25Xc1pzamxuTkRaelBRMktKWU1GUnRiTFFseUtmMENnV1U5YWd1TG5qUkotanVkVG1BTTB3c2tPVFlMTWtJUFBpMWpVSkdaektqUFdlX01jY3BPNXNWOVB4MV9iYTAyWEJVR0NFX2NrbzFoTW5Gd3U4QUZobVBYOTQxSzF5dnNtR2xX?oc=5
-- **Source:** SceneNoise
-- **Published:** 2026-12-07T18:55:23+00:00
-
-## Centrus Energy Raises Revenue Guidance as Nuclear Buildout Speeds Up - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxNZVVzMUs4ZTA4MG5ucWUxOThraklma3dLd25wbGJuQzlCYTd1dnBicU9Qd2tIWG9KR0daWktEaHpGZzdhM3pCTTRSb0NwdW1FVnREWEh6NWxocG1SYi1QNzVWbjZUX1JFdWlDVTFhdTU4anRHMzlfLTZJcHRGbl96dnJPVkVnNzJhVEJhYXk0Vk1oSTZNOGphWlMtenVGck5DbEd5cEFYMnZVdUNaamxBQVBtSlJDRnVSOGtESEFQdzVpZlZ3?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-07T17:34:48+00:00
-
-## The President Signs Law to Speed Transmission Development, Shift Data Center Costs, Streamline Environmental Permitting and Foster Project Certainty - Orrick
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxNRTdQUGw3X2t3c0ZtMXozUjhLSDEzdXZ4aFhlSHNKS1paS3J3c1Btc0pYTmpKT0ZGejJyMi1pUFlQMWQ0OUhUWUtBM1dFSGExQTFxU2xFazVRakQ2Rlp0R2laZjBrWk5zUnpMRlh4MmRkUmFmempNSmhkRHJWbmNiQVd5S0FDMk1tRlhxTlpVNWcwTy11Vm1CUWltRlFSMk5lR1E?oc=5
-- **Source:** Orrick
-- **Published:** 2026-12-07T17:24:49+00:00
-
-## ‘€1.2 trillion of economic potential’: Meet the most powerful woman in European tech - Euronews
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPdm9ZeEoxZGR3bHpucnlKSVp2OXJxVlphbmdURlBZdjFacnBNTFRDcnFXUHhXMWFBRWlJNEVWVl9FVG5NWFl1MWx1YmdmY29lWnBjWVJwc2dkRG9hSWtURVJWN3lMSk9ONVNOeHN5MElISUloUWlXSm9iV29kbTh6UXZTNEJSeEItMWlTdWdudHl0dUJnV3ZRTkFhM1FjSk9WN3hqajJoOGFhQ0twVHFoZHFNUE5HQQ?oc=5
-- **Source:** Euronews
-- **Published:** 2026-12-07T16:41:19+00:00
-
-## NRG Energy tells SEC an unauthorized third party obtained customer data - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOSFFxSW5ORGlFelJDTmRlV2R0b0ZYbU5uSVBmSzVQNUxmT2I5aHV0cHlPN2l4Z1dZLTdRRnZHQkxFNFNiNnZfODAtaFVOOFBYWWJEYy1OdVJXeGRud0JQdkJlSzFvR0sxR2ZsTGQ0UlVDSlpiRk9lbkd0Y3RvRDlSRFY2Tk1ENUhkcWFpN1c1VTdaNVJiWjJPVEFSYUpwQQ?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-07T16:01:51+00:00
-
-## Bulgaria extends net power exports as battery fleet shifts to overnight charging - Balkan Green Energy News
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxQeHZMcUJ3cFNJaFVidTJHNVRtYzNhMzEyY29uOUVLMEViUUtITDhmYTNUOFNMT0dRTmJ2QVdCa3JtdXlBbjZoRGxXWjE1VDNfOXUxNHZGZ0llOWd1dFRsY2V6c1huVWtUQzA1SkRobGRQWDFqRkpEN3VZYkJ0T0xRSFVpZGtBZkhEUlcteUoyVXNsTnVFMy10VHRTNFE0SGpONU5LVm1EWl9fSk9ZaVZOeXVOU3Q?oc=5
-- **Source:** Balkan Green Energy News
-- **Published:** 2026-12-07T14:56:00+00:00
-
-## BLDP vs CETY stock comparison - side by side - Quantisnow
-
-- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkM251S2ZpdS0zLV9WaG9hM3NnVTdmY0VodzFaWi1rcXgzOUcwcDJXeGpXSjRDemZhSWkxRkY1Zm9UeVpmOF85LVZma0l0eE5LcFAweUVyMi1oekE?oc=5
-- **Source:** Quantisnow
-- **Published:** 2026-12-07T01:27:50+00:00
-
-## Seoul National University advances superconductivity and defense technologies - Chosunbiz
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmYzRm0yQ1k0MDAtZmhqQXRnQzlYLWVZSVFCbGdQSjZXVEF4d1dlVmlMcnNlZTItLVlxdWU5ZW83aTFCX3lvWHNKQ2VmVnVnZ01yMzdaeDg5TkRUQktIUTg0bEV0b0dIOUg2WDRlbU5aYkJlU0JZQlNUaXJScTc2ZndVSzhYNHdGNG9ubTN2c2VBMl9NVFHSAZYBQVVfeXFMTzJmM0ZtMkNZNDAwLWZoakF0Z0M5WC1lWUlRQmxnUEo2V1RBeHdXZVZpTHJzZWUyLS1ZcXVlOWVvN2kxQl95b1hzSkNlZlZ1Z2dNcjM3Wng4OU5EVEJLSFE4NGxFdG9HSDlINlg0ZW1OWmJCZVNCWUJTVGlyUnE3NmZ3VUs4WDR3RjRvbm0zdnNlQTJfTVRR?oc=5
-- **Source:** Chosunbiz
-- **Published:** 2026-12-07T01:00:00+00:00
