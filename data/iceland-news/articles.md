@@ -1,305 +1,305 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-09T03:20:23.036720+00:00 · 50 articles_
+_Last updated: 2026-12-09T17:41:35.837391+00:00 · 50 articles_
 
 ---
 
-## News: Icelandic Synth-Pop Sensation Daði Freyr Announces Debut Australian Tour - Backseat Mafia
+## Municipal Election Turnout Rises to 66.6% in Iceland - Iceland Review
 
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGpOaUk3eTZHNmxnU2RrTW1WaHdvUUtTRGllTTBUMTBGdWx4RnJKVWtLZ3p5cmVGZFNmQ0NQYzRDVS1MY1VGWEltdl9WSVJONTFXZFRnd2dyeG5JT09aTkR0eHhjSUliYVIzSXNhR28zM1d4bVZlalV4R0dtRFA0X3Z2X0MwQ05kY2NKdUFwT1ZzazBDTXVyVkJ0OUNqbFVtWkZYUUJIWWhYYnp4?oc=5
-- **Source:** Backseat Mafia
-- **Published:** 2026-12-08T23:43:31+00:00
-
-## Minor mag. 0.1 earthquake - Iceland: 6.1 km ENE of Hveragerði on Tuesday, Dec 8, 2026, at 10:33 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxOVWlvY2lpR3VxTkJpOVBfYkZLQk9BekVvTG1mNEFObHo2YzhDNXlsRGRtc29aa2p0MEtXNWprY1hNUktBLWl2Zl85M3N2S2RNQTZpTTBNZ0RHNFE4M0pLckU1U1RDcGZJaUFzSUFLUVBIS3BkaFVjZjRjVWpSUktjNUJWbHpjOHVNdlZxVmd1UU50V21FN3RvZFktTnNweW05ZGZjUUJGdldqV21ZSDZ4U0VFM1g5cnJYaGEwMzd3cw?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-08T23:35:08+00:00
-
-## Iceland's Eurovision star Daði Freyr announces first Australian tour - Aussievision
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZXlRenFUOFlCUXVOdnZiU1B6MHpxNm1DMVJKeTkza2hCN3NQdmhUemlORGkxajZJVENySTJJVW5DM1d3YXRDbEFYaDNZWFZILTRKcFVSbE1PcjBueW5oOUtqbGdaTlJvVFI3UzJwUWRUWlkxWWdRRGtHWWc5c1dra0tGX3l6dDJJcTlLVFVIbGJYY3FQYkxzcWxVclRvcnAtYzUwTG1HVEk3aFk?oc=5
-- **Source:** Aussievision
-- **Published:** 2026-12-08T23:24:45+00:00
-
-## Leaders hail China-Iceland ties on 55th anniversary - China Daily
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE5BaXpQZUlIVTFqbnRScWx6bmFpRkdYWGttWnUyM25tZVN6X1VpWnptd01EZm1LczIzQ3Q5VG9sc0kyMFowZUNCOF8wUXdJRVBPZDYxb1d0REl1anJLQUdUclNMeHhMdDVBTC1MbUVrWkpfWE5GQ0g0Tnh4bDlIQQ?oc=5
-- **Source:** China Daily
-- **Published:** 2026-12-08T23:04:49+00:00
-
-## Change to cost participation for nutritional products and special dietary foods - Ísland.is
-
-- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxPQUdESWNqNDRpVjU2SFQ0VHNJeFJwZGxwOEZhaV85bUQ3WHpmVDJJbzJvVkFDY0pxY25VRVlkSTFuTlZIOGZMaGg4cVJGLXJkTnZYM2lSZGxuUm1wRVJELW9kdmRxenR5YW5VYkNEMGZPVXVkUUhyREZfZjJLQ1gtUTN4dDI2REoyNFhXWGxwZGZ0LW93aUNzcEVxMXhRcU9pd0EzVWtTOXRMTHZTdmpLdW5iQTV5Q0E3WlRfeThOMy1XNExnRWNITENMTnY?oc=5
-- **Source:** Ísland.is
-- **Published:** 2026-12-08T22:42:30+00:00
-
-## Veðurstofa Íslands - Veðurstofa Íslands
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxPUHJVVWxVUG11NFlDQTVTOUtRUng5dmNrbHBkaUd6MXJ1MEsxNzNsdWhKOUR5NXBPQ1FzSFhPa1VGR0NCYzlTOUF0U2owWUFrWWZCNTJ2MUJuRE9OZmp3aHUzNXM2RFFqaHBCUnRGcHYxZ2NxMlBYTGhDeUtyQjMxaks5MnhWZw?oc=5
-- **Source:** Veðurstofa Íslands
-- **Published:** 2026-12-08T21:10:09+00:00
-
-## Oil boom hope but fish fingers cost £20, Argentine wine ban & even an Iceland store — inside life on the Falklands today - The Sun
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTFBwaVR0UzUzbXNqLTRTakFwZkpxZ2tuY2JTYURjMktNZ01HTXpMSWU3MDR1cGhiR2VlalpEQ0ZHTVBuY2NvZEs1dk1uWkh0cFFEYUtDR3VNaHMyMHY5eG1CX09tc1FlUzNRZWJJMDNkTm9BaWFSbk1PVk82UQ?oc=5
-- **Source:** The Sun
-- **Published:** 2026-12-08T21:00:00+00:00
-
-## Iceland’s shoppers can get £200 in vouchers this Christmas - here's how - Daily Express
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0xlUnJCbHViSElhYlFwN1RlMDZuV0kxTVk1Ynp1eHdIYWFoeHp2dU9sYlZGc0taT3NwMXJWWGdJbk4yalZWRVBQTF9PZGd4eVRNZmtQcHN2Y0RmQXk3ZHdnSVJwczl2RVBOMW84eWNEUXN2OHZ6U0FqNUEyRFcxMW1nc0RzdmhVcmfSAY8BQVVfeXFMT1dpXzVoRXlvOXJaS3Y3bnBPQVBXSEVQN0NWZUpfOVVvQ1AwNjJnbzlkRk9QNHIzSTZ2a05vX0w5ckNmWmFlYndJaHpfc1ZFbDRJaGhENXhtbmQxVHVhNXFQT0xEa3E4OG5pX1oybXc3RmU4ZTRVeEtwYXhlVG1FRjBQU3MtaW9iOG1tWlpibUU?oc=5
-- **Source:** Daily Express
-- **Published:** 2026-12-08T20:54:00+00:00
-
-## Hoka and 66° North's Collection Draws from Iceland's Signature Details - Sole Retriever
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGFqak9OcDM3ZlpWaGNSc3VtdGRxTnJ1Vmx4bmRMNzJoS1REMTVmR3RjTHliaUU0Y3d2Y0FPOGpvWVIxWGV0OWpBb25YMEpFTUhpUkxKY2VjVWRpQzVmMmdsNXgtTEFGSjNqQ2x3Y1o4eVRBRDgxY0RVTEhHb2hqVGFmWmc1SzZXNzdHNmh2SktnXy12YlRnMmRyNGh0Z2RXYkd4Rlg3elItOWFUcHpsMjFSMnpKODg?oc=5
-- **Source:** Sole Retriever
-- **Published:** 2026-12-08T19:30:08+00:00
-
-## Iceland November Trade Deficit Reaches ISK 83.7 Billion - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTFBVY1p1aUtPd2FuMTFMNHdiWWt1U0EwbXRsdTJkc29UVWRWZ0pWdnNfTHlWWXo0SVB4dzlpYWV1Zm9NTVU2Zk5PUk5ISHRuNTlSY2Nma3htUmFCUmdZdTNjM2VzaHhielcyUm9MQVhSa2l5aExKY1E1MGZYYw?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQbG9FWk5uY2xWM1g0cnB3SWpzVVpyZEpmNXBNcTVzUmlYd05kbjNMQ2FiYkVWNHpZMzFSMmV4dURQVzhHNVJBZXExMGpxa1FPaE9GVnJoTm4xTWo4ejlUY0dFclhmZjhqZndOWDdYU1o0WHZVamJPbDZuYl9MYUtNaw?oc=5
 - **Source:** Iceland Review
-- **Published:** 2026-12-08T19:00:23+00:00
+- **Published:** 2026-12-09T17:00:54+00:00
 
-## Construction market collapsing - Iceland Monitor
+## Police investigating further cases against Jónatansdóttir - mbl.is
 
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ0JhSU9FVTZzOE5vZTU1b1JzbldhYnlucnZBNXRxZTRKZkNKcE5sUm5HWXJMTTFrazhLOHdLV3luUG9oenZzLS1rNXZFNXdoV3RUTFgtVmI2N3NEVnh0Q011azZPZGRoX3dLb2R3c01iRzRMNzEwYUMySEtDaC1VVkNFSlZQQTMzcHc?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-08T18:00:00+00:00
-
-## Icelandair November Yield Rises 10% as Traffic Dips - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE93WnNOYVRGU3V4b0RYYzRXTVhtVXpMZ3lwQnNya1JmUTlHMHp5ai1rT3pybnNld1dHaUFaeDhvdE5HWU96RmRoakhtOVBNZ2FPazg2UVNDQ2o1T1k3Q0dGc3RudG5CVHFPdUxIVXV4Rm5WTEtvWE85aW1GbWU1MVU?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-08T17:00:48+00:00
-
-## ABC7 speaks to Iceland's president on new campaign for language support in Apple products - ABC7 Bay Area
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEZIa2JMdkZaWGFqbUZ2bXVmamZXSFk4M0U4VWZTRXJtLXd4SkFrblBkUVp5dmdhQWZlUlRFY18zRXF1ZTYxY2xhT0NyelhpZkJlZ2E2OGtkWXBiUThBOTMtWjdIUzBXSVdsMnRTOVJKQTJBVzZGWklDTmV6SmZzZllEb1BodzZMMFF6blh6bTR1REdfanFsS29BUmRpVkc5eXFDVGtPQVMtYjRvWlp3ONIBtgFBVV95cUxPdXR3aTM1djg2ZnNTZm5GRVlPZkRyUkJaTzVwRmVLZFRRUk9vR1NkUDFjVEtkaHc1U3gzR3NaUTFjdnlCSEE4SDRLdzc4VzBMYXh1dHp4UFR3VmZMZzlQYmFnazdpTG1SeW1mak9jbXlPVFY1aFRNRGx3UW90Vlpudy00QWFPUWE4al8xNnV4aGFVbThaYlRSTXZQaFhtSW1melp6ZDgwVy1PVUpfZDR6dzFpd0x3dw?oc=5
-- **Source:** ABC7 Bay Area
-- **Published:** 2026-12-08T16:35:09+00:00
-
-## Iceland president details push for language support on Apple products - ABC7 Bay Area
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YLTh4dkpHRWg0Y1R5dVJMUE9HNHlKLXZxQVYxQXRyUFlmZVIxZzdxeHhld0tMdHRQd2FwQUx6Z1lqMkkzdGdFdlJFU3ppaUF3NEE?oc=5
-- **Source:** ABC7 Bay Area
-- **Published:** 2026-12-08T16:27:36+00:00
-
-## 'Prolific' Powys shoplifter banned from every Iceland and SPAR in UK - County Times
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNQndibEdPLTdEVWJZVGNkY2tNanphOTBjR3dvRTNXZFZMVEdhZHRFQkhBSXdsV1JVRHZOVGoxNTBOeTJ0NnNaSElyekZwdnNMOERBVDdGaU5SRDBBRHYzWjZHQk9LN0dMb0hUSlQtZjJNMG15WmExcGVBSHEwVUJfdDdDNmtVRWlTYm5PcHNLNFNWREJJME02X0FBcw?oc=5
-- **Source:** County Times
-- **Published:** 2026-12-08T16:17:39+00:00
-
-## Fishing vessel runs aground in Vatnsfjörður - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPVk9rWEtJR1dLSm56V0h5cDd3c1diUEphTWJjRHpNTG9Rd2RETDJjT0NKZERacElyV0xYbklTblNKRTRpYTNWbzluZjA5NFFqTHdsZTZjRkxBbzNCS01rdjRSZm9FY0tmYnhZVE53Tm0yZTZRcVRPenlIUG5ISzZ1N29FcDBkNkh1REV2d3NMQlZ3cjJkUFM5LUxtTQ?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-08T16:00:00+00:00
-
-## Poszukiwania gromadnika przełożone na styczeń - RÚV.is
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOcFlHVGptRUt6VmRQeUk0bGhtcjBWb0p4bE1pa0hoTmx4YlUwXzVjRVZMY2xBU3ZsZUM1OVFkN2pEN2pYTlZHU09JVnFhWkYyOFRYenNkdjBjOWZJVVlTVXdJRmdTZmV6US1MRC1nSlhzMGV0ZVdtWklpMFE2enFCWWh2RklvOUVnSkZYVGVKYWdZYW8?oc=5
-- **Source:** RÚV.is
-- **Published:** 2026-12-08T15:30:40+00:00
-
-## Slovenia vs Iceland - beIN SPORTS
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ3FGYmRZdlZYRzczWXdnSWJ3RXplQ2FXeWlETlJUUlhCc29IOEJ2OGNwcDQ4RWptYUpGd2pyY0dvUlphM3R5ZXktczRpaUlKYzdJNGFBSmhUOTZRYUtQaGFSOE5sQmdEQnpvcVhROEhjNFRLQjh0ZVJ6UmJ2M3Fnc0lYYkt1X0VqNUpvZng3MFdtbmxnTVQwemZRUVJPWDJvOF9heWZjUkJ0UEp4RGg4?oc=5
-- **Source:** beIN SPORTS
-- **Published:** 2026-12-08T15:15:53+00:00
-
-## Veðurstofa Íslands | Icelandic Meteorological Office - Veðurstofa Íslands
-
-- **URL:** https://news.google.com/rss/articles/CBMiPEFVX3lxTE8zdk9WTXUwY3NRTHdmTTNHVXZIWW1ZYV9PSUJEU0xfQUw5aHJXR2dPd0xCdFFmMmxHQkY0Zw?oc=5
-- **Source:** Veðurstofa Íslands
-- **Published:** 2026-12-08T15:08:25+00:00
-
-## Icelandic Diplomat Elected UN Human Rights Council Vice-President - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1I2elR1SDBKMFNiWm5vWWkwR0RsN1ZaS19Nb1dQaHFzbGE4bjE5Vjh3LTJKU0wtczBaZkktZ1JxcHBXNlllTTNOOGJmcXc0UlAtOTdFVjhMUU83X1VYVEdibVVfVjJxMlpRbDlnaWdSeEJ6bGtZMmJSTkF3THJBT0pid1FCUU9ES2dKNE1CQ0ctRTdkdHc?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-08T15:00:23+00:00
-
-## Will appeal the four-year prison sentence - mbl.is
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2FCYWxXdWVheXZ2NkhhdDJSajVPaHowcUh2YUE3RjVPNUZBbWdhdU93bXZIaFBsRFJiR0daQXU3c20wN3puclJ1VWI5aE1HVGhPUl81Z1ZPNEg2UUZhSkUyWkEtS1FJQndRUGZLZDVPSnlnZ3BzMjlEa2hXd29GMEFhVVNMRjVzNlJHeVdR?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXRqSy1tZW1ncFJfc0plWnVNRUMtS2dydWhpeXB6TGx4VHJBNGhjeE5TZkFqZjlubExxUjNlY2IyZEhKTFFEeHlkSGhaaG1PMDJGQ0FDcm1EbmtDOElfUTZ1SW1PM0luMkNNZTNWbjFJQ0dSY0E2SVd1VzBheDVmOUZwb05pOWhwWVQ3Q1g2UWRFTTZ6S1N0dVJqTQ?oc=5
 - **Source:** mbl.is
-- **Published:** 2026-12-08T14:09:00+00:00
+- **Published:** 2026-12-09T17:00:00+00:00
 
-## Weak mag. 2.5 earthquake - 26.8 km W of Jöklasel on Tuesday, Dec 8, 2026, at 01:07 pm (Reykjavik time) - Volcano Discovery
+## Forecasts | Icelandic Meteorological Office - Veðurstofa Íslands
 
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNMjJUOFN3MFJjNDFWQ0pkVmx2ZEdFT2pZZlhrMGZJQU5FQ0RhZkNsWElnMXhldFlia05vVDB2UU80Z2tBWkRJbGRsV3E0Y3JlVVptQThHck52amRFd0o3SWRoOHQ0UnJvNkIzd2czc0FpNFZSSXV3NTNNS0ZVREVacnJaTkc1RllvSHFINHBSUWNfSHgwVVQ0bENVUm1TTWVLMnU5U0luTWI0MzJEd1JhQ05OMjFnTWhEb3gzVA?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzUG5pVVFwTlZQN2p4RkUxSDBxUE85VWRXLUdHNVg2Uld2eUxBNUkwRGcxNmxpY1gySDhrS3JYZU1mQWF0LW55a0lmSQ?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-12-09T16:09:11+00:00
+
+## Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister - NewsCord
+
+- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE1DSnQ5YnNxYzRwLUNkNURqbTFxbEZWbmlPM2pYN1VHTzFNMFNZalNvNXdZbW5RY0dRR1VmNjFyYUcwdm0wTVg1YmNjazlCTy1Lb3BQUlZIbUctUVJyQjM5SXBFRVFpY3RyNVBGUnhENnRfY0R6TFlSekdhaTFfcjQ?oc=5
+- **Source:** NewsCord
+- **Published:** 2026-12-09T15:43:46+00:00
+
+## ISK 88 million grant to tackle youth crime - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPTE5td1g1WUt4Wm9WTS1OWDFrMzhVcDBMTE4ySDRybXBsYV8ySEpsQ2MyRXlQLTlKTTF3QWZFRUxydFdnQkJPRlQ5TU4td1Rabml3bHhXSWRBX1A1TldmcmVtX3VndktIVkhUODY1aTg4bmpjaGVIZVR0Q2RZb19vNko3UVJ0NjEtSVZUNnN3WnV3am1CZmM4V081eV94bE9xTXNWeklibGEyX2VlOVhv?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-09T15:41:00+00:00
+
+## Iceland Artist JFDR Announces New Album ‘Lachrimae’ - Clash Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0F1MEMzQXF2TThQTG1IdlNtVDFuaGl1TEFvbmRIXzd2MHFnZE5DeEZJTlJMMTRVN0dsN0dfRVk3NENObnJWaklIVUV3RV94cWFqeUdDcGFFRmlXQURWNWpJTkp3bzZXenJDYzVTSXdXbFZtY2RUWnhJVF9Ka0gtZkYwZmFINnF3eGc?oc=5
+- **Source:** Clash Magazine
+- **Published:** 2026-12-09T15:15:21+00:00
+
+## Fishing Boat Refloated Safely After Vatnsfjörður Grounding - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTkZja3lfVDRZRV81ODA1dTkyNy1YNlZnbkxoVTBoVW04b1EySF9uWkI2Y0RoMVVvaWF4eGI2WV9oNGhOZFd0c096d3pCM3JOU05ubXFVSnY4OHJpRlJURDMwT05uWG1oOGVaUHhBdkVsODNJUVR0dDQxZzJ1M0Jpci0ybFVyeU43?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-09T15:00:48+00:00
+
+## 24-Metre Steel Tunnel to Protect Visitors at Iceland Ice Cave - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVU2cGpsTE5TMlE4NnNkZFdzNGtDOHZOMnd2TV9xTGFOeVRlRDJWU3BVU3ZoX0ZjX1hsQ2VCWk1rRXZtSHB4dkNpM1JoWExNdkd5T00wWVljaEZValJFTFl2dk5aSWJBSGZlaktTOTlWVGJwS3NDZTd0czFGRnBzVA?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-09T14:00:51+00:00
+
+## I flew to penguin-covered island to visit Iceland’s newest shop, why it’s got EVERYONE talking - the-sun.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxPWnNrNmE4YUtCcVVMQU1FSy1ZQTd6QUtlSjFhbVBvTWE1UTVJWDlJOHg5YjRzQVJJb3ZaTXh3eDBFNENQam5VeTR4dFpETkoxTTJOemMta0xRNnJxeUUxSTdvcjVqRFlfeG5JWlFNa3lrbHlURDUyRDlWN25JZE0waENkVk5JQk52UVFxbGxDcmtucXFvWDZKbTJHV1VBQVdwN01MMmZpdkg1SUtJdmpyWmdITzRtZ0ZqalNnU05RUkJYVHhXUnhBSnRJVQ?oc=5
+- **Source:** the-sun.com
+- **Published:** 2026-12-09T13:51:40+00:00
+
+## I flew to penguin-covered island to visit Iceland’s newest shop, why it’s got EVERYONE talking - The Irish Sun
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMXlTOHdXV25LSjVDRVpnLXpyUThRVF8tMDN2RHVKNGgxZWlUZVVkcUpvSThTV2NMbEtyUVNDd1BIRlN2RHJqRjAyWWNCdUJmMS1QMm11RVYxOXJiODVRT2xzRGdtdjlTbnBxRkNyR2ZyUGJVYXl0TDdhNmlnRGdsNkxrWm5fWnU3Mzc2bHlSREFiaWdMMXA3bVVDOGNCX2VrMEFZWUh4N2RIbTBkNHdBbXBaVDU0ajVxUExaSm1pZTRzc2VXWG9sNg?oc=5
+- **Source:** The Irish Sun
+- **Published:** 2026-12-09T13:51:40+00:00
+
+## Collapse of vital Atlantic current is ‘existential threat’ - BreakingNews.ie
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2lSY0tfVnhiRk9obkh5RE1YOFk2M0pNWnFOalQtOV8zQmhYWTJncXdRYTBoQnpMUGYzZlIzMXZMcUhFSXRmM3JxQnBFcjZCRnVtbERteUMzU1Bnb3BjWW15Q1VyZzRmUU94LWNhbU92T0hXVS0tdHN4a3pzTU11RjY5U3hMSl9zSzM3RXg1OUlINXFkVnU2bU9ZTE9HakZoeGFZRzVzNU5Bdw?oc=5
+- **Source:** BreakingNews.ie
+- **Published:** 2026-12-09T13:35:50+00:00
+
+## Iceland leads Nordic and Baltic regions for 30 Mbps broadband download speed penetration in 2025 - Telecompaper
+
+- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYk84dXBqeW1oNE5iNEVwX0lldXhuSTMtRWw1dnU1TGlzaVFjWWp4N2UwU2FoSENfNEROQV90YnZJUTZGX0ZLZ2RwS1FmaS10NUtRM1d4LVNUb0t5Z3ZVN2lNZ3l2UldBRkRVeWpWZjlBc1BpcjBfckFCYnBVMHpIYmZEOWoteG95Sk5GYVNTM0hkYjFDMEhWM25wa2xXTmpjOWVzckRDZkhNSkR5TWNSUFRab1V0REhZdDhIc2hjdkM4WlVtUXhkOExFdGV0Yi0waXNwcEFB?oc=5
+- **Source:** Telecompaper
+- **Published:** 2026-12-09T13:34:08+00:00
+
+## Mag. 2.5 quake - Iceland: 10.7 km W of Þeistareykir on Wednesday, Dec 9, 2026, at 01:24 pm (Reykjavik time) - just now - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxNallURzYxRTVTYmJmb250eWs5SGZHdkpwQmUyN3Q0Z01iUS15Mmh1MGxtNnNtTjRla0k4bTJ2Zk9NMms1a3lZeXBCdnluVW02TTBQQWdhOTQ3aU5xazFtYVdTQ2JtQ01KdWNkVUR3clB6SHBNM1p4MGlPSEFlS2VLS2gwVE9rUUNheGdZcEJXSjZjVDV6OExZSGdFaUdPbUxzdExrYTQxU3hTeWRxUktLUlc0dVJwRXlrMUNrUzRNSQ?oc=5
 - **Source:** Volcano Discovery
-- **Published:** 2026-12-08T13:13:00+00:00
+- **Published:** 2026-12-09T13:34:00+00:00
 
-## Iceland Hides £5,000 in Golden Mince Pie Tickets - Wisevoter
+## Iceland and China Mark 55 Years of Diplomatic Relations - Iceland Review
 
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWxrY2dXSzhCNDNKMFlsRmxrVUxCeUJ4TDNidUNfQnpQUEhrSDZuYlpvM3dUX2h5VjU2MFQtMy1SWWFNX2daNG1sWU1wb2o3T09vLTZoaFNkd01Ja0loN1k0bkFSYnUwb3gtVzV6V1JFa3puLXVGelJJSGNHYnFEWTBfNkNKVENrNWc?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxOdmlBeUJxMFgtVkU5ay1OY1g5QzVZcEl6NDJ1N3E0SkgycGRieGgyRFZlblZPQ001ZHlBalhjYkNFZUVLVWdCMy1pWldZdmJXMVlSVUJ1LXBQLV9SNXdVSG5yZkkyeHpkWXZmdE5EUXd1WEdNYmlsXzl1SWtFbzF5ZjRXVzVIUQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-09T13:00:08+00:00
+
+## Newtown shoplifter banned from every Iceland and Spar in the UK - Herald.Wales
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxOUG83TnFDc20xd2pUMlhKVUhXNlBabV9QM0xXWmxubDJKcGVSV3MwRjhRN3lDMm1nbFgySFBtYTIzUjZIYzRlR2I0bTNsa1RpQTlJX0ZtNHpIdjlpWnRWMVB3Z3FueklkRGQydmh6QnhrOHItdlZvS0xVZUpJN0V4LTcycnZpTzRNNHgyaThVV256T2Fld213MEUxLXd2SDdmVmZz?oc=5
+- **Source:** Herald.Wales
+- **Published:** 2026-12-09T12:46:11+00:00
+
+## Banned from all UK Iceland and Spar shops: Court deals with Mid Wales shoplifter - Shropshire Star
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVGt0R3dQZDdJak00blpqZVhaaU5XbFVudEZVWTBYZnJsaF9GTnBEeDZKTFhJY05mRUhjUUpubHVxWldZX2lmVnJjWWhkMDBWVldfZE1zb3VHRHhFUVREWHpQLTdFSzk1WGxWbzlVeTlPS3Y0OUdFb2RXdm1nU1dBYnlwWWFfRXJnTmRJckxfRE80cjBMM0xSY0wzX05OcUdKTWV1UW9oWEZYY2pDMWFmTENQbnlJX1BSYXNXQ19tWldVejA2WFpwNUE3VkRST3d1?oc=5
+- **Source:** Shropshire Star
+- **Published:** 2026-12-09T12:35:00+00:00
+
+## When A Strong Currency is A Bad Thing - The Airline Observer
+
+- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE56eVpmenZjZnpJdUZ4YVpVaS12dFFvUHFTcm9QeHptc2REaFV3SS1mSkl2QWh3NUM4SGlYd250X3hLWlc2SC12azNiQy1DckNBdmJGUUU1VkE1M25FWVUxRTlMLXd1MG5xOERzTU84aGZ2OEM2SXlTVmwzYVNxa2c?oc=5
+- **Source:** The Airline Observer
+- **Published:** 2026-12-09T12:02:24+00:00
+
+## Reykjavik Marathon 2027: 42km, a Salmon River and a Hot Pool at the Finish - RunSociety
+
+- **URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kTS1FVVpPNUpfLURnaEVzd1hPWmJWX19TTzZDdnpUUm4wSW5jNWZvYzRYZ2d5WEZLQThWVmp1aS0yU2hlVlRSOXBuUVZTLTBNSTFpY3VGLUxjLUpWWGY5UHpRU24zQUpN?oc=5
+- **Source:** RunSociety
+- **Published:** 2026-12-09T11:59:22+00:00
+
+## Bestway Retail brings Costcutter, Bargain Booze and Iceland Local together in £300,000 store transformation - Wholesale Manager
+
+- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRGNSNTJDSkNBLTkza28xLUJQLTc4OHN6NWlacjZWaWhJSk9ZaEIxM1puQndDcGFia21sWlUwcjJJbnRFNTZPYkJTanZaTExZdmVRSFoyVjJmMnFNSFE2Y2tZOV9VRWJZTnRxQ28zZWRIOUJKVWJNQmlBY1ZBSU9kTU5xX0pJRTRvb0JDb1RSQkVkVTFscE9fTUM2NEw3cjBLOTM1eUxubi0yVlR0THEzR0VPOGhyc0NobTgyNExWVkVKNjd3Ymd5MGtnVUFuXzFfNEE?oc=5
+- **Source:** Wholesale Manager
+- **Published:** 2026-12-09T11:22:38+00:00
+
+## Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister | Oceans - The Guardian
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ1FkTHprbnNWZGw4SUE2TW1wRU5VZXFkUklRSmhfMExBczRoeEoydVhsVXhpVll2bzhqWWVSb1pLTE9VOVJvdjRGdU1XWDFtcXZ4dmQyYXZWTE5iRjhuZEZyV01pcWljdGV4X004SVpIOGVDNGpuaTZIVXFaYkJyVnV4dDhUbEQyVTFPS25VN3JKWVNET0h4NFAxVGNNSzdFRkZhdzc2dWRTemNSby1MZGhmTXNsNi1D?oc=5
+- **Source:** The Guardian
+- **Published:** 2026-12-09T11:15:00+00:00
+
+## No mediation proposal planned for now - mbl.is
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTmdmLW11QUZqTEtYeUNjbjRxZUNHdzZBbThfNWdWYnVhbDFWVkNQd2xUcnVUczdrRWZIY0VLRElvT0xERFFyNG9mb2xpWnlnRHllSFIybzBZXzNHZnlZSWk1YVJ4X25HdnVmN2pKcWFPUkN3YWZ2Q3hhRHlsZWhpS0Q2bjlTa3Jv?oc=5
+- **Source:** mbl.is
+- **Published:** 2026-12-09T11:15:00+00:00
+
+## Collapse of key Atlantic current is ‘existential threat’, warns Iceland’s climate minister - The Independent
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFFfZWVpSXM2OVBTN2N5ZU1JU3YyVzlOYU5waDd3NGgxamNyUWxWSVFCV1BUNjFjd3dXNE1kc1lpcFN4UVRuX1NET3k0M2V0aVUtZ2YwQXBNa1ZWQ0JrSGlxQ19WYWZGWlE2bHhjUUMxU3BjZkI4M0l6SV9DdWxmbGthOS05WUVvZVY2eWtaYWtOTGF3a01oaDFYS2Z1NDZxYzdDY1dLOWdxelU?oc=5
+- **Source:** The Independent
+- **Published:** 2026-12-09T11:06:00+00:00
+
+## Iceland’s SVN confirms deal to buy factory trawler originally built for Russia - Undercurrent News
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxQRTVPWFJaUUhrQVRuX1FsVkNXaHdtaU1zSkNzWnlIWEtCaGxnTHk1bl8xS2trQ2RpdUpXc1FCb19sdm5YbnVlVFF5RmZ5Qk1kcEE2ME5vRzZoZW9qZkdBT181NTZsU0tVQ2FLaEdmamtrMHFUWW1sTF9BUUltT1FJSnc0ZHdUajEtLTRsOFhsSlQwdmNGYmtHeHpTeUkwak5tbVJXR0EyLTJCOU1faDhKb2t6enkwNUc3SDF3UEdkUQ?oc=5
+- **Source:** Undercurrent News
+- **Published:** 2026-12-09T11:05:00+00:00
+
+## Kent shop combines Costcutter, Bargain Booze and Iceland - Scottish Local Retailer
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWk2R3FzVkZTUDRDeGFTNXpWdWNWU0NhMEFBOHZEUE8xX2d5TnJBM3JJTUZmcUs2VzBzR2EwT2JYNEt1WUFhUnB3NExYVzl2MWhYbHhPR0E4aUFhcm9GUGtnRzFob1VVZG9KdnJHYUthTmkzakFCNndFc2RPaWlfRV82MmpRYzh2?oc=5
+- **Source:** Scottish Local Retailer
+- **Published:** 2026-12-09T11:03:39+00:00
+
+## Independent People Party, Traffic Deaths, Black Friday Sale Gone Wrong - The Reykjavík Grapevine
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVY4aUZSckdIUXhmQVlHZ2ZUeENyWWFobmVHRkR5aVQzVFpOc0c3aVVxYlhnc3lLMzdvclE3dmhiSjBFNkFweHkzRFFnMlBxUF9FRW01cXhrX25COTIxZmF2ZWgxSzE5djRYN0pNdDRCS2I1MGVkVFFXc0J2a0x3SFNCWGFSTV9zZWpCUVk5UFFIYlA0UzdWRmJoVm5TQ2VONTJtMnF4bDVUMFFvTDNUUWVrVGY5b1h2ZHc?oc=5
+- **Source:** The Reykjavík Grapevine
+- **Published:** 2026-12-09T10:40:37+00:00
+
+## From Japan To Iceland: 8 Countries Where You Can Enjoy A Safe And Peaceful Holiday In 2027 - Asianet Newsable
+
+- **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVTBCU3ZMdkE3M0xjRlhQeUgxekFCMzVSTjhtcGJHbXVHdnNxN2Y4SzRuSDAxRmtQNUtLTTF1R01YemlJb1ladUlVd29PazRobmdTQTlNRUlzdGRaUnB5d0VodEVuQ25scER2RjA0VGFXdDVyVkY2NEpoY2NQMjJ1S21RS20xVVJXTDdRNkJjR25EVllRZjlzZjYta2Y1VWU2Unh4ck44V3ZzQ1dSNllyZ1ZWbGp5SmY1R2lWb09heUZGMEJoVEhZUGpTcHFIMks3aVE2c1drY1Y0QjdSZjhtRkxn0gHnAUFVX3lxTE9tZDh6Zjg3UWllMkxodlBDQ1ZLMnNqM0hCcmo0bVY5MHNEeEdoYjV6NU9STmhpNjhvV3hwc1VWem9pRVFDc0xHdTM5YUh4RlZ2TUJ3SkY1Mmpwd1hmS0Rtci00b0xKSmV2bTVOcFVlclNxWUxpYWNTaGxMc2dnaVlBcHY5a19SVFR3d3dhcmcwNmo4QUxpOU1FWHI3dGZSRjRfRDZOUGduNE9mRndjRzdUNXdfLXZoVFBQOE5PeWh1eFMxQjJMTUV1UmV4MzFMQXlIT3dhU2psRTFlT2psSzhiQzEwLWYwVQ?oc=5
+- **Source:** Asianet Newsable
+- **Published:** 2026-12-09T10:23:08+00:00
+
+## Kinds of Who: Anne Carson’s Nobel Lecture - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxNdnR6NDVLZ1RDeG5pTjk5V0tsQXhhVUtDQzVwOWd4RDhOUkl3bTdraTdieC1VYzQ5cXBlWS1aS1l4aXh6dFRpV1hKN2dHa3Q1RmpJajAxUmVKUzdBelp3RnpRZmlaa3NtYUNTSVd1SnAyWWE1a3lEbG9IWnV0cGFCc25URQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-09T09:58:24+00:00
+
+## Bestway Retail links Costcutter, Bargain Booze and Iceland Local in new store - Convenience Store
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ2kzYXNORFR6ZGw4b0t6cFZJZ1hDcEszeEJ0eTc3NzhMUTd3VVdkdXhYUVRrRTdOQ0ZERXc5RXRYX2lrX2hDcjVaS0RyMWtEMlNxejJqMjFBSmt5eHdEcnVnN1E0ZjM0cUxnaWR6UEQ5TExhOVk5Qmk5Qm5TdFBsSUQwbjhVQ0FleXlRUmxYVUgwTnF2V3lsUXFIWmIwX2cwMUxIRnl1eDBWNlZyNHVEOHlreFhtSTEzRGlXeHVZZXAwbGRlMTFocEJkdmZaUQ?oc=5
+- **Source:** Convenience Store
+- **Published:** 2026-12-09T09:49:07+00:00
+
+## Chef Q&A: Hinrik Örn Lárusson - The Drinks Business
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE9fQzM2WnVBNkoyblNFcXBvajM5aVoyNU5XdmRsTXBGdGNyeUF2djJnZXRrM3l2Mk5hblVYVF9zZUpwc1RHOVZwSDJhYmpxX0JSLUs4TjhLam1YNkR0UEJOdTJ5MGIxRTI2YmViNmg5SkllQzdYalA4SThn?oc=5
+- **Source:** The Drinks Business
+- **Published:** 2026-12-09T09:29:04+00:00
+
+## Brand: Amazon Studios (Iceland) - Box Office Mojo
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ282eC0yRWVlOVJHN01WUHA5QWVJTHZfS3c5ZkNRTWNYMnlsdmhYdlQ0amhicmVxUFJfWm1Nc1hsbS1pdE02U3gxbUpWeVRmeFM0NEh5amh2cXM4anFKdmRvdFhFbzJHVWRJUGRleU5BWHpCRmlYckRaVFlKa0QweTh6alI0ZW14Uml0VlJVbkd4ajBIV0xRY2J6eXVUb0xIZXJkdW1YVlU?oc=5
+- **Source:** Box Office Mojo
+- **Published:** 2026-12-09T08:47:43+00:00
+
+## The Saint Who Made Iceland His Parish - The Reykjavík Grapevine
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0dXQnFLMDluZE1TdkV6VHM5Mllhc2tYemVmNnNoX3lJaWZlaTJ4dFRySExvcm4yNENZWGMtSGJZMXltRG9VRUxIbnZOQV9qeUgyLUFEazJCN0h3b05DOVhNLWZ5bWRac2VIOWZaX05MbEVvRjE4UzhlV2k0VlFxdmFkWEhXOVB1RDZtOVlpRFpXV2lIendhVzVzSVBFanI5Zzd3czFCM0E?oc=5
+- **Source:** The Reykjavík Grapevine
+- **Published:** 2026-12-09T08:41:23+00:00
+
+## Franchise: Predator (Iceland) - Box Office Mojo
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPc2JxQU5QVVBXQ3hoUDV4b1JENmdISlZuRktxVm9NakNQUVFST2RWNHZjS01qV05qdktWajZWanlIUFl2WWt0MWFpWEVjU0ZrcTBBRVc5a3p6blB6Z1RDSEp6aDlhVEdDT0hnaTJCaGhjQzRLR2hHLXVEbV9qcC1tVE5YUU0yb3FsVy1yWjdwMDNDVjJJa2RNRW5POVI0VXVFT3lfYWVBWFpwbkhka1E?oc=5
+- **Source:** Box Office Mojo
+- **Published:** 2026-12-09T08:21:49+00:00
+
+## What would happen if the AMOC stopped: Extreme cold would hit Western Europe during the winter - vijesti.me
+
+- **URL:** https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOTdqZlN3U2FJNFY4ZDRyOW9jOVYwZ2gyeEM5MDA5LVhyMWExZmZwRFJ2NURmQWxtMUFWNjAzT045N1U4emFZcnpIaVNMRDY0TUZNTmFpQVU2Y0dpNldfRnlWMjBCaC1YT0w0ZnUyWHZ1Q1dUMXpicXNIOWpPMEtaQ0pmMDNpUVBGYTROX1d1UFJ0MTBNZThrRWxSbzNOcy14YTdYbUhZbEp2Zm1pMU9sNWlnSE11Zm93SUZzS21WeG55blJzZDZmS0Rjekp2d1F5aUtLa2xRSlpHcDlaYVBmdGFhZTRGZGFRTEs00gHcAUFVX3lxTE1raU43OXgtSnZNY0ppdngtalF1bjJTNWFqa1ljRkJ4dm11SDhvYWUtNlZLcXZHNTROMFFSS092YUw0WVk3SXVxQzVoSG1rczBUUElFa0ttNEFfU0NsUGV2V2tiSElMby0zVjBEcWQzSUhBdFVzVllXNHBoWGVRV0hkWnRDaTIwTG1ReU9veW1Eamw3OVlfLWJGOERLSy1xdnpidTQxZ0ZSR1BQM05iTEFXTk82MkF2bHJXRTloQWdWdkExTFlKTjRsZl9lV2MyY1FmU1JfU3h3S0FtZUQ?oc=5
+- **Source:** vijesti.me
+- **Published:** 2026-12-09T08:12:06+00:00
+
+## Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister - BreakingNews.ie
+
+- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ01sNXUzVU1QZVluX1J1MFBTZ3VNVDl4TGR3WkRoVElpNGRuMHRvdU9MSjFuNUsybzJVM0M3NXozMGRSZmNtTTdwQ19rYk9zemltNVBrUWhoQVVKQmxxaFktSl9IdjFaSVJSQmN5QkVZdGdoZUd4RUlkRU1PQU1Bcm1nU2phYTdLOXZmbUZRTGkzbWJtX1FIb3hvdHpieGRzUWQwNVdiaWV2ZUZBUC1pekxqcnc3UUE3U1NUMlJUTlhCM19yT0drU1JDaTc1SjB5TnVZ?oc=5
+- **Source:** BreakingNews.ie
+- **Published:** 2026-12-09T08:05:03+00:00
+
+## Spectacle in the sky drew millions of people to Spain and Iceland - vijesti.me
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdndmN2dTVmNwb3pEMVpHQmZ3S3FZTl9GekF6V0hQb1ZPSmlOZ21wSzIxSVpod2gwRUExWHRQSDNZSFRkQVV4aF9oOTg5QnlFOHE3Q1k5RmNVTVFyTWlJNld0Q2QwWnJaVkJnMDQwaUxjaklwYnNMb0VlU2w3R0FxWGNWVnd6WWc0aHU0b0pHbkhXSTdoSzByWTJQNFZMWjNxaG9hMktUa0FRWmJLeWpka1lCVEhTV0paMW5F0gGsAUFVX3lxTE5NZmNVeE5HX056bk9XUks2MWNNREFDTVlVOFFBY0Zjb1VGd2s5dWJISXZjUzJHS1FCTmRfUEp6dERJZTdWQllMemNZWlhfbXRVRVl0NUc2MTVvSzA1TUtKS3JDeWRKNjhXdXFteVBEUy13QWdGblB0WDlCTV9DTUNta1NSOURGa3lTWmUxcG1DNm8wWUp2b3lxc1psbWN5Ti16czJhb2NObzBUTlQ?oc=5
+- **Source:** vijesti.me
+- **Published:** 2026-12-09T08:02:03+00:00
+
+## New Iceland Arctic Acquisition (NIAAU) Stock Price, News & Analysis - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aYWIwaHoyd0k5QkNhTjRzNWRjNThfNGM4Y0NKRmh6Q3kxRDR6NGp4bHotdWZBUTg4T2VvSjVQYXZla2tIX3dGdjUzXzQteGhhdHg2cTdOS2o1R0k?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-09T07:59:32+00:00
+
+## The Many Lives of Grýla, Iceland’s Christmas Troll - Arctic Portal
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxORlYtbFdTRUtmaU1ZYWpWTEdtS2ZpRGNCdVV2YUYwaHlTbUFXNnd4cWNWa1FWQW43Z3RWWVFXRFBKLUFST2dXOE10elpZeGFDZk85ZU5tekNlaU91Y29wZFZjZENOM2poM1lNZ0VXSnlPREVkTEpHWWFXUVdPd1FlMFZ6SHp6dW03YzQ3UzJ0a1NMYWlNQUFyRHJfSQ?oc=5
+- **Source:** Arctic Portal
+- **Published:** 2026-12-09T07:51:24+00:00
+
+## NO STRESS, JUST THE VERY BEST OF IDYLLIC ICELAND | Derby Telegraph - newspaper - Magzter
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNjhUbUZmTjVOb01oaVUzVl9OVnRpUXpDb3BPeXV5cWxLQV9MekhrQVA0NHdpWTV1RkI2T1h5Y0daem9UTDFrNzNwQTd0YXZQcDJZMnBtLUtRNWFzZzFTMEJrcFJ5ZVE5M0RlS0VlRFpxTkk3N0JudW1kZl9Ib1VfT1h5SW5GbUtQLXZEZ0JhcGFCb1l4SUs4aGRkdzRDVXFiMWhzRjdaMGg?oc=5
+- **Source:** Magzter
+- **Published:** 2026-12-09T07:36:20+00:00
+
+## Minor mag. 0.3 earthquake - Iceland: 5.8 km E of Hveragerði on Wednesday, Dec 9, 2026, at 06:47 am (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxORjlxSlhFdm1MWjVtVGpqLTdNZm1oUnhrQjFmUk9aenZnN09jcmpJSXhlZlJkamlvdC1rUGMxcGlDREYyN1dVaDRlX09VbjV3ekVrUnI2S3dqNmRXS2pGanpEMlpCaDBDejdtNlpmMEJYMFdIX0l1b2oxamk0UlNJTGU4MjVNY3ZRdGlLTEotVmRQcEFuZmhkR296QmhwODA4RV9FRHk4bnlYNFFOeU5iVURlTEJMV09yVmt5bw?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-09T07:35:14+00:00
+
+## Collapse of vital Atlantic current is an ‘existential threat’, says Iceland’s climate minister - Periskopi
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOWDUxZlpxWEk2SGIwUnJ2MmVJZ0hNaDhKMVlhY2pGSnZ4aGZnTGdGek1zZjVCYkk5WUNMcFFYcGVFTmFiN1ZBc0FlaTlPdm9icXl2SWxqTDBLRHN5WjY2dnBZLVQ5Y0tJcDVKeHBpcm50RkZHWmpZZ0ZqOGFkd2hDR1lPdjdRNWhEaWJpZmlYUkR6dkVkdUFvSHdnMUJ4Y1ZzYnZUUHFKVnRORUVKcnB2V0tYZHotTXc?oc=5
+- **Source:** Periskopi
+- **Published:** 2026-12-09T07:23:49+00:00
+
+## Iceland Secures €12.5m EU Grant for Climate Resilience - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNSlRiYlBXY1E5VjhneWZmbXJ4YWE1cmpRMFpaTnZ5b0ZjX0NhSGhrRnBZQVM5UGlSUUVMZld5empHd3VaN1RwQVhSOFFIQ3FPaVV5TDNTekM0N3huTkVvRkgzYlpVWXozS1locFpodUlORmd4WU5IMGxVaTJvaG9HaGdB?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-09T07:00:00+00:00
+
+## World XI Of Questionable Coaches: Iceland Cricket Mocks Gautam Gambhir Amid Ongoing Row With Sunil Gavaskar - Free Press Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcHNldm0xQ2ZuZ1EydXdiNy14OUo0R0hMMnFFakVLTi02b3BOZFdOWkY2VkVxTVgtaE9BM1h6SU1tOWJkZENEVGlrSkRBTTE4RHh0c1ZvVDl6ME1leWx1Y3h0SnFHXzNzbmJkZXM2RGxHOE5lWng1X1U2X0MzRHVzNllmVjZvQUNJODg3U2ZNTkJhMjdUZ0oyNnlsbnhUM0VoajZhYU04VjBPSHRfWWlTWnY4R3FELXVXZU1WcmZneE5YWGVNcXdXUGJSZTNXVEpTdlBwSHZVUW4xNm1vbk1rN1VLcE1vTjF5a1ZWSEY3aDJNcm1BY1HSAfsBQVVfeXFMUFdQRmhHWmc5YmNTVGlpekV5VWZMbnJuNGIyRG5EY0ltWTc1M0l0SGlTR09MRzkzTUdvT2xvQTd0LVAtQ3VUSnZ4SjdUMEpwMmI1YnBRUVB3UzdFN2FQVDZkdldOdTBFSEhUV2p0eGJ1Wll0QUZ6d2FiTFB6X09CeTh4ZC1LLTc2VkVkeUJJZGczalZjVV9EaFlBNjlrZmpxc1VqZldPeTFGbkZuM0NnVEdHYUk0THhIajFHMHpXVlMzMExxUmNTcjJQWjdoemxFZjhrVGJmWFZHX1dhdXBEWmhlMTdhcnZSRDRZZ0E3SHJLNkJKbVdtRHNnemc?oc=5
+- **Source:** Free Press Journal
+- **Published:** 2026-12-09T06:34:45+00:00
+
+## Perspective details Icelandic remote monitoring adoption, clinical AI, and genomic barriers - Bioengineer.org
+
+- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxNM05SdjBEUnotbzAwNkJsVTBERmFWMElxZDVXSUxXbGwxaG5sU1hENkstd2dJSlFwUEh0Qml2Szh4dDk0c25hYzVhUEFYV254NFZyUWFmSWI0dk5OZVJMTHBSVUhrZUh5VW5BdEM5R2cxQnRzQnUtVlJFTWUwbmVfdUp1bXpIY2p5ZTZzQWlaWW1reVN0UE96eDVSRVVmd0FXM004SVVvOUcyMkg0V1dza3VqU0w?oc=5
+- **Source:** Bioengineer.org
+- **Published:** 2026-12-09T06:17:04+00:00
+
+## Mag. 1.3 quake - Iceland: 9.6 km E of Bárðarbunga on Wednesday, Dec 9, 2026, at 05:12 am (Reykjavik time) - just now - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHpFX0hySXlvTnFSeFVpUnVfd1F1cmt3MFNoTm1Ca3FEb3JaTmlXVmdGZTFqdVBwTjY4SU91cG5ZV2E4SnFRNUtkQ3RBNktHX09ZanNVVU5xVG03cnJUbl9oRVBIM05FS2ZLZDJwcXM2UUZMb21pOXVLdGlnOWxmYWlKSG9tRFU5VVlIZWVtMWhMazZsdTdDQmE2dG40d2RBRXZlX09Gd2w4U1NrYVhBZFRVQzBFazBfOWtzdGRn?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-09T05:19:00+00:00
+
+## Nine Duluth Students Set to Box in Iceland on Saturday, Dec. 12 - Wisevoter
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOU1Q2SUt3bnhqWDVWNG1NNjBJTlA5VFhCMTZCTmJ6bmpGMzFfTVNKbHgxSkxxY0RiN2xJbG55SEVWekdxdWdXaHpVQ3FRR1pWcVYwZUZTa09lTGlIX1lzNU53eWJjOWtJRTgzNnlvUWxXMENEX1ZQSHhaR1BGYW9xeFNLQVVzaWlaM0U4VmdVdkdyck00Zk5Ub3V3?oc=5
 - **Source:** Wisevoter
-- **Published:** 2026-12-08T13:04:00+00:00
+- **Published:** 2026-12-09T04:53:00+00:00
 
-## Stockfish Opens Reykjavík Residency to International Filmmakers - Iceland Review
+## Duluth students head to Iceland for boxing competition - Northern News Now
 
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE1SQlZ6dGRaWXlzLU1kWk1Yb2RsNFJCc1ZhXzZVX09lcEdKMHNnY1NETXE1SVpFYXJzSTV5RXFiMkhXOEw2SjlyNTJoTUoyb3RJelIwLTFvX1RfRG1UbF9XdzhVdnR5bkJnajE0Q3A4UlpITkdvRnBINU1R?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-08T13:00:16+00:00
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQX3pkNjVJdC0tZWx3UWNzaHJHU0FUYlFvWFlKOWIzRkd5LU1BWkZ6aHdvU2kwbDVsamdRNEVkWnNoNDB3bXFGckxTYkdxMm9zR1RPdHZlY0pMQ3Bubjd1OUIxcnc5V2lVQ29oZ2MwQVVNcUU3UU5XdzZwRTZYekFtQU5MM0tYQnpNcFpLNFJRV3N2VU1YYWfSAaoBQVVfeXFMT21jNTNkRG16RC1kY1QtaF9PMUlxNkFaOUozaDlBMXNPcUtPZDRlWkpXdnQ5dW5INDdZcDdRa2pVa0hPR1VnYUhsUk5vWFo5eXZNaTFMLW83aXlkZGJMUDRweHpmM2JsczlXWW9uOEhxV1VmeG9FcU1MWnFabzhkUmpPZlR5RkNYbm9GdWRtYmt5LWl3WFRrVG8tSFQ1V1Z3RldrM0M3QlZkS2c?oc=5
+- **Source:** Northern News Now
+- **Published:** 2026-12-09T04:40:00+00:00
 
-## Iceland shoppers could get free £200 in vouchers without spending a penny in Christmas giveaway - GB News
+## Duluth students head to Iceland for boxing competition - Northern News Now
 
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE9nV2xDVERUZVhIUFFIWnFKWGZiVnVvcXpIRnE3VXR0Rm1GZm8yMXZ1YnZYaHhydGdIVWFEV3BCdVVCVm5qQ2w2UWZsLU1UcHRFTEdZdmhyNXNlU2VHbU5kNEZfUDhkYjBlOUtILUNsRGFzQQ?oc=5
-- **Source:** GB News
-- **Published:** 2026-12-08T12:51:59+00:00
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxPb1VOZi1oMUt3V3hxcmdJSGNCZ3RudzFkdlAzWWx1Y1otanFQbWdETVgwc2tQWHRIVzBYZUJfeG9jcW01US10S3cybVlYR0VqYWZ1blhrUmVfTGJldDdIZ1RwbVN2WUZPNkpWRzhiWWpLdWNxcHZTaWlNSTN2SDBjdnAtY1hKRms4dWduTmM3R3Y5VVZYYWt3dkphZmtVZw?oc=5
+- **Source:** Northern News Now
+- **Published:** 2026-12-09T04:40:00+00:00
 
-## Iceland Hides 60 Golden Tickets Worth Up To £200 Each Among Its Luxury Mince Pies, Nobody Has To Buy Anything To Search, And The Hunt Ends This Friday December 11 - NewsBreak: Local News & Alerts
+## Ducati's DesertX V2 Adventure Motorcycle Is Unstoppable, And I Really Tried to Stop It - RideApart.com
 
-- **URL:** https://news.google.com/rss/articles/CBMiygJBVV95cUxPZWxlb3lpUzd1OVNtX3lDZHBmOExxenF0aElaWWdhQUFlZDhBaXJNMzNxanBqUmlKaGkzZEMwT2s0bk1lWWp4R2hRR2lhZVZvZm5QbktDNUc4bkdMc1hKV3pDWENJaFE2WHhkQmlraWdCQmhCbDA2S2RTWkl3QkFhT1Y4UnpDVFJYb0pyOWRsUzZOaUVmV09rYjJFdV9SMVI3ZXVHTlVLd21ZM0phTFZoSDFqZEJscy1ZaXh1WVZMdFZLQnhULUIwVDZ2cnBadC1WWmM1cml2Rm1YQnh3SFNEMkxUblNmdjJQNV9weFIxbkNtdVFUeG9GNGhucTM3SGZ4ZU4yb0tPc1FJOGVaaWdIWndTX1dlbmFxMlE3dDZNV25XV0tHLWd5blZqMkk5azg1NUx5dVhMZUxjRWtjVmFIZ2ZPTlNSak9VNUE?oc=5
-- **Source:** NewsBreak: Local News & Alerts
-- **Published:** 2026-12-08T12:17:19+00:00
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFlXZUdneXNpWmRYeDNRTl9UWFZoaGxfZUN1cnlJTEx3aWkzU1FHT3hWVi1XUkt4QlBZb1czLXp1cndHM05Zall1bGx1ZFlHS2ktZW02Z0poZGVwWU11c3RlQVI4aElYcXZhX2JmdFRnVTM2Tm5ySjJUSDBEVDh5TTZLUFZaUkctZm9nMy0xV2tabDNoRzd2MWh6a3IxbHJ6bmdhaA?oc=5
+- **Source:** RideApart.com
+- **Published:** 2026-12-09T04:03:42+00:00
 
-## Brookdale Biology Student Takes Research to International Stage in Iceland - Two River Times
+## Weak mag. 2.1 earthquake - 10.7 km E of Hamarinn on Wednesday, Dec 9, 2026, at 03:40 am (Reykjavik time) - Volcano Discovery
 
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNeWpNbWFTMU5MV1ZBSTZnWUM2elhmdllXVVlIRnB3dTJmWHNLQmtOSjBaTFRqZTVaUENCTWNNV0tnbmo0RnpybTFQajdQWkFjWXZiY0lZcTNkSG1YM0dWblcwOHc4ZGZqVmdPMUtYYjljNk1UUmN3S0VXRTRXbThCakU2cDNiVVpwaEQ5dFVIZGRFVjJTRGdPRjFmWXdGVWhHNVdr?oc=5
-- **Source:** Two River Times
-- **Published:** 2026-12-08T11:52:35+00:00
-
-## Philippines Seeks Iceland's Expertise to Boost Geothermal Energy Development - Daily Tribune
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxObHhHQTZXWG9BaDZGM0x0eW1kbUxERDdkWHZPUkg4RjlUNEFBR215b3ZFZDFFcDhCSXhMSkZyVnhzcWNVR1pSTWNlUWRaM09lcDN5RTZiT1Z5dWJfd1hEUm5RVkpUSHMzZEgwc0oxU19qQUhnaEp6YzJsYnplQ09XQzFVSG5lT3VUTTVJSG05WDQ0c2JNdm5OVGtYY2xYZmFJ?oc=5
-- **Source:** Daily Tribune
-- **Published:** 2026-12-08T11:51:46+00:00
-
-## Icelandair responds to pilots: Up to ISK 390,000 for working on a day off - mbl.is
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWFSamRVQjZubTBnM0MzLXNDRXh0SXhRTUFRNDd1NEhYaXZic0ZGVnlzYUZlVnlWSGRiT1VJdDJXc210Wk9kUVBTUDNoM00xckM3NWd3VlR0djd6SEI4Z0tkQTNPUWdteUhoZ1RNYUNOZlB1aC1IdXdueXVpajNjTkFIdThnUUE2aTlpczlyeFZUamg5NHduWmtQNA?oc=5
-- **Source:** mbl.is
-- **Published:** 2026-12-08T11:19:00+00:00
-
-## Norway export funder serves up £142 million for two Iceland aqua projects - Fish Farmer
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPbW9WZHQ5QlpNY1VGZUgzbF9YcFE1VzlhUzhyVlp2V1psc0otUjF4WGctUExmREQtMVYyOUdlVjFJNHo3RDVpSUNSLVgtbV9RNUtUUkRNY1hjNnVnVXFzVkpCaUdjbHNSSl94SDRtb09jdmMxXzVERUFQc1ZPZUNGRFZhRnRBcXpjVkY5QVJrclZBV3VOVlg3MHhPb2t4ZTdDT0RndTFKQVl0U3FDU18zdzRn?oc=5
-- **Source:** Fish Farmer
-- **Published:** 2026-12-08T11:16:58+00:00
-
-## Bulgaria-Iceland | European Qualifiers 2028 - UEFA.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQLUU4NlFtekM4ZVl1cDhhb2V1QlhrY2xjanh1MDduVDdmczRzcHd3Z1pFWkNpZ0lqZ2VBbXo3d3pMSTUzdjVlWklabTFwc3pPSC1sUzBzR3F0T2ZiY09GTHlJSFQ3S3l5dkdITzczekZ3Mk84Q2FyV19Yb0NUa0hYR3lB?oc=5
-- **Source:** UEFA.com
-- **Published:** 2026-12-08T11:12:14+00:00
-
-## It’s the Darling of the Dairy Aisle. There Might Be Some in Your Fridge. It’s Not at All What It Seems. - Slate
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxPREVyRzRfVzloazNtV3JqczIzM252OEhxaUNCOWM5YXRFakFEUGJKWC1Zemw3c3pzenBiUldnZHlFcnVreWxqYXNBaGhERExDLTBCSlJ1MzlaYmNzQk9aS3FIUVpUVDIyREZwWmRlZk5SRHpyVlRsRXUtcE5PRnQ4RlVMY2F3YWJQX0J1aHBCWDNGMGFVYzNZMVVDdzk0Umti?oc=5
-- **Source:** Slate
-- **Published:** 2026-12-08T10:40:00+00:00
-
-## A New Ice Age in Europe by 2057? Iceland Is Already Preparing for the Possibility - NCHStats
-
-- **URL:** https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZTTZVMXVOXzFZSlYxQnQ1bHFaVHVyLVVIQktyeXpfWDZFcmFLdWdENlVPWmlkRE1jNWlfZldNUi13SDNDdDVxckNXVFhuTjBPenFnUXdCX1g1YkRZd1JYdw?oc=5
-- **Source:** NCHStats
-- **Published:** 2026-12-08T09:31:51+00:00
-
-## Franchise: How to Train Your Dragon (Iceland) - Box Office Mojo
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1IwRU1RLUFjNk9zMlB5RTI3R3FnSjYtVW1kNlQ3QXZVcDhodXpKUmxvZmEzVEE2Q1FxQno5MnFWOVR5eXN5MkRfa1BqZVVhSXZuX0tNWS1LZGE0U0xZb1ItZ3kzajZoSHlqSnM4QjNlZk1tREgzUldidDd0eUdzRGxKUXA2blhFRTZ1RE12RnlHU2tlR1JrNWpVeS0?oc=5
-- **Source:** Box Office Mojo
-- **Published:** 2026-12-08T08:39:42+00:00
-
-## Iceland's innovation fund offers $9.9M in final round before shake-up - Dealroom
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkhManctVFRXd1Q1dVJiQXI0R3JZb0xTRW9vWS1HdEVwSEloVkszMk5LUlFxMnRHOERSYzdfRzJsYjVIb05LUXRLWHE3cmRsMzF4WUVWZXNKRkRMVzh4TlJuZUczYzVHUlNuUm5IWV9DZENKUHV0U3VxenBSbWt5dFR2Sm96Z09vSlpnN3ptRXNXbnJhY2l6eTBQWVRrWlVuSnJGWQ?oc=5
-- **Source:** Dealroom
-- **Published:** 2026-12-08T07:56:16+00:00
-
-## Minor mag. 1.7 earthquake - 1.2 km NNW of Grindavík on Tuesday, Dec 8, 2026, at 12:40 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3ZhTnRsV21RdGpzQU5sSE90Snh6RmZjbXRRM1pUN1k3MVp1bUJKS0k0NlZ5SzN2TVF0MTZfa3AyZnBDZE1fdlVhd052YmVTcFdmOUF1Sm1kOERkSkVVWDdjWUZxQlFCenFVaFJLejl4Si05WFlZSDR2U00zVmZYWTJJMVNJbEFjZ2FScFBjU2U5VU13eEJSbFNOeUJYQVpJUlpDOW96YW5hY1FaNTU1Yk03UnBYb2IxX2c?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXlUeHVvN0xlVTYzSEczaEZmZERJOU5aWmpkMkdJaXZWZ0pRQ2oxTkstZXJuRFZIY1lKVklSLUppVmNsc3d4aTVBdll1QUZySEEwcmNJZXBaX3RhT3dxMUpDNHBKbWstTGFoQktUVlVIRml6YjQ2SXhYQVUtZnFIWUs1SDA2VXFiLThTbzVTV2kxNXQ4d1E5QnVxUGNJS3ZWYlFyYURjbXlHY1FjUlJURHEzNEpKVzFOZHk4?oc=5
 - **Source:** Volcano Discovery
-- **Published:** 2026-12-08T07:37:42+00:00
+- **Published:** 2026-12-09T03:53:29+00:00
 
-## Reykjanes Fissure Maps Flag Infrastructure Risks - Iceland Review
+## From Mingo County to Iceland: West Virginia mother answers viral plea for Uncrustables - WOWK 13 News
 
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMlZyNm8teUloWTc3QTNGTmlvc3Ffa2EzQWJSajhvcHB4eHkzUkZhMjZhSERteVdKVVl0azBGdFpQSHZGcW04Z2tNaGt6T2pJVGMwa1FLZVYxSWV4ZkExMWp3NkZsWXJHWk9mNm5LZ01kUFpubjNoRy1TaGVWNjNwOXN3Y3NiQ3FE?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-08T07:00:00+00:00
-
-## Minor mag. 0.6 earthquake - Iceland: 9.6 km E of Hamarinn on Tuesday, Dec 8, 2026, at 06:40 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxOOWE5UkI2OVhEbWpuMURVamZRSGRURkpmVkZoTG0wR0Z5bGJlSEhXTVJ3LUV6RGxudmFDQmVnZ1d3Nl9qZnVMckVybk0xZTV3RFRrMlJLOC13X0dqbkVvNmxPM043VE5YMmxnQUIzd2RWak9VR2Nwd1ZfMWlJRkVpSjFabEppRUcwVmoxa1hkNmd5WllyN19fblpXdS1MczdZMmRMaUwxemRJRUxfSmhkdHpXOXZXM1dVU2c?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-08T06:50:00+00:00
-
-## Xi, Icelandic president exchange congratulations over 55th anniversary of diplomatic ties - China Daily
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE1EOERDaEd3S0NPNDVxVmliSTVldTRpWjhibWdJaFBaWlN2cWgtTW5ZaDhkZHdCVjZ5ckVlZXZUcHlmMHFLbm9ONzFmVzdwRS1Wc0sweVpGQVFJTlRxM0VUY3daRXc5R2N0RlpQbTBrNU1xRnQtSFY0VklieDFfZw?oc=5
-- **Source:** China Daily
-- **Published:** 2026-12-08T06:26:17+00:00
-
-## Iceland boss Lord Walker: Business on the high street has never been tougher - City AM
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVVaNmYtcGtTczRNeXZNSlJPMmdnaDBFbjN2MENfSjZ6aVJINldwZDVtLXpyTDVKbERyT0tEY3laR3RWVmYydzl1b0ZVd2ljUW5FN0dGNFc4bDVYbXlhN3hoOG9ZWXlKd0JJNVljVzJacWJ1VG9qXzQyaHo5Sms4ZHpYWDY5aW1aSm00ZHFTWm5aN2d1SG1BdXpfQ0hOTkwx?oc=5
-- **Source:** City AM
-- **Published:** 2026-12-08T05:00:00+00:00
-
-## Iceland vs Slovenia - beIN SPORTS
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQUzhJdEFnY2hYOGdkWEFFNVlnTlVJRlNRek9uOG5RdEJkZUlhWE8xRHZOVVdEUjF1djVQQTdWeU1wYnVYbnJ6WjFSZTctTW55bTZVRlQ3VjZZa2tkckoxbjNENm9XN1hYdjhPR1FqX2hqSGVqY3dvVVdIWnV1UDItWW9VbzdxYTg2aU16MWF6SlRLcHZaSzJiRVk1NkdOZmJNUkV1bUpONm4tTmdD?oc=5
-- **Source:** beIN SPORTS
-- **Published:** 2026-12-08T04:58:24+00:00
-
-## Iceland vs. TBD Away (Sep 24, 2027) Live Score - ESPN
-
-- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE9kXzhsM1dUd1h2clJwajEzYVp4Vm5MVEZyLXM4ZTlBYnp3dUdEVkJXZVVTTUZvSGI5UGc4cDNMYkYyWmhEeldLbmhuZHZKMmxNeklkdjFJQjZuRXBLc2MtTEVJc1Z5T2FMYm5mNDBsSGVqZGtHckNjZA?oc=5
-- **Source:** ESPN
-- **Published:** 2026-12-08T02:35:58+00:00
-
-## Spectacular total solar eclipse sweeps across Europe - Israel Hayom
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ0xMYjNYdTlMZzYxdGpWQk9ORlQ2S2F3U0NVLW04OVQzOVBhU2F2eDdqSU9IVkdSbkltWWYxN2IzV2pqaGpFcnZfU3FKeEtPa0pSSjlWX1dFVGExYkdxWFJBbU40clVxTmFMQmMwbGtoNkZhVkVwVlFaeUhKaDh6clc0RGFyODFvZl80UE5QRWNheF9rZEgw?oc=5
-- **Source:** Israel Hayom
-- **Published:** 2026-12-08T01:32:13+00:00
-
-## Celebrating 55 years of China-Iceland relations - China Daily
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFAwTjdEWDA2WVBWQlRvSlRfLVhkakJKUEw3TFh6NENIVkUwMmtvM041R3c2SUt0anpIUkYtZ0VLUE1MN2gzcGtKSkVPNmpTb1FpMERQNHhCajR4V2FPMWtNVDMtMzl3MFFMYjhWZlpGeVQ0SVFmNkNQZEt6TnQyZw?oc=5
-- **Source:** China Daily
-- **Published:** 2026-12-08T01:10:19+00:00
-
-## Hungary Rout Iceland 35-24 to Reach European Women's Handball Championship Main Round - 매일경제
-
-- **URL:** https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0NFU1ZUNVcVhaX0hxdzhHcEEtd3luM3dUenE0cmkzY1lKWHZlMnQtT3J6ZktQRUVTSTJpOWtHTUkzU1Y0XzJoeGRiV2NWR1Zj?oc=5
-- **Source:** 매일경제
-- **Published:** 2026-12-08T00:44:16+00:00
-
-## Franchise: Evil Dead (Iceland) - Box Office Mojo
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPYXNjZGFoSTMwbjhBdHpDUjk0TThTbWFqSEpLd2IzbndOMmJNYUZaZUN5enRBeG5VUHhySFBqZkVQQ3hiRHpyWVFtOGVCMlJvRGdlanIxTUh0aU9Bck4wZ0JBQ3FYT1VDc0gyQ1FiQTA4WW9mOTlWSGZLZW0yNFFzSlVPMFNIMS14YzVxMWhBelFEQ1M5QVR4RXdhbWsxV2htSWxWRnllbw?oc=5
-- **Source:** Box Office Mojo
-- **Published:** 2026-12-08T00:36:46+00:00
-
-## Mingo County mom brings Uncrustables to help Iceland mother in need - WSAZ
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1Zjc1dKdlQ1cXpBYy03OXNIaC1qTEdiZ3ZhSk41YjVJVVQyQmF2QzJzeDZJTU1Hd0F3a2hxRG01Z05SdFhsRVNrMDlseTMwNFBnRHFaVWFYZE9MT2RsSzM0NUpGbjY3dXBBU25zOUNzdHdZQkprMDFzVHRvV2ZZTk5FTW53azlMY0hUUzJ4OTBtN2x2QWFCVnRn0gGuAUFVX3lxTE8tX2VUTHF6bTJRUU45RkVlRGxzRWhNX2lFTmhsUEZRMFFtV2hrVG91MlZ6c1RzcTVtaWxiZFNnUHJTUDBRZ256QzY1aDB5YnpNRlJlcDJoWGIxcVoyTEdrOUxPY1N3REVPUk9KZzItMHRDSVBGdTVKV1ZNVG16ZUdtcE83VVNGTVZxTFFMU3pQMUxYYlZGd1lVcUd1cE1aTmp1bWgwZTRzOUpfcDhBZw?oc=5
-- **Source:** WSAZ
-- **Published:** 2026-12-08T00:02:00+00:00
-
-## Mingo County mom brings Uncrustables to help Iceland mother in need - WSAZ
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPN25jS0ZUaU1HakF2UTBFQnd0bVNHemZUTHF5UDBoUHUwa0EzaFAyM0F3dWlsN2ItbHVHVHk0d0tMcG1qNGJFN1JHN3djSElnalN0NldVMHhzdDh4VEdjVlA1eXhxVXVUZ00zYnhrNkNremRYNnRXNkotZVExd3I3WldoRkJOX0hGVU1VUk9ZY0lVU1RveEpVQkVoVjdERElfTmc?oc=5
-- **Source:** WSAZ
-- **Published:** 2026-12-07T23:36:00+00:00
-
-## From playing professional soccer in Iceland to a $325 million sports empire: How Brittany Mahomes' financ - The Times of India
-
-- **URL:** https://news.google.com/rss/articles/CBMitgJBVV95cUxPT1hmczlCc3V5YnJNa3B3LWVEVnplY0JGX0RXckRlNG90OEE3ZUt5UHFCcklLOTJsNndBT1VIbDRIRklyVmJuRHhJZ0NYbFV6dWN2MHg4dDVuQnhnLTQ0RmZreVN4cmp4TGhNQ19nX3Z2UG9pckNkNlBzWi10a0lKRnU2SjQ3d0ZvOEVLYVVwV09Wc3gwbU9VWVBzUk1FZTFtelEyaFBTTjdXdEFrYUhoeEhiVmxieHlBR2U0WFlGRHNfd2dSZWpzTDNyYVItWkxYVTVTVnNfczE2bEdCc3F5S2dzem5lNE12NE9ld0tpNGlHRzhtU0NJTEFpNHNNZk9ucDh2RW9OMnMxdzY3eWpGQmF5amZwc2tNY2czNmUta2V5ZnJydlhrNzN3d0x3YnBRRFltSkN30gG7AkFVX3lxTE5Vb2ZZUUhBRXdIVXl0cXVKdnJLX3FSbnp2dzBCT01QUlV1T0xFZm10aTF4NmtqSzFzc2dtT0tVOEMzbDhFUktmMDluU1lvOUhTbG1xRkVlRFlBdUwyRzJ0R08tNzNCc015M21iaDltWkdtcEcyWEFnRlZWVjNLMWNNMmplTEdUXzJzNVROOFg1RVQtcUlDbTRLTnRmZDJMWFRtWjdfWGZndFE1Zi1JNV9tc0Vpalg5S19sZWZPbmxsMEt3LUhNTE5QTHJqZHNWSVpzSVVLX0hwXzVzZHBpeXcySjdjbzBFTld2MlQzU1JPSkdwb3NGQl83ME9naXN6d1E4eHJSZVU3Z1ZPVW5zcGpYbm9wZ0tpVDVDaEtmUDhMSUZFWERvUHdqOVRMNEh5LU4tcWhrSGtnZkVCMA?oc=5
-- **Source:** The Times of India
-- **Published:** 2026-12-07T23:12:00+00:00
-
-## Minor mag. 0.1 earthquake - Iceland: 3.6 km W of Þrengsli on Monday, Dec 7, 2026, at 11:01 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnpMbzlwRXhzdVFzZV94WFlkTzY3MHpuT0RoTlFnX3JUWXI2RG9QN0J1d0VMeWVRTHdBZkQ0UDZJcVBXdUxkcnNDZjZYaklpWV9xU21oYjVrb2gxU2FsMEVHRWV5a2wwd0xIXzJyUjJ4QjRkSnlQenJGZGFEMl9jdzBQVTV3dFRNSm1pV2pQazMwdmRSWDV3VnBSV1dWbUs5NG1oNHRXRnlVX3VBck9lM0hsOXpBZmNy?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-07T23:09:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUkV3YWlxX1lRLTNuMVQ0UjN0a0RqN0cydjR1bnlHR0x3UW52LW5URDZpbVhsY3lQQWRmQmtNY3NuY2hWdFMxNWV2VVpPZmhTNjU3MWNJekJ6a2lDOV8wNWNyU3ZfLVBSRl8taGJZX01XMVdJZk5IVW0xeDVyUUVfcVNHX2tIMGh3MDFDZ01jQUlQOXdEWlBFQzRocVkzYzI1Z2xiLVFwY25NRTM4RlNLWmc3M3d6cThrQVYzTVlfaG5RWHFLQ1Azb3B1Y2xsZGRXd3dwb0VTaVJTSVpB0gHiAUFVX3lxTE9RbG8wbVRzcGFmNXBqQkZrcFozYjlTQzREQmFkWng1UVY0V3ZzQjQybkdVdF8yX2x2QWxONWRfem50M3RTbk1yMDJVbFh5U0k1UGxTZlJDUzI0NjJVbnVaVjRlN1hiRmxLQXNpaHVnNktoZ2pxbllObkJraGlfWDlxRURJN1h0NFNUTi03ODI4UTMzaFNVOWdnMWY3MXJ3TndsQ3RiSlJLWnI1ckpoWHNGX0hwdVFZZ01YZ2F2aEVHOElTVElYMzdKTzkzNXBtbHBzUy13WTZNQTIyMTNGcU9wMEE?oc=5
+- **Source:** WOWK 13 News
+- **Published:** 2026-12-09T03:44:19+00:00
