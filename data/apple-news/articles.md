@@ -1,8 +1,68 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-09T17:41:32.327707+00:00 · 50 articles_
+_Last updated: 2026-12-10T07:24:15.135048+00:00 · 50 articles_
 
 ---
+
+## Apple (NASDAQ:AAPL) Shares Acquired by Rep. Maria Elvira Salazar - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTFdaX254SDZ2akVORGgtck40b011eEN4UmpRbFZidU1oZ0lPLUE4OEV5QjhxUmdkWnNwaHJUOXcxZVE2LWgwR043YnVDcVVnN0cyUlhtVmZJaVdTVDdfa05NaVNMdElJOTBzVlZ1WlU2R05SM3ZnM2dLdy13cWNUQkhmYkxNdWZkVzBjODBuaUdoQ2ZXTGFpbVdyd3ZSREtkV24ySG1qcGpfNTEzLW5lNW56bWNUWkgzTTBFZ0U4b3pJZw?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-10T07:06:01+00:00
+
+## Apple defends anti-steering rules in General Court challenge - Global Competition Review
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOMXJESERmZk56RUdhSDVBcTBudkEzWjdpU2Fvd1hLX1lGcGpIby1mMXpodjU2QVd2Y0w4amJVWjlVc2lBTnlLR2JWdEs5ZktadGpyUVltTzg0MUFQTUFBbTBmNDFvOGJRT1FQYVd5UGNMYW9ZWmJjZmxYT3ZHUFFocXVmaDJKcGxJWWhOWENSdThmVHNYcE04cXVOcV9CNGFVczZxX29FVQ?oc=5
+- **Source:** Global Competition Review
+- **Published:** 2026-12-10T06:24:21+00:00
+
+## Apple: The $599 Million Test For Preserving Services Margins (NASDAQ:AAPL) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2NwNEdqZnFrZDJ6bGZGQS10TjlaRXlVdmVtMjZlZUtaY283aEdoNzNkM0kzQ1U5S3loYXMzeEpfaTBybW1KSkhIQWpNeEFGUl81cEhDTDVzNU9LX2xVQmVaY1hTZHNKSnZoSFdDQzBVdHNRUWNiQnk1bEV0Z3JscFVtT1FtYVQzMHUyMTk4M0tkTUNKNWwwbFVCUm1LRThM?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-09T23:05:22+00:00
+
+## Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation? - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTBORUFGZFR5Z00wcjRWWW1XYW5ZRlJWOFRvR3RsS1BOLURXdXdRYVpkY3RIMXRpZWFfVEhBNlRxdy1MbUVpNzdnVnhCTXpWOWx3QU5oRDFrQl91dnNId3kybEdBSVpoQlc2SzdnX1d5ek9qRzJreEJCM0xwcjlES3dFbWZEWmRjeXUtWXlMMnZUQmpuSFNFWWlB?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-09T22:49:58+00:00
+
+## Apple expands in South Lake Union with major sublease deal - The Business Journals
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMk5aNjBCcnotTEV4S2kxNWxtdGtxTjZTWmMzZ3ZvNlZsTXAxTHFYc1VZOVVreG0yWTdIbnBNWm9Dc29qT0doNXFQSVIzWUlYV2ZNY2RjUXhHVkRnbXBXNi12eWNtZ3lMclZmaGhSeERIcGpYbXlQNFhmcTZ1MVhzaUdkV3dfRnI2c1Y5d0R1eGJBY1ctUUJRODRHdDdTamNaazJpRzVPZjZaUQ?oc=5
+- **Source:** The Business Journals
+- **Published:** 2026-12-09T22:45:00+00:00
+
+## Less Than 2 Weeks Left to Claim Your Part of Apple's $250 Million Siri AI Settlement - PCMag UK
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblFLY2ZYcnp4aWYtOE1PQUszVk92dWxNSW5BV29oMmZOeXZxaVQ5TjFDRHlybUo0QjNTLURJM2hBbEhNMzlzTDEySW5OQUV2dkoxdG9ZSEZuYU9uVmN5RUgyZUwtbUVvTUk4cHZ0NktqcEVUY2dUcnVfczhNZmU5aUJ0a0JROFFMdFZQU1cwQnlIVFdhVmJSRC1qa0FCY195SlJZQlRxbEoyYzhGVmI1TnJfTktVaTIy?oc=5
+- **Source:** PCMag UK
+- **Published:** 2026-12-09T22:36:24+00:00
+
+## Sneaky Sasquatch Holiday Update Adds New Imaginary Friends on December 15 - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTE1jYk84QXBXUXVCbWdMWGthUVphSXBRMVFXT1RsQ1VtdWE0TEZTejQyN3hxQmlyWnQ0V2NoSUZ5WmFhSGR0bnpMaEhqM2JyUkZ6aTlWaXhlQS1CYTAxLTNmRUR6MUdsekdCM3NrV2JncUt5S1F50gF6QVVfeXFMUDB3SzFRdVVINXZjaENMb244T3RrMy03WDhwUzNORWlrc1NDdnMtcTNuY01NYU1PU0loWmlXT2JMRlFOdGkyMHp2WklvSThGQ3JvTGdMV2ExTW9NYmdJUHV1bWVEZHJqSzBmM184UmgyOW94TmNJSFBTb3c?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-09T22:16:30+00:00
+
+## Verizon Communications Inc. stock underperforms Wednesday when compared to competitors - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUmM2clFkNFhJcVQ4ZzRVMU5VWkk1Vy1SRjRrXzVSYkxrMVo0cVg4Y1hHWjMwbExWanM5Wi1YMEYzSEhfaWUzMzBlOE9QeHhhTTllZUJ6S3hVM3BEV0t0Ym5uNlNtck9PNGlWdktJck5KVWNmUUc3ZDFjT2RSbVFFcmFpZktYMkNqWHNoVXcwdmZ2cWVneUE2cm8wRDU4d1VISHA1UjBTNjV5SXVPWkl6R0J6MUdSZ1g5Y1BxZGRJUC1VMGFQN1FSckk0VkNrcy13bGFSc2NiMG5xMG52TFE?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-09T21:34:00+00:00
+
+## Apple, Texas Reach Deal to End iCloud, iTunes Sales Tax Case - Bloomberg Tax
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1RMV1NFYWlRRmtFNnZuQlNkV1BPNDNuVzA5d2p0blpjbFlkWE1acDFkbHQ4ak9DNkZYV20wVG53LS0taldEZ2xReVZXYjNFNHdzUTNoaV9XaUFqNTdoaDY1T0VxOEFGbFRVUGFzS1JxaHRseWhPSUVuM3FYVUxjTkxod0JrZ2h3c3NPaUgyTTBybHhsZVQxOXd4TVRoWGc0UkxlempkcEU3cXhhOGc?oc=5
+- **Source:** Bloomberg Tax
+- **Published:** 2026-12-09T21:17:00+00:00
+
+## Apple Rose Nearly 30% in 2026. Can It Repeat in 2027? (Dec 9, 2026) - www.sharewise.com
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxOYjJuUHlWUHJZa3hWS1RZUEVnSENySjBLbC1wYmNrbVFpS2hMcFA3d1RjV3E1MGItdkRYcTM1QVNZbk5IZkN6QmxsQzlpLXpJVjV5OXpKLTAtV0phM09yN2FINmtxVDI2V0NpY2lKbDU2U2JUenJiQXlma0g4Vjg0T3hENUNQdWk4QTFzTUxKdGpjN1Fqb1hCb0V4RTZjZ2QtaDBieXZ0aEg1akIzVE9fNDJHdHZVZnFybWlHTG9n?oc=5
+- **Source:** www.sharewise.com
+- **Published:** 2026-12-09T19:05:01+00:00
 
 ## Apple (NASDAQ:AAPL) Sets Records And Signals Its Biggest Quarter Ever Is Coming - Kalkine Media
 
@@ -243,63 +303,3 @@ _Last updated: 2026-12-09T17:41:32.327707+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOa041Mk84NG1Zc1l5WWtWR3p5ZXFLUlBNNUtvLXRINHNvQll1djVNYzNyNGtITjRSVTNwQWx6cEZySGZtQ2VVcWtGMVZoZlBxZWJTVUJueWhiajd0SHY0NHNSclpIZTI2elNyTk9TU2kwVkV0VVVoUU5tY0FlcnIwX3d5d3hoNUxMRm83M3p2TTI0ZmEzcWxsTUVZbmVWZG9o?oc=5
 - **Source:** TradingView
 - **Published:** 2026-12-08T19:14:56+00:00
-
-## Apple Watch AI Privacy Faces New Scrutiny in New Hampshire - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQQWFTaEFQdjh0Z0JDeWRqY2h4Sk9paHFuQ2M2TkpGbXlDVlpMaElRaXJGUnA5T0V3WWhRWXBCQUpndzJHbGFjcDBoSG1qWVA1R3ViNi14RG1Wa2xIWkRrZWdMOWlBVWfSAWxBVV95cUxPeFJya0hTTXFzNnAzMWoyNGhlVnlONEhxN2lBbmN5OXB1UXRjMDl1YmtXUmFMclVBTWQwYXRuVU44WkRRNGg3czJYQmtJUGVVeUh0SmtaX0NHMmJEOS01Qkk4dDVCQ0lTZHFiLUs?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-08T18:27:22+00:00
-
-## Do I qualify for Apple's $250 million Siri settlement? iPhone 15 Pro and 16 buyers have until December 21 - Nacionale
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxObnpmMGZOMmk0U3luTEtPRmpDQTlOU2lxSWJKZmVBWUNNbVZuX2NCOF9LNG9nRzMycnE0eUU2REhzdW1vbzlKM3I0cnlYMzMzWUdGOC1RNVRWaVN1TGd0M3puU3dtQ21JdHBHU1pmRDJvM19IU3hoTHlwYThZZUNLa0tPU0pqR3EyLTRmUzByY3pXbG1YbEhsblVpMTItS0lyNThXblJVbnZYMGpSVkhPZGhCOVZEX2pjRFd3?oc=5
-- **Source:** Nacionale
-- **Published:** 2026-12-08T18:22:39+00:00
-
-## Apple could owe iPhone owners up to $95. Here's how to claim it by Dec. 21. - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd0pXQmN6emJHOTZENTdtWE9pc25ZRUdRdXBHNkZ0Ry1iRFFWRmdWSlg0Y3hFdmVXN1FYYkpEME5EUkNrQklvZVJiLXo5WE41Z3N2MERaU0lBTmxCVjhjb29OSGZFalVSLW9oU0xHblRUaUxCaXFIMzB3NXhMdWhQNXE4a1VsWDdsdGRVaVlDbkRPYUxEV1NIbmotU1cwYWN5a0J3bEY5WFE2YjZoaGpnUkpNdUlJdHpyWTI0Um4tc1lQZGZXUlBEZ1o4V2dGTVhxQndPamVrTmVna25G?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-08T18:19:03+00:00
-
-## Apple App Store saw 7% revenue growth in November, UBS says (AAPL:NASDAQ) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE1jWmpjSFY3bTN4UktmZEFYejI0Y2JDVGx5NXVhUVJMUVpEa01hQWdIaTd1UVh3elBvaGNKYy1NazAybzFEWWEwZE5KVDlSNk5kSVJMLTdIOWlVUGNhNnZoYkpscVZ6dDNRdGZwZ2VOWEIyV2xNSUpRQ0R4d3VJcU1BVTc4RDdNS3JjM1pJb2tWSEFKTk9sS0ZNUQ?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-08T17:07:44+00:00
-
-## Some Bitcoin Investors Are Refusing to Sell Despite Massive Losses. Has Conviction Gone Too Far? - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeW9QdjhrNEpSaV90eUNjU2RPbWxTclJ5cDlSbjlTano1eFcwRFR5NENnSUtQdWlDZXBwbjh2Q2VtVnByUjhNOUlFRmlLV1VPRWduSl95dzN2UjRTTGE0Z0pibGIxSjZJUy1nNmIwbUF3SC11aTN0c2otMFNEb1R2OVZrX19xNjUzbUNYakhVZWl3WHdXYVlFSUIxVlNsTUZUN2I5Nl80RnhiVkt6QzFlVmN0ZEZpT3Z6eXFjdndkYW43dWVWbEZMSFRReFNnNFpPQWJVTlgtWlpYU2FRWVE2SmdjNENoLVpBaVh1NA?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-08T16:51:11+00:00
-
-## Here's How Much $1,000 Invested In Apple 10 Years Ago Would Be Worth Today - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxONmw1dG5Kakx5WUZiSFAwbU9fT1JfLWtyLUxYZF9CN2VtQ1pfektIazZoMmdObE9oVXVsUDB6Rm9wa2VPY2ZRQ1lwcUFqYUhUNzVPY2c1b0lIR05DMGEwXzgwQjdHY0htMmpwQkZhZWZHdlRvbUdqckVsRlVTWXcyTlhQUlh0QXlVVGlMWGF0NVR5THpmQmswT1Vlb1lHWExwbUUwOWxyWVA1RUZXdFh5MVc2ZHBXaFU?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-08T16:40:14+00:00
-
-## Apple Inc. : UBS reiterates its Neutral rating - marketscreener.com
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOVmlRMVhnT1FNd3k2UXZLV3h6QjFmX3oybGdQQ0ZrYnZMWVVjRUhZY21ZMkh6cE9EMUlBTHAzZXNmazJvUUVrVnhYTWJpLUpKSEM4MXZHS1U1cUhjUy1UTGYzSEN6em54djdQMUdDNF9CM093QjdyYkIxdU9MWHFBb3gxdlQ0bTlUajRFaVhUVU11TGpKNFR1bWVLNmQ?oc=5
-- **Source:** marketscreener.com
-- **Published:** 2026-12-08T16:31:31+00:00
-
-## Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch - Apple
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNSFd0cW9Mcm1aRlhHTkttbjBwNXUyTW1kSURwVTFJdDhzcVVwZlMySktDWF9CRE5TUzYtQTFsRmpUWDU4QWgydEFreFlfVkI3RnphNnFZc2hWYnRRSXpEWkdZa1U0Q1dWWXkyWU8wb2hlN0JMLXVIOExaLWE2ZjFpU1pvMmxkV2FoRWU2djN3SkQ2bG5OUWxPQ0VPS1J3ZldzdDUteG44Y09vQWpkdzJmTw?oc=5
-- **Source:** Apple
-- **Published:** 2026-12-08T16:05:58+00:00
-
-## Apple and OpenAI Are Suing Each Other-and Investors May Soon Have to Pick a Side - NewsBreak: Local News & Alerts
-
-- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3FKcEszVmJjd2hnWWQwM1l4Q25lQU52R0dfczljMktKMHN5TjVhcnVWQWpISFRwR19XYjExSk5BWkhGTldtTEpBemljWHo5OGdGT2JlNE5IeVBJWHlHTkpWNm9mM05vaU5TT0ZjOW5hMXJOWkFaQkJkTU52MktTUVN0eDFzUllMbHJ1bURySW43a1JMaFp6Sk90eUtLM0VRMTh0UmZ6MGxjUFB4TGxRS3FiWTNHMEVLNU9qUDBwMXlMSlVIcjJwMnZ5Z2tEZlNUZXVlbVdaQnI?oc=5
-- **Source:** NewsBreak: Local News & Alerts
-- **Published:** 2026-12-08T16:05:56+00:00
-
-## Apple (AAPL) Stock Valuation: Is the Tech Giant Modestly Overvalued? - GuruFocus
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVJuazAtYm0tLWRxcHBaLXZTeDBuODJkMFFhQWFFYjBQSzNrRlN2OFg1RmxkZVNGWDl5NkhLS0dwWmY0RjBoM3pmS01xODZ0a281WHBiQzVyREN0ZUVWZWtpbVVGaHhkcUw1TG5LVWhzWjRiRGo0ZlR0VFBvcEJycXViM2V5WUJMb2FOWUw0QVQ1eEpDQ3FGdjl6VERqMFFpR05BNWlB?oc=5
-- **Source:** GuruFocus
-- **Published:** 2026-12-08T15:40:39+00:00
