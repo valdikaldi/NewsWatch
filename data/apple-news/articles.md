@@ -1,8 +1,176 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-11T20:31:48.423041+00:00 · 50 articles_
+_Last updated: 2026-12-12T11:43:58.842838+00:00 · 50 articles_
 
 ---
+
+## Apple stock: Germany deals accompany a softer Xetra week - ad-hoc-news.de
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxQSl9BM0ZqUzBYZUN1QVBGdGtYS3Nac1dCWkZiNWlvNXFvRWZSNm12TUY0Z3VIVGVaT3BJS1YzNXNCbVdJbWFvaGxJcGF1WFYyTmc1andsbExFUlBqc0hmaUpaNjZIM3hJUC05NmFMRGtXTUlNRm8xckdhUThHZFo4ZHozejRQSFdacFJnQXBER2wzTVh0bUJmWlVfajZoSUtJbWxJZEdBQzBpUUVQZjRwMHhDNU0yUVJIclE?oc=5
+- **Source:** ad-hoc-news.de
+- **Published:** 2026-12-12T09:51:49+00:00
+
+## CTOR Stock News Today: Latest Updates & Live Price - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE45d0xiTndWMnRNdGNVcEJLcE9NSF8yTkRWaXNqM3BWVmV0ZjF0azRoZS13MWZTZFNZOXZRVzFkdGdTNEd0aHRsNDRRcU52Zw?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T09:05:35+00:00
+
+## MPWR Stock News Today: Latest Updates & Live Price - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xd01FUXBZb0w2bjZtX0xYVHVCZ1pjNWp5aWxGOEwzNUZkQVhVQlNCNWFveUJvN1NITlFidkRhQjNhSEFCaW1CWFdHODdZUQ?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T09:03:31+00:00
+
+## ULCC Stock News Today: Latest Updates & Live Price - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yU2xwdjlRSG5ZU29jYk5WMHdVbTJUX255bHBOc0F4LTl6OENNcTFPanVnUmE4RnY5WkFIQmYzbDNSN1JmSkQyQnUybnhIZw?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T09:03:31+00:00
+
+## LOBO Stock News Today: Latest Updates & Live Price - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CNWtJc1pYNDZmSDFOMUNVMEY3Y2FqdVg3ZGk2d1d5UHktMTlMZGdwN3pWeU1LYTdQeHYtdlpSM3puR2lPRFB0WnBCYVVCZw?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T09:03:30+00:00
+
+## JUNS Stock News Today: Latest Updates & Live Price - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CazEzSVJDZjBCTnF5N0tYU3dDN1BSTFFnWV9EU3h3WGdpR3h0WEk5WlFQUF8wNWo3aEMyanM4a3p3dXE0RHhYaHQzbmNRUQ?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T09:01:33+00:00
+
+## NFE Stock News Today: Latest Updates & Live Price - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wWXFSTDlnR3dDOWpEeFBwb21BQWxBMnBPUlpsblhkNDNvYmVpMHpzeGE0d21vWXh3YUsxZVFBOUN1UEhUT1g3X0I5Q28?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T09:01:32+00:00
+
+## FBLG Stock News Today: Latest Updates & Live Price - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wYjBXNUJGU3JrdU9JVjBoQ0ZPaUZGWUJhQ1ZiYWpwalFVek5NWWU5X2FFSWFDeVJjaU4zYy1yNVBndEhsWGtlb3lDZzhhQQ?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T09:01:30+00:00
+
+## TRNR Stock News Today: Latest Updates & Live Price - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YdnA4OG9Hb1lsMkNCd0lOUWxndl8wMVJSRkFzeExlQkpsblhSMmR5VHkwc21NZE8taWxzZjJKdmJFekRQWDUtMkJPa2FhUQ?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T09:01:30+00:00
+
+## CETX Stock News Today: Latest Updates & Live Price - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wOXlMVGlmTjJZeU5IaDZzOFRyNGY5dWxxQ0lqa0h3SDE5QVptS056NElQcmtOeUJ3YjBodWY1NS03alY1SGk3LUN5bXhWdw?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T09:01:30+00:00
+
+## IFF Stock News Today: Latest Updates & Live Price - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrczltSlpxRElqS0xUR05Ub3F2ODAxQXNObVVkVlZlN1RsVkVObERpRW1SNDR5MEtINzFtVklsTF9ISV9FcG1YVU54R3Q?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T09:01:29+00:00
+
+## Apple Inc. (AAPL) - Yahoo! Finance Canada
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxObWZLXzNuTWtPdXYtVGdMY1RyR3I4Y0N4dXQ3QXBoanRLc1FPTWl6NC1zbHJGQVhQcVBYLTV2OFE1RzRHdk5ONi1iVHk2NVl5VEhBSmhFelB4RFJuQTNTWjhFUFBNMko2c1ZCUVRuYVVGbzBSUzdBZ0kwYXFmUWlLYjBRNW03YzZEQ1N6VnJ5ZDhPZw?oc=5
+- **Source:** Yahoo! Finance Canada
+- **Published:** 2026-12-12T08:39:04+00:00
+
+## Scaramucci Says Bitcoin and Ethereum Could Beat Traditional Finance on Security - Apple (NASDAQ:AAPL) - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEVHVU5QZE8xakkyblkzaXJnVmFpUTRsMS1JZkJLeFpzU2xncG16RmJrWVFtNlVJVy1xWUxGT1hLZHVsOFJUeTVCbGdIOGh3a25HRm5sbGV6SVlaRUtFYWJpUHk2RDRKbV9MN0FtaUFUaDc5WmlKQ3ppMnVpaDA4SU1zT0FHckx6bGZXWWxvWHExUTYtaGMtOGhzQVpEUzJnYVEtVzZtbUlPUQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-12T08:26:23+00:00
+
+## OpenAI Reportedly Delays Jony Ive's Mystery AI Device Reveal To 2027 — Sam Altman Says ‘Please Let Us Just Surprise You’ - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAJBVV95cUxQM2Izb0M3Y1ljcVdxaUNNOWtJNEFhTGhTQTNDNmt2UlhHQkcySXEzTDBPdWdhM0tVNXBGTjNueFk2RElqZnJTTjQxWU9Gd0VmbEZJNUVLWGNwdEg5QXJKbGxUSEhNSlRBbngxcHVfMjJ5d2kzR096WGtHYUliT1Bhb3cyVFZtTUo2N05tNUhlbU93ZFJidXNpbDRxLVlnd0dpMk9pZEI4M1ZZemJrZ2pJVm1jdC1PTFRZTHdLMXBvTUVxemI4TjZHX0xfNDNlZGgzbndIY3AyYUlMMExLS0hMOEdxRUt3SU1Ga3hyVEIzQ2UtaEc3UDJFcVVWNXdIczRfYXVpYXNRWUk?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-12T08:16:36+00:00
+
+## Popular AI agent Instinct expands from iMessage to Android and own app - The Economic Times
+
+- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTWdwaWVFNDJ0MDUxejZoWWppdnJ0alNTdm1VZDk2Y1VqWWMyREZKRldIcmRCMW9FWll4dTJYczZwTVhHMTBpWUJZZGpzMjhNQ0daaTlvX3ZhN2tTcVRRMUpqV2xWNjhfT01KM1dNbFZmX2p0eWxLZmZZRERaVmRNdS1YNTFQQWVieEVXWWxEWm03M0VHWThaZXdob244UXZqaU1ZZVJpcGt6bnlHSjhrM3J1OElhWDd5UEhDZFpaSTZhVmtqN0tzRVZ5UXdkc19MUVYtQdIB2gFBVV95cUxQOEF5WUZYVzBoeVB4ajNLWE9lcXFEZklLbklzVDk4LVdiY3ZlMTJSRF90SWZ4U2ZPNjRFZjhhYkNEai1NZG9sMGxERDVOdktybjJESEJhWGREOHU5cF9UdzF3dGxjU0ZkTmRTMzIzV1kxaXJxWllIZU9sYTl4Ti1wYnFlZVhjVS00dHFwRTdQOHBpQ2Q5dUZYa2hmVVVTWEVjSFU5U2I4QVRyUDh2VWJnS0VNVHlDMzBJTEpGb3Q4NXZ5TTZJZUowQzZ1QWtpLXBCbWs0NXhMQU9RUQ?oc=5
+- **Source:** The Economic Times
+- **Published:** 2026-12-12T06:29:52+00:00
+
+## Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMitgJBVV95cUxQWjhLMFFIbXRkQUhyd0FPUnBhT1E2ekdibmZTNWxWcEYydlFLem45MlVmanZQeDBzLU5KVE84MHF3M0lFX1FEa1ZBUFFSN29QU1Fja1M2bkRqY1dzbHhraWNQQUtwZmhkeTF2RmRBQ0dJVnFSaDB6b3BDVlpyTDdxR3c4TzdtdldKSHg3NjY4U0xPZERPenhmQXAwVmhxcm5NOWc4ODFmaXF0WE9fb1ZXbTNzVDlNMXNteDB3eHpXX0FLNVc4NUxKS2dwTWpPQTh0SGtCajc1a0FlZG5pOHBxWGEyXzRoWUJ0MGU5ZEtnbW1hNFhfOUcxdS1zWUFydUFHWV9EdmdpdndzS09PUFk4S2t0Z2tWMFdMVjNUcGx6S0NzRVU3QndXSHFFbzNmTS0xM2YyNDJR?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-12T05:57:00+00:00
+
+## Why Nvidia Is Underperforming the Magnificent Seven: Is It Time to Buy the Dip on NVDA? - TradingKey
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVBamg3VTk3ZTljMC1CNTc5MWQ4OTN0QV82LXZnZFpFQTdjenpXanBTaWUyLU9jbno5OGF5eXljM01qdkpHN1M0MnRHajJoME5TbnRhOHBVY0FJd1R5UjUwYkozWFBZVkZsSjVTbWUySWt5T0VlRDFDaHJsbTFYZF9oUVIxMkFGcUk0ajcxYjNtUXFLai0yUkRET3dTNUpQYnhtQm1IVGdWckxGY2lWWlFGQnpwbWwwVVBmYU5R?oc=5
+- **Source:** TradingKey
+- **Published:** 2026-12-12T05:47:04+00:00
+
+## Remote Clark County Customer Support Worker Files Federal Disability Discrimination Lawsuit Against Apple in Las Vegas - Nevada Globe
+
+- **URL:** https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUEhEbkc0VDd0Zlc3TVJkRTlYUlpyUERncTdiTUpDRHRXNS1RUlNsX1hkRk1nUVBGZ0p4NFMyXzVqNWZZU2RLclNDVy02YjNuV1hzNURLYjh6UDU4bWlDRldRTjh1MzBvSWZyZUVySU9HUEQ3YjdYWWtXNDdrZE5VbmtOTVE1a2daaGVIVzNRRmJkSkRreFk1d19EWTlnaWgzSnhsNGJVbHl6bnk5TUswUGJBYWREM0JxM1oxN1h3RzNndW1xTWhWS245Y0NYaHEwV3lIamgzQ016WVdaeFFsXy1HTWZjQXpzUWtF?oc=5
+- **Source:** Nevada Globe
+- **Published:** 2026-12-11T22:52:45+00:00
+
+## Snap Inc. stock outperforms competitors on strong trading day - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVzdnbXhjSy1sbHd0cklSSnp2dFA1bklJeEJoY1RWWUszN1Q5V1FsZGowLThMWHp3OXl1ekdZZ3NJQmt2cnEtbTZwNDNnODFkSUR4Zmh3TGc0SWZnbHZsdm9OcGZWcXl4ZE55dFlaclBPdFFmOFNyNTdtYXl4dmpoaGk0cUhxM3dxRHBCN3Y0UktMcHpHaEg3MUd0ZzFMSHYwODZWVDBRQjBnMGg0M3dzdFE3YmlHNzZPMkduV3UyWDU5TUR1RkZ5N1dSTDR3Z1MycDhSbQ?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-11T22:29:00+00:00
+
+## Tesla Futures Margins - CME Group
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFB5TVIwaXh0dC1DcURnNnZGbjFuSFgxVDNjOVBCOTQ5MHM5YUJvU09YVU5fSEd5Umo4cmZWUjNwSG9OUjlKZnpBRDdHLWRyRm5NVElmLUhlVGFDZHVvSUhpbDZ2VXEwZ2VQTVZRbUtHQ3B3YVhaWUl6dlRUYXdyZw?oc=5
+- **Source:** CME Group
+- **Published:** 2026-12-11T22:06:54+00:00
+
+## Best Buy Co. Inc. stock underperforms Friday when compared to competitors - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2EzRHhYYWlJVmNTUWwyUHVmS2hER1dhSzNqTnZ4azQ2WG9rRUJwWTM0OTRnVVBQOEktRzBaWUNEckY0Y1NrQ21heDlHRXB0ZHpZdTFSWk92VUdFUUxGaWk5VXE5ZTN3dU45b1JnWVhwbEhxcG1jMUZ4TjV6c3F2b3VORUhOc1kwenhUblVXMElIYS12Mk9mM3dqV1ZFeXpwajhBRzVibmozdlVFc1BNVjNVQm55T1VPQzdGak5SaEJ0bXFpcFJ5ZU5QV1N6bkUwWHNJNVdUUjJIU1psMS11b1pjQQ?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-11T22:06:00+00:00
+
+## HP Inc. stock underperforms Friday when compared to competitors - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczZRdHpVdjdTV3ZZQzVyLUhUaDRiSnE2UXB5RjVuNTJET3R4enp4U2VYWTV5d3ZqYmlKTW5FU1RWN1ZiaWczNDJxTGRCZUpkYkN0WEdfemRhQ2QxZHM1OXRzTHpKU0d0dldZMnp2ZU1mS2xzZzI1VV9ISkEycEFXMFVrd3lHZWJLZ3cxc1IyZXBEOXlhdDFodzQyM3J6U211eHNnaVhhZDNsaGxWNDkyQzFsMURpbndwbmdxODk5Q0wtSlBOekJZQnpUaDl1WHdXdWpJSVh2MA?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-11T22:00:00+00:00
+
+## Adobe Inc. stock outperforms competitors on strong trading day - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1p0bkFQdUZXUTh4am9pclZiZkJNLUhpcDhMbk9obmxzSlJ0d3RNaDJZbGlZWWk2c1M5a3RWU2JsMWVUdVdla0FDTkRJYVl5dWdWanhoOVJmOEQxWlhPc2dzcG1yUjNDVVBWc0p2Zll1WkFFYkJOQk9sbUNPa2FuVlRMY2JRUlJ6MC10RFpCMjNlODVpZWlzZm4wdzU4YXhhaENaQ0h0aDhaME81MF9pS2V5TzJSU0tuU1Q1Wk5n?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-11T21:43:00+00:00
+
+## ServiceNow Inc Stock (NOW) Closed Down by 5.50% on Dec 11: What Signal Does It Send? - TradingKey
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxPUC1YdEkxdXFYTzJWSXUtUWo4MGxmUW9pSVJhdWhvYUtxSUJyQk80R20zT3VyX1o2U1VlVWwtSnAzaUtGNGI5b09ZRTdvLWRmdG1QbDV5ZGFoY0gxM0ZBZjVRd3ZOUWV0XzgxdXRlbnVRdkw4TmljczZ5eERXQnlzSFQ3MGg5MS1sSlE?oc=5
+- **Source:** TradingKey
+- **Published:** 2026-12-11T21:15:41+00:00
+
+## Apple (NASDAQ:AAPL) Stumbles As Hot Inflation And A Fed Hike Rattle Big Tech - Kalkine Media
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnhTN0dNTjlFY0FHTk05WE1aa1gyc3lNb2J5Z3pHem96Vmd1eXJGOUk2ODFybk5qcjVCTWJfRzhhNzdWQzhkYmpSbXJtYWhtY2tzbHl1S2s3Y3lydTBhaVY0NzBRM0ZKV0E1OEQtY04wVy1EaE9Eem5feE5zWmN4ZjRiWHVjbl9lQ1IxcVBzZmlfbzY0MFA4NG5Fb1dGVzBZc2MyaGIza3pWWDdlVVI4Z3U0azlIU05Q?oc=5
+- **Source:** Kalkine Media
+- **Published:** 2026-12-11T21:14:00+00:00
+
+## Remove Unwanted Calendar Subscriptions on iPhone: Simple Steps - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxNTm5fZDh5ejl3bGZIUU5OcHZqMW1yOGVwNXExZHNjdnZzYmZRNjZCc3NrdlRvS3BfbzRmM3JrMzczN19aVzZ0bGJ1OVRVODhPTmxiZF90bkZWZC1tNV9zR2Jyd29oRFN2a2x4ejJpb1l0XzFOR3VMX3pvSTNLZ0RCWdIBhgFBVV95cUxNZzR0cXRrMWFibjJjZ1g3eHJpcEs0aW0wcWRROWNxX1lPUVlJa0R4RmY0dE84V2JMYkxYX3JfX3RrTFI2MURCV3lnbkNVN0ZtaUNxQ085b1I5X3NqSEFFdXRjNEpWUDI2cGpVR2VLRGk2dmdNUHZpcWF2aUlzd1R4M2NvQWk1QQ?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-11T21:11:05+00:00
+
+## On-device AI fuels enterprise demand in China - Borneo Bulletin
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPdkFJd1NNZ1NJR2psVjc3MXJQY0lhQUJScHA4bGp6Zmp2d25QcktLbHVCMWlOWGJwLURXNklFYkU5TldCM3o2NEtGQXQ2T3c0b1dsMnpzWXkyWFhoN2J4cVRpQURIYmpuUXNMSWhPVW9tXzBaNzVvdUVrNWk0cGRkNVF3?oc=5
+- **Source:** Borneo Bulletin
+- **Published:** 2026-12-11T21:01:55+00:00
+
+## Should You Buy Apple (AAPL) Stock? - US News Money
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNbkY4S2dVYkpvWVdKcUlmS0NTYWhJQ1U5dzhwNFgzNldHYTBnMjVyYUhOOENBTFBLUEMtUHBtU2ptYUFJOEN2VjFVaFMyRFYwQmhoaHRGS0VKblZpM1IwTDQzTmF6TGNuNkZqd1dIZXZWUENNc3pCaE5VbkFhcXJiUk81MHl2WnZyUm9RaA?oc=5
+- **Source:** US News Money
+- **Published:** 2026-12-11T20:40:34+00:00
 
 ## Apple AirTags are finally back in stock and on sale at Amazon - USA Today
 
@@ -135,171 +303,3 @@ _Last updated: 2026-12-11T20:31:48.423041+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTGdGTERnOWkzZk93SUtueklwVlh2ZFNHWGJqYnRJSmw4VjhHUkRpTHIxRVFrOHhiR3JDaW96VWFBTVNKT3JMajdURlpzTEc2bXMydUctTzR2VU5kSWY1RXpVQWtpdS0tR2hSSm5XT2diV1duUUw5WXNPeVQ3NzgxRF9PMmtSZDNQZXEzR2tkbUpYZVR5YWhfSnFsNUhQTzlCcnl3TXdORHAxcGRIWWdQSnI1dDIxREpMSkdkdDlUbXJRaFE?oc=5
 - **Source:** Investing.com India
 - **Published:** 2026-12-11T07:38:33+00:00
-
-## Apple Inc. (0R2V.IL) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SaW9ZUzNaOUZLMVJReTlleDBZbVN4akpqNm1pNERNNXV1OUkyV0RUZ0otYXFMRl94VjdrNXM2aXVXczE5UmVNcUtvRGRhckM0MzJ4bWtINmVzM09KczFKTFVaRVYtUQ?oc=5
-- **Source:** Yahoo! Finance Canada
-- **Published:** 2026-12-11T05:15:24+00:00
-
-## Apple opens its research lab in France... an exceptional experience using an iPhone beyond Earth's borders - صوت الإمارات
-
-- **URL:** https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOWU0Q0k3a1FfRTRtLVpBa1BVazB1NTFPdHgwVURfaTlac3pPa0s2VGEwaVk2OFdxSjFVc1FwVzV3bGZtY2Z5OFJwUFA4V0lfeGJkNm8zck1GQ2lNSnFMNHpEdHhhN0xoVnVJM0UyQXNqQnZZQUNiMXpyRWJ4R1haZEFlZEdxR0xtR2lMaWxOQmFGTm1tMUVPMzh4UldMZ296V2pOTFpKMlQ5ZWZfRmpHRjJGS1NpWkF3LU5td0cxeVdHMjNJTXRMUXNNVHJ5OEJYWk1rU1F0VmhxZWVXNlNrNEh0LWNBVllMLVpOc05fR18wQUlaMjVSWk9n?oc=5
-- **Source:** صوت الإمارات
-- **Published:** 2026-12-11T04:26:43+00:00
-
-## Apple (AAPL) Insider Sale: SVP, General Counsel and Government Affairs Jennifer Newstead Sells 2,398 Shares - GuruFocus
-
-- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOUloWE5jeVd2Mk9ETmRaS1U5dmVPbVVzTG1tQkM5VG9tcXlfVTNTaXltRzI5THpmcDA0TFJMTVpCT1ZBeFZZYks3YnlReVJJaWtubGIySmdqX2pZc2lXSHFOZXVHOGVzX2hGYWdrQjRRUl96TFFEb1h2aGJvTlMtNUxIblE3WTlsN05lNGtFN1FQQlZ3QVRWSkZ2dDdaZ2R3Y04yYmx4QlltT19CWnNVclFENU16djRUbzRHZFVLb19QMW9oWXRxRUpwSkRJd0JITU14d0xMYUs?oc=5
-- **Source:** GuruFocus
-- **Published:** 2026-12-11T02:04:54+00:00
-
-## On-device AI to woo more buyers, boost PC makers - China Daily
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE00NUhnWHRPUkprS3RPZnhVWmxPTVEtSUUwY2I4MHNtTl9ISDNETDNoNV8zeVY3R2R5cF8ySzNGVEhkS2prZEFRd3pIZVptN0dlRFlVODBSV0ttWmpRM2g2WDJIZk12ZUJ4QU9wUFJ4WFo4d1UxVUdhZ0NVQmhZUQ?oc=5
-- **Source:** China Daily
-- **Published:** 2026-12-11T01:57:45+00:00
-
-## AI Coding Tools Could Fuel 6.7 Million New Mobile Apps in 2027, Sensor Tower Predicts - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVb0VDNlJDRnl0YkdtM1NVOFUxY18yMmRrYXhHTEFFeTRRMGlycVlNVFVSS3BELXRIZEhubVBsTFltTHZ4WHUzLTc0dVF3T0JPaTZTT3h0TGY2WUN6cm9KUjVmWDlmcl9M0gFuQVVfeXFMT3pDQjR2cEt0enlGSTU5eE1IZjFMTFpQZm9rWnhJTmVwcC1BbV9zQS1SOXFJNEg5LTUyTlFieHdGSFUtWi1yaWt3R05rTmtENDVnYTRYaVdSZDlwX3o3UkRDVTNQTW83MWZnOWpMTHc?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-11T01:19:32+00:00
-
-## Apple (NASDAQ:AAPL) Stock: Insider Jennifer Newstead Sells 2,398 Shares - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX1NaRXVYN3JpbGloN2VYaUIxS0pFM1NselBjU0FFdzMzUXQtZG9Qc2JPLWlxbW5yeWstR0xSUGdVX1FEcDdIeGZpYmRZZVJiNHBrUEQtdnRxeFNPQTZQLTVFUDlSSGo1dmR2LUVGVXYyWGtSWUROOHhsSnVHa2JoQmM3Skc1NkpOdnNsRmQ5dW11S0NnT2lTNmhGN0F2YU1QUXMybUh3T0h2b2pKQzdkR2tDcFNtcG4wVGpPeXhZYlU0UURKMkpiYQ?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-12-11T00:25:32+00:00
-
-## Form 4 Apple Inc: Jennifer Newstead (SVP, GC and Government Affairs) For: 8 December - Investing.com Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMW1FcVpGNEM2Y05ueFZNZ09uak44WkxBQ1NVVEo2elFnZjZMbFYzOXdMWFU2eUw2ekZaemJsVTNYeks2Q09iN0ctUU9rRnlmaWZUQm1GNnQ5MF83ZlRTV2RWNkhsZnpPaTN3RmNVNHFfcnByVTM4WkNmRERKS1hUTDFmby1sR0dYYm9Nb0p0ZjFzUmxfc0RwSzJ0Wlgya2U4TVJ1cUdibzZrRGlITXFNSmRfVG9DXzcxS0pfVDk3bVMtNXg5T2xkWXNTZU1iYzdnLTFETEVrNA?oc=5
-- **Source:** Investing.com Canada
-- **Published:** 2026-12-10T23:53:15+00:00
-
-## Apple general counsel sells $840,187 in company stock - Investing.com
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHpZQjJrNVcwRnV1aVhfYTlqYzNleHlDYm5iU3hFV3VDbGdHcmd0SGFRUm4yVzFUTjdmeGhTNTFzdG14YTZGRjN6d0ZkWXNYTXhub3BfTjJrSXVWQVpQOFFqa0RVX1Mza1ZBRXNRVjhfU3NIbWFvSmxLTENTek50NlA5SmhQcVFCTm5NcE52dHh2YTZUM3k5RXd2bzdpYXpKcDg0UHNmU0RXdUdROHNHbGxQT2JBOWM?oc=5
-- **Source:** Investing.com
-- **Published:** 2026-12-10T23:51:11+00:00
-
-## Apple General Counsel Newstead Sells 2,398 Shares - StockTitan
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPaE9ySVlNUURuTDNGRy1VOVpOVEk3MEd0NWdrQjhOaHBLMkVveXdlS2lTcVF3bU81TFJBUjJXYmVob2JHQXR3ajZkZnFjcHFyX0JOdFRuQjhLWk9QUVFhWFNDUEc5OVZPcW1LSk1DcUtfZHYwZ2VXckpwMk1RcHlPYW5LN180SWpiRTV1UDVUcnZIdmhEcXBPQUVGQklwdmpjbWtKMUJB?oc=5
-- **Source:** StockTitan
-- **Published:** 2026-12-10T23:30:55+00:00
-
-## Apple Inc (AAPL) Stock Down 3.1% but Still Overvalued -- GF Score: 93/100 - GuruFocus
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOeHRkUDdsTnVhemxFcllwTmRiTlJHZTY4WTRQNHJWblA1TjNiRm1HVDJack5VVDdGQjFKQTNLeTF2Um1NNnh4QnFPbWk5ODlzdzkzVnF3ZU8zUnJXQ0gwYjNvRWxTMlZzQzFnd205dXJoZXB4TmRTVnRaS1Y4N3RIaTFBaTBOdklmT29vNThOZmRDdDRtTFFwalFzSm5ZX0p3VTdJcHRn?oc=5
-- **Source:** GuruFocus
-- **Published:** 2026-12-10T22:31:36+00:00
-
-## Congresswoman Buys Magnificent 7 Stocks, Including Nvidia Before Jensen Huang’s Resignation - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOXZPQ1RuamQ4T01nTUpnRW9ZamhCejBybDdWVHRGR2VwR3UtTkUxWE8yY1dHYnFxUXRMcGdWOHpZMDZHVGpXdWdkclRCcVFiOUNqamZPSkNPT0xRYzlCelpDQkE1YjFEc0lUZ3oyT2s5SGhteEFHMHdjTk93VDRPakV0UXBCazRvOW95TUQ3Q3N4Y0d4Y2JDVmF2Ym0zSlI2eHhzTGpKcDdlNXp4b0hjc1VPcGpob19VLXpBbVhObDZ6bl80cDZuSDhsUHVraWswQ3pGTjYzOXU5ZGpySElGRnBhMWpNaUZ3Yk5JMTlWWWVVejFHcnVWQ29iR3A?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-10T22:13:05+00:00
-
-## Apple Inc Stock (AAPL) Closed Down by 3.08% on Dec 10: What Signal Does It Send? - TradingKey
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3hlQ2REU2cyczlUbWNRcVlqOG9YLW9KZUdKX1dOUS04MWtnR1B4VWF3V3U3QnVIRTZZNjZueFFaYVdHU2p3NHdUUHp1azFEVVprckp3ZWhNenFsTTFKVV9oanZqTnZySDBkR2RiS3U4VVlWdVRrUTlWNTRUNEtRRjl0QW9aaThHMWlz?oc=5
-- **Source:** TradingKey
-- **Published:** 2026-12-10T21:15:54+00:00
-
-## Apple Futures Margins - CME Group
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE55T3N5ZmFmU1dfUUNKUGItVXNVSHN0UF84Mmg5d0VQTkFKaHI4MjFYMC1aS3Y2b3RkWEpVYXBqUmJ0RlNlb3F6MDFCSkFKOXZCOVNWM0RwRUlhRWVhRnRSbUtub2l0LUNrb0ZMczlJb09ZaGlXMjZIVko5ay1jdw?oc=5
-- **Source:** CME Group
-- **Published:** 2026-12-10T20:30:14+00:00
-
-## Apple CEO John Ternus Emphasizes Meaningful AI - Digg
-
-- **URL:** https://news.google.com/rss/articles/CBMiREFVX3lxTFBMeEt6MmdadDlaRnRya09JbktPRFVOSUEzZm5MTEhyZF91ZjZhZUpnNm9tQjViazhueG53UEViNWdvNl9o?oc=5
-- **Source:** Digg
-- **Published:** 2026-12-10T20:27:58+00:00
-
-## Apple (NASDAQ:AAPL) Escalates Its Trade Secrets Battle With OpenAI Near A Record - Kalkine Media
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxQb1BzNWlWRFNxRThpLUdLdHNKNU1pblpZMF9TcHNiV0hacDdOc0trTlcxZXdmM3BuMDFNd0FrN3gzbFo1QnVhVXRteHVEVzlkR0d2QVFVVzN0d200ck12RG1WMVZiaEVoeUxGZUl3bmNYeldiTUdtZ0xJMktyR19mb2Exai14VFI1WXpHMGM0ME1URHRFdmNtUDRLY1lLbm9UTmFGQlpmdDVPUEEwb21SOXUzejFITHVPdzczXzZB?oc=5
-- **Source:** Kalkine Media
-- **Published:** 2026-12-10T19:19:00+00:00
-
-## An Apple payday? iPhone 15 and 16 owners could cash in — but time is running out - NBC New York
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzk0bGtEbFNvOEQ5THNDSXdvd0VJdzVUczMtQnFTMks1NEp2STlmcTJKRlRNR0dxOXVpOHZoZ2l4S3RxazVfY2diOVlTbFFYR2huZUxaMmJPRkF0bVNnN1FoVUwtT0R4TEJ4X19RZ2JCXzU0Z3VMXzJqb1FHclBHTEJWd3R3Z1NzdXJPN19ncmJoelE0TWNJbV9ZOEPSAaQBQVVfeXFMTndtcFl4VVhyY3JEMGF2MkFfcnJiZHZwVVFzb0s1dGZJTDNROS1EQU53QVVsOGo2SlRwbGYxMF9hV01DZmJqNWVJWHg5Sno0ejluaGRlNlF6a1loaXFtLU9GV0VxYXpOb05UWnJWZWs3aEtHNUZFQ3VfOXVQZDFFaGVwN2N1UldSNUxXMVBSSXRHTkU1WVFNX2dDZkZIZkpKY0dwbW0?oc=5
-- **Source:** NBC New York
-- **Published:** 2026-12-10T19:07:56+00:00
-
-## ChatGPT, Google Dominate Apple’s Most Downloaded Apps List for 2026 - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxPR1kxc01lRjMzOTRPTFdsQTRsZ2I5VE5aMy05MUh6OWRhcFgwazItank1MFZmeGExWnI0ZmZCTVFTUTVWc0VhalNhb1ZQcVB1djZZWXQ5MWR2bWRUVlhCQm9Ha01jN1k4MWR4OWZ3Z1RMcWhzdUxyNEZPYmFGeXloanNyaGt4NVpZcF9vWmhsZmhNTG1BaUhqX1cwU2F6M0tTQWZnU2tZYVhsblRtMlc5VkZRSFA3QzFUQkE?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-10T18:44:45+00:00
-
-## ChatGPT, Google Dominate Apple’s Most Downloaded Apps List for 2026 - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3N2NmZ5QkRvS1dNOGR2UUU0YWU4R2hWOFBTWDdMeS1nOEdxbEw1aGhYSHFPVzdpU0JWdW9ybUdmc0lzd3RvQ0ZiZ2o2TUpYdFgxaUxJZjJmaElQRDFERFNtTEtMejhjREJPNmEyOU9KcFoxM0RJMHBrVDlKcm1GZDNXNW5DMFRzODF0em9TYURvWlBucmJXM2lRQVpldWZXMGlLMU1icGtMS3VnYlJ5MEEtQkdqMldwNHBxQzlhRUNhcm8?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-10T18:44:45+00:00
-
-## Apple takes aim at EU’s lump-sum penalty decision in General Court appeal - Global Competition Review
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDVRZVA0cmVoWlRMeGJCMnJyUW9xbU9XZl8zc1pXLTlITm9QS1VVaVEyNnVzUWpxWms5dERDRmM0alRLd0g2aG5kVC1ZMWlCbHJlZmtfOGYyU1VEa3RhRThYbXJJcTllWkZzZnZjRWJYR0xLQWpuNExWbHM5b3hDcU40WnpHVEFmV19reXFUN3BCUlo2c245aHJUN01MVS0tdE9xUHJtZHN1T1BqMG81Y3BEbw?oc=5
-- **Source:** Global Competition Review
-- **Published:** 2026-12-10T18:07:52+00:00
-
-## Eye on BNPL: Klarna’s Rewards Program Tops 4 Million; PayPal Pay Later Arrives in Apple Pay - Digital Transactions
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZzY5VWdwaUxsRXdoTXltalFEcTRLS21fREMtYUhkVzdiNkhLSm1QX1BkMzhiMjZTSFBCU3FCVE5XRUZUZTMwSEtYeGZGckxROXVubnd3TUZHQ3dsTFA4aVBCVnJIems0WVFoWGVUbXUyNl9sUm00d3NGbjAzSGNqMEZZSFVvV0czQS1iNmVaaGQ1cEFIek9JOXRJeklRZVJvVlB6RkhJNTRNZXQ5RUp2M3Z3QzZUeFRoY09fcDZVOGM4Smc?oc=5
-- **Source:** Digital Transactions
-- **Published:** 2026-12-10T16:15:53+00:00
-
-## India Apple Store - dailyrecordnews.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdTZuUTRaWGZzRV9qbVRZX3BLNkp0T2g1SThxaDZ5am0wbXRpY0dMWWhaZnRRUnBNWUlWOTBjSm1QN0Vwakk1akw3VXFLWDhJU2dCSmlTbFIzVGVaSW4zN3FKbVAyT0ZtX1ZZa0NlakhfNldPSFl6cERZMURvZzZsT0FkUVlMMlA0d2ZkNmJKVnpuOU5GVENsWldWZU1BcHloSTNUelVfdzlHdFRUMm5HX19TUkFjSlliUEtR?oc=5
-- **Source:** dailyrecordnews.com
-- **Published:** 2026-12-10T15:41:25+00:00
-
-## Amazon.com, Inc. (AMZN) stock price, news, quote and history - Yahoo Finance UK
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FUDFQenF3VGxzbElPQUNQOWFWdmw4VkhoVlY1b1gyRVRaa2Noem9BbzJWbkt2Yi1xS0pLdWVHYTdOakpJUG5ueERzRjFQc0ZFUGc?oc=5
-- **Source:** Yahoo Finance UK
-- **Published:** 2026-12-10T15:13:58+00:00
-
-## Apple Short Interest Climbs After Q4 Earnings - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQWE0zTi1nMUVjR1lXYkw3VDJuckg5VDlQNVFfVWJZWl9sdVQtSmtFVV9sWFZpVkhnbF9WTklwWmc4YXJvWXROVkdyYTJtV0QzT1RkVXhhLUE1MVZqZ09hald0MHBtcjM5Y2g2V25hR0NhY1llRHBKcjJvT0RBRUVmZnd4WjMxVy04MjV0VVJrZDRSZ2xXLVQ0NHNxNl9sQ09ZaWRWN1lPVnZ5WVJrcEw0LQ?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-10T15:00:15+00:00
-
-## Is Your Side Hustle Killing Your Career? Scott Galloway Points to Tim Cook and Beyoncé - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaUR0Rm1IRDdQS012aG5Eb3R5ejBpbUt5dFk1c2N2dmc2emhfdEc1bFd5LWlXeWFGZEkzeU5IWG9pOVhKNGlRc1V0MHNHbkh0cGIxbWJWcmJMSWp2dTV4aFZJdXAyRUgwRUpmNlgzQjNGWDNLUDUyS1VRb2dLeHhacWhyYVllQUt5Qm1pbE04OERzeGt5aURjVzlMUGRmRDU3OFVwWFZwOGp5Z0FxeFF1N2x4Y2lpaGV5UERDa1VZSlV3X24ydWZJNzhxZTNScm5lTmZMT0x4S0oza0FxQU5uSkF6XzJqWXlXZ2lQMWlhZW0?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-10T14:45:07+00:00
-
-## Apple Grenoble Technology Center Offers a Rare Look at iPhone Sensor Development - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTE5yWnp6enVYWFZvckh5MlVZRUlIVkdRck1uQmZzVUF5YkJHajlsMUFFdFNKNng3NnlPNGd2RU1Yd2RkcDh4ZU53RXFjdmJpRzRUSTludW5Zdm1tWkRfcE9FZ29LMFBsNGY2TWhZ0gFwQVVfeXFMTXZyU1BzS19pSHh5Z3lma19XUWZrOE5VVFc5Yy0zZ1QwbHJXWDlwYy0zeGFlNHF6VGlWUl9BYTVSaXZGRTd0S3daZTR5SGpGMTNyekpaUk9reEJpSHROU3FOV2Vxd2N2dTVNVjNQNllYbg?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-10T14:00:29+00:00
-
-## Apple's data center guide covers four listed companies from Apple to Berkshire Hathaway - Mugglehead Investment Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE84eXJaUWxhcVYycktDSmphM0hqMElhNTk5R2ZxaG42VHg0c3JMRnl6WWJhdUJXRldSM25WSVlWMVNRZHdPQ2E5VGp6VjRKS2c3VTkwOQ?oc=5
-- **Source:** Mugglehead Investment Magazine
-- **Published:** 2026-12-10T13:52:06+00:00
-
-## Apple opens seventh Indian retail store in Hyderabad, Telangana - Retail Insight Network
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxONW9XUjhMMjBaTjJwOWxHT25oX2tzX2FpS3Z0bGwzeEtNd19XdzY0aDFLamlSUThYeHNFNkk2Qk5Ua0pOWHpXY3hTTW5pVFIxdVEzaER3MUZLam1uS19STEk3TzBhTUYxUFJ1eVMzaUVkamtYUWN0aHNPSE1QSjU5R0NEMkpMU3RxM2xTZw?oc=5
-- **Source:** Retail Insight Network
-- **Published:** 2026-12-10T12:49:16+00:00
-
-## Apple Is Up 29% This Year While Tech Slumps. Is It the New Coca-Cola for Long-Term Investors? - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxPSkxISy00LUkzd3FaalVDVGRnNnVLUXc2Sk5KNGtFakJrWkRRWW9KMW1HV2lZdjZ0dk9hdUFuVE9sTV9DRDFQVk8yV0dHQjRCUUswMWRqanU3WV9vY2dERS1DU1I4RV81Mm16eTZpTkxGM2N3LWhrRDRNcDRmWGpzdzN6bXJWMEZUZzJQWkdmbHdOSU0xY1AtaDhBMTZ4Tl9CanpzNDZzZWxMc3hJNTViai1DalRaTm1XaHV5R2NuUE1OYl9SY2pGbW1iM0JuSlk?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-10T12:47:00+00:00

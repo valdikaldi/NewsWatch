@@ -1,305 +1,305 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-12-11T20:31:48.946628+00:00 · 50 articles_
+_Last updated: 2026-12-12T11:44:01.015846+00:00 · 50 articles_
 
 ---
 
-## Collaboration Over Competition: Microsoft Selects Faegre Drinker as One of Four Firms for Its New IP Litigation “SuperFirm” - Faegre Drinker Biddle & Reath LLP
+## Microsoft Urges Legal Limits on Advanced AI - Briefs Finance
 
-- **URL:** https://news.google.com/rss/articles/CBMiggJBVV95cUxPVEcxcU9INTNFd1gyQzdYZWpMaV8wcFNPTUVzX3B3RmtMa3pZdWxrRW1OSUo0ZFR1LWtJWXV3QkJSd1EwbjVsRzhFU3F5WmNtVzJuNXNkcVBPTVRVWEJsaXgtTG1wSFlIRkFWNFZ6QlgzeW9CUjdxWjh1cUlLMXBub0l4aWRDUlBwLUh2aHNCbmRLaTFXTkpCMWRCNGdnejZpZkpSOXd4czFFUmcwTVdnR1c4bHdyVFlUWEtBVUFqRkdQQ0lvU1BwdVNMRGRZZHl6TG5xaVFXNkRWRW55ZUNNZC1UNmd3djlXbEE1eGl1R0c0OEpEbS1UazFQNjJMUHRYSFE?oc=5
-- **Source:** Faegre Drinker Biddle & Reath LLP
-- **Published:** 2026-12-11T20:25:21+00:00
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOS015dUxFbl9VUzVMZE9qSUtIU0VYLTNMQ3VNVkdIa09iM3hqQkhKTWxGZW9OakJYRFg4VlJQdDFDZDNzWnlZejBWUEVvUXV6T09Ldm5HVklycGRWcmxEb2dVUzNwdUxXeUtIejZJTGtxY2VDTjJRZmN1cXMwa0hrSWowYzlqOXdDUmdrYUtONFlNQQ?oc=5
+- **Source:** Briefs Finance
+- **Published:** 2026-12-12T11:30:00+00:00
 
-## Microsoft Responds to Big Walk Developer’s Xbox Boycott Call at The Game Awards - KeenGamer
+## HasanAbi Blasts Linux Fans As Microsoft Boycott Debate Gets Heated During His Latest Twitch Livestream - NDTV Sports
 
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa2JxUVhZcmdEY1lHd1cxMG00MWF4ZkMtMlM2TVdvMUlWVXJiNkRfWWNUYTdKbWZoTkt3WUItUU5zeFRkSFljTjc4cm5Tb0JUNnQtdmVKR2l6VGd6WnZOLU9SMkhEdVBoUXUyUHZRdEkwMThrUVZtZ0JUUktnajNaTUJqcWNrbWFOaTBLcWdoMDRYVmZDZ3h3QlJWUExoOE94VV9zVWFRNHpvNlA2QmpiNDVRc1pUZFRUYXdv?oc=5
-- **Source:** KeenGamer
-- **Published:** 2026-12-11T20:19:31+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZGh1V0xHel9hVTdodUs0VXBfZ2xZR1pjY0pmNHBPZUl5ZTgzSkNHd3pfcnFGYkw0dmNMQjJyNVVpNy00a25HSmNUbW14bTZVZW9GczlZQ3l0ZmRWR0xRZVpPSnRZbTdSYUVVV041ZlRiN3FtazdZc2c5bHh2ZzN6cHlEMVhtMVVwVzVXSkNIMTlfY1pPVkV4YWc1clQ4WWVHc1VaWUh2dS1wZ0QwS1BTQm5lSWN6UkVRcWdLQm90bklYVEEzb1lWMjNnaEpoVExjOUVqa1VqRXhyTFZaOC0zSllqMGhVdw?oc=5
+- **Source:** NDTV Sports
+- **Published:** 2026-12-12T11:19:15+00:00
 
-## Microsoft Responds to Big Walk Creators’ Xbox Boycott: “We Take Human Rights Seriously” - MP1st
+## Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements - Phoronix
 
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcFFFX3lUVHM5VjJ3NmYyRDJ6TnBWVEhORTVkSk9MdExkbklZRlJGZ2pPbWRqRUUtcjlmOXRBSkZacmpoOEhONVMweWhEQ2JDelNRUlp5Q1JpOTFBQjlzUlR3dWFnbG5Vd1RydW1aOGpxeTlLWHI0MFRhSXJsQW1qSHYzWnFqWExhcVJrM2I5OGNNbWN5dUp6MnpoSVBCSVllcHBVUUQ0ZjMwUQ?oc=5
-- **Source:** MP1st
-- **Published:** 2026-12-11T20:06:41+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzdHNIeU1HMk9PQUt3YkdHb08weG44cXFsUUVnMlVKRU8wYld1TkNCS3hrZWZiMHFORFFhS2dBaUxGNXJoeEtsaVRvdG5uY3pOY2lBQ2YzaUVULUd3VkhQNGNCTWc?oc=5
+- **Source:** Phoronix
+- **Published:** 2026-12-12T10:52:00+00:00
 
-## Microsoft raises urgent alarm for AI safety and strict oversight, says it’s slipping beyond our control - Yahoo
+## Microsoft issues emergency security update as hackers exploit critical Windows server flaw - varindia
 
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3pIZlpzNW9JcGhnWGF4b2pnSjdhcTF0OXROYXJvSVB2aGdxTmVkZ05tN1lBXzROcVJtS09ncGptWjZFVV9iTWFncjVfSnVmZExRRVllLWdMZ1hzU29KRVJRZDMzM0ljRWtGWUtGcHZXd21UeGt2cXJxMUZPY0s5SlR5T2NuUXVRdUk4Z2xHUFd5VWtUb3c?oc=5
-- **Source:** Yahoo
-- **Published:** 2026-12-11T19:39:50+00:00
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOTGc1dml0M2V3YlF4RlBTWkRKSEo3LWlpVkVGMWZPSFVHTWFzY09rcW16WkFwVk9QQ0R6VEdzbko1ZGZXZlk3d2xRTUFMMkROQUtJZ1VQTl93WUlhbE1ad3ZwZ3FhZ3I0ZFZHLVU5d1B5aUhqVjl6NVlINmdNYlFyRDNkSDVRd1NGT3U0VTNybzljcGlubFlpVHJuT0ZZSW1aYkxLMDM0aXJZajFUcF93WEpNY0RhMkk2aE5Mdg?oc=5
+- **Source:** varindia
+- **Published:** 2026-12-12T10:47:49+00:00
 
-## Exploited Vulnerability Forces Microsoft to Release ‘Emergency Update.’ Here’s What’s at Stake - Inc.com
+## Microsoft Sounds Global Alarm as Hackers Exploit Two Critical Security Flaws - UG Diplomat
 
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxONDNwQ2doT3NsUl9SSktpTDZVaExuSU1HNjJ0MDZkSU8xY2o4WU5wcFFmNXpLLTV1aHVEWVV3MUhldlhYWEV4NVNOOUFhTHZ0SzZkbjA2S0hhNk1hUTlKQXRqZVZMN0tfTXJuUEVuLVZ5T3paclZRNzVuem1JRy1HRFdUUmQ2SjA0dGNGc2FqTlcwQzYwSnNWS1RYUHR6NXpRZ1RKZ2hnV25IS0VQbEZjNkZZYTBidW5aRXk5elV5NlhrQm5xYkRUQ01NUQ?oc=5
-- **Source:** Inc.com
-- **Published:** 2026-12-11T19:38:38+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0JxSGtXSzBYRjN2UDZ4LVhhNng2cG1pTW1IdTJnMFkxYmpkLTYwZUExdDFqb1ZMaUx2ckswLTNOVGVmVVIzbjE3R2VFSmhBelF1MmNNaEtNVHVwalU0WlFiWHpIa0xUek1JQ3hUeE8zWFhTTVBrN0V3Z29fT25PeUQtc1FXX2w1N3FfeENWdDJnZW5QWFl3Y3pkTndZUVBOSFE?oc=5
+- **Source:** UG Diplomat
+- **Published:** 2026-12-12T10:34:56+00:00
 
-## Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS - The Register
+## Microsoft says attackers used ARTEX AI framework to exploit NemesIIS flaw - Crypto Briefing
 
-- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTHVwRWpQSE53VTZOczI5MWJIYm1wU2tER0hNc1Azck1wSFN5bWNhb2VxN2M5cUlKUWxOYnVKTW1GbmVGcVBBdnRfY3lHVUFuLUkyNHBwSEk2bk5mdnNYekZ0TGxXamRqb2drSjR0d09RN1pleU5Ud1hfMWlXcklocDVUdmVhbmpDODZwZS1QQldnXzk0ckFnLWIzM0QzZUNxRmJPZ0NURm0yTGRBbU9IVnh2UEZIakJwNjRsMTYtelFkMEQtSjVoLUFxWVk0YXR2RURBbWVldHk?oc=5
-- **Source:** The Register
-- **Published:** 2026-12-11T19:31:02+00:00
+- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE92Y0FrOThmR1F3aUJwel96alV6ck84aGFRVlJLVlc1cVR6WFZQY0I0cEVwdFBTeEFTX1AzRHFuRnl4SXdHdEQ0ZFVpX3RXZkhtZVludUQ1bjEydjZnRVVydWhzR3htN0RrbWZIYjFsVy1xUQ?oc=5
+- **Source:** Crypto Briefing
+- **Published:** 2026-12-12T10:34:01+00:00
 
-## ProjectTeam, Inc. Extends AI-Powered Construction Management to Microsoft 365 Copilot - Kitsap Sun
+## Microsoft details ShadowWraith backdoor linked to suspected Turla sub-cluster - Crypto Briefing
 
-- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWTB6VGg1cmM0alZ2UXhnaVNNeVpUZ1Jzc0dla2V3R0o4UFRseGRJSWxLREUwQ3FiMzhkX1prUGJUWlNNREN0OGV3QXRiMlRLZDMwSG9TX1FzeHJDcDBYdlBKOHpJb3dBcXljSWlBa2ZXOEE2RDRlclZQWkRydVZPQWpBRmpKbjhHanJHZEdINVc3T3AtV1U4ZFpsS2V3UEdVYmJZMEhGNGJZWVYzMjNBQkIzdkhZQmtyRUxnLVhTSUhIRDRxTFlldUVqUUs1aV9XVHpz?oc=5
-- **Source:** Kitsap Sun
-- **Published:** 2026-12-11T19:25:52+00:00
+- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE9LbnpsOFl4ZEo5RjAxN2tvVEdDb3dOWnpaUjZJNmFOTzc2YnFiZWhYa3phdFU0ME5ZM2VoSEUzZHplTG9JTFNRcXNoWl9sQjNrQkRDVllRQTlZSmlJc3RLSlM3aTRaeUNkc1JPaTdlVmszS1U?oc=5
+- **Source:** Crypto Briefing
+- **Published:** 2026-12-12T10:32:53+00:00
 
-## CERT-In Issues Critical Google Chrome Warning, Flags Multiple Vulnerabilities In Microsoft Products - Mashable India
+## “Shut Down the Power to Every AI Data Center”: Microsoft President Warns of Cyberattack on Infrastructure - The Union Star
 
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxNanI0NjVEU3doTFZBalNmN2c1OEtpRXJLLS1LQTc0NTluM0J4cmdFOWdZS2tSancxNWh6azhibXNETFJfNW9nYjFEVldhU0QweVREUGtwem5xeGpraVNiR1FpZDdOQkVEZmdsckp5S3BucGYyZXp4cmtWa3NvSnNhMkdLRldLR3RieW83aElIcnozN09oVXE5SVJwT1Rlc2lMSEd6a3Z6dUJ2SUdra3BQNnZyMDkzcks2YlhUdnVpTTRQaHREWFctVVdIVTRCdlE?oc=5
-- **Source:** Mashable India
-- **Published:** 2026-12-11T19:24:58+00:00
+- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxOdkZqODF5emNIRXJGaXdZZmxmNWZQSG5iTW5RejZOWEM3RzU2dGV1YUlGbnNVeGlkOW4yNDJnaGhvdzhFY3ZfSzExUkRTTHRISG5GY3ZOVXdtR1hESEtubzZtd29xNHR0RW5Zb2JCSUZHVnhCcFJucjBDQzItOGRLaUYyVnFWRVNqejVReTgxSl8yUDdCWk92ZWlTVmw0MEpLMTlSVXljVmYwU1JOMUZqZ0dkNWU4MG5QMm5RUUtaTU9wTmlNQklxVGpYcVI?oc=5
+- **Source:** The Union Star
+- **Published:** 2026-12-12T09:54:51+00:00
 
-## Microsoft to contribute $35M to Cheyenne fire safety, affordable housing, community rec projects - Cap City News
+## Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory - The Hacker News
 
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxOOWJ0dVlaUmoyUG54YU5jczhwWlQ1WU0wTEFNMDZ6MlVLSklHMWdlREtjZ2RfX3hqUmNOeC0zeFNIVXhXSkhVYWVNa0xYVGtMQThxMGh3ZllGcmVVWVVpcnZpTldPTEdVT243dWZpY0dwUnZMeWk5bUNwOEpsclhzSkFRUlV6cmhqX3ZVQks1LUZzVGVTcnkwb2p0MUJQMjBQZW9DZ2tValVnM1hzTTVDazhtU01TeXpjVTBoNTBKUTF0UUhwS2JBYkwyOHFSNWc?oc=5
-- **Source:** Cap City News
-- **Published:** 2026-12-11T19:24:27+00:00
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzNUdlpmV3RBUVFpYUVkV1ZXTWlOaGt4ZG1QR3BGcXpVby1fejdfeVVoNXFXSndNV01rRjBPcnZ6OWJjc21zb0JJY0tYalUzVHlUakFoQ2hVMGpNdjBBd3lYVUloeS02Q0lBRnVhc1pVWW1FZWNwaS1DOWh4LWxMU3Nfaw?oc=5
+- **Source:** The Hacker News
+- **Published:** 2026-12-12T09:44:00+00:00
 
-## Microsoft to provide Cheyenne with $35 million for infrastructure projects, rec center - WyomingNews.com
+## Free Microsoft Office rival gains AI tools and adds Microsoft Visio support - Notebookcheck
 
-- **URL:** https://news.google.com/rss/articles/CBMiiAJBVV95cUxQekdyaTB4dkZzUXh2UGhTMGkxOUZvdGVvbWxMTFdKc2RoQTgtSjdmZVJ6M29wbHR2OXkzUC1ybXdOcUFxc2pTcDZuSHYtcmtGVnpCdlI0OWhFMHY1VFF1bkxIbGZFcDIyczkzbC1FV3UzUjNST1pTRUlmNTU1am9oVEh2OHpiaklxbWwtZDVLRHR5YzFqWnJicG1CLWhfSDNQejhLSXpxa3ZmcGRuVWFvazFxTzRHRnFCcFY1SEwzR2tEYWNqSUZaT0U3U0N3WHpreWgzQnBURDYtbjMtRUdENFFDV2dBUUJhbUliZUhvQk85TzZPcmM4dHFVRTdWUmdUWXJJSDhkV0g?oc=5
-- **Source:** WyomingNews.com
-- **Published:** 2026-12-11T19:10:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQaV95R3FFVmxkT25GOEYwZThtWllaYlJWVWk4b3JvRHNqbmM5VE95ejBaZ2NJLUZRdDdJYnduV0RxMWFtUGswSl9sX0NuWnV6NXVQWFJKdllmOGdQZEF1a2tCWnpUNWpQWUdSZVltUFpQbVBuVzd6Y1FnMGlWT2pEQ3c1bjRkMS1nQ2RiUmVRTnhaU3h3Z2E2TGtHdHdEcFZId3E4LWNMWWR1NUJhWmZUOGcxNFpyU2JyalMxYg?oc=5
+- **Source:** Notebookcheck
+- **Published:** 2026-12-12T09:26:00+00:00
 
-## Ditch the subscription and own Microsoft Office for $30 ($220 value) - 9to5Toys
+## LG, Microsoft & Hargreaves Lansdown: Top Stories This Week - Cyber Magazine
 
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQZW5Zak5fVmlZcWxPQUpQbWdWbXlOREw0ZDRQTDVIeUpac255WjZVZ3BHSVlZTjkzNUlVOGNXZnpEdGppNzNJNkFQUWdURVRfbUg2X1pIbXd1UktidlFoemdZYnFXRmJLc0Z6dnBSbkVncTNYdHUzYzF1eFo1M19uS3lJQVp2cXVibFgwZ3hDNnZJcldnQ3R6Q0tzay05Zw?oc=5
-- **Source:** 9to5Toys
-- **Published:** 2026-12-11T19:04:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPc05rM2JjTlFFWjNUbWZ5eGF4YkQxajZQbC1uQVlHOWN6QVZLbmZ6VnRuYm9uRDljSjRHclo1SWl5d2pLTEpzY0RSNmpubWhteHRVTlJxSnpfazltdnRzeEREM29oeWVuTlgtc1FETVAyc2p0RW5DRGU2Wl9WV0gxREdOc3ZZTEVxNk1ZS0tR?oc=5
+- **Source:** Cyber Magazine
+- **Published:** 2026-12-12T09:00:00+00:00
 
-## A Staggering Exploit Is Letting Hackers Attack Microsoft Windows Machines - Futurism
+## Microsoft issues emergency security update for IIS servers - UkrMedia News
 
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxONmZzVFdMZ2UtVmpXVDRNMHRBbU4zWGVfQ0tPdXF4N2FHTC1nSS0zUzJnUlQ1UlFNaGZZcHFEeGUzU3NKRFJHS1RuZnAydzZQazJDVGJpUEMwS0hBU1MzSUtyS3psTlJFbkhTNm1JOFltX1daRHJxQnhrS00xS2hwQTB6bEcyVFox?oc=5
-- **Source:** Futurism
-- **Published:** 2026-12-11T19:00:36+00:00
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmJhQ1BfZU9DTEZzWlZSb2FhWkJxaUZabzFnX0lvOHIwZ09wcDZpaUcxUW9sX2ZzRTFic1FqenJ0UDk5X3hfdUZqS0JQWGxYWHJ1SGRDaFRSUTJTU2lpcTNjcWRSWlJTRGtVc2QwdWRMWk5YT3lHbTdlWEdRZl9YQzZTeW5GZmI5bFJYX3lKMHRUUQ?oc=5
+- **Source:** UkrMedia News
+- **Published:** 2026-12-12T08:08:44+00:00
 
-## Microsoft Store Gets Bloom-Inspired Dreamscape, Horizons, and Surface Wallpapers - Thurrott.com
+## Key facts: IIS Patch; Tigress Lifts Target; Microsoft Shares Fall - TradingView
 
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTN6dWFlWFlmbW1YNDN6eWh4V1FLRDdMLU4tcXIwMkwxLTF4c1k4c2VrVWdYbzBuQmdoNUNiMm1OaEx3cmdFYk1mdzVaTmw5b2RNS21TcUVrWGtXVDd2SS0yanJ2NFBWN1NURVJjOHVELUNpQ21ZQWJsMWZ1Zk0wYzRuY1lZTkdFRk5LVUNGOHd0V3A1WHlsdDhTSGg0WkEzQUFyeGJOTjNMdkpJekNmY29pWW43MFJwSnc?oc=5
-- **Source:** Thurrott.com
-- **Published:** 2026-12-11T18:51:13+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN3A2TXBTbVpYV19odmg4SE40QzVnbzJhTUc0VjJhdjN5YlBnTDgyX2Ytdk5uTUxkcmRvZWRyVWZwb0sxd0NLbXlJNjA4bExqTWhoR3J0Z3RyV21RYmxBVWZLODJ4SVU0ZVExaHhweXJ6eGZ5VU9SMmZBT0sxbGNidEJ4OXRKU0VxTUtzUlh0SEZJN0o5ckRBakkzZFlmWGVCcDN2MmtCWlVJOG0wbXhQN2lpN1ZoVEJxbUZuSE1NNVNTZw?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-12T08:00:00+00:00
 
-## NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) - Unit 42
+## Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade) - Seeking Alpha
 
-- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE9pTUVIdDMteVNXbTFlZkNkV1VGUmNWRi1BdDJOUmVoWXhQdW9tdHk2TE1vdVUtMjg2MzVFbnp3Qmt6U3BjdHEtZHBIUmhBSDd0V1U0bThTd2NUdlpGWjZFSm55eVdmTE1hQ0ZsWEZ3?oc=5
-- **Source:** Unit 42
-- **Published:** 2026-12-11T18:46:40+00:00
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFdCeHc4bjVJR2haUmlwazdTU2Z3dW9Ea2gycnNvMjlVZFZ6VXA4V29ka1Q0RDJQSm5fYkhockl0Z1JzQVg0OHBObHJ0ZGlLZHg0NFRVczVCTWt4UExzd1VldDNUb24zZF9lNE5CUlRHTDN3NGRZZGlNN0hNY0RLeUZUb2dQNUZERGtKamU4Mzhhb29paDBZNmRn?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-12T07:29:31+00:00
 
-## Microsoft Urges Federal Laws to Curb Frontier AI Security Risks - Security Today
+## Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade) - Seeking Alpha
 
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWZaSUdXbkpiVUhYZUVNYk02QUoxRjU1Q2ZQNkNiQ1cxNzJndENpVjVxeFVGWXlMVW5MVkloZUpZVWNvc0hJUDFmYm1EejJwOXBaNXBuWmZSdURuNElwOU96R2FSR0hBbEZQMFBrNzZUbDhTS1hpYlhxNjZDMUdpLUFteHFvZl92a1RIVDZfMDU0dXVKOFFhV2JoUGkwQzFZa2RoSVRHYnctd1M4S3VrelVfamo?oc=5
-- **Source:** Security Today
-- **Published:** 2026-12-11T18:30:25+00:00
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxObDU1VGZtU0VZMHNxdHJfYl9td3A1MFBFOFRLY2FQb1FzdFpXRlFvazZfNDY4eVhoZUx3RXk4MEZfVTJxZVEwZ0NIX1VBd3Uxcmxla2FMRlcwMHR2V0FReFBZZlZGT3RJV0M0T0hrVjdyYkVLS0ZKN1hGMDBzT1NveWNmRzk4bW5LdnJabkZKOFg5TmJSVWRiMUgxR0dkcHYtd3VpZ2MtcG9TaC1VV2plc2pTTDJnbjVfUkVLaXdGZw?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-12T07:29:31+00:00
 
-## Statement on Microsoft vulnerability - Clarivate
+## Microsoft confirms a Windows 11 bug where Task Manager lies about your CPU speed - XDA
 
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE1Gb1dfamhwaWg1VDNOdXlTaXZqVUswei14TXNsWUtVbnExNHhTVTd4ZGJWemJ3UGlnM2EwQWdQODlpbWJHU0VEZVdEZDhOUVctWlZrSV9BdWtNOHV5TUdZYXpuemJwX0Z6dGFPZndIb1VoQQ?oc=5
-- **Source:** Clarivate
-- **Published:** 2026-12-11T18:27:57+00:00
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxNM1h2cy04d2RkM3hTQzc5UU9WanBsaWdrUXJEalpPcGQ3VXFLcGI2U2gyWjVRT2duRHg0emRuREdfbFY3ZWdIbnEzNW5EOXhXRk1VSk5PeDFCeXVCSlI4eUpjWXlQVG5RUzNKXzFnY2lnVVFwZ1pPbUZtLVRKaWhtRndhaHE1amNlWEMtcGQwbTRBb0xYZnNUQ3psSzdhUmtzanlBVEFIakl5ZmlKcXVSbE5R?oc=5
+- **Source:** XDA
+- **Published:** 2026-12-12T07:16:18+00:00
 
-## Owning the learning loop: Continuous improvement down to the weights - Microsoft
+## Microsoft introduces 3 new free wallpaper collections for Windows users - New Age BD
 
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxPRnpIUURxcUpuYVMyTkx1QS1zZkVnZVpmMkdEYzNpeVNNWi1ELWFpeGU0dVJYd1A1b0lWVmYteE0zelBUM3A2aXh1Tl9rYzg0TGEwdWNKMUpLUWZQVC1iZ1JwcE5QWHg5NlFzeXR6SFk5Z1VrY1ZzRWE5b3pwZVhNVldwTVBueGUxWHUwYm1FVlVPQ05yU0NMeFE3RDZ0YTVQUEJRTg?oc=5
-- **Source:** Microsoft
-- **Published:** 2026-12-11T18:25:50+00:00
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPTmd3SFBWVm9pelhxcTRzbmpfSUFUbkwwZGRydkpnc2JDR0ZlU2dmWkZIc2pfVmpoTkJrZnJyNjJXMUtqdXJNeEM3LVRsRkdVbXQzNktZVkNiZDlXSnJoNm0wNXYzTV9Nc1huTWQ3NjZrcWRud19hN1plNUN6dEFsMU1uZzg3VE40WDcweWdqVE1kRlB4RHAwbUFvNEYtdk14VlE1SHc0LWR1Qkh2V2wyTkVVeU16R3VSdTF2eQ?oc=5
+- **Source:** New Age BD
+- **Published:** 2026-12-12T06:35:00+00:00
 
-## Microsoft Takes on OpenAI With AI That Costs 90% Less — Who Will Win the Coding Race? - Benzinga
+## Microsoft buyout to 60,000 employees: Speaking onstage at an event in San Francisco, Microsoft’s executiv - The Times of India
 
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOaW11VDRQRWF0cUhnbFlwVlpJU3NuT29VTG1HbmVCU3g0NWdIbkRqRWtDcEdfbVcxSUtJWl83VjlZOVBwQWJlMDBDOWRHQmNkOWFRZDZMY3dVbVppVU45SmJpNXhlX1N3UjBmbHpNemtMeHVHVUdvN0x0ZFBHM3lTYkRXQ1B1RlliQ1g3WHFRQS1wOFJYZzN1VGpWM1Z6UzRhdWs3ZFVR?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMihgNBVV95cUxOS1lZOG5jeXZBdmRNM3pGaTFiUHIxU2pLTnpza2g4RW4yRG1tSjhxbnZBN0tGd0NxejVyRGZ5ZlhfTXJpbU16THQxR2M2czBzY0t4RWJweFZFVmh4dGRmU2hXWFQtd3BxbGpNQThOd19xbExWUXpvcmZ4NnpEX2tJYkVpY2dDYXlaNUdEM1A3NGdIM05oMlB1Nlc5bXkxcjBoWDFFMkcyVGUzQ1dHbUJVV0JuOWdDWlBHVVFybFItSUdJRURJMmItWFBTNFdzZDBZY1ZCMWhQZ1F5OGZySXJpcmZkbmw2dzNLTGJFSW9yejA4V3hTeDV6ek16bXFJT05BeV81RkhlRnduR0JiTWM2T2xmd3FNcktOb3JzUnpmOHRSYkMzbjhaa2pFRUdHM3Z6QkIyWHJDbjVZRFlDMVNiU1AwMUtxT0lMQzNZNmlQSndHWFh0ZFFoeVNnMWM1SlFtM3BON1R4aWdtSDk2bklHZHk2SjEyUXpTNjFEOFJfazd0TEhSdFHSAYsDQVVfeXFMTmh6WEpZZGtyVmhpNkkxU01UcV9EeG1Da1hjbHE0VWhRUjRtTUNQdUpEM2w0VWcwelhic19MUEdyUnoydnhvUGluWFJTZ2ppTy1XWEFyMlhBZ1JPNG5SbnY3ekhCTzVGVTZEVFJIdFpPRk1jNEFRTnNBcXQyb1FIUWM1cmduRGl4VmNFRjFrdU1KTFlfeTE2TC1mdUpaVWItajE4NmFNVG56MmdkczlwN003RHZWbVBTdVF6U0ZiWXlUd2tvVzI2MHRiUFVFdlZXRTJTOVA5NnpEaXJoNno2encwTzF0UzhZX3g1OXFhLXNuVi1YMWMwaVQ1bnFCcEtqcERhQTJuNXp4M0xOZGpPNlpjX3JUTEVHTkEta2E2cUo3WC1KQjRPNkpPQ0FaMFJ3bHVfSU81eFZMSFlyZUdmSktjLW9KXzFWdXhtbkVLQ1NwWlNrV0JRbHYxM2NGUHVQRnBsckZzOG9CVUNVRGlaRDAzeVd4U1M3WkVHSTlPd3FOdnBJMW1LcDlnMDQ?oc=5
+- **Source:** The Times of India
+- **Published:** 2026-12-12T05:42:00+00:00
+
+## Beebe reports Microsoft cybersecurity incident has been resoloved - Delaware Business Now
+
+- **URL:** https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTl83eE5EaFVKdXhLQVRtZUhSTEw4aWZ0elgyaTVIaXA5N19TMG9RV2xIWWlfSC1QS0lrMkc4Y0JvZkw1bTdJNkRCcUJnZnBwaWY5X3dQOEZqWlNPLVBYcEIxSFVnaXpscG0teDZydFVCOEFrMWZEZVNTUnVkeFhyS25jLWpIVXVUUHU4eTE1SlNQb3doWWJ3alR6dUNaM1BLYjE4dGVMU2VsSm0ydWIzNnRlZ2lLZXZoNEtVOEktRlprUUJUN1ZmMUdKWG9QOTZFYXhucXI3Y01DQUpDZGF4TTk4aUczeU04QUJKUnR6cHYtWXZyQjlYNmlJNA?oc=5
+- **Source:** Delaware Business Now
+- **Published:** 2026-12-12T05:28:07+00:00
+
+## Tech Moves: Impinj names COO; Microsoft leader returns; Unify taps new CEO after SeekOut departure - GeekWire
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ1FnT0psOXN2WFB4cWQ3U2ZtR3RKdndISzlXYUlXR3d2cVVKS1NJaFFxb01Ha0wwakdUS2cwbG1CbFhqbEhUTDd6eUNGSTVWMGJkbjBxYUR1RDlxME1MRW1rZE1LREQ0OXpqd1l0QXVDQ01FcDdLWVhxd2Uxa1NSTE1STmYtOVNOVk1xRGhYUDNFaFMzWEJiQlVuSmRvcnp6dGdIQ3pNcWkxYi1pSFBvd0FrZw?oc=5
+- **Source:** GeekWire
+- **Published:** 2026-12-12T05:17:10+00:00
+
+## Microsoft president on dangers of unregulated AI - WKYC
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxNcXpZczBFVUZsbzQzT255clNHZGZONkNua1pIdWVHc1Fqam53dkotU2VINjhXNHpjX1lGb3dZNHJyLW4yb01wakRQY2p0UDdqUVBoaGVCbVZXZ0xSYzRsbTctQ09qQlNEU3BBQzBZQzBkbW1wN3NPajUxOXhRRUFZbXg1WE8wSDhTRDhQSkV1T0xiT3Jud0EwSlgxdWVRQ1g2cnZrdVNpYnJvd3dBMTNfWFlBbTJqcEFlQW9tSTg4ek03cVlFVm41RTd6ZGs4UQ?oc=5
+- **Source:** WKYC
+- **Published:** 2026-12-12T05:10:00+00:00
+
+## This Week in AI: Why ‘neuralese’ has Microsoft worried - Forbes India
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxORFFXc2NxdjVhNTY1aVlxSlRMSHZZUS1McGNxQTFHWmY1TW1TMGhhcVdLUWVUUDQ5bENXRzhqajZyV3M5NlpfZm5vajg5VjJMbmpabHVDM2pYb0FvV3NsWjY2TGxYb1daWHlHM0NnR1RvV2FPb18wRjVFa0lQa2xjdWZxQmdPdTBWSmN3QUdWVzF1UE13MHJPWTd3cGpsN0JzOUFldWwtUmJXNXM5clHSAbMBQVVfeXFMTkwzVUpmeDBack9qX0VoQ3ZEMHp3ZUdYM1dMbnNpYVBFMFlta3JjNjM4bzNlSW80ZW9DMUZ3M0hxeUw5Rkgta3dIMkljWmtETDFFYWtIUzVxeng1b1pmTEhya3VoOElmUEpjYWpxb3JrRF9ob1FwNVNnTjFQR2thRzdTdzMwb2Z3N0dJOTF4WVFnaG5IZDlrbDFxYnotNHM3NElvZ0ZTY1YyU0x5bGtHbkVYVVU?oc=5
+- **Source:** Forbes India
+- **Published:** 2026-12-12T04:40:00+00:00
+
+## Maryland Declares Emergency as Cyberattacks Disrupt Government Systems - Microsoft (NASDAQ:MSFT), JPMorga - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHhsOEZpaXZ3VlZtQzR6MDBCMkZUMDk2OFBraWJkWWo2TjRDdjdNcDZKM0tyQWVOSzBjU0pIQXBTb1hKSWsxQ201TnBiVmlWUVpJamRqcVRUU0VSUUt5SFIzQzFWamRfMkU3ZURicUc4OC01b3otZ3RHdGcxSllFbkYtdjRUYlNadklqSXctSUpSSnZUblJxSW1wVEpERUpsemxXelZVVVNydw?oc=5
 - **Source:** Benzinga
-- **Published:** 2026-12-11T18:19:24+00:00
+- **Published:** 2026-12-12T04:37:18+00:00
 
-## This is Microsoft’s new Windows 11 wallpaper - The Verge
+## Microsoft Eyes More Windows 11 Gaming Upgrades for Existing PCs - PCMag Middle East
 
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVUVTVy1TNmRTb0Z4ZG95NGFtcVJuMU5idG85SFo2WTlESTlBVFZIemhsZ3VnNEFlTzc2ZUtHUnhNVGRJQklpckFSb05RUkFVWGhGTWxtVUtRZVQ4ZU5Fc2hKc3FqU3c4emN3UXNnLUg1cE96cjloUU1EbnE?oc=5
-- **Source:** The Verge
-- **Published:** 2026-12-11T18:10:38+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMVJ5UXZBYmtOUUtDakhFSlBPOWVxSDNoSUVPUDFIa3NIS3ZxTTItcE82X013bk9oSHhrcGd2M0VtQ2lvemFhaG9nZjhVSVNEZGNQVUFWOVdoMFVOZjdOekNQcmZ1UElTRVMwcXlFWjRzcnBtd1NrWkpXaHlmRjkydEdWZHIzd213VlBySnJRWFVlamJ0cEpMUVRzT2lSbV90MnRCUmdZbEhJNnJUcUNoYjNmNEdHOHFkVVN3?oc=5
+- **Source:** PCMag Middle East
+- **Published:** 2026-12-12T04:13:37+00:00
 
-## Microsoft leaders raise alarm over AI - The Seattle Times
+## Microsoft New Windows 11 wallpapers - Thurrott.com
 
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxPMnk0RFdQUjJhNzFyMXRvMW9ZcjdteHBNbXRiamVCN1h5eS11VEpRc1NZbUVhQ1JtRDJzZkFaZldDSl9JMHdNVVIzT3pvS2hsX0tIR05VMFBHQUROMzZQdG12TnVmZFh4eU12MkRfX3RfRDZldFc2RjdocEdwMUxQdmZGdDZrQnFuOFotM3hleFlrbU9Nbl9XZUJsQkgwVHNxRzJmVmxYaHltaThlanJBVWNJRklzaDlpNndUYUVWanI0WERSZHpoalhPSQ?oc=5
-- **Source:** The Seattle Times
-- **Published:** 2026-12-11T18:00:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR29WOWhJZVJVSXJPY0NmQjZWUjgwVU9MZnRiWTdjVjNjb3VzVDhRdEEyUnlrTmcwNy1OdVNYTFcwdWxoZXh5S1M4b3pZVFpyel8xRnZxYUtOQjBNZGw0NFpUbjBiZHI2eTFwaTlzTHBXbmtBLU1Fam4xUUJmZnM3aEVhSjJPLU9oNkhfeTcyYzFFTTk5ZWJrdmh1OEY0bXNpTWJUdFlqZ3JXM1VBVUNQeEZmZFN0bmprRVdVdWR3Rk5uRkNqQ2VJM3k3ZWJ6MXg5OHNyUlBBaDR4Z1lnZ0VCSUdBb1pnZHNlTl9wbHM3VHEteEVPWVlmaA?oc=5
+- **Source:** Thurrott.com
+- **Published:** 2026-12-12T04:03:22+00:00
 
-## Big Walk Xbox boycott call draws Microsoft response after double Game Awards win - finchannel
+## Microsoft Responds to Xbox Boycott Call From Big Walk Developer at The Game Awards - Shane the Gamer
 
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxOTDJreHdtZzFwUGxIaXNMRmdPbDN1TmtXMWt5MFVCNVd3T3BLR3Y4U1dpVmNUYkVoR0Z5ZG80Q0pxOWN2LWMxdzFLUzVVWkdfSU5yVDVsMDVmRnFGbWJGNlNnbENBVUEzeFFtdi1yQTV5c0Q0UVhSZFJLdFY3R01uTm5SUDBZbU5iTFR0QVBzUlhqZ01jZENvRmZFaXY5c3VqUHhjRGcwd3pFR2Jrcmxtem5BXzBDZVMtaU93Nzd3LTFGVkpr?oc=5
-- **Source:** finchannel
-- **Published:** 2026-12-11T17:57:53+00:00
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGY3X0JORlBlVUpIOE5HWndyek5LZGItYTBERVhzVThyZXg2MTVYckVVSXpEN3F5SlhlN21Vb2R0bUExUGZHa0JkQTVkVWl2Vm5JcVVDTmtMdjRZc0RPRy1GSjV2Zk5VRVo3a3k0R3YxM0JVUUpScklKNGdtbmhvZWJrcnBkQQ?oc=5
+- **Source:** Shane the Gamer
+- **Published:** 2026-12-12T03:28:18+00:00
 
-## Microsoft Forced to Drastically Reduce on-Site Air Pollution at Mt. Pleasant Data Center Amid Court Case - Urban Milwaukee
+## Beyond patching: Protecting your business against AI-enabled attacks like ARTEX - Microsoft
 
-- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaTgyOGxxMDdyU2JGT0p6dW5reXJhWTd3Snk5WEFVbVI2RXc5YUh6bEwtb2RIam1HTkJsalpHTktULUJHd3B2TEhwaWllZkQ4LWl4ZHVzUHNQSThtekdKWE9DMlBjWngzRXZTQ0tCLW91SUF3UHVHYjFPWTZ4ZWZvQ25qRGlUb25ZMTNUMUMzeU5hOVBScFRwWm4xdnpISF9zV0JiNkVQQndBdkRpUmJ6ejJNQXhscC1MYjNkeUNneWxRRXVQeWhHdDlWRUxNZVJiZVN3S19ScEJKNjh0?oc=5
-- **Source:** Urban Milwaukee
-- **Published:** 2026-12-11T17:54:00+00:00
-
-## Microsoft Laptops With Its Copilot+ AI Feature Debuts In Stores - The Mountaineer
-
-- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMjFmVDkzQnR3SnNMV0lWdXA0M2JLZmJHQ2NYc1draDhPM3VuQnlWWVVsTmM4bEp0UUhWM19EVm1GZ0ZCYjlxRlJKQmJKWGhlVS1SMVM3c3RjMXowNGxYU3pYUmtnX3ZyVmFJZkZvdnlxQnFnemcxVTlEZFRBNVY3aHhBSzNTdXhuRXZKZVJ6czREamhnU1RPMlNmN09maHlweDV1TzU3U19fYUxvYnczckpNYVdNOFJLWVRzOHBLQUw3OEtaQWMxWXI1VExiTHpVY185WWNIZ1Q?oc=5
-- **Source:** The Mountaineer
-- **Published:** 2026-12-11T17:53:00+00:00
-
-## Microsoft Gets Gamers’ Valve Kickback Deal Antitrust Claims Axed - Bloomberg Law News
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1VVdXBRZHJXa1Z3Y1RqSmRiMEE0S1VQQkVaTDh3VFdJY2dkRGt4OS1BLW9kV1lOTEllWTdPMlNObHh5ODJqQVZCbFBoQVBUUDVtU3RrTERuUkZFLUs0bXRhUm0xMFRmUXVhSDVKdUxNaUJXLVpTdVdqYVdNa1haZjEwdkV0eXI4YkxDVnh0b1JNRzNLRWRkTlRKMnBEdGRWYWhQWU1R?oc=5
-- **Source:** Bloomberg Law News
-- **Published:** 2026-12-11T17:47:00+00:00
-
-## Microsoft Officially Addresses Big Walk Developer’s Call for Xbox Boycott - FandomWire
-
-- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE1qeUlmdjdmNVBwODA1ZEE5bnJmRUFQSU5QTjNUdDREVXZmdTlRQXI5eHFteDVFdTNyRDJyUDRJeEo1R1Qwd3V6R2JGRjBoWUVjWHZ3TTRRU1ZTZU1nQUxEUVRGUk1PQjRVWUhsRjZUWlVTRmc?oc=5
-- **Source:** FandomWire
-- **Published:** 2026-12-11T17:38:23+00:00
-
-## A new collection of Windows wallpapers, designed for you - Windows Blog
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmwwX1VIZ1h3ajU2ZjBOYWFJWS1NWndNc0lyNXZGYXEyRElKYkxyUWpaNGhiaUR2OG9NSGQ0RFJlR3drX1RaZXFxWmtMWUpCUmthSnRObnlWcFlyeW10SUtxYU1hbGlBcHdFU3VINlpYdXNVSnRhWXBHUno3SmpmUzA0d3B0bl9WMUt5VU96UFpMU2JNUTh1OGZXWExLMjMtb0RCN3NrbXNCRmtaNGJNNA?oc=5
-- **Source:** Windows Blog
-- **Published:** 2026-12-11T17:36:19+00:00
-
-## Services back online in Rapid City after Microsoft patch - KOTA Territory News
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1RQV0VkVTU2U2I1QWR4RDFvWnY3ZUo1TnJEZDM4SGJnX0tsNEg0eVA2aE9MaUlXZUxvVnFuYkNnV2Z5MGQ5UWhNZ1FHVGtCSjh5VmJuM1RqRFNrNk8yZVFTem9LUEpmVkQ1Mmxia2RIcC10Sm9HZkFKZXR1RDJQX2tleDUyS05QS192WEdsaDBYd9IBpgFBVV95cUxPYXhRVnV1QWxPc0RzUjFmZXBjQWpSS2JIMnN3VElxUTZJUnhmeUdhYlNCNHlwb1hET21DX1IzLVlnd2JMSnlBRWpoZXl2SWg2SmVUbTRuTXduYVE0WkNVaXduRENFTTU4MFVncXZ4U3k3VFJpTjItZ3VVSVpPeU80YmxYMTROeFpGS1pud19POTR3R0JLeXJKLW44bDhfYUplZVFOVDVB?oc=5
-- **Source:** KOTA Territory News
-- **Published:** 2026-12-11T17:30:00+00:00
-
-## Billionaire Nat Simons' Meritage Group Reported a $2.8 Billion 13F Portfolio With Just 13 Stocks, and Microsoft Alone Is Nearly 22% of It - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeGVWRTlGeWFJb2xfWGZweHdRYkJpRExwZk1PRDExR0h2WnQ1ZzkwNTc3R0p5TENWVmo1Ny1LQmJSRmxESWpYaTRGeHFxUVVxczBuVWZoRGY3bF9TaV9NS3pFTzIySjFqZGU4dGZEUlljXzIxS0o1cXNMaEY5NHQtblVVQzBzVF9LT3dNbkRSVDBDQ3dYbC1pTFZ2SlllejF5NUc2TVVSUHRRbGJJbUZFV1JFMVpjbURLWkRhRTdNbDlSWmRNWUJlQU4zQ3FmSmRHNXp0OG94YmxGSk9OUEZIU0RPNWxYUTBVSG1EN2IyekVhZkZieUJjbmhEaHBwZzd6bVhPcDZ1MV8?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-11T17:25:00+00:00
-
-## Microsoft makes installing web apps easier with a new Edge feature - How-To Geek
-
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTFBicG9DN0oxN0xwX05sQTNvUzlYcVhxMGYzZGlUT1JELXNCSlQ5TlJTeXVxd1lfa1lha25rcjd0b3FSZU52YmlIUU82dWJsckNZNTNjckNRRzYySGJham5TUDM5QVktN25aOXBVSGlHM1ltQQ?oc=5
-- **Source:** How-To Geek
-- **Published:** 2026-12-11T17:19:15+00:00
-
-## Microsoft 365 Office users report "unlicensed" auto sign outs. Potential fix found. - Neowin
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWhCdml6SkdEeTYyTF84Ukx6dnhpU1drdlVlX3dxOU05VDNfbEt6aEpiNHdkX0ZtTDhWLVhFM0ZQN1JmS294NllxYkk2cWl0cFlOOGI0dFh3MnRYOFBOTXpnSEJneGJaQ3piTC1VWFI5cUNZakxvNHlscF9wQlRCYmpPRER4Y1pXZ1k4MXlqejg2QVU4cm5NZHlCLU14elg4ZUNJUnZiUTQwWk1F?oc=5
-- **Source:** Neowin
-- **Published:** 2026-12-11T17:12:02+00:00
-
-## Microsoft discloses another vulnerability in widely used besieged system - Cybersecurity Dive
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPMm9od2xYNm9Qd2dFM0x3d0F3Z0ZHcGRpMlNyQ3AzSDJma3JBYTlxYzhXQnVBRGdIbmlsVU5kTExLc2Mzb2hoQmhpSTZHZnVpMHQxM05pZE1UMUY4dWJEZV85RVhQRFdRb1dBOEZhc001emVWMW9GeW42Nm1OZzBjbXNiN01sSW8zRmJzRl9Vd0lIeUtn?oc=5
-- **Source:** Cybersecurity Dive
-- **Published:** 2026-12-11T17:11:12+00:00
-
-## These paid open-source Windows apps are free outside of the Microsoft Store - MakeUseOf
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNRDR2ZXh0TlQ2aXUyUnQwTXBkYXJWYW5GWWh3NkNsdDd4UHNGZkQyZFBERkx6aVFWLTRreXZaRjRNLUt0bzRDNXFuci1tS09CV0N2T3h5emlnMEJYN01YRFozSXV5YWFTRElCVnIzVHA2V3BOOXp2eHFuanZvRzdNQ2FQY1RYUmtPWkstVzlnUVpsV0xJVGpiNkk2QQ?oc=5
-- **Source:** MakeUseOf
-- **Published:** 2026-12-11T17:00:17+00:00
-
-## ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal - Microsoft
-
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxNaEludjRUNWFoeHIyRWNrWkJSRVBCYnNjMmxUVlMzQ0dFVnZYMHFlcUJfVHhCYng3ekFiY0ZfZUN5NWhOY245RnpkLWdDRGhhaWxkYVZUelN4UEs0dGdOOE11WEZvV0dKLU9seFVEak1Na3JOcG9lMHB2SnhUbThFLXNtUHdfd0N3eW1QSXpsSkphUmlmT2p0UmhjdnFnNklLejVDRWpPaFJRV0hudmJZYXFWenZaRC1aWTN4b2k3Q3BneXk4OU5ZYXBKMA?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0xBSVMtN2NfZzh1MWNnTTVlUkxNLW0tb1c4SXYycWt2YVR0NFk4bzRGSWo1MkRfc3JMSEpnOExaVGNQUmJjUXhNUXRwUlB6bTAxX1lBTHFMd3Z4SFVhemV3YWRpN1d4R041MjNPQVVGQ1c4ZGdhcmlTNXNUMVpoUmxMNmpnanA5ZmtyY2tVeUMtVTFhbXZXNy1BQ25LeE5pRkdodTlOUThiM1pPazQxZVVsdi1sREluY3RKalFBTV9pTmp4eDAtUl9TNnhsc3lxTXc?oc=5
 - **Source:** Microsoft
-- **Published:** 2026-12-11T17:00:00+00:00
+- **Published:** 2026-12-12T03:20:24+00:00
 
-## Microsoft's new IIS fix follows six earlier emergency patches - qz.com
+## Microsoft Rushes Emergency Fix As Hackers Exploit Critical Security Flaw - شبكة تواصل الإخبارية
 
-- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTE8wT2lyUFhiYTVKQXFlX21tMk9yS3Y5MWZGZUV2MFNEaHVLbmRBeHk0TFdKVGhJXzExeTg5TjAzRy1rUGxvWXV2LVlxXzRpN3h6eHJhVmFObS1Cb2lWT2RoZjd6aUJxMEtkWWJBdS1UZw?oc=5
-- **Source:** qz.com
-- **Published:** 2026-12-11T16:50:56+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTE03Y2g3MXFfVEVIRWNMUkRzaTRPMXpKMC1uWjFHVVFGOGRPT0M3VktXNDJFcFNiUl9vRE90ZDVtcmVHeGNvOXdTdG91d1E0U0dPZkUw?oc=5
+- **Source:** شبكة تواصل الإخبارية
+- **Published:** 2026-12-12T03:11:43+00:00
 
-## Michael Mauboussin on AI: “We’re Talking 50% Higher Growth Rates” Than Ever Before. Can Microsoft and Alphabet Deliver? - TIKR.com
+## Microsoft executive issues alarm on possible cyberattack in 60 days | CNN Business - CNN
 
-- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUEJ6MXpUelhtU2NvMS12QlNna05wNEVoTVplYzdqMXdlX2NsUk5hS2JaXzNvUTBBeFV5ejJtWC03UzFTZzFDZnRMTzFWeUJvcGtBaHFSeDJOd0x2UVZLSjhEZXk4Wkx5N1UtSk5vNFVSa0pPUlNjQzZ5bHZQUUJ3T0VYRXNpYnY2RWFQU3hwdXBUYy1rbGx3V3hQb0xYR25LcDRHV0dYeGxrUm5CM1FqNnZSVlBWd1hRT21nWW1CYTdhLWRqdXdYQ09aZUV0Y1FLVDFlTA?oc=5
-- **Source:** TIKR.com
-- **Published:** 2026-12-11T16:33:52+00:00
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5
+- **Source:** CNN
+- **Published:** 2026-12-12T03:06:00+00:00
 
-## ‘Free Palestine’: Award-Winning Game Developer Calls for Xbox Boycott Over Microsoft’s Ties to Israeli Genocide in Gaza - Common Dreams
+## Microsoft Says Your Current Gaming PC Will Get Faster in 2027, and Advanced Shader Delivery Is Coming to Steam and Epic - The FPS Review
 
-- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fNFljQk13Y0RNLTcwV242QjRpVEdxSWdiOUJaaElMa1BpS1Njbk1ScFFQSVNiSU9BcVprWE9fWnZiRUF6QlRpTUpSak55QTQ3M2hJNjZlZTJnZXB1a2dvbUhuNA?oc=5
-- **Source:** Common Dreams
-- **Published:** 2026-12-11T16:32:47+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX2hvYVFrblYwX25CVGs5VDIxc3RLQkpPMGJGM2Q1al82QTZvc0xHTVV0ajNxQXU2c3k2Z3pnQkFkckx4djRZMHRuMVJCZnA4akNOeF9JZFl3Z1NYeGZYUG82clVrdUQ3akRNb1ROY1BnVExQOHUyeWk1Zm4yQlNYdXE1N2ZpOEw2a2FhVmo5NzRPSTBubFVHZDM4Tm1xUWFiN0NNOWVhcVh5TFZmMjFaeEo2NzhTXzFjeFY0ZkJoOHJwSUlOZlhQNFByU2lvYnJSRFpJclhVb24zNEVSVTVHemJKYWhUd0h5U0lTMGxfTXc?oc=5
+- **Source:** The FPS Review
+- **Published:** 2026-12-12T01:48:45+00:00
 
-## I replaced CCleaner with this free app from Microsoft - MakeUseOf
+## Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections - Computerworld
 
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE1oYTY1Q1BibFdPNlA2YlY0SlhibHVobnZ5TVFHMmZWNm9hNGRFM1Qza2x3LVNvdzhkalk3RURFSG9lRjZ6dms5M2IyaDNPc0RSMHd0RjVNdjFzd2ViN0FvdFA1RzhwRGZ1eGExZzQyT1VpOF9XU3NlYlFZeVBmUQ?oc=5
-- **Source:** MakeUseOf
-- **Published:** 2026-12-11T16:30:17+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSFBSRDBvOG9ldmNWTlhEZUJXY1U2V1Zkc0N4dlg2dkZ2bm1vaDl5M0hJQTVzQmFTUWJSTE9zekxubzVuLVRnZ3EyR2tIVXliaXZIeDJTN1FLNjRXZjJTQWdXMjFKUzRJQnhhTU1oOU1EZk9yWURFWU5zTDhIMGIxYTBGVkxBMEU3SkYwbERibVpUVHhoeTR2NGNaeFNwQXpFcHBTWTU2NDBkZTdHb0Q3T2JZMXVJTlFFdjNCc29tQklmUEJPd3JmWXlnOFh5Z1FNbnlubl9rTl9GbGZzZVZSNVZHbFJTNHc?oc=5
+- **Source:** Computerworld
+- **Published:** 2026-12-12T00:33:14+00:00
 
-## Microsoft issues emergency Windows patch to business users after ‘active exploitation’ - ZDNET
+## Microsoft plans to squeeze more PC game performance from existing hardware in 2027 - Yahoo Tech
 
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNTFFMaHZ0Q3J3aWtsRjBZLVpXZWY4OVRVczlxRkJzUmVWRDJSLTJNeDZHOHFiWlIzYVhHUW5BUzM0YnctdEFJam9xVXk1WWlFRjZCbF9Sb1YtczBZbzVXMkQwNjBsQ2FLSktpc1RSbVR1Z0xPUE5aRi10bVlZT2NhZ0NZWlk1aVcyeXVJTXZDMA?oc=5
-- **Source:** ZDNET
-- **Published:** 2026-12-11T16:27:12+00:00
-
-## Microsoft issues emergency security patch to business users after ‘active exploitation’ - ZDNET
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxNa19sN2RRMUhUYTNhbHdHTHo5a1NHNFp0cExjLVNXUlRCTU1TN3EwSDUydXVvLTZrUDRmVDBIcG1YYkhOVnJobnk2aUhNdUcyUjlzZmd1MEtBcXkySVpSN1ljR3JxNV9jR1RLX014MGJSMW1vRVZTd2tMTnZ1NXQ0Z3VqSmVJSDNlbnEwRUk4RTNvejlQ?oc=5
-- **Source:** ZDNET
-- **Published:** 2026-12-11T16:27:12+00:00
-
-## Tech boss says world is ‘on borrowed time’ - News.com.au
-
-- **URL:** https://news.google.com/rss/articles/CBMigwJBVV95cUxPNkVWMGhSVW1qTHN1dS1qeUpTRDRYcjJMR0NIQUFtZ05FV3NaUmpPaGV4SWdjeDNNT1FMQ2hxUy1HdUR1Mm9HS0RJT1l6ZWFNYUZ0X0s2d1kyTjhDMTZNZDFsdWl4dlZLczhvcHJpdlZ1bFgtWWQ2ZDZjbUU1V25zZGVES1hqTmdqMTN3VVZfelU2WHR0MEhEX21iNi1ocXJ5aEY0RHB2aWN5cFlJdFVIdEpORmVxVGZiRnFKTmxVN0RTUHdwN3UzcnJqdEVLWkJZMjlvaUoycXVUOFVXSEtCSUJyd3QwSkJLanNnb2JzUlM1dmVhNWRuRG9qeURXazVYaFJB0gGIAkFVX3lxTE9mSzdMdkpjNVZFMjZjbkc2WjFOS1IzNVV6TDNSNWFTS04zcmhmcHRzTFdvOGIteW1IQjdBbTJiaEdiZ0hJeVVUSl82eXdmckh5X2Eya3V4dHRINmlfYVdTZEVxQ2VIeEJHRU5Rb3hqZkphWHBQcV9XcHJsbFA3ZkF5cXZxV2RIZ0w2Ry1aX19YeEVFVlczYTlKSzFGUEJ3NjZVT2hsX1IwRmszVy14VXNqZDN4U2ZSdWxCZUlzc3JZYzY0RE5KVnlJY3VybkJrVUJ1dUJ1YWx6ZGJWS1BQc2VOb1ctdk9ENWVIZWo2NjNpRkdENFMxOEhVa0x6bFBhVHVtVTF0S3d3ZA?oc=5
-- **Source:** News.com.au
-- **Published:** 2026-12-11T16:25:26+00:00
-
-## First Ring Daily 2069: I’ll Duo Myself - Petri IT Knowledgebase
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WRUhTaHNhajFVa2FOczFuX2I4M3g3d3lWbkRfaDVqOFUySFlRYW42WGxZd0ZJdWU2aHdVUElfT0t1dDNvZHBQNEhxZEtyZWVTbEZBUzNmNk9vNjdnVkJCdEdHajdSdw?oc=5
-- **Source:** Petri IT Knowledgebase
-- **Published:** 2026-12-11T16:19:14+00:00
-
-## Microsoft (MSFT) Could Be 42% Undervalued As OpenAI Miss Fuels AI Doubts - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxNcU0zbkpnWUd6N29FMTJ6ekRMc0NpLU1pV3V2VEM3NF9fVzFDNFZXZk5PT0xBZVEzeGgtdTNBeHZ3TWdaQnM2bUJYYjNqMkdCd2xYUmlETXRBbmx4NmhQX2VWZS1jcEg3eEt1bmQwT0diTHl4ejFmRnhySUdhV0NFSmROeVB3aG1QeFZZNDhUT2VsS3VEV2wybGhDU3Y3VXNfOHc?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-11T16:16:07+00:00
-
-## How Microsoft’s SMTP AUTH Basic Auth Retirement Affects Your Application Email - Proofpoint
-
-- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxQTWcyakYzMFlaQTk1OS1SUmFCUHhWX2ZCTmFHaVdIckZGbEhMTUdidGlTeGUxdE5OVFU4aU04VGZrMjAycl9zeDlXcnBPaVF4aWVIQ2VMMGRXcGstZ2d2bHc2cHpYaHlwVThKbF8zVjZkMl9xeXVGODdNdm9jVVhYY3RyeHZkMk1tczFQWDl6TEVxOHpQMkxJcWNCS19zWlVOS1FNbi1ESUF6bGlTdWxCeHZlVkNLU19TOUlGX2Z6bzRXZWdFb3NVS013?oc=5
-- **Source:** Proofpoint
-- **Published:** 2026-12-11T16:09:16+00:00
-
-## 7 Big Questions for 2027 - Microsoft Source
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQemlGT0lvaUtJNGExNkU4NHBuQl9ZcVhQb2FGTUJlWlJkYm5NOWRWZll5VVZicDRIbTN2WFFHUVZMRW42ZWtWaGFtS3VZQVFkYVZvT2t3R2EwckJNWHVpZlB4ZVdjYTdqMVBITV83MHUtdk1xNF9MVzNDcEhRZFhxOVVYQTljZw?oc=5
-- **Source:** Microsoft Source
-- **Published:** 2026-12-11T16:03:34+00:00
-
-## Microsoft Officially Responds to Xbox Boycott Call During the Game Awards - Polygon.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNWHVkZmN6cGwxaG03ckNENUR4NFhhZzJfVTJQamZsSElGRWhvQ25CdXpxaUN6SjZ0cTcxdEpiV2RLUzhNSVBMbEZqTDRZelAwaFB2QmQwa0hJMUNvenFIZnBfOFRLd2RDZGVCSGQyNTFXTDdaWjhGV29SR1hWNC1Ma09R?oc=5
-- **Source:** Polygon.com
-- **Published:** 2026-12-11T15:49:11+00:00
-
-## “AI Capabilities Have Run Ahead of Safety”, per Microsoft’s Brad Smith. Microsoft Can Afford the Rules - TIKR.com
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGVzRWpsTHktMTN6a09KVldFRlMwNzh6cnNVQjJGM1dZTVZkandzQXp3WTJSUW9kZThlY19teUc4TEJVVElJSzVmbGoxei1FOFBCbVBGSHdNSEF1NlVBbnRjeFRiVFlaQnQzVFp1b1ZvYW9GZ2w5YlVJcGZ2U0ItQ002aGN2b0ItZHB4NTVtUm5HZklDTUtzeGhn?oc=5
-- **Source:** TIKR.com
-- **Published:** 2026-12-11T15:45:00+00:00
-
-## Microsoft’s emergency IIS patch won’t kick out attackers who already got in - MakeUseOf
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTFBfcmZhUHY0M3BxVVd4amdyRlI3SVpXNnZwMGVKWDRGaE1iaGJHSUxGQk9BeTFKVGZSbWJaU0FYTE1ZX2dzMnc3Ri01M3ZPcldmZHJKVzYtVlRtSWVJWng0OFF1aVBaTjZqTk9oWGRaRFpQZktHcXpLMEN2S1hUSzA?oc=5
-- **Source:** MakeUseOf
-- **Published:** 2026-12-11T15:41:48+00:00
-
-## ‘We take human rights seriously:’ Microsoft responds to Big Walk developer’s calls to boycott XBOX and ‘Free Palestine’ - Yahoo
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEZneWdxVnRBTXlGS1Z5bXFhSzRwWllvNHFCem9JUzZvZUFHNGxOMW1abHRQUXl1Wk9XMFowQkhsOFdNOC1PQkJ1T2hldE5IZS1NaVNJQndDbUhjTTVGUURNUkFOOHYxcGluVzJOR3I1SHptemh3QnkwLUh2S0d1RzFZMnc0Y0dnOGlhNVR2dDVPYmhLblNEaTI5OEYtN0ZXMGpN?oc=5
-- **Source:** Yahoo
-- **Published:** 2026-12-11T15:39:18+00:00
-
-## Microsoft warns of Windows security flaw affecting millions of users - Yahoo Tech
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlFnZjJ2dVhVU3Jpb1lLZ3lYU2tlUVJkb2VncjNvMkJrbWVqbG5Nc3Q5RUV1NXRTY2JJWVhxUzRLWHBPWENlTXpiY1VzLVVxZkdhb0g5Wi10WWt6Wlk0N1JhdEk5WDFEUHIyYU9DY1RZWHhPRUtMTGFILVFBU29Kemk4Q2gwcndjM2tmSzdBOU00UzNzRGpPT3Q3YkxCTDQ?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjlFRmttUGVfYjN5OGxfSEJaUzM4SGowRndsMkVZY1dNVVFTVkhncGNnWWl3UlhuN0FQcjZNRVJESW9UVENlMzZPYnoxakhMNE9peHh1NWtlbldueVROUHhVS0xFNWhSY0tTbzZvVVhYMWZsQlM5eVVTNUZtaGExTkp0WWFuTGRqQ2ZGSVpR?oc=5
 - **Source:** Yahoo Tech
-- **Published:** 2026-12-11T15:30:00+00:00
+- **Published:** 2026-12-12T00:28:00+00:00
+
+## Microsoft Tokenized Stock (Hyperliquid) USD (MSFT39616-USD) cryptocurrency profile and facts - Yahoo Finance UK
+
+- **URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fVkxKSjJEY1dSTVVUR3VPY0w1dVUxd2ZKTTJJLXI1bi15a29nWWFlMno0c1R6blpqOHFUT2NPOHdCM2lPaEs2UTBjWENuc1BwdUd3UjFxVE82SXBoTk0waV9oNkFEWG5J?oc=5
+- **Source:** Yahoo Finance UK
+- **Published:** 2026-12-12T00:12:52+00:00
+
+## [Updated] Microsoft Announces New Spyro Game and Forza Horizon 6 DLC at The Game Awards 2026 - Thurrott.com
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ1UzTDdpNzd1Y01VQ2hLbU1pN3VJNTJFbmVLYTNUZ3pXVUIxSkg0elRtdXdWZzBRWUtYRkQtc1N5RnpxSjlqcGVmZUN0WTE1aWZwSzRRZlpDaXJxbFJqUmZSYzNxUTJScEMwRkVmYm9UTjY4a2lyQzNueHY4M0FhTnFCOGNGUFM4VWltNkhpU0NNWS1DUDBsNnZadS1jWndiSGROLUpUeUVpcTNYWTNTTVUwaC1VNVVjaW1zXw?oc=5
+- **Source:** Thurrott.com
+- **Published:** 2026-12-12T00:07:00+00:00
+
+## ANTITRUST—W.D. Wash.: Microsoft defeats PC game price-fixing claims over distribution agreement with Valve - VitalLaw.com
+
+- **URL:** https://news.google.com/rss/articles/CBMigAJBVV95cUxPYVRBcGRyaEtSTmlCcWExaDBrY3c1Skp0YTQ0dllzMTZyT2R1VEJtUVNTclREQU45MndFVWZfT3JpSnU2UGYzUW1yTllvR201Znp6UFVXMzNlazEtZDRsZVFoSDVIUWVOd190N1p5NDVfVTFsak5lM2hfeW5xbzdHLWQ1R01vNWJQdXBhSEJ0Sm5sbUJWOVBQdnR5Q3B4RTZHNGNJSmtWSVVsN2JlSmJHZ1ozWkpfT0QzMVhVUXJLel92b1czcVN5X2hHQ25renRrRHgyOVBHZnFGWkZwa0JqNEVqNnpSeFNNT3VoU05sR19OTDdVWVNEN01wMmtybXlr?oc=5
+- **Source:** VitalLaw.com
+- **Published:** 2026-12-12T00:04:33+00:00
+
+## 'Safety needs to catch up': Microsoft president urges action on AI risks - PBS
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3hzUDZyTnBtQk1rMi14V1Z1WjhWNlpZVUt4WVFLYzJBeENqYzIyOUI0N3FQWDNLN1pCb0MzbGw0b3N5NDM3RUdrcHBvVVBHV2RPR2hpTXZKelFETEU1WXZXOTZRQVk2VWxrZlF6aGxCNVFvdnpoZTMzaG51UEx2T0VDLW5OaG1jWWo5ZkNwRlhkejhvWXNXQ1NKSFRGWjYtX29laXd3?oc=5
+- **Source:** PBS
+- **Published:** 2026-12-11T23:50:54+00:00
+
+## UT grading platform offline after Microsoft security issue - WSMV
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHRxa2xmMUZDVDE2eHNvMUFvN2VRNE00SEkwWmpneVJnVlV1SHQtemxFaDZhR3g0NzQtQVZHcnZfZnEzRGxCeEx1SlliczJYS293U003UG03TFhPczlMLWM3YmgyWkM5bEs1Z1RIU25hNGRXS3BHcTFrakFUVFN4MlpzRjV4Ykk1c0c0akJpNHZoenk4Wnc?oc=5
+- **Source:** WSMV
+- **Published:** 2026-12-11T23:25:00+00:00
+
+## Microsoft (MSFT) Azure Was Named An EU Gatekeeper Under The DMA - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXlJSlFqTXRoVzU1eWdFb1lBdWZjdlRJejBZNGd1TG1WMlp5dEtPdDJoUk42eW1lUlBLWFhWbUpvZWZaNEN2bWFmTzRFTk5JOGtNRWxLNk1lamVnRVl6eHRremRfOW9nbm5oVVU0MTBzdzFPMm1JTHJaUWFUbkFQVHpsMFBWUkdYRTZrUDQxVkZTR0t0R1B4Ng?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-11T23:08:40+00:00
+
+## Microsoft IIS Flaws Fuel Widespread Cyberattacks - BankInfoSecurity
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOTExKc05IRE1LUmVQYk9sRkRrTlhwNzBFajFvMV9sclFrY0I5ZTBWeENyQS1wcmhMakR3YVFreTVDcm5WNzlHeF83UmJLNWF4dTk5Yl9yNW44bFNlazI0dmtoTk9XNlRkWDVYOENxRkZBMGdxR3k1Sk9TNkEwZ1d2cTFqb0hrMzF3aUxOZUVlNERvbXM?oc=5
+- **Source:** BankInfoSecurity
+- **Published:** 2026-12-11T22:48:40+00:00
+
+## ISMG Editors: Microsoft's AI Safety Rules Face Hurdles - BankInfoSecurity
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ21wR0FWOXVFbE5yZ3plWW1lcVk2MXZPRG9RcmY1REpJdW53dHR6TTE2cGJZWE8xdmFoZWhtclp2ZE56NC1odGl2RTRpYks5OFY5WEFTQkZlRUtzS1AxX09TOTBzTjlQZkZZaHNVY0E0Ui0ySWJwVDVRcHppNnpFRkw0UWxGLU81bFZHbmRscUF4SjVfbzZtSQ?oc=5
+- **Source:** BankInfoSecurity
+- **Published:** 2026-12-11T22:43:58+00:00
+
+## CVE-2026-105519: Defending Against an Actively Exploited Bypass in Microsoft IIS - Akamai
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPdi1Sb3c0VjdLbFI0OXp4S0ZnY2ZCT013cDU1UWlQb0hSWVNBRlpoS0xlSk1kQ0owZFhtdHVQQ0tqeWdlYVlPWnE0aVVrU2NtWjR5SWIyamJCZ2haUmRYNHNUbk5JYjNJUXU2Q09CMmhQQUZuLTIwdnI2SlN4d2UxeHFpU0Nka0ZKNXYxVXBKSGVWcmxoNFE?oc=5
+- **Source:** Akamai
+- **Published:** 2026-12-11T22:41:15+00:00
+
+## Hollywood Betsy’s Must-See Attractions - تنزيل وتثبيت على Windows | Microsoft Store مجاناً - Microsoft
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNR1EtNmlXcHAyMnRQYzBpZWRHdWF2bFYtVDdjajJ0NGxzTVZ4NUNMbFZhTjVZUjUzUVpKbGNoWW40LTl5OGg3MWswVmI2V2tQd0NmYVFGZmdjMW8xUTF3NmNIWHd6RU9FWUx6WHBBS3ByOXpCMER4YmduX0VDZ09nZlEtOVVESTRBN1AtcQ?oc=5
+- **Source:** Microsoft
+- **Published:** 2026-12-11T22:17:07+00:00
+
+## Microsoft, Valve win dismissal of price-fixing lawsuit - The Seattle Times
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNemxST1FpU25XUlhFRVZzZnQ1M051WTRVdkdXYXFWV0NoemxvUTNWQnl0QlN4aHRSSk9wZ2dJbWUxYkp2YkdOSkYyMkVzQmp1RWdHZU91ZkZtbVRxVG94anNqV19VMG5SckRJQUQtTGM2Vnc3V1U2N3prWmM3SmNaeU9saXJ1VE1JLVhIM0ZMUUM0dmtKT3Y0S1BhWm1KTUtKRFhOSg?oc=5
+- **Source:** The Seattle Times
+- **Published:** 2026-12-11T21:43:21+00:00
+
+## Hackers exploit Microsoft security flaw: Here's how to protect yourself - NBC10 Philadelphia
+
+- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjBZcmtnb01RekJYb0ZiX1M4a2x6VUpKOEN3aTVhaExXR3RwMVYwN2lSSFVIMmpzU1FRVWE3OHhnaDI3RU5NOGo2WkpsSlBpSS1vcFQ4RENVd1UyVGlYdWVvYUd3NE1oMS1EZl90dkctV2dqeElKX3lUOE5LY0s1U1E4Mlg3TDJseUJ2MWZXSlV6WXFRaXM2cWpoelhxRUp5NzJoZFcxa3JFWW00T3lacFJXX0gybDZZTnF5elozc3NubE5IOUs3T3JaVVHSAdQBQVVfeXFMTzUwOWJVRllYaU1FQjJwS09qOHJCTjRwYm9oZDZuOE1BeER3SDJUSkRJRHQ1dEJkVHZ6LXFSRnM0U3JvSloyaXdsY0xKR1k2LWpoODZha3dfamoxYTd5NUlEUVdnbU15aUVNYm1Gem5ESGdZaWthNVAwdWF2RFBkYi1sTG9wUzdzeTJhX1AtbEZpTTlUakRrR1JfSDBaWmd0WEdmUUxIbUtEY3JFRnR0YTZhY0c5NloybEtzT1Y3XzE2TVRMZFlIejNZUzVtTk93OXZzUkw?oc=5
+- **Source:** NBC10 Philadelphia
+- **Published:** 2026-12-11T21:42:09+00:00
+
+## Microsoft security flaw could put your data at risk - NBC10 Philadelphia
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPXzRHZVpIZTNGTjE0MEF2Mlg1cHJpSHdwU05pVGRrNlNCSnNIbEQ3ZldCZmhiSHVHc0hzcGpWbmJMT05MMFQ1QVBpWFc5SWJ3Y21KS05DdVp0d1hVWEk5QWZQOXY5WGdEYmNqb3NXZDRaUEFLS0x6WHd2YWx5b1ZBdUhGdGdhTkJMeFBhUy1Ka05nWVY1NS1DUWpKd0JFSlNXUzR5R19TZTVzYnJQNjhyZXNBdThGWl80eHA5RHV30gHGAUFVX3lxTE96dWFvVFNWN29rTHVhd2JEYnpZTVhxWl9ITFpRNlhrQzhZWml1azFfdmZ1ZXFIRWhzYVFVYVZQSWVZV2JxcHNGVVZuVmVXMmlERTQ4bUhNU0M2V20xaUZRTUQ3MEZ4TDdhTm9wbzRkMHltUm1uY3dOSm55eTlvdDlLaDVuR2FxWVM4dFpQS1pmUk5ZQ09xVkthSm5lTjN1MzIwcmlhZ2JzYUxjSjNjcU5hYlFMNWtPRDdWbDIyLUdXT245UkFKdw?oc=5
+- **Source:** NBC10 Philadelphia
+- **Published:** 2026-12-11T21:42:09+00:00
 
 ## Even in the Worst Case, OpenAI Is a “$40 Billion Revenue Company” Doubling, per a Top VC. Microsoft Can Breathe - TIKR.com
 
-- **URL:** https://news.google.com/rss/articles/CBMiggJBVV95cUxNZ0xXdm4yN3d3QVZDSUFuTHlLMk5URlR0Y25vaG9SR1p6aE9OSXlaTWtRci1QNTJGNGhRcGstNGJOZF9WS3lFcEpSbFZkSmlkNlh3YnpNaTZEY21qeFAxVTdLbi1LT19Cd3Z5SWhha2NyNVRBX3JYVUU4MnpJVms3ZFJwSHZyNTlEZVNDTHBWZGVEbmpLeVIzVGZWeDM1YTdVVTRqWWtEbjdnbmY4Y3ZsMXpFTl9FUThCVmJXUHNKTEozQWpJdlZJVEI2LUo2MUwxYnpHVDRfZFM4dEwzcGZ0ZHNBanFyZlBaS1Q5aUY0bGlYTmtMRDR6OHFxODZVLVIyQ0E?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMW94aGx4dnhjY2EwWldLMi14Uy11eGpWUUg0b2NKdndhTVdVdEowckh0N1ZhNnkwSXRyT1NuU2ZpcFVGREN6c01pNWJlcmxrZkhHYzJYclVtZUdHVl9YMGJEV1B0NVRpR2FHYlJaSWFPbGhRWmZ6MzZpOUhCQ0owdUJ4RUZQa1BTV2xUNmpxZjJQZG5LVjVPQVFQZi1uUS0xUGo4Wm94cGZaalJLa2I0ZGVlVnhuQm51WjNYMkNNdGc5TDdNeGt3aFVnNHotOTl2dVBtdzZmWVhSeHBJ?oc=5
 - **Source:** TIKR.com
-- **Published:** 2026-12-11T15:27:33+00:00
+- **Published:** 2026-12-11T21:33:45+00:00
+
+## The push to regulate AI intensifies as Slotkin, Microsoft call for action - FOX 2 Detroit
+
+- **URL:** https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yc2NiSjB4NmpKUTVNSXlxVzE2aTVIS2kzRXNXMnlCeHFoWnhWd2Rhdkx1bWpMVWl3dTBpNFpGWDZ2WThRQmlhZFItUk1vNDdIZGlQanVoZmZuZzRkWGhvV3FHWk7SAWpBVV95cUxPcGVQdjFmOXp3X3N5TjVxVXN6ZWYyZWNZMTlCaTFGdnBXaE13clpRSFZCajlxMXJJWE0yRnBqYzVHUnJyT2NOZzJHSlhkM1ZUaVB2bk1SSk5palJiZHMwWXVRNTFWaWNUcEdB?oc=5
+- **Source:** FOX 2 Detroit
+- **Published:** 2026-12-11T21:24:49+00:00
+
+## Data center cooling startup Karman Industries closes $320M round backed by Google, Microsoft - SiliconANGLE
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGQyTkZaMlhHVkw3cHlvdXpZNWptSzUtb0dMVE9PZGp2VTA0REt6MUZybjBZQ2xzMGg0c2pBX3dJa0hGTVAxejhyWWFoQXVXUWF6b25jakVvUzFSeDV0czZTa2I4UVhUdGtTazlEa3ZFX0xUTHdCeEVIdThINUdxeXpfbjBQTDh6V29hSFpWR0w1bmRyeTljQkxLajFydnhXbDhMVGI0NUdxY0dtLVNoUGRkN0NiU0UxVU9QQkNpY2Jzdko2NlE?oc=5
+- **Source:** SiliconANGLE
+- **Published:** 2026-12-11T21:13:00+00:00
+
+## Microsoft says it takes ‘human rights seriously’ after game developer calls for a ‘free Palestine’ and a boycott of Xbox - Business Insider
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjMtc01jTWFscFIzZ0dXSzVHRWJSSS1HQU1hMVFBSnZRbXk5Z1dNOHc2OGdIQkNpdXhrLVhCVnZSVTRtR3hwMFV6dk5zT1FuTXVMZDJ6eEdTa2tYS3BYbEQ2Y29uWVpEMVM3RTlKYkJ0NTBlVnFpSkJCTnUtN253SlRWUjFBeG9aYU9jQW84dGc1bUl5?oc=5
+- **Source:** Business Insider
+- **Published:** 2026-12-11T21:08:00+00:00
+
+## Global Microsoft outage affects campus technology - The Exponent
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFA4d3JjSXRiYlExd3hhY3hWQTRaVjRQTnJISlkyaFhzeWo4MnNGam9QVkRvRERCdHlQVjJNQTdWbmlyMWREWDlsXzFiZHl0WkM4MXNIamxJckJHVFo0VmZPNF9tMVJJTEliMXdTT1FqMFhjYm1lcWxoMXF3cnNQdw?oc=5
+- **Source:** The Exponent
+- **Published:** 2026-12-11T20:52:30+00:00
