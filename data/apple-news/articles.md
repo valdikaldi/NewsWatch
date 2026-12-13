@@ -1,8 +1,86 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-12T11:43:58.842838+00:00 · 50 articles_
+_Last updated: 2026-12-13T03:59:19.048420+00:00 · 50 articles_
 
 ---
+
+## Apple CEO John Ternus Emphasizes Meaningful AI - Digg
+
+- **URL:** https://news.google.com/rss/articles/CBMiREFVX3lxTFBMeEt6MmdadDlaRnRya09JbktPRFVOSUEzZm5MTEhyZF91ZjZhZUpnNm9tQjViazhueG53UEViNWdvNl9o?oc=5
+- **Source:** Digg
+- **Published:** 2026-12-13T02:18:18+00:00
+
+## Apple's delayed AI features raise questions over liability despite updates - Chosunbiz
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUxFSXVfaUFPZUREZEVBVWVHNjItcDhhVTVWbUJJaTlwVG1VX3NrcTFvRWpRQ2x6UnJJbUdKWDRRZEtjQ0ZleXdXTU1wUHF1N2ZPSWRNdWZReFZwTVNBOGt3d3RYbnZDNjhyNEg5cGd6WGV3dGhKWG5MQzhGbjBoTdIBlAFBVV95cUxNY1Y5RUxzbFpVdF93cnZhbmxqdlE5Y1FoTXBCa0lXSWIxQ0E5RzJKc1o5M0MwZk85X1hob3JJc1RBSzJFV0hlRVZURkxIRDZ3ZmN6bXR4bGJyS2gyWnlwY29NWjRWUDZSRl9LRHVORmpheDZnUzFEeUZFQnoxaEZFWm9KMnIxc3FFUFlFemJ2M3lEaVpy?oc=5
+- **Source:** Chosunbiz
+- **Published:** 2026-12-12T21:00:00+00:00
+
+## GVAI Price Today: Goodvision AI Holding Limited Stock Price, Quote & Chart - MEXC
+
+- **URL:** https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ma1JoMWdRV0pzTVE4N09GVWdGS2JKUDJlR1FFQ214TnB1bENNbkRTM1FELWhHOFhUSFZnM3JwakZMUkQ0NzdZ?oc=5
+- **Source:** MEXC
+- **Published:** 2026-12-12T20:47:04+00:00
+
+## Mac Pro, Kindle and Google Assistant Among the Tech Retired in 2026 - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE1YVFBjVmExdWNtTlRobGl3Nl9LSGpEaWxjeXJLMktBN0xKUVBQaGdFQUhhejFCUUdqd2VkT1B1ay1vVXNnai03a3FibzREUDF5VGFmZGl1QjFPOVlkOUdOUVFSaG1ORFpHdWcyVmJocUVWamZxZnc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-12T17:35:00+00:00
+
+## Apple Futures - CME Group
+
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE8xODBqZ2ZKZ0E3ajZRd1h6T2lvSkxZWHBGQkdMZGNTXzVkRlFidDlwdXg0dkpkb3FZYzU3bGRILXpPbUFLNW9wVThUYzhhX0hZZTBZMnZaTkh6UTRYUVE4WXdpb2VlcjBMcVZNVA?oc=5
+- **Source:** CME Group
+- **Published:** 2026-12-12T17:13:26+00:00
+
+## 5 Apple TV Award Nominees for Your Next Great Weekend Watch - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTFBlUzlMUWVFX280bXpRUk9CMkdmY3k2cGJsZzF0dHFNNFFJVXNkbE9XQ0VwWUpDcUFYQ1AyckhLeURzeTZQQXNRSW1jNlZ1eVV1a3ExRnkzdjRDZHZ1YjlXRmdWS3FHYXpOQmVoLUNxOXFhd9IBd0FVX3lxTE41MnMwOGVXRjJqLVNmQnQ5LW13dHM5V3hnY1hySHBoZzNlUFZERksyM1BleC04a0ZBdTRqVGhNMzBSSFpMUXNfRHNGWGpUSTVlUEp4aWJ0cDc3Y042U3paa3lQUmdZbDZyZmRkQ3VSSVZmUmowWmVj?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-12T16:09:30+00:00
+
+## Apple Inc. (AAPL) options chain - Yahoo Finance Australia
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxONXNNMGlfOW5CR1VhSXpwRUt0ZE9xZ0ZyMFhrQ0k4ZG5ab1N3TmdvclVuMXlrZUVlWExHQ0pKQVo2SGdLVjhBNWFGRUdqSDBJLTNzWGdQS1NaNHplWm43aGZhSDBLbXd2SGZ6WWx2eEFEX1dLdHhVeEhCMUlZSnR2dHU4cjlFdHNxZGFST0pmRmI0dw?oc=5
+- **Source:** Yahoo Finance Australia
+- **Published:** 2026-12-12T14:22:24+00:00
+
+## AAPL Stock Gains Overnight: Analyst Doubles iPhone Duo Revenue Forecast And Says Apple Is ‘Likely To Outperform’ Next Week - Stocktwits
+
+- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdVcxeE05X3pHYmRSOXhHdDdPdTJKLWpBeWhJbl9ZaEpTZDRReGhXdGFHdVd6MmthdUgtRWI0V2FTalpPbzlSNmxZbjJoRkp2MXpjRmxWQmc0bHZWZVIwQTQ3UDJSaU1zX2o2bkI4T1VXaV9UbWpBakphTGZzeHBLRDRxTk1RSy11NHhWOWFwVUZjOGZxSGhHejJWYnU3WGJBXzIxMnRGQnRUNlNheEF3R3ppRjhCaV9uXzVFN1d5TjZLSzU0dmZWTXlBVFVLT185LTgzN0Vn?oc=5
+- **Source:** Stocktwits
+- **Published:** 2026-12-12T13:52:54+00:00
+
+## Apple On Track To Become November’s Mag7 Winner — Nvidia Takes The Biggest Hit - Stocktwits
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOExHV3R5b09HTV9fZHZnYklVVDFoRDFZbUpOTmRhWFowS080dVYxWWlKeWxxY0ZhbUZYZ283V3NPd29BNGE4TFVVVWFaZ3doMHZjVEFPLTM5YWNEaDY4LVRvODNCMENnZFRtVHlxaWp1S2pCRnFwRnN6c1JRb0pyQnZ5WVdMaWhFVG4zQ3BocktjcHJsTVRPRzV3Q1doaG5tQ2RnX1RHREN2VGx3WGMtY1NFMWpMejhvMEEyZWRiX0RWdw?oc=5
+- **Source:** Stocktwits
+- **Published:** 2026-12-12T13:17:48+00:00
+
+## Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging - The Globe and Mail
+
+- **URL:** https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa1lwbFY0ZlNEYXhCaDluTldJOTJyZkdCX3pYU1VvdlNUV0xMTFdBZkhkMDQ3TXp4ZkpKRkZ0NVYxS2F1XzYtWHVUcnJJamJCM3NIaWE4THhvRENWWW1tTUVNYjFYM0hITlBDZVRzM0tlT3VlaVA0SlMyOGVfRGo3UzFrWDF4aldmQy1qeFVDaC1rZ19lMnZ5Nkt2bEtCTzdJU3k2SWZ4N0thQXlYTFZOZHpldE4xdnU5RktvY1lHNzE2QnRrSWZoNDRhNVllS1lVSGk4YjF0LU9LUUxNS0l2eVFvOTdEUDhCZ1h6SVpB?oc=5
+- **Source:** The Globe and Mail
+- **Published:** 2026-12-12T13:15:17+00:00
+
+## 12 12 12 Free on Apple TV: Six Episodes Available on December 12 - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE5xWW9GblFsRERQM3dPeGQ4ZFRkQVpORV9scHhMZl9WTENCa291Smp3b21HWnNTLVVIT1dwWHN3UmdWM1NveXBuMG5hTWFfcGFmMFNwdWx5amZxaWRXMnktWUZzTFNPQzdUZ1BRbHZaV2xqd9IBd0FVX3lxTE9wQzJDakUyVHgzMEtkT0JmaU5VVnAwSktfWW0wa3g2VHJWM3V3Y3loMWtjNnA5Vk1Bc0ZlWmRvaGxtR0RoYmcxTHJuM0M5Tkg4WV9INnVzMkxJb21EQ19DN0xrQnNKOVJpNXdkZHNzTlBIWmxvcnhv?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-12T12:51:30+00:00
+
+## People Data Labs Settlement Pays $382.27 by PayPal - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ01lZkdiSWlhc0FXeGhSem9jbGJpckNlNDc5Y2ZHa01YUFFmdVczbzVHdzd6cUh6TU5RUzVMSW45Y1ZFQVBTSU84b2xRdURMZFJJdDRPMkdFWGloaVVTbGtnWW96LW9TRXlmR0xqXzRYd1RjNEJwdFl4dHpENjFnSU9GN0JiRDBod1JTbkd4V0JYU3NtS2c3dVhzRQ?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-12T12:14:03+00:00
+
+## SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald
+
+- **URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5
+- **Source:** Clinton Herald
+- **Published:** 2026-12-12T12:00:00+00:00
 
 ## Apple stock: Germany deals accompany a softer Xetra week - ad-hoc-news.de
 
@@ -225,81 +303,3 @@ _Last updated: 2026-12-12T11:43:58.842838+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDMzTEdxSl94MlRaSE5JZncxV0V2MWk3Z3NzajFFTmItb2MwamoxOXgxeHA1SFFsR2lZUVZOdDY2M2tfQW9tak8tV0F2QW5DNFJNYkRnVzF6aE9EcmR2NFVmaDZfTVhjb0RFYUFsSjFxRzVYZURLalQ1eEJWZUF1aU1oQzJxc28zQmZGN0VNZ2t5TGNNMmw2MENSbW0?oc=5
 - **Source:** IAM Patent
 - **Published:** 2026-12-11T15:14:33+00:00
-
-## TSMC November Revenue Falls 4.3% MoM to NT$561.91 Billion Despite 63.5% YoY Growth - scanx.trade
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNVDBQek5GUWxTQmpXa0xCNGxzWGRrdzlwc3ltdUZYTnFLV21XaVVpQlZJSGt1bDRrVFZTMkVzYzcwMU1WVTR6cmJyZ05WblFEclBlMjg5UGZsOFhEV0h5M0ZZbTZfSFJheG9mcFpWN0o2Wjc3YmZJeVQ2T3YtRXViZWl6X2RrYkg3bFVqenpZUEo0Vm9GOENncUdNTlZEVndneWFWbFNZanNpZUNUa2x5WQ?oc=5
-- **Source:** scanx.trade
-- **Published:** 2026-12-11T15:06:30+00:00
-
-## US Stocks Open Mixed as Nasdaq Edges Up 0.15%; Broadcom, Micron Gain Over 2% - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5Cb0Jmbi1yMTlmcjc1YjNkbm1vamQxY3gwUEMzNHhtRjlWYnZZSFZ5V1B5aWhOWFpFOW95T2VjUDZnN09PQ3JVelduc3pzRmFJWFoyM3VPSDNrVXVaSDZNV19pRnJVQllxcEE1ZWJCLXNoc25KZ2c?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-11T14:55:00+00:00
-
-## Apple stock outlook: Range-bound with downside risk prevailing above $335.01 support - Traders Union
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQeDZjMmNZeUxFZXFja2ZCN0g0VTZUNC1LOFlGeEVINXc1Q1VRWExEcWNlNFp4b2NFSVd1V0hOc2RTZUxmRVA5M0FoYXJrSDhqOFdqS0FoYlZLLWg4aTBiLUg5a0VSXzhwMk5sVEt0TEV4Q3V4b0N0QXJSQkJVeGdPTXlPUDl1X1R2TUFDLS1VNA?oc=5
-- **Source:** Traders Union
-- **Published:** 2026-12-11T14:45:49+00:00
-
-## Apple stock: 100 MW offshore wind deal signed with EnBW - ad-hoc-news.de
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLTlCU0k3MXE2M0xYaDJGSEhpWE02Y3MxZ1ZmNXdVdnBDY2d3N1dlVmNWYTdQOHkwV09wOFpXZXh6cW05MXg0eDI5dHpuZkZDZUQ0ZGttZWdnNExpWmlCRWNkQUI1OTZnUVVwMmJoZkhadnpaSDlZNjRVbDdmSDF6WnM1TFl0X3JQaElkb2tGdXlxT29YQ2liSUpaaEZrSWZmVHlieU5USUJqOGh1YUVtd1hhRWxiNWJk?oc=5
-- **Source:** ad-hoc-news.de
-- **Published:** 2026-12-11T14:44:13+00:00
-
-## What's Going On With Apple Stock Friday? - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxONnZNUGNpNnJ6Z0FuU2tBMzFOamloYklNaEhBZm5SNE5xQUN3RVdJbWR5ZXIzNEgyMzZEaEpDc2NIa29LaldZbWFfc25yRm1rYmNwLTVNdWdhTmdmMHp4NkY4QlBSOEZDV3J6dC0tX2tpTjhZUFFvZ0dfMmEwUlpHVEtaUjQ1WVVmRFJXT2FpZjA2aUpYU09UejNyNjIzb20yOU5z?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-11T13:57:52+00:00
-
-## Apple Inc. (AAPL) Is a Trending Stock: Facts to Know Before Betting on It - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0pzS0VocTV5UlJhUWVORDM1TGxkdmw0c2xldUMxSUx3SnpONTZkSFI5VHBObktURmRUSjFnXzNiclRJUTNUaW5HRmVhTm9Sd1BLSjV6Wjl0MG83Tng5OXFva3p2OE4xQ0Ita0pvM0dvQ3ZPWXpqLTh2UVdfeGZQb3B0N0FEd2RUQ2pwcFBPWTduNWY4SjJCcEZB?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-11T13:00:02+00:00
-
-## Apple stock: Dan Ives sees a USD 450 to USD 500 valuation - ad-hoc-news.de
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY1NubjlCZDYzcF9UMXRzSlpnc0xJU0lCMXFIYWhIWkVMWGliZWFZbmVSS3RqbDhYTUNMMmV0QUk4LWJxZHE0bDZ2aVMyTUs5b21ST1N1SnBpSEZKQm1ndTVFeDFQREg3SjI0UVBCUW5CTU9GMlYtVUlXR3BzZ25ZbEhyTHZTRFdfd2ZhQWtzMVZ0QkdiV0stWUVldy1fdWVWSkJqS3JXSGhGUk45V0NsaUJ6WW9XM2M1d0Qw?oc=5
-- **Source:** ad-hoc-news.de
-- **Published:** 2026-12-11T12:06:52+00:00
-
-## Apple (AAPL) executive Newstead sold 2,398 shares for $840K at $350.37 under a 10b5-1 plan - Quantisnow
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXA1dXJJVmNVN0pxT21ob3lCYlpXNkZaV0Y0UE1MNTRVZ09yeDd5ZDE5OTlOY2dIdGpVdnN1YWFndDBtbU9XcWUtYWZ3VWMxX0NoUVBTMlJfRDBoZnZMc1J5NS1mTTZnZFpKZmV6dW1HZUVIcHdRcnhOUGJ0RUhCa3prQlNpRWF5aThGZVo3aVhRbHN0LWgzR1YzVTNuUmZ0YWFIVFhZTUVkVVB3?oc=5
-- **Source:** Quantisnow
-- **Published:** 2026-12-11T11:42:07+00:00
-
-## Apple shares fall 3.08% as EU court hears $2 billion fine appeal - JournalArta
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxONlhaQU5UcGE5T0VRaXlIWjZZODJaSWZ0Mmc3Q0tQOFd3NUdHYTNjcHJfWUtmSzVZa0ZneUxxUFJZd2pyUVlQMmpmQURuM0UyQ0pDSkpLZ0tVdWJjNVZEV2J2dGstNlY1VmVVTHFTMWxlWkFzRWJPUGdzSXYyYXRrSzU5Qm80SEFXX1l0NUJPMHZBQXBobFJKVGptNzlJbmgycW53?oc=5
-- **Source:** JournalArta
-- **Published:** 2026-12-11T11:03:34+00:00
-
-## Apple agrees first offshore wind PPA, supports He Dreiht in Germany - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0VNWDNQc0xYZ2JSd2FXakM4V3VqQ2QtUUw4d3loUDlZM0lWR254emRfcTNYa3RsOExuQmg0ZTNaT3Y3LWUwV21XTW5Hbjc5Z1FaU3hVNVFZZjdXZnppUEI1cENpWUVsUE9PQk9TQTdNcnVqWEo2UnpaMnNkbFgwd05pN1g1TjBJQ3VsZnJBdWhJclFkRjhUbmFPa0hwT3phRDAxNWl1UW9xLUhWakZCWHctd0RQVmhwWHRqN1EtdDE?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-11T10:52:18+00:00
-
-## Apple agrees first offshore wind PPA, supports He Dreiht in Germany - Renewables Now
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbkhfUDNnbEpkVTRSOUVFRW4zSWFxeUdZenlXVkNvMXRQYzViNE95WFhTeE5JZFQtMUZSV1pQMWhqc1BmQ1o1b2tleF9OQzh1aFdrS1lqdG5QNXZsMTVXOGhxX2JUUzlkRFpINmFQWXM2X19jdHpaMVkxOHNkRnlDdS1QdE56cGZZZUpFaVluelRwaWM5UGNBemNTWmVicXpOM1FBSFNFd2duZw?oc=5
-- **Source:** Renewables Now
-- **Published:** 2026-12-11T10:48:17+00:00
-
-## Add These 3 Columbia Threadneedle Mutual Funds to Your Watchlist - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNRjVkbU1qRHFCakpHdmNxU28xbV9nRTkwR3RiQU02cXpIT0JhUHB1eEZZdG14cGxLOUVzUkpWXzV5bnJack00UEZKLUVRTGxjMzlvaWNTWkhOd1BwVkNld19BSlVLaGJES181VU51SmltclJrRVQzUkVkeWRQaW5xU2pWdFlxdmc3X3JwT25obzcxenJ5bDlLM2JWYWNUZlhfZ2d6S0o0WEVfTVlxQzdCSXRCYmJOSHoyWGtlQg?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-11T10:16:00+00:00
-
-## KeyBanc reiterates Apple stock underweight on weak spending data By Investing.com - Investing.com India
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTGdGTERnOWkzZk93SUtueklwVlh2ZFNHWGJqYnRJSmw4VjhHUkRpTHIxRVFrOHhiR3JDaW96VWFBTVNKT3JMajdURlpzTEc2bXMydUctTzR2VU5kSWY1RXpVQWtpdS0tR2hSSm5XT2diV1duUUw5WXNPeVQ3NzgxRF9PMmtSZDNQZXEzR2tkbUpYZVR5YWhfSnFsNUhQTzlCcnl3TXdORHAxcGRIWWdQSnI1dDIxREpMSkdkdDlUbXJRaFE?oc=5
-- **Source:** Investing.com India
-- **Published:** 2026-12-11T07:38:33+00:00
