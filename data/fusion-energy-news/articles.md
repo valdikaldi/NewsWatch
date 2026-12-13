@@ -1,8 +1,80 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-13T03:59:20.299303+00:00 · 50 articles_
+_Last updated: 2026-12-13T18:57:55.721735+00:00 · 50 articles_
 
 ---
+
+## UK Atomic Energy Authority Suspends 'Critical Ops' After Cyber Attack - Breitbart
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOVEFpWXdwQVAxM0ZHQV81aEI2MDZ4MElXY2cyMTRkSUZIXzJ6aGRWamFDQU1MRnQzMnhxOXRIZF8yb0JRVGI0bzVoSjI5SWFkMU9Xa1hNNWFOY1VWY0wxOGZ4TkU1ZERaR3V4Qm9aRmV3d1NhSnVXMktwOWh2c1dnSFEwZnFKa0JmNkhFbnJudm9NSXF1XzFqNExZODg3cGFqZURadXhLb2h2YU85d2NwYTFB?oc=5
+- **Source:** Breitbart
+- **Published:** 2026-12-13T18:18:19+00:00
+
+## U.S. Fusion Research Budget Reaches 1 Trillion Won, 10 Times Korea's - 조선일보
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcnZyVFAtamRwdVBLRFdKWHdXWU5BOGFGV1hjNHFSUGg0amlxc2lad1doeklVOWdMTnFjbUdmNFotR0tQb21XaEg0QWhoWFNsQW81dHp5cFFqS0F6TTJ5Y3BpdFVrSGJaMFMyU3Zyci1wZnJFN2ktc1RXVk0xY1cwdWlfYThhM241?oc=5
+- **Source:** 조선일보
+- **Published:** 2026-12-13T15:50:39+00:00
+
+## [PSA 10]Energy Marker [E-77](FUSION WORLD "MANGA BOOSTER 02") - SNKRDUNK
+
+- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnJnV2FWdFR1WV96UkJDYkF2YzVsNE1ybDd0ajAxSGUtUEhJbWhWTWg3TWVweldBRWNwM1hIMXk5d29VV3BUZk9sOC04bS14YVp6RHBKM3pFMXNveF9LQ2NCS1dtdnNPdUdvbDNhUktaMFBDWFFLbVUzZXF1ZnpDSkZ5TGZFejh4alZOeHpJaGN6aV83OXYwYTJBSklxWjh3c3cyTXdyZDVwQlFTX3lZc2MzWW9BdlRJaEJieHhyOXJUNzZMZlA0WUtKdnN5MzNxeWc?oc=5
+- **Source:** SNKRDUNK
+- **Published:** 2026-12-13T12:55:19+00:00
+
+## A Chinese fusion reactor set a record: the plasma operated for more than three hours - www.unian.info
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUdTbXhNSXh6anlFRElRVWZhamZvZjYxdFN5a1gxQnFZd2FDamNRTUNYUV9JZlFsdkx0ekhnTzJORFFjRmJ1Wk1HMVV1SmJyWlVMeG9uQTV5ZkxmbUlqN0s3clp1UzVXYkI3TEc0c2hfd1BnYllKLTNSd3YyX01jeFBGTnBfTWJBOTR6YkNEZ3ZaS2dBQVhxT1B3UEdzWVEz?oc=5
+- **Source:** www.unian.info
+- **Published:** 2026-12-13T10:30:00+00:00
+
+## Chinese Start-Up Keeps Fusion Plasma Stable for More Than Three Hours - www.trendingtopics.eu
+
+- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTFBXdTdjb2JEQkdQamRnRFg4elFpNk9FQlVlODhzdTFCTGVrWXMxMDNMRlQ3V3I2UmVGeG0xZ2J2TGtRRm9GTzBkMzVMaTFNV1BPd0trLWZybl9YNExPYWZOa3NTQTdXUU5jZ1RUa21yTFNxb1J1S0FF?oc=5
+- **Source:** www.trendingtopics.eu
+- **Published:** 2026-12-13T09:45:21+00:00
+
+## UK Atomic Energy Authority Hit by Cyber Incident - Israel Defense
+
+- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qVjVld3Q2MmJ4aS1XWUJvMnVGZ2l4U2o2bGdMdXVhNllubFNpdV9HOWtiOWFxbU40dzNpa3NCUFJ0SGRXY3NhQjdSYnhWbFVQYlMxeGF0Tnc?oc=5
+- **Source:** Israel Defense
+- **Published:** 2026-12-13T09:39:18+00:00
+
+## US PPPL's 100 Million°C Artificial Sun NSTX-U to Begin Trial Run in January, Emerging as Solution to AI Power Crunch - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE05eWswNWJodUF4Q3czNTdkSUtwS083ZFNHQ0txRFRWVnN4VkR5alpMbWl5ekxuLTJiS3JXOXZmcXNCd2tnaDlFUXRaOV9UZ1Iwb3k1OEowS0NkZmE2a2JHU0lNcXFNdzhoNDNwaTBHUTlhQWxNSmc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-13T09:05:00+00:00
+
+## ‘Artificial Sun’ Takes Shape at Heart of U.S. Fusion Research ... Potential Solution to AI Power Crunch in Focus - 매일경제
+
+- **URL:** https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SQVZrZ3NLWUVldWdfVkQ1bW14MWVqVVhRanNGZXpyTmJOOEFISnZRQU9OdlRMQUZ4SjVYTDBReDlKV04taW8yOHZpY0dkcDA?oc=5
+- **Source:** 매일경제
+- **Published:** 2026-12-13T08:14:55+00:00
+
+## "Economics Is Key to Fusion Power Generation ... Korea Will Be in a Favorable Position in the Future" - 매일경제
+
+- **URL:** https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XbXZmeXo0bTFCNUI5c01JY2dTTGE3MlFOZWdsVU5KSnpfaXNxdlpRZ1NDOERGOVhRVnQxOGZPTENEb2FISFJrMDl1T1llXzg?oc=5
+- **Source:** 매일경제
+- **Published:** 2026-12-13T08:14:55+00:00
+
+## French WEST Tokamak Sets 39-Minute Fusion Plasma Record - cwibc.co.id
+
+- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqS1BpR2JtTkVwTVFfTjVSNlVXZlV2VF80T1JzMkNJb0RVVExDaTVBYXUtLUZ3Ti0tVlVibHdxUm80VjBUMk5vOWdvUjdEM2hPc19jeDhaY3N6bkdoYm1PM1lsbnZUMlk?oc=5
+- **Source:** cwibc.co.id
+- **Published:** 2026-12-13T06:16:52+00:00
+
+## China sets new milestone in race for nuclear fusion energy - Daily Times Of Bangladesh
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHQzZVVYRUpHNTFtTXhXMEdzenU1QTBpbW1zY1RCR0JxUWxRTzVxNmpadm10eG91cjBvbFVmWVd0VnJONWtVUkFrZ1VoTHN2TFVTei1oSE5qYUc2TTU5Q2FaT1hKS0FsWU9EVTVhZE9iS1NCV2FuUUJjUVF2LVBhYXJn?oc=5
+- **Source:** Daily Times Of Bangladesh
+- **Published:** 2026-12-13T05:19:13+00:00
+
+## Princeton Fusion Lab Director: "When Artificial Sun Goes Commercial, Nuclear Powerhouse South Korea Will Have the Edge" - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9JX0hZY3JRRlhaVFdxYm5FZTFXNHFoTk1sS3o1X3B4czB1Mktvd1JGdlcyOHJMMG5iWlp0T3hqOGEzVjlIaGUxYTkyVWJ4TUE3RnNhMnhfRng1SkI5V1FlSF82bUtyRTBIdlZhem00Nm1tUURqUHc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-13T04:35:00+00:00
 
 ## Cybersecurity incident that hit UK's nuclear agency 'contained' - Chronicle Live
 
@@ -231,75 +303,3 @@ _Last updated: 2026-12-13T03:59:20.299303+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxPanRla1llU2pzVVVLdF9MQV9sUUtMZWhiVFg5bTNKNXVaT0ZuRkFRVjlmVV95MFZLY0hrNTd2Z1VDelo1TWRlZ0pzbld6V0ZTTVlvMVdsUmlhNENaN0JzU0NTb19ZVVBxdHcwOEtPYWJZZXVXSHhONXFoSUdOeUhoZnd1bUUtbkdfMEFqNTJEZWl4N0N2SDNoWUd4ZXVOQllF?oc=5
 - **Source:** New Scientist
 - **Published:** 2026-12-11T22:01:34+00:00
-
-## MIT researchers use fusion labs to study how stars forge elements - news.lavx.hu
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNakJwa0hseFpxSmxsak01SlNVRVVoNUlXOFZoUHhBNDUtazQzbVA3Tm5WTV94LVF6enRmMm1XTTdWUkRGVHRBYVJncFVUV2hreUJpTlZLOThSX3IwUUpqWHVTNE02ZzV2dmtlSmQ0N29RcC1sZ3VpaXNJRF9Eckt2aVBBN0Y1VlZKQVpXLUlBVXdhNVN2YkptcmV3?oc=5
-- **Source:** news.lavx.hu
-- **Published:** 2026-12-11T21:49:02+00:00
-
-## U.S. Energy Department's Genesis Mission Launches Hundreds of Science Projects in First Year - Wisevoter
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSGVGNzZsMklXMHRTOVZwWjNvZVVwN01xbXJhMnZEX05KUDNIVGVsSlhibjVOWFMzaUc2RW1fUXc1SF9tM0tzSmtLMlFSZmRpUjJrTjE1Um10T0VGeXk3SjVoSUlySFd4QlNDYjdla0NEYkJQWWNVSW8tUy1uUEswN212dUluM1F4NHFj?oc=5
-- **Source:** Wisevoter
-- **Published:** 2026-12-11T21:07:00+00:00
-
-## Fusion researchers get a new computing platform of their own | Newswise - Newswise
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxORkVNYUxSTW4yQXlUTU9xZ0tzUlQ5Q3pxSk5sSnlQOGZyRU9pUC0tY0dwSnAxMzI0QmF2NWYyemhPZGJVNnAyTGdFYkFxNzc0T0h4aTk4MUdSRnZuZEo3NUpWZXZRaHI1S21zR0dNSS12OEh5aUVIdUF0bC1TeF82Sk9XdEhBOTF2V3JzdWRuUndwWW9OaXVrZld30gGaAUFVX3lxTE5GRU1hTFJNbjJBeVRNT3FnS3NSVDlDenFKTmxKeVA4ZnJFT2lQLS1jR3BKcDEzMjRCYXY1ZjJ6aE9kYlU2cDJMZ0ViQXE3NzRPSHhpOTgxR1JGdm5kSjc1SlZldlFocjVLbXNHR01JLXY4SHlpRUh1QXRsLVN4XzZKT1d0SEE5MXZXcnN1ZG5Sd3BZb05pdWtmV3c?oc=5
-- **Source:** Newswise
-- **Published:** 2026-12-11T21:05:00+00:00
-
-## ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California's North Coast - POWER Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3BORkxMX1B6eU5Ga2RBM2dLVTVhZ21reGlGUHlVeXhyMkFDMFdSQXJicXRrWm95WHVlc3o0SkdXX0FKc2lpM05SWkIwSE56LS1PaUpQYVJoeHFtOVVSbEJNc2oxYkVjc1pudEJPM28xMHNKb3UxbDZhUFhaVmRrS1M4Z3R6VnRDbzJ1NGRjd2d0dEsta0FrWXE5U09Qc1lfQnhNNlkwRFVKdi0xY2RfR1B0WmR3UDlWMGFSNVhGSQ?oc=5
-- **Source:** POWER Magazine
-- **Published:** 2026-12-11T21:01:53+00:00
-
-## David Janashvili Appointed CFO of General Fusion - https://hrtoday.in/
-
-- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTE9RMUh6Y1dDYXpjYnduRkplSGdsZUQtSUZsWmlYUW5LaEc2X195cEtFbHNlSmlmTEtfUWR1T1lsZHFrTjJmNGZqM0NkYmctZUZTNG41YW5NdERvTC1Yd2NkUVI1aEg1VWl6V29jVHNjeTFfci1DUTFN?oc=5
-- **Source:** https://hrtoday.in/
-- **Published:** 2026-12-11T20:58:53+00:00
-
-## US supercomputer maps 123 million buildings to reduce energy costs - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFAtaTBWSFZGTGhZdlN1UkJueFRSbzdGSDMxbzI1b3hCbFdXd29EUnJKS1Y5REVVSTdTajJFcFZoaGtZZlM4eVVZVjZGQUZMSEpjd09nbi1ydDBUYXd1enpxTzZmTTV6NmVZbnhoaFlkYjBRV0hOamhyQm5JVHJIdw?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-11T00:12:00+00:00
-
-## NCSA Builds Statewide Water Data Portal - HPCwire
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxNODFGVGw0Y0R1MDdqLS1xX0xKT25OakNlQWpvMlB3S3JLc1hhMmlzbmJBaW9paEFyWFVKT2k2aUNqLUUxSU9yWk1jWkJmekRXM2F4SjR1djVPNHBWVU1fQ0hEaTVXTzU4QWEycFBWZE5LY2pFQzJMOG5seFp3Znd6NFczTUZudTZrNkk1V2FIVzJBdmc?oc=5
-- **Source:** HPCwire
-- **Published:** 2026-12-10T23:22:41+00:00
-
-## Stewards (SWRD) stock price, news and earnings - Quantisnow
-
-- **URL:** https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MTUk4Tk1idUx2eFM1dFdtbTI4UU9ZTFhJc0N0YjExU2tsZkhEM0N4b19SRVZuYTFFeUtNSk50Z3VPcHNLM0VjVmI3XzdtV2Y3?oc=5
-- **Source:** Quantisnow
-- **Published:** 2026-12-10T23:07:22+00:00
-
-## Bigeye Introduces Data Governance Built for AI - HPCwire
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNRG9SdmxHUUxwR3RWdWpMT3FWdHJ6Tk5LR3pFaEpnWHNuZmZkbURXRllvY0YzNExzbTV5ejJaVVYxZF9XTE5hRUpnejVhMlh3cEpWRzFLN0xLamNDbURqeHRtc1hVNnhCdzNjdEQtTmhXd1hVWHJ5U2ZQMXVodU90bk5TZDlURnU3UlZ4dVZLNGdzVXdfa2wxUnBqeDE?oc=5
-- **Source:** HPCwire
-- **Published:** 2026-12-10T22:25:54+00:00
-
-## PPPL: Unlocking a Decade of Data from Fusion Energy Experiments with Machine Learning - HPCwire
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWFMVk5kZGwtQmx3TTYyVURUUFBhcV9XU1FHd1Q4Z3F4X2RIQVBLTk1BTkMzcm5kRnBVam05S0doSndZLWVMZDktc0V0UzQ1OWNMbHdLYTBubVdfQVdoSWthUWtNQ3pMN2h6UXIwRkQtZUVpTnhjaHprYTZoNzFCdkVlN3dmb0s5d1hHZGM5NnRjWjNCbTV1ZUJDUUtKa2lyRGVxWVN0WkZISlFqYmhfZllKSGxsRDQtQWtMNU9lbw?oc=5
-- **Source:** HPCwire
-- **Published:** 2026-12-10T22:23:08+00:00
-
-## Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards - MIT News
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxPZVI0amROSWhBNGJOZ0F4WFJDQ21Lb1pMWm5hRFlDa21MUTdQZzNfdEdRUDMtRy0zQ2MxYmoxUURmZ1JJS1g1c3FtN0dDTDBveDB3enh6ejUtMVBWalRuUENvS2ppcEVJZHhjejdsVm9IQ1d5VjZHWlZBMFNCRmswbWlfUVRDMnBQRkVWUUJEd2plMHN2Z05aYg?oc=5
-- **Source:** MIT News
-- **Published:** 2026-12-10T21:55:00+00:00
-
-## Texas’ First Advanced Nuclear Grant Round Draws $1.66B in Demand, Awards Up to $345M - POWER Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUE9RWUdPNHVvOEliZG1NalFDS0dGd0Y5b0dfeDU3UTZiM1BfU1gtc0V4SWJzeUVzMm9ZTEFLQkhKa0ZjZ25nMjRpdlkxUG9WU3BwVUZIUS1maGhWZ1JhZUlPTGRwRHdWQ2hZbWNodFZXb29vc1FfQ1UtcU9ZSzJ4S2hhUXVQQzR3N2ZvT0wySk51SUI3T2ZDNzlDTElVVlNpRnFyOEhNUzYzQQ?oc=5
-- **Source:** POWER Magazine
-- **Published:** 2026-12-10T21:24:51+00:00
