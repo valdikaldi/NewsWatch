@@ -1,305 +1,305 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-12-13T18:57:52.174863+00:00 · 50 articles_
+_Last updated: 2026-12-14T08:55:11.017086+00:00 · 50 articles_
 
 ---
 
-## Nscale’s Pause Shows “the Era of Cheap Money Is Over,” Says Steve Eisman. Microsoft’s Nscale Deals Look Shakier - TIKR.com
+## Microsoft restores Azure services following major global cloud outage - Intelligent CISO
 
-- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxPQW01NmUyXzVnNHRvYjBNWWJjTWVfS0VZS0hJdURRWVRmWmV6YTZMN29QTVIzTDB0Q1VpUXI2a05Sd2JJZFJYbEtHZTctVmN0UWVKQ1BhZmMzRUlHSUVOalFaUEVST25jdHZEdDZwMDNBcXowSjNiQTM0Slc4d0QyVFZNS1pXVnJKWHVoNnJ3NkNxS0FrUFlEd2k1SW1ZY1NvLXl1MFB2bHJ0Mk5ZV0FoNE5YdUZpOUV5bFRqREkydDhYaVd5eklaZWFTSXU?oc=5
-- **Source:** TIKR.com
-- **Published:** 2026-12-13T18:47:35+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDBNX2ZuVDFvbGFNSjJGVk1TandXMHZaV01aRXRfSHV0NVZlVDVzcklsRXlHd29JRkYyMUhSeHZOQVVVRG5wUUZyTl81YTJqNXRVNTFGdV9CM09jVzRaeWhyVHNjcTNYU0I3QlV5RzBET2locDZ5bGRZRDdFUmdEV3BmQzdjWmV4RklZMm1MUXBpZ05fZ0E3VGxPNncwTUhIelJPbUkxSm44UllWV1pfTnNYUQ?oc=5
+- **Source:** Intelligent CISO
+- **Published:** 2026-12-14T08:26:10+00:00
 
-## Game Awards Winner Tells Players to Cancel Game Pass Over Microsoft’s Israel Ties - Yahoo
+## Microsoft says initial analysis of the Azure storage issue has found no evidence of a cybersecurity event - marketscreener.com
 
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQMVBBeVZ4Q1ZVMW1MMDd5OWwwdFRCNkVoZXdRanEtQmtQMTdNS0E2V2VlY2pRUzRjeVdNNFZ5M25tQUwyYllyVDI1Um9pRG4yS3d5TnJWMjRtZEJBVVRMazFHc2tERGItNmdBTDBjNTd2NnJ2SVVfSGJvODBSWFNtNGNzZndzWTdBaTBjdjE5RVBENzNKeW1Z?oc=5
-- **Source:** Yahoo
-- **Published:** 2026-12-13T18:45:20+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZGhGUURFcjZzNFdseVJhNmpndE1rNzREUXB6NUhZZm5PR2IybUczYVc2N0phMzlxUWhEQzBpMzctR1R4TTJvbzE1TGFDcndYQmozLUtNbTNLcDVaTjFfQzkyajhSTTZBQXV0T0ktYURTaG1YUEl4MTlwWjhZVXE3dk04N3BXdVdRd1AyQ3RDM1lxTTNLcjAweTJjNmJKX1M3NlV3aVpEU2NvVzROaW4wQ21NaUtLOVhKbzFzeWt6OEgwTzA2bU05eF9iR19Vb2dmVVhJT0dSR0w2QUpJekk5LUFwc0wtRlE?oc=5
+- **Source:** marketscreener.com
+- **Published:** 2026-12-14T08:21:03+00:00
 
-## Normally $499.99, a Visual Studio Pro lifetime license is only $25 today - MySA
+## Microsoft Azure Outage Disrupts IndiGo Check-In Systems for 6 Hours; 282 Flights Cancelled: Civil Aviation Minister - Open Magazine
 
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPUWdPU24xSGJVdGlqbTBEQzZTUzExQWNSRHFia2JlSy1ESUJOUnJxLURyVnA0bGRYcllQMndVR29rS3Faa3BJRTFHS3V2MlVUTkktcU1PNGo0WXFDX0h1dUlSS1BUNTZTNURKSmFZU2pkclljaGt4S0ZaQmpwVE5oOGFJQmhHZzhLZnZmdUZUMlcwb0NrNmI2d0NHMnFOYnlIdVA5aUkzbXZmLUN5?oc=5
-- **Source:** MySA
-- **Published:** 2026-12-13T18:34:27+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWEdJRjFaZi1xNVdwMHRENEtBUGdGWUF1Mi1oamcwM2tLc19pR2VjT1FqRkN6ZEgxRzV6WUliVjk0ZzlRMWVlN29hMkFsc3lfM3JNQXRxYUJxbDF1OUdnLTJRczF1T0l4T1ZRM21tQzhFdkpUQXNBMVJjbWJjeHNyeHdTYVNQa0M0Yk9hNGR0eWg4VDIzUzZkNDl6MG5jVS1WaDhiZFRyZXd5R1hkMnVJSjB0bloyMnN2NF9aaFBOMWtSV0hjX2owSXE4M1VXbHo4d1lSLVBKai03dEpQd2E3Sg?oc=5
+- **Source:** Open Magazine
+- **Published:** 2026-12-14T08:17:50+00:00
 
-## Microsoft President Calls on Congress to Move Faster on AI Rules - Bloomberg.com
+## Microsoft Azure outage disrupts services worldwide - Cybernews
 
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3UybWVjbnNkQ1o3WW9tRTV5X1FyZnRQZ3hPZkRaY3MtRWtLZ0VRdW9OM1pZZnJNNWtyVWVsVTNEd0NiRFVLdGtrMkFYZFF1MzhLclpVM1hHZ0pIbDNseUxuZ0ZlLWZ6OGV2aW9jQ0Y3VjhlaXhMX3FhVFJOMEZrd1VsTGtxM0gxYzhXYWM0dGdNdEJUS0FwZ1NGajVWYWpXZUlDNHlEbi1WMFBicEtPeHhnOVNuZw?oc=5
-- **Source:** Bloomberg.com
-- **Published:** 2026-12-13T18:25:35+00:00
+- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE50a0FUcGFMWjI2YjMzaGZXcGZ2UnBNUDZVbTA3QTFfaGdEUDd3QlBZVEs2X2dhNWlnbVZ5dU9xdTdlZ0ZnUV9YV1gyam16eWo0WE14YWU5ZEIxeUxUcWFrbHNpSU5VU2NTWmZLQmtn?oc=5
+- **Source:** Cybernews
+- **Published:** 2026-12-14T08:15:00+00:00
 
-## Microsoft vs. Amazon: Which Cloud Computing Stock Will Outperform in 2027? - Nasdaq
+## India's biggest airline cancels more than 200 flights after Microsoft outage - AOL.com
 
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9mSjJrTmpKUXV5Y2hZd25rN2E2UWM5YjYtamhELTJfSVdtWk1mbm02MDhWbVkwcFJDM3ZJd1ZYVk13OVZXS3I2bzJ0YkszUjNRTlFmX0RQSGM5ajJ0QTNtYmhxNjhJU0FwX1RaeG9jM0NvaDFyb3ZtdXU1MzJ3OUx1eXVONzZ6ZktBc2M5Tzc4QzRwanZTWVJZcm5LV2JQcWc?oc=5
-- **Source:** Nasdaq
-- **Published:** 2026-12-13T18:20:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0xTTnM3UG0xYTFlUlN0c0EyYWJmVFdCM1ZXTUFVYzVXaXdrcGNhWmpRSzFTRHI2VURiQzBiX2ZXNXB5VkItVUctcUlTbS1sX015RVJLaGRDQXJoTVViZS1ZOWpWb29pMlhEeGhWcnFoYmt6dVF1ZjRHTWd3Si1OSjB0a2pBQQ?oc=5
+- **Source:** AOL.com
+- **Published:** 2026-12-14T08:14:08+00:00
 
-## Microsoft Solitaire Premium: $19.99 a Year to Drop Ads on PC - Tbreak UAE
+## Microsoft outage: Company claims full recovery; says that 'affected resources had recovered and the rate - The Times of India
 
-- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE5vckVUUnJQLXpfVzdxWlZRckV2d09zWElHZmx4dWF4T081ajBzal95MGIwRG5zLW85dzg3em1XTlFtR0otTzllOVNvcnFZNnpIZ01GZEllY1VyMDk2YU81S0R4UDg0bVpOMzhBdHVB?oc=5
-- **Source:** Tbreak UAE
-- **Published:** 2026-12-13T18:10:00+00:00
-
-## Web Install API Reaches Edge and Chrome - App Developer Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE5uVjdha0tFV3NVRldkbTFjNlZaOTAydzJLN0o1NEJZWXc4Qy05czBrMGVlQkh4Tm5fU3Y2enBGSjNDeV93WEhkNWdUcmtMQ09Rc2F4YmQ2ZEZ1Sm4wMS1xc2Y5UjRMMlpuc1c4bWpvNnFvUEgtNkhNS1Q2VDdPUQ?oc=5
-- **Source:** App Developer Magazine
-- **Published:** 2026-12-13T18:00:55+00:00
-
-## Microsoft president urges Congress to act swiftly on AI safeguards - Fox News
-
-- **URL:** https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mVmVDVHRVMEViRm5FS282cFZyNFBuRHBRamZFZVNsMXdTaUthcWljMWVLdUc0YTVqYUZhVEZFakRsc3ljY1JqeldZQmVCRTA1NDFZSW9B?oc=5
-- **Source:** Fox News
-- **Published:** 2026-12-13T18:00:34+00:00
-
-## I tested 31 PowerShell scripts before PowerShell 7 takes over, and 3 of them broke - MakeUseOf
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEdvMmNBeFIwZEdmazAwN3h2U3J1TTVLRDJITWdwdHVJSmduVFlyWEVFVHUwYmJZVTVJRlhMSktreThOTDZrV2J0Z293RDdwWUpOdG9KZkJxc0hpNUlISmxJS0JJcmNFdHJYbGl1Yi05YzZlV3J2WkJlSWNlRFdJRGN3?oc=5
-- **Source:** MakeUseOf
-- **Published:** 2026-12-13T18:00:15+00:00
-
-## “92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com
-
-- **URL:** https://news.google.com/rss/articles/CBMigAJBVV95cUxOWFFTTlgzZ0JVb2VkTVVOOUVmTWV3ZzlwdmNpTzFPRXBGaWxqUm1vSXZ3bERRcGl0V0M2WUExWjExWWt1OWNSVVdpei1aVW9ITVpkeWtJNE4tbTJlcWhwS0pmNE9iTXlicEdubkl6ZUdzdlowSzFGb1FGbkxvYUVwVGFjbDhLemFfdGFMNkNxWjY1aDlVZmlsQTdjZDZUUk5LZ1N4Z3ZCSVc4eEEtbTRtekRlMUFuWllUaERscUJFOTlLZ0NraXFxeTdMTENMQ1FBNGhiRjgxNlBtakhrQ0p1cXJwSExoRm5oTlM1U1dQT1NkWDFvQzA2b1pGZjEzZ3Vw?oc=5
-- **Source:** TIKR.com
-- **Published:** 2026-12-13T17:55:37+00:00
-
-## Companies Delivered “10x or Even 50x Savings in the Cost per Token,” Says Microsoft’s AI CEO. Azure’s Margins Should Follow - TIKR.com
-
-- **URL:** https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFdTdHV4cjNCbVZYQWZxeVpLNFJFWTdYVFpNMWNSOU5DQi1LUjNsaEhDU1llMmpqMFc4XzNnLU1obUpONDV5OE9MaVVsSFcxdkxPY3IwMGRhR1FHaUEyck5lLUNDVFNKRlNWbWZwaERRTWI4V3NUVXVTVHVWX09oVlo4X1hkVVdKR2xHNTRjb28zT2pPblEySHpJaGhkZUtPYnhxa1ZVcjBFOWZYTjhiOUlBS2VHaHNOOUdZOGcxa0R3V0JxeHJoa1BYVUhpaG0ybDNwTEpWQ3pqOXc?oc=5
-- **Source:** TIKR.com
-- **Published:** 2026-12-13T17:55:37+00:00
-
-## Microsoft, Valve win dismissal of price-fixing lawsuit - The Daily Chronicle
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDB5V2cyNVFrN0VJTTIzR2xNbW15R1huMEFUbUIyaEw3eTBVSGdYb0ZVSXhqRl9FdWdIY0VOWjNvelVlLWxOSllTVDZvdU9qdFVlZVItXzAzcnpPVUF1cGwzVWwwQV81Tk5NSi0wejA0ZVhTWWNScWYxQWhEdWZhdkxFaU1FNVNndW5Wc3BqTWxieWFBQUY5cm9B?oc=5
-- **Source:** The Daily Chronicle
-- **Published:** 2026-12-13T17:39:19+00:00
-
-## Microsoft’s reported ‘Code Red’ follows a day-long outage—and 11 very busy Teams chats - Digg
-
-- **URL:** https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5
-- **Source:** Digg
-- **Published:** 2026-12-13T17:27:50+00:00
-
-## Windows 11 Update Error 0x800f081f: What to Do Now - Digital Boom
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE0tLTk3YUhIempvV1g5b1JBQUg0cWh1am1oRjRXTFctRFpzVk9MMl84cHkwMXRpODduUGxDYUpJZ2Zab2I5ZHdEbTFnNTgyRjBVakhUSmFKY2REX2NhT2JUTzltaHlrVWtaNXVrUlVfNkRYRVlybHhtNUh2QQ?oc=5
-- **Source:** Digital Boom
-- **Published:** 2026-12-13T17:26:02+00:00
-
-## Slack or Teams for a UK remote team? The suite bill decides - Quasa.io
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVVna19aNzZncXRHQnB0SWctM2xNUV9qVVJ4WU93S1Zfc3BJWUJ1Wng5NjVoNVdUWDYzaldkUi1IbnkwbHlJeGNPWTFVRU1RN29FQkE3U1lMZHJaSUZYZWJOX0xhQklraEVCX1VhSDFHUlMzWHQ1S25BN29BblRJYV9SX1BsZG84SEcw?oc=5
-- **Source:** Quasa.io
-- **Published:** 2026-12-13T17:26:00+00:00
-
-## Windows has a free file recovery tool I wish I’d found sooner - MakeUseOf
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxOczdTVTByZzRzYk9GMFRBeFUzZTdRRnhKTlVLQndSSzRVOWViTDBzTEg5MUZmMUdBdHlpNlI2ZloyTUVwLWpiTlE5Y1U5RWlOS1g0eFNpUmNUUlRnZ3VYRS1qTjFrY2liSTdYcHpUbGs4S1pFM3FEMFN4Q0pQWTRZQU56R3F5bjdRcHJVcDJNTlY?oc=5
-- **Source:** MakeUseOf
-- **Published:** 2026-12-13T17:00:15+00:00
-
-## Entrepreneurs Can Get Windows 11 Pro and Microsoft Office for Just $55 If They Act Fast - Entrepreneur
-
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxOTDdjQzk5WmhHMWUybEZZODc3SUNfS24tbWUxQ0d4ZVNvOVNuV2Nic2FYbVNoYUpzVDRpYnJ4M3RxV1JJc3lUbFVYUXhYbjVndmpCZnRRbWFkaDZTQXN2VlcwZmpBUWJUYUlCUUxxTTByOEttaU1NeGVMbWc3SlczZmNxRGpNVW1LYWJYM2QwanFLZW5JaG5PNUVUWEFIQjFFN2VqM0Q0bV9ocTI1SjFmdUtwcnVBTE42TVdIaHJkelZrMjY5RTJ2VjViOEFHc3c?oc=5
-- **Source:** Entrepreneur
-- **Published:** 2026-12-13T17:00:00+00:00
-
-## Windows 11 KB5143899 Fixes Bluetooth Calling, but Task Manager Still Shows the Wrong CPU Speed - gHacks
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPWHRGeUVFWjJxM3RBWlZqaTh4dXpXWjBmOHU5RmF6alpvV0VuQ2pzZ1B5SlBCN3VJd1lSbEJONEtwZGxfZkFmNFlvb0JTLVJRd1UxSTBCUmwyRjFEeThyVW82bDZOZnQxRnhuZnUtOENpT1o1aWRWOG9RemQyMUhkTnBKLWlOOU1sU25KS1dSc3BHQnNwbHJQVXRhT1VySU9FbU1WMUdDTmxsMmstSW5HalQ5OXA5bUtGWGxaZUItaFhZaDNiSUVv?oc=5
-- **Source:** gHacks
-- **Published:** 2026-12-13T16:39:54+00:00
-
-## Microsoft’s AI and Research Alumni Have Founded 284 Companies; 49 in 2025 Alone - FourWeekMBA
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNV3lMYTlWTUNPcnpwbU13UExfbGhmdDN3RlZXamlPQ3l5SVA1N0pjbUxFTndqdEpvcUkyNkpJOHFPQlpiTmptSWhMOGJDQllVN25JNXN5ZXpxOGFTRDdBR2lERDlFYW52QU55SmtXYlRlQ2Z5LVFaVDJJcTRCeUlXd1B2YVk?oc=5
-- **Source:** FourWeekMBA
-- **Published:** 2026-12-13T16:35:06+00:00
-
-## Nvidia, Microsoft Lobby to Shield Open-Weight AI Models - shattered.io
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPTHpMSlRyT3F6Rk1JR19xRWRqWVU4YTZDbjZlUE5LaW5aSmxIZVRHYS1ISnRrRjBWaU9NdlcyTFN5OURQZ1IzSnlSUF90WndSQTN4TE1nUUc2Vm1BdEkzblg2eUFxWTV1VVFPdkVLanJjRi1aTWJOTU9yZEhIbGxnWHd5aVZzb1dmY09ZRFhjSXdqa01nOGI0?oc=5
-- **Source:** shattered.io
-- **Published:** 2026-12-13T16:31:21+00:00
-
-## Microsoft confirmed Windows 11 27H2 in an official document, then quietly removed the name - Windows Latest
-
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzlUUG45TVFnLTRmc2gtUDRFTmpyQUZweElfT3FfZmtDd3FibzVkb2lNQ3d4cWRhYVUzQkJDLUZrNW55b29penFfWTRCcFBwN0xLZ21TaEt4bkxhX1VtLVZRZTFpT1pPVFNBYkE0YUIyaEtQZlpQTTI0R3FlM3doZHphS1IxT2MxQmFHNXN1dkVpaVZncFB3ZEh2MDBESUgzQ3MzZGZYT0xxbm9YU2ZDNndGbExsRnZFR2xJcllqeExFQnhDbmw2b1B2Zw?oc=5
-- **Source:** Windows Latest
-- **Published:** 2026-12-13T16:20:25+00:00
-
-## Judge dismisses PC game price-fixing suit against Microsoft over Steam deal - MLQ.ai
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdElYd21EdGo0UkxvbkZTQWtpeUt3V3JDLUhGVWlTTTFLR3UzMkdhdnhoanRJSDc5U1M5MnJ4S3RzR1d6eVZhd21meFEzUEZjNjV5UnBKQVZvTnFSQm9tcWUwZnBaeGFDVXJJY0ZmYmZSUUFEVF9TMjNjRDFhakNteWhYTzFMWXhNRlRMOEpuYVBkR3JOQ3ROcFJVU2JGcVhIMWJCRnpWcV9VWURoSGx0N284STVnZkdvQzM1V25uS2F1SEU?oc=5
-- **Source:** MLQ.ai
-- **Published:** 2026-12-13T16:17:39+00:00
-
-## Microsoft 365 hit by sign-in glitch, company probes issue - Inshorts
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNdzM4SV9BN3dxb3VJQVoxMFJlVm9sdF96SXNjdl9JOWpldmdMbklhUWhWc1Rjakt1MkxfZF9DQUFvblFPUHp4bklJdHJicjQ5dEtQajNWenZQN2txZmFoZHhDMmlLM2dCc2tTUkt4V1lxYTkzMTZvem5vdkw2RFFvMmRaLTBnREgxQXlqWEFhWllEZC1Pd3NfYjYxTENYc051Q3Jla1d3dw?oc=5
-- **Source:** Inshorts
-- **Published:** 2026-12-13T15:55:58+00:00
-
-## Microsoft veteran of 21 years takes company's offer to quit in exchange for money - Inshorts
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPaUZCaWl6b2dRSm1CbTBMcmoySzc3NFBFXzRCdTJpVnU1cVItZVRNWlhDcmxDS21qdjMxREstSGtFeTJITW9fMkpKbTFZYlpGeDgxdVExRlgzSkhWSzlGN01KcGc2R015NFcwYnZNYUJqRndpOFFtUC1UMm1BR191MzhnRWpSUkV0aDdrbHl0NTRyWmZfU2M0YlU3MUFyZUpBS1ZTTVJ5dW9oSHlWV3g4aWpPc0d6dWhZdUQzWGVNSDhxTHR6bmVF?oc=5
-- **Source:** Inshorts
-- **Published:** 2026-12-13T15:53:39+00:00
-
-## Opinion: “Meta Looks Really Good to Me,” per Dan Niles. Unlike Microsoft, It Has No Cloud Tied to OpenAI - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNXzBUR3Zua3JQQ0d1R05ja0ZpbW5BUTlrRVZpTF9GLTZsUzRLWVB5QkduMFhCYzZWbW1vR1g4VzRtd1EyNzk1LUhpbEpOQzhEM1dKZGVBTFF6UTFra204aUJjQ3k3Mlc0Y2hnQnZpYWxGZmRLVmZzY0JvcERZQXJFMmlxSlhjaFBXcXB5Ui1qcGg5bTJ1WGZBaE5PQQ?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-13T15:49:48+00:00
-
-## Microsoft Said to Weigh Japan as 125MW Busan Build Stalls - FourWeekMBA
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWktRW53bmlWNTJ6UWF4TlY1SHVHOXJhSG1YVGpkRjk5eG9qZ05aNFYyMGkxNlRfWWZLS0o4WlNncmVfNG5WcDhiaTRqZFdETmwtc2N5bFFEdHctbzNlRG83dnFhSEVOd1pRR0Z1emdZa1ItanUycTdQR0UzN2F5ZkhvLUxlR0JSajNXeVhn?oc=5
-- **Source:** FourWeekMBA
-- **Published:** 2026-12-13T15:22:44+00:00
-
-## Windows 11 still feels unfinished in 8 important ways, and Microsoft should fix them in 2027 - Windows Central
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXZIWGVueGJPd2R3S29CTGRHRGltWnFtX0xBdnp3LXpfeXBSeERZSHdfdXBvc1Yxb1g2T3NqWTgyMHg5QU1CcUhJc1ZkNllLaVdvSFpYZ0EyVFlmWUc1SmNNMXBlNjJxQk40WENfUGdmVERobWRxSzJfMGFCci1SaGVZY1ZFc29xQ3YxTWo5dGdwQ0dpZUN4dHdydTJxZU9LUVAtTDdCRTVfYWI3Znc?oc=5
-- **Source:** Windows Central
-- **Published:** 2026-12-13T15:09:26+00:00
-
-## Microsoft reportedly weighs Japan after its Busan AI data center stalls - MLQ.ai
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPZnNFQmUtaFNuMWhjcGhGM29wcWMtZU96alIyaUR4M2o2OEplYjdtQWM3cW02SDhxZjctVmFtZldReUtUVnBCWmwtckRLaTMtTFNIOHhhOTAwSWFiUnFmVUo1YW9fSEJpME90ZnMzcE1meVBiOFJOLXVMSXJOdFJZTDhOVWJlT3BxZjlTLTg0WVZWbFgxekZZ?oc=5
-- **Source:** MLQ.ai
-- **Published:** 2026-12-13T15:05:27+00:00
-
-## Save Over $600 on Microsoft's Latest Laptop and Power Through Your Day for Less - PCMag
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWtTUEl4eEFmMGpRT0Z4d2lXTTFEWF8xOWRET3Y3SDAyUE9TcGpKNGtGWjI1bncwYzY1bENTLUFSaGJMT3JDS2R2Y0ZDNTVQVk0tT2xzaHMzMERkQlZjMkRzUnNHMHB5MXZMMERNMGtKWElGdmVrMWhLRm4tRlFzLThINXFKUFppQktwLXR3R3pQdHRBV0JieA?oc=5
-- **Source:** PCMag
-- **Published:** 2026-12-13T15:03:57+00:00
-
-## Exchange OWA Vulnerability: No Fix, Cloud From $4 - shattered.io
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxQeG4tWEZ2dmlxNEx5S1o5WjNtRHF0WnlqUGwzcS1mZWhJNHVjSzJJeDVhZDZxOFY0WjJzM3ZNSGx3Ukt5bTd4QUhKbV9xVnlnZXlEcWczeVVNOExlVUc5ZVhWT0I5MndCd3ZiMVN5UFctMDVSelluMHUwRTE3N2phdHdlX21VX1B3ei1kZ0M5WWZ2ZjhqM2VBTHVmVFR4UkE?oc=5
-- **Source:** shattered.io
-- **Published:** 2026-12-13T15:01:23+00:00
-
-## Score Office Professional 2021 and Windows 11 Pro for Just $36 - PCMag
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzNTNG9ZVk9SaFlpVEJVTzh1NEgwRkxqU29PTm55NDNwdVctMGwyZnJzVmdBZmV5TjNtVDBKcWozb2NQczNZSHJQbUhRUUZ0eWptcWpDWmlSZ3hPcUhHQ1NybmJiSnlLNm1vVDUydVp5eml6OUxvakI0cFZNYlcyb1BZZElrUmJDekZBZy1zVmRNWW8?oc=5
-- **Source:** PCMag
-- **Published:** 2026-12-13T15:00:20+00:00
-
-## OneDrive has a feature Google Drive should have copied years ago - MakeUseOf
-
-- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOaEphWVZpWXZpUTBTN2Z0UFB0UURFZGpRb1NrRlgydVBGVFk1UDVXa2V4MGFoSjdGWWFhUDFJbXNSdzBJT0F2TmhWYVdETnluVFpQVTI0NDdSZEdobzZB?oc=5
-- **Source:** MakeUseOf
-- **Published:** 2026-12-13T15:00:15+00:00
-
-## Microsoft, Bowmans and IoDSA White Paper Tells SA Boards They Needn’t Wait for AI Law - iAfrica.com
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOYm9zMlFPYlZXLU85M3ZnbUNxclNTc3RXRXd3S21ReFJXM3lwbmxnZzlOdlZ6WkVuUm1SMGVsSUE4aGtRdGJYUmlodEhURk1uWklPRU5GSm8wb3lKaU5hNmFrejZ3a2pDYzlSV2M5a3A1b3BLdFB3Qk1QRks3QVVZeGFBUHZJdDB1OW40Nm5lMGc5QjcyZ0ZiQUM4M1JzRy1QR0RFRXRuMA?oc=5
-- **Source:** iAfrica.com
-- **Published:** 2026-12-13T14:58:05+00:00
-
-## What is neuralese? Why Microsoft is worried about how AI agents communicate - CNBC
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5
-- **Source:** CNBC
-- **Published:** 2026-12-13T14:48:12+00:00
-
-## CPI | Microsoft Wins Dismissal of Antitrust Claims Over Alleged Valve Pricing Deal - PYMNTS.com
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGo1clF0SFJrdU5EalV3MlFLTm11eHBjZnZUTi1pRTJxb0FCYk1tbHFzU0ljdDU4cTBJYmRhVVZfcHdVUF94QTRmd0NDeUtzdVJkS1R0VXd1S1JNZzdjNGlWZ3ZhRWY3X2prWm0tcFFzWGgyR0JEcDRjSjlkTDJyTHNPNnMwbzQ0Ty1wVFJ1UXUtZmhXeExMdnpmZTBxRG1VMEplWW15SG8yU2V2cmxB?oc=5
-- **Source:** PYMNTS.com
-- **Published:** 2026-12-13T14:45:26+00:00
-
-## Microsoft's New AI Can Tap, Scroll and Type on Your Android Phone - Beebom Gadgets
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxPay1zUXI3OTlKZHpoSU8tbUN3TmVEcW9fQXBTTGJ3aWtsaURwSnlvbl9CM21ubUhfdWFodm41WkM3Zy1xX2NRbEdVTlVMZ1dXVVBxOHFYY1M2bWJnOEF5a2ZSaG44RUVrVXFUejVMX2l4M2M1M2hfMnNIdWJtVi1PdWN0WF9EdGZv?oc=5
-- **Source:** Beebom Gadgets
-- **Published:** 2026-12-13T14:29:32+00:00
-
-## Microsoft director accepts VEO after 21-year stint: No plans for new job, want more time with family - Moneycontrol.com
-
-- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZHI2LVdfV2ExSm03VGtRMEZaM2h0Y0JOV2lNUGhtVXB1c0JVNkRfZVNXU2RlU0JrZktfa0IwZjFvTDBXVUNuVjBDVzBwOUxpVjJHWlNfX1Nad3BWVjVFRmtGc2VjTmo3UGZlZTJEMVZWUHZDSXZ5ZjVUcV9qSnZreHBnTUhQQ29Ia0djMUJWdTZ1R3RTczljNmNyRzFQWnhJT1lhZzNoRk1FREZZRDM4NWZjMXZVbExESzAxWVA5UEl5ZmFHbmRGTVVaQlVZcDFjNDZkZ3g2VXczSjAyYU9aVzJsdnAxUk5V?oc=5
-- **Source:** Moneycontrol.com
-- **Published:** 2026-12-13T14:17:47+00:00
-
-## How to Find Your WiFi Password on Windows, iPhone and Mac - Digital Boom
-
-- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE1ybVcwQU9iQ3M4RFIxamUzNmgtcmtVbV84b2wxZks0OHFzLXlJYzJ3ZU9yd1EwUm5kS3ZVRUxDODA4RVY2c1dNMUdwajJSQ2t2d2VrbkM3WGVndXhXZ1NHYTFZc1pCZktfanc?oc=5
-- **Source:** Digital Boom
-- **Published:** 2026-12-13T14:00:45+00:00
-
-## Microsoft To Do is shutting down in 2027. I tried 3 free replacements and stuck with one - Windows Central
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPaVFGRi1JZThHbnNDcG9YazVBVnBZS1pMOGRBekEwV0NSZzRnM1A1bEtMVHRfVFhBS0dZVnIyMmlSWlc5U0VudmRwcGlYVmdaU0dJdzFHcjRtaGo3MExwWkthRDk5TGxrVlpTTnZIRTl3YjRTV0cxajRVNVlqQzdNQk5PbEhMb25zT3VobUh3?oc=5
-- **Source:** Windows Central
-- **Published:** 2026-12-13T14:00:00+00:00
-
-## Microsoft president: AI is ‘slipping beyond our control’ - WOODTV.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1dCb29DWWR6LTBQSzhQbS1DRnRKRW42OHlGU1VlUGN1aTd6WUUwNU5fcHJhbWhDdUl2UTlHMERYNUFYS1BJVEFMZ0JzMUdrTS1NRTVVYTdaV2Ffa3ZIaldCaEV5WmlVZ1NvQ01PbXZiTWhVZGhWcFZTNlNRSDY2NkN2WGZ2bGxYS2p5OXNuVVZBR0toR2Y4WmtKRzM0dzZCMWtJ0gGoAUFVX3lxTE1BMWJnNExHWVZCcVVidnhaMDJNSm0ybzh6b1ZwbS13LXQtQWlTck9nWGFjMV9nT0V5MV9YdHJaZmd6RU1LMXBvNWE2N1AzYURNalByYTlNNmlkOVZTdDBXY1hueGhydE9fNk9wTlBjVDh3bjM5RzlUUVplVWhfS0xudkFtZElMZ3NZV24tQktZdTZoMXRMdklIbWFRTDFhQl95ZG5yTDJwSQ?oc=5
-- **Source:** WOODTV.com
-- **Published:** 2026-12-13T14:00:00+00:00
-
-## Microsoft abandoned regular people because AI and Azure pay too well - Windows Central
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPbXlCR3JsQVNvWWY1dXZEb1JFMnVyc3ZXc1VXM0g2Wm5xSUYwS25aVVJoMjRTemlGOHFfendqUUt3YTVVM0xHcFZDN00yalg5MUxhQ095SEthRGhkQW9CVlNTazRxMDhIWUhNTW9qd2hueU5YNHJDOUQ1cVFjeDd2MHJsOUdPdTU2NzU0VE5jc2RJUVJWU1dHMVdRUDZmTHNFNUZMejB6ekNrWks1RjFBMnRkRjNieWJDWnZoMg?oc=5
-- **Source:** Windows Central
-- **Published:** 2026-12-13T14:00:00+00:00
-
-## Microsoft abandoned regular people because AI and Azure pay too well - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPZkVjNFhVQmdZNk9QVmRkRHNvcDVIZFdrejdwQ3kzTm1IdTlKRW5kNHhIVnR5SkVBYUFlNVlPc0dBZVplYjZvb0NpZi1RbmYxU08ybFhFOGdFaXBzdTJuZXNpWGtBOHh0cXdibm1zU0NQdjhwUU5QOW1EdThUdHJGTTFnTngwMmFMTEZWSUxCVkllVTRkWDJSc21Ea09GTWpjSUtSTWZ3?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-13T14:00:00+00:00
-
-## Hackers breach 81 US government servers in under 13 hours using AI - UkrMedia News
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUJYU21CYkI3Vk5wcUkwbjZGNU94cGNuU1U2Y3hYeWtoZVNBUkJSeEFHYVZFSmp2dEwxNkxKUjc2cjJxZnp2MGNvNWRYMlhVbnREQXZsSFpXV0g4TVBVWWpsSlJkTThqRUtia3hzN1A1RFdId2lGSERQR1R6NENKUzZNdzc0bE1BU1FWQVBxYTFUZw?oc=5
-- **Source:** UkrMedia News
-- **Published:** 2026-12-13T13:45:14+00:00
-
-## Untitled Goose Game pulled from Xbox Store - Notebookcheck
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNYnBwNlJIZFBpMTFzc2owTkVsRlJycDJfd1licnBjR2pmaVpMTnZpaloybzg5MDNDQU1JWG1Wbmk2cHhUZHdEdjN5Y0ZQbHBzcmR6R0FsbzBIQTdCRlU1bjhCcDRzRVpkTE1aWEFCM0gybG5OelVqdUpkTGtITUsyRGczdllkUHc2YWRCa0Vla2k?oc=5
-- **Source:** Notebookcheck
-- **Published:** 2026-12-13T13:45:00+00:00
-
-## Microsoft warns KB5132057 update can make Windows 11 Task Manager show incorrect CPU speed - BetaNews
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxOZlNFcnlLQi10VElQd2p0dXN5RFRmd213RDhuZ2JSUjl4OC1NM3hCbU90d3FuS0JmbEo2M25UQnQxSm5NY0tNc2FsVTN3RHpQMzNTcXRDQl84MWhnajE0dGkxUTBQWTlKMnd5V1RuUTBFVjVVV1JJbjVhRGhrT3FHazZVUVdVMU96U1NvMllUT0NiekRVQlRUQnIzOW1SdGp4eHc?oc=5
-- **Source:** BetaNews
-- **Published:** 2026-12-13T13:37:43+00:00
-
-## Opinion: AI Business Will “Move to the Bigger Companies,” per Alex Kantrowitz. Amazon, Alphabet and Microsoft Take the Spoils - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOdWh2M19ndFNyQnJVMWM0SlhJR2djMEpteFNhQXVES0dxNW9YLWpKOXRGcnk4QmJOLXd2NDlqb2tkWmdjNjdMWmtPY2hkYUNoMWlENi1QdUNVV1BGU2owdmUyZTVaWklseWJkeHNBcmZJOXFmOEhhdVRwbXpTZ1JWazd5RS1HeF9ENWtVXzJvbDNWV3hibjZEZ3VNaw?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-13T13:21:04+00:00
-
-## “We Are Currently in a Bubble,” Says Former SEC Chair Gary Gensler. Microsoft’s Stock Is More at Risk Than Its Business - TIKR.com
-
-- **URL:** https://news.google.com/rss/articles/CBMijgJBVV95cUxNSi0tVlJjeDdNOHdYVzJFaVhsdjZNM0NMa2tNUFBDbG5fdVFLSEZXb25fUnZhOHY3MzhMSFhqRnBLdG5XUWk0TE9aU19XaENfMXk3c3NkZ2o4Xy1kQ3RiVUdoVTFLZC1wbXVJSmc1bTVxMVo0bjdGcUdCVzZ0cHg5aHNCbVdwQjRzNXZzT0F3NUx3NjloazJhdVlJbFljYklwdHowa1g1YUJwd2ZYMEpuZkR4MVBGUUY0RGRvTTZ6UGRVUDVfdkptOVlfUUFwYUVMRExLUkxMNWFYWFpaV2doUjNUdGl2cXhqUS1HZ1F4VENBNUJ4eDNnVnliRHVJQzFsS05aVzBwTFhkM0FiQWc?oc=5
-- **Source:** TIKR.com
-- **Published:** 2026-12-13T12:56:15+00:00
-
-## Indian enterprises understand AI skills, but governance remains a challenge: Microsoft India COO - ET Enterprise AI
-
-- **URL:** https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb2lBTmh3bHVtYmV5QmhZdlVJZDNoa2xnYWFDRHZWSjdSaUdLYnFhTndwSW4zNHJUTE1ub2wySURnbkdVdWRRaTdVQWhWRmpoSG9uNWtkSzYtUG00c0pid3NuakZGdEs4VUdyd1BJZ3UwNVd4X1NFRmhjUWJDX0tBU1cxUjZDaEhFV2N6R3lEelRNSHZwVzUtbXV4MVlwanlpWjAzM2k1VW5EaE11eVhaUl9UUUdjSG9zR1RtR2RJRlFmc0Ffc19FRmhMMEVhcnNVOVVNZUIzVnA0U3NCd2lhN3NMaFJ0UlhsN1Q3WHFTRnVPY2NVZGc2aVZrMUrSAYICQVVfeXFMTlZBREpIY29GNkZMWnVrRlNaNkk4R3VDOHpnTjN3M3ZiVmVibHRyTkJYc3dUMHFXYUFuMmc2aHd5VWhqSlJIb2l0Yk85WEtoS1VOcFpOWUdZNXlVN2k4V2FlWVdvbHN3UEZaQ3owXzFyT3ZBUTVFV2llV0NoQXdGLVZfbzl6VWExejBfSGNwY2E2dFphVEZ6WmNQY1FoV3ZFZE9oLUpxdEthXzBOeWUwdW5JM1EyZzNBQlprMlktRHZFVEZCc1NiMVdRaW5GckJRYlRJaUhvQ0JHNmdNTzczOXZOdDJiUW1fdVU5TmFhRGR3QmpoYUJaV0VrUm16bklNSGFB?oc=5
-- **Source:** ET Enterprise AI
-- **Published:** 2026-12-13T12:43:13+00:00
-
-## Microsoft AI CEO Mustafa Suleyman blames AI race on 'stupid, male, competitive paranoia', says; real reas - The Times of India
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAJBVV95cUxQVXdFcDIzM19fVWhta2t4eEpMbHJ1cm5wUEwtUGtxdHVWa1hWNUpRZjBSVHVVd3duRmRCdG1lVGZfTXJvVUtKQzAwVHBfY0NwX2w4WWNkakVXUHBiaFQzd1lYZ180eHhFeG9kcEhLYzBuVlIxTnJqSkQwTnlKOEtqS1VscW9GNjZBX1F2MmEyQ0VLazcteVdURVNPMTluSFhzUDgtTm1aTnV3TGZoYlBsWWhZcS1yOUlWeEpfakJKT3ZNWjBEOTctZ2hYNkdqTF9sOVZydnpyTlhwcm5keFJoaU5lYm1hUEtiYXFGVV9Tc1MxT0JhSEt2N0NvM0xibk9aNVpqV0NqcjdVOTRtUjdnZ3lhMFBsXzNFUHZ6SUx4MkM3NF9JbmFqetIBrgJBVV95cUxNelY2U29UMTZ3dkV2Y2RNdUtIWWZrUVRSZU9uYzhLejhybkpNY0RkZmxMWlpPUlY5M2xhaTVQVXZtLW52dE1vbk1XNk94b092aGVxaktKS0JPbTl3a0VtalNvbVlnenBMcW44UnhlLXgyRDBvOW16Vnh5ZHNuREIxeUY2ZXZPNS1PNDBla25sWEU0X1FfeWtaM2djVHFZQ2Fob2VCSno1Q0pYcFdWZ2M2ZHhITG1YZUpHYlRJMkZvQThFTXJuR1Y4aTJxck5vMW9PS3NQLUZxaXNUSENaWjVvYzNiUE95VDUtT2pMOENCWUFvc2wwUkdFN0ZfekNqeFcwb0g1Y3J4Y0ZUM1ROT3YtMjhqTjJuYkJYRVk4T1I0SG9XMXlyU0hBOUthb3dtUQ?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMirAJBVV95cUxPNFZ5N2pmdXNtUjdFLV9RWno1MEZxM0p2NmlJeTR5QVZYdVRPbmpUN2hrM1YwTExGY1NHYWUwajNyaUMxVW1HRlZDTlNKc08zaE0wSXIwWi1fTjl6MUtlRHJ0cnNuZ2hmMzFiTDRQd20xc19xQXdUaWlLWlRPdVFTMkZYZDJwNTVET1hHNlpYZXRaakxXU2wtTzdkS0VPOGhRall1cjhRYlM0TTZjUUdpTWZrVVZoNGV2aWRhOUcxT19DVW0wT0FLVjUtdzZxcXhSUzZzdkxRczE0dGhkcjMwNjNVMG9WT2k1YWFuNkZuc09MVGRac1BkS0lENmh6Y0VGY1lLeWRMc3ctMEFCSjNSclJkSDNDWG1HMXBnSGZLZmFMdlhDR3hjbjBHcXnSAbICQVVfeXFMT1VwUE9QZ052MmVoeEtDLWVrQ3F0d3N6U0hLY0ZyRHYzYlVlNFpJUFJFaW5xX0RfMmRJMHE1N0k5UlE1dGo3SDhrc19ZSHNPZXFQd0VQak9WSlJYLW1sdUlrS0pQR2ZENkhSTTVmaHcwTlpHQklhVU1oS1VnQnJzVW5Xc3BBODJoY0s0ZEUwc1g4WlltOHJOb2pJemtYblZScnFiOEJ5QmkwNUEzUmVDbVhkcVZvanhSSVhRb2JSclRsRG90WkJ5UG52WTFVb1pkQ1ZiMTh6WExGOUU3a3IyWGdONWF5dF9rcVJIZzliMDZtN3FtV0J0M2lfOVUyRHBfb1Vfb1dFVFpUMnQ3Ymg4QWhqblZDSlFweGEybGh4OWlXTjdnSFhfTDFVUExjckNFdXBB?oc=5
 - **Source:** The Times of India
-- **Published:** 2026-12-13T12:37:00+00:00
+- **Published:** 2026-12-14T08:12:00+00:00
 
-## Is 'The Simpsons Hit & Run' the end of "day one" with Xbox Game Pass? - Yahoo Finance
+## Microsoft Resolves Azure Storage Outage - marketscreener.com
 
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjNXX2FSXy03SDJybUVhRlJ6ckVWWEhWdUFBbGZQNUVNY0hRMk1aOVZZMWNia1k0YjVlS1dfSG9tSndWdUxUbUhXMTNQRmtfeHUxTWZXSF8wVU14cm5QODlZNkwzMmpqNzRpYjNmdVhIT1Bxc3ZiOGdMODhtMGljSS1TTGVTOTgyNElhTVVn?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-13T12:31:57+00:00
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNQk94dVZ4QS14TEVHd2FVVW1fUjJGVk1BZFlnRmktQUJuZjVhNEppYTdSR1FMQVRIVVMtekNOaFJQRmJLQmo1RnNjdEpyX2FMcGxGUmpzOXJYMFQ1d1FpYlkxcUI1YnJ1bGk5cTV4amZyajA2RlBuTVd2SmxoeFlYTG9YOHpKaEtfTVpiSWphelBPQkw2X1M0?oc=5
+- **Source:** marketscreener.com
+- **Published:** 2026-12-14T08:11:22+00:00
+
+## Is Microsoft Stock At $440 Worth The AI Wait? - Trefis
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOLUxLT0YxVHhuZXVVN2tfVVo5bW12bExDbXpKSXZteDJvcXBpQW9qY3BaR3hydTVkVi1TbUdVeUlxbFF5LWRaamh1ZG1DREQ2QmFvYmNOQ2h0c2drdllCbHBfRzRjU0doUTY2cEZJbndiNWdldmtiSEEtbTNpc2s3b3QzdW1ydFZMc1d0cE9oZHZiZEpJOC1JZ3N3dXd2QXZJRExxV0ZMRQ?oc=5
+- **Source:** Trefis
+- **Published:** 2026-12-14T08:08:56+00:00
+
+## Microsoft UAE sets out its AI, cybersecurity and cloud priorities for 2027 - Fast Company Middle East
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUVua2JKM0dOc1FYZ0h1ajBRbFJTWno2NmNLMEtwWUdZSDZTVS16a09kd0RCRDhjMjJadENyZmljSkk5NWFhTXZNR244QnQ0MFZGVFhtZU01Nm1zRGZ6UDM2ZEFuQUVpNGFQWThyMTBVY2I1TW5TY19UUllRQTlGVjA0eVdvRW9WWFgyNENEb1h2ZWxwOUZKdHZmMkJJb295Tkd0d1lPamc?oc=5
+- **Source:** Fast Company Middle East
+- **Published:** 2026-12-14T08:03:06+00:00
+
+## Microsoft Suffers Second Major Outage in Four Weeks - WSJ
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5
+- **Source:** WSJ
+- **Published:** 2026-12-14T07:56:00+00:00
+
+## Travel chaos grips India as Microsoft outage disrupts around 1,100 IndiGo flights - Gulf Business
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQcXJVMDM5RXhjLVFXYm5wUEhrcVdKU2gtRUNzR1ZxSFRXSzJSM1dCUnZYNWZFSmZXNFBEQ19YRVpGbEt6WHJ1SU5iZ3Y1N2hxYXZQOXY2WXhaN0xhOFRDNVoyOVJBYWlzcGFzdmNiajZMNU9PTzl6STNWaUozNkhUZ1lpRUNKTzhWbDREcUMxUkhLTW1nbXlNZ0NQd0tKelFU?oc=5
+- **Source:** Gulf Business
+- **Published:** 2026-12-14T07:52:34+00:00
+
+## IndiGo cancels at least 281 flights after Microsoft outage - PRESS Insider
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQYl92YU9GaHE2Wk1EcFA5Q1k4YU9IUi1NQUR2RDdPZkRhbllfVFJfdk5vV01LaTFGcWNQaEg5UUVCSHF3NjJhY2JkSEFGUUV0Z09KWWNrQUgzWlJ0b1hmTjR2cXduZHRkd0MtVEJlaTZwRk13N3Q5SDdyeV9jcWw4QUFwVEx6WW5Vd0haNmdmX29JNEpucllHOA?oc=5
+- **Source:** PRESS Insider
+- **Published:** 2026-12-14T07:45:00+00:00
+
+## WhatsApp is testing connections for scheduling calls from Google Calendar and Microsoft Outlook - BetaNews
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPZXEzb19fVm9IMEo1VWdyOWM2R3EtU2d2eEFMbGV5RGJEUXFlcEU4akRKU3BReWJrUmZidWEyS2ZnRnZXSVFsbVkzOXFBTWZkSHpsdUpfbHU5ZFVJTFpvcEliN0NzQ3d1UUFCb1RUYXNRMzltWF9rLXlNcHBlUWthQTJpWW5PckE?oc=5
+- **Source:** BetaNews
+- **Published:** 2026-12-14T07:38:34+00:00
+
+## India's IndiGo airline cancels flights in Microsoft outage - UkrMedia News
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQWF9jM0N2bGk4T0RCQk1jeVVyWWR4ajAyeHVwUWhFeURnZDhyRlN2UFBOSG5oaVJNQm95T2N0azBuS0J3dzgxMm9tZkVKdGdfaXFNT1V1OTlodzlKSWt6VkYzaVJISUU1cFk5NEdpandwbHViTFByX3JoRm9Sc1BPWEpJMnJOWVpmbDI1MWtMdw?oc=5
+- **Source:** UkrMedia News
+- **Published:** 2026-12-14T07:37:12+00:00
+
+## What Is Microsoft Azure And Why Do Businesses Depend On It? - NDTV
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ2pFNFY3dXdScVBWNEppOUF2VlBNYTZuZ1FnMzUzZl9GTlhGUEdzdnFWRm1DS1Y5T0FDbTE1bllrY1RSNFJ1RUVFOFRzNkQtS253OUZTZ0tCT3ZOU1BUWnB0bzdYem0wZDVWYzh6ajJLN2J3Q3FNZW1UQTc0N2RiOW9qMXFMXy1peUpYdGxMd1pwdEFKWWpyMVB5RWtTZTZGT1prNWRrdlpuNDJ4cEp2TjhWWFdFVGEzUTZPN1RkR0dPRXI1M1pzMNIB0AFBVV95cUxQS1BQVnQ2OTg0TmNWSk1YbGt5Sk40dkJRdUdveU1KeHEzanFQVWNuN3QxZXBKR1YzMTdyZEFrLXlGU1ZRNENjR3Zob3BXX2ZXa3poVnc4bnhpZHhaWjVGcE1uRHdLZnJlUGdxR1NKWVVzR00zdEJvbmF4WUh6a0x2cDZPSVZqRUxTaVdsOURkOWFRTF9Oc19hY1phVFM3el96dUtReUlhRm9GbjNweElDTHVLaF9PVDMxQ3BDNExaUHNyQlh3RVVHemNkS0dCYVB0?oc=5
+- **Source:** NDTV
+- **Published:** 2026-12-14T07:30:32+00:00
+
+## IndiGo Cancels 270 Flights as Microsoft Azure Outage Hits - The Aviation Hub
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPNXNQS2N2Y0c2dXlTRHBTR2VrNDhLYnNyb2Vva3hXUFdBX2QtMU1lcExMaVhaY241c1hmNzRtdlRLb1NlU2hBUmlmZ1lTM3pfd1l2OW5acXV2eHg2STZaX1dkZWdkMHpPMDhpOGJRNGxpTDhlYzZDVktzZG8tUDdnRkVfZjlxbEZvUkFTRkdMVlE?oc=5
+- **Source:** The Aviation Hub
+- **Published:** 2026-12-14T07:30:06+00:00
+
+## Explained | What is Microsoft Azure and what caused IndiGo's flight disruption - Deccan Herald
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMDhkQUQ3Y3dlWUNlcFhIbGhqUTNGcVUxd1hqR2pDSGc1RS1HNmdxc2UyVDlId3drLVJfa2piR1dUeWVTLWlZLVNvNkdPdmNKS1VTME9YQkI0THFVSnRMNlprQXRkeFNXNk9KMEF2S2RzU3RMam5vdGV1Um90RXZsZXZJOUJXd2o1aUVKZ24zcjJUSU43bGh6cGdXRzBMXzc5UWtFVnlEa3dRQTdQaGRyWUIxbmV6ZlZuamVZVUdJdWM?oc=5
+- **Source:** Deccan Herald
+- **Published:** 2026-12-14T07:29:47+00:00
+
+## Unlocking a Profanity-Riddled GTA 6 Achievement Was All It Took to Get an Automatic Ban From Xbox's AI Moderation Tools - IGN
+
+- **URL:** https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHhOdEZmeGFZU0pIQ2l5Y01JVlR4SW9RMi1yYlpOcEd2UnV2RHNDc0pXemxnYmFmeFc0WkI5ZnEtbHFZaGtHbGFpM2F6ZDBLNGtTNHhwTi1adkkwdFFSZG5lM0VoQUNxVlJVdXYzazJULWM1TXBqU2ViZmJkdElTMjB0MnRhYUY2Q3dxRDllNTgxS3lYZlVRcE1GcFZHdXZBYWFuTTBmeTJjaGJpaGlpM21RQzktRTVvRGhFR1E0dlNlYk1hc25IbU5zZmJuMzNTU25WZjVTcWlxRjVtMmpTZVd1aWxhX0Y0LVVZ?oc=5
+- **Source:** IGN
+- **Published:** 2026-12-14T07:25:00+00:00
+
+## IndiGo cancels about 270 flights amid Microsoft outage, says systems back up - CNA
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ3o2YkQ3TWdxbWdONWprT2Q4ZEpMbmJRYXFfNnhHLU5OWVgwUEhvak1pbXlJelk3V3RVd2NRNGhNekJPUm0tUkZYRnhsRkFNdHRsWG1VU2haTm9TR05aWnlsZUttNll0bW84ZjEyVHFaWlVFUlQzYjNSeWFwR2FMcnhiZ2xFZGo0RWZzU0cwM3lDNjRldG9XLU5GRDBNQWhranpZWlZvWkd6NksyLUpEUVJmMF9GbEI1QTRVSw?oc=5
+- **Source:** CNA
+- **Published:** 2026-12-14T07:24:49+00:00
+
+## Microsoft outage disrupts hundreds of IndiGo flights across India - Qazinform
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQVzI0X0xrSlpMSFdPZXlmYURfWkpzYkVDMmdfWHVEMmNWeERtNU1ZRHBQd2ZSeXI3Mkk3T2l4Q3N2Q3JFZWY5ZGwwZ0JpZ21GMHRFMnNIdGlhVUVBR2RtQjNGZ2VZUEVwWm9iMHZQMnBxSms2V0xUTWc4R0NTaUxYQlItZ3dqbXdMMVZrRGpnZGh6WllTRVYzN1NSTWlxd2Z50gGgAUFVX3lxTFBXMjRfTGtKWkxIV09leWZhRF9aSnNiRUMyZ19YdUQyY1Z4RG01TVlEcFB3ZlJ5cjcySTdPaXhDc3ZDckVlZjlkbDBnQmlnbUYwdEUyc0h0aWFVRUFHZG1CM0ZnZVlQRXBab2IwdlAycHFKazZXTFRNZzhHQ1NpTFhCUi1nd2ptd0wxVmtEamdkaHpaWVNFVjM3U1JNaXF3Znk?oc=5
+- **Source:** Qazinform
+- **Published:** 2026-12-14T07:24:34+00:00
+
+## Azure Storage Outage Persists as Microsoft Restores Servers - The Defiant
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDNwMVhqMzVJTlNrMWwyMGxQbV9WakFLbVlMekkzcTQ3M0VqY2pwRmloQ0Y0VHBWbnAxZEt1LWtudS0tRkJfc1BWN20wdGt6YXcxcUhXVXJRZW5UYkFXbEFaNE1jdEJnWDZPTF9Sd0V2c2UwNXV4TFBmRjlkc0s3eDc0emxjWTROZDBwb3dEeFZjVGU5aWpIUEJmRDd6QjBFMDZ6OWNacl8?oc=5
+- **Source:** The Defiant
+- **Published:** 2026-12-14T07:17:19+00:00
+
+## Etherscan confirms server breach linked to Microsoft vulnerabilities - Crypto News
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQTjBxLTFZc3d6TFhfZENIOG9jZ0kycGprNWJZWmgwSmRrVk9uWU1YNk9YT1dWZVFETzRjdUZ6eTZlTzI4ZVh5ZUNHNXlFdTFwTU5RTm5mQlp6UG5STkx4d3RNRlVFbnZwYzM3M2FSQVhLQ1ZWOVhrMVVTS3lZa2VRSnptaGlzX0lJTl90bENXbEktcTg?oc=5
+- **Source:** Crypto News
+- **Published:** 2026-12-14T07:08:00+00:00
+
+## Etherscan discloses security incident linked to Microsoft IIS vulnerabilities - Crypto Briefing
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPOGRLWW5xanpNTkdOb3haOWJvOHplOEhnazFwbk9fRVdHSk9qVG5QVnMzOXNjblBrbWpFZ25Cd21pOUJ0aGs2Sk00dUxBVElVQnJXYkpZSWtJdWRVZEU1MGNSYmVya0VtZHJqTXlQZGV1N2t0V3JMcXpiSjUwQVlNMWlXRk5zVmN4WFc4WDhB?oc=5
+- **Source:** Crypto Briefing
+- **Published:** 2026-12-14T06:50:17+00:00
+
+## Microsoft Service Health Status Shows No Azure Issues Detected At This Time - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLThwZGFuUkw3UlZpMjZzMHQ3ckZpUzVBNEtZWHp3U1U3UDJvTW00WVpkTVZMNzJTaUVYTXFPSE5KQ2hWeW5ETldpN29iQkVLTzJ5LWR5RDlxUFd3ajN0d3pzcmpkdGtDUjBhc1dPR2xkcllaZ09VQUhucDNMcGFYY1BoejFRM1dTelpGRHJhQUh4T0JRbEVjbUxDMjJxUmJNbG5JVm00enQ3T3lrZnlvNDBkdDVCNnBYWnNHeEFQTFphUmp2eHNnblhVV2ZielRlVWRleWE5SWNPM2twN0E?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-14T06:48:00+00:00
+
+## Microsoft Azure outage wreaks havoc; over 280 IndiGo flights cancelled - Rediff.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT2tKR1FXd29Ec2kxNnNzcG9Oa2Fzblp5YzI5X0hoYzNEYzFMRjBCaFpGY3hHOEd5bGtWUmQ2TWJpc2NKd3pLMjJua2dFa1Nhd21GX3RRRF9URzYwd1M4TzM5ZUh4UUs2dlNhLThmNGgtQy1NQWF3ZC1NU3FENUs1MGIwVGNJekdQSmJidExHUTNmVVBvSGVrZWxtWnhLVW9lcm9TS3FucXFJUdIBrAFBVV95cUxPblZGOExDZUNrU1h4XzNCQTNad0xHQktQX0VBX25hNWljMjYzcUplX19idVlJYnVsWGhyUFBwMDlRLVVCNmk4akRDWXR0X2gwem52bC1uWTFyZTRtN3B0UG9FMzRiZDA4UnlKZUNKQ0NKRXBNWkNaMXpjVnpRbWpkX2FxdmJiYl9XVXo1ZUU0eVNIdHpxZFdRUUZQSGVDLXRMWEZBSWpDUnU1YWdN?oc=5
+- **Source:** Rediff.com
+- **Published:** 2026-12-14T06:38:23+00:00
+
+## Monday madness: Microsoft outage grounds 260+ flights, WhatsApp down, banking services hit - India Today
+
+- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUURDVnhOVDd2SGdFX3laYlV3RVlEZGQ2VW9SM3dFb29RNkY4WkxRdGtael9mbHlHRGtXSmpXa2RScEw5Z3QyT01vbGZpdzNJRGFYV0Fna1RIa1pJRk9zVnpRc1BnaTJQZHFUOWp0WlVtd1l4dUhWNm5Zam9iNVdKbktXVWtyRGpHRC1OMVpLMnhEbFVfTExwajZtN05jUjd0NFBPOUJJVlc2dXBtMmNnSGtLd1FYTmh0eS1VQWx2dlFQN0JDSzZaaWpHbWwtUGVfTzZvU0dQTWN2UjFjdzNKMU9KTzNaX3BK0gHuAUFVX3lxTE9sUVlqNzZNZnE5ZlVsa2dvc1JCODdTc2MxQ0dPNnBRTVltLU5nZ0NFOWxhVjRlM1d3RWEtMUt4TXUtQ2M1X0RxSkxvc0FwMmVxTUVDTE5zcEc2VXpVQXQ4Rkt2eTU5ZzFWNXFNVGRGRlMxTXotak56MngzOUhzMGpyXzJRRFlHTVV1V1JfLUNhQkJRelBFWFloaDlnUUZQZjJTSkoyWmxnQjN5c2xDdlFBYmhtNjJPdnQwQTdMLWRmd3U1cjR1dTBDSlczYW1GcmVTaks4c1BYYVY4eWhYOXBsMzFZd0VyUVY4dVFmTFE?oc=5
+- **Source:** India Today
+- **Published:** 2026-12-14T06:36:21+00:00
+
+## Microsoft Azure outage disrupts 12 cloud services worldwide, company starts fixes - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxNeFNSNGN4dGI0SG40M0lqc1BWQ3EzSmxUSjI0S1Zfc1VXU0pZbHVYY2JLUWMwa2ZxeHhOWTc3eGNyTkdYNk9RNDlPNXEzNkNrNkxWdWFLeUJyN3c0djNpTGxwMkRpR3d2TVpDNFY2MUpjSU9LeFFfY3RKUGJUd1prMXhvMHR4dldjUmVXWHBn?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-14T06:32:00+00:00
+
+## As AI Churns Out More Work, the Bottleneck Is 'People' ... Microsoft's 7 Big Questions for 2027 - 매일경제
+
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqQmpXdi1mZ2FZNENDWW9OMWRGeTBpcTctZ2Nkc3NGQ2VKd3NEOEthNVRpVzluQTZJM1Q5a0ZqRmFhaW9Vck5UT244NA?oc=5
+- **Source:** 매일경제
+- **Published:** 2026-12-14T06:31:10+00:00
+
+## Microsoft outage sparks global chaos as hundreds of flights are cancelled - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxOTHdDa3BmRU81TFcwVHVvVm10YjYzQUtTWVdGN2pfcTNWLTBzZ1ZibWI2SnBDNm95dUt1ZnQtckRoY0FrYUY2U0JYMTlRUDFFY0xpcGpid1RLVmM5T3ZBVmpwY1VyTEF1SDlQSkE2YXFiUUc4aFc3Q082bjdJZ1NwaEpBYnU5UThzcEhBZURsbnFWOTVXWjFUOEp6SHZONnpWRXl6SW83WHhYRHhZVVZQejJWeHNaWWhkR2tuMkhERjhaQlBvV3pmTnJR?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-14T06:25:28+00:00
+
+## Microsoft outage: 50 flights cancelled in Hyderabad GMR airport - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTlyTDJFbUpPeFNscTY4LVhWY1EtR3pmeVJ2am1UNjNoREFpSlFvSUpJR2EyWVFQUk9ZaDlhbHpKREdzczgzVjJldW05djhFNHQ2VkVjLTZBWkJMaHpKd0RrQ0VRU3pQdExSd2gweWp0NjhZdDlKd3BPcmxyZHhRb0ZMV05kNU5xOFRTZW1hOGp5clZ4Q2hwcGQ0ajdjVzQ4c1V1SXZFSndaVXZfTzNHN1BsU1VsTnMzbEtj?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-14T06:20:00+00:00
+
+## Microsoft Azure faces outage across 37 regions in the world - ummid.com
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxPOXFwSGdUMl9ySnpPdlg5d2F1dHdISERzX0cxTjdabV9SRF91SGV1YU55ME1aekxiSFh4R3gxN3ljYTdWTVlfWEVzRG5jZEU5U3lzR3dvY0VJZDlNbURZQjFnM0xwQ0gzMFo1REFJbXJfRW5WbW0tU0tIcXdUVDdPX0dQa1dUc0ZobHZZOENFcHlaZnVXUGJoaHNlVnNiZFdzbUdVdw?oc=5
+- **Source:** ummid.com
+- **Published:** 2026-12-14T06:20:00+00:00
+
+## Meta platforms WhatsApp, Instagram and Facebook face widespread outage amid Microsoft Azure disruption - شبكة تواصل الإخبارية
+
+- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4MDNPVmsyUHNUTXBZMWFMVHhHd1hqaXJiSno1UFlMV05KVnFiUHpyZVpwa0hHa0pPVW9OaEtCNzlwNVpZM3UzSzlUT2RNbzE3ck5F?oc=5
+- **Source:** شبكة تواصل الإخبارية
+- **Published:** 2026-12-14T06:15:54+00:00
+
+## Sana is Now Available in Microsoft Copilot in Early Access - Workday Blog
+
+- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE5IN2lRNmJFQllEcFQzZkYyeWNLLW1KNndXakx4VTFZd0VlUXZBeG1SbEZuVi1BRDJVQk5fUnZhaDhWUzlHNTU2SXNDWXhiQUE1TkkxbE9GUWhab3BwSGJkMHV2QUtrbmxWLXc?oc=5
+- **Source:** Workday Blog
+- **Published:** 2026-12-14T06:12:15+00:00
+
+## Microsoft Azure outage, Meta apps down: What happened, what's working now - Business Standard
+
+- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxPREk3U3dyVmxEZ2tEelhqS1EwakpvbmVHQmJBS2dyYlBPUTgzdjhPVGVzazdCeUtQMEdKMzg2b0JJX1dNMTJUNkxzbnU5a2ZmeFNZSVZlZ3VxaDVyNE5GcHNFcWFXZUs0ZFhYV0N0VnJqQ1Fqbld1UjIxLUozVlZuRE5Tal9CbVhBdm9oU1gyblN1Ym9TMjdyVlVvM290LTdWaFNON2YwaG4zREdaZWp2U0RHbjJPS0VMR0V0YzNybnZuamRtcEYySzFITE01TVBwQXp6blM0eXZXZ0JIMXfSAeMBQVVfeXFMUG0yNk5DU25YbHpUMElLTFJzbzR2aW5USk40VndSQkxnaEJiRmU1aTRxU2pXRm1heG9ReGZSWVBzZjFHX3ZQY29wUUNreW1iRWJrcFNEZnNqSHdzTjd5V05PTEM4Wnh2d0R4X3JJdEMxTTlPRG9ITE9yelhpaEI3MDBuYWh1R25lWTh0NERjbmVBeHNHYkVDS0Y1b2FUUXpoLUxzaFZRckFQMmJJUWFHazBCc2FlN2xBODdKLV9JTE55c0Z4eWp0dlVfRnQzLUJQOVpKNzVhQm5FdVdlbUNCY2oyeEE?oc=5
+- **Source:** Business Standard
+- **Published:** 2026-12-14T06:03:14+00:00
+
+## Are Instagram and Facebook Down Amid Microsoft Outage? Here’s What We Know - Parade Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxNLUFXOWZPc2dxUVVOT3d3R2tDYWRiTGZadmlTSUUyc0NZZ2dUTktTN2pLLTA4NzdoQ0h2NFlQYjRUZnNiUm1vRTUzaDhMWWd4QUY3SHlEY3Bici1xbVVmSGhuMWJNWUZWLXpoTWJ3Q0hRcmg4WkxuemJpVmVtaHdFLXZwa0JGWlZSM2dKZlY3cGI3VmFY?oc=5
+- **Source:** Parade Magazine
+- **Published:** 2026-12-14T06:01:21+00:00
+
+## Microsoft Azure glitch cripples services globally. What went wrong? - India Today
+
+- **URL:** https://news.google.com/rss/articles/CBMigwJBVV95cUxQalF1VnRRbnA0S1JuRU5JYnFaNzI5YU9TX0ZyNkhVWlBFTkxQRm9QdmU1YnlZLWw5Q1lsWVhjUk1GVHdFYnBoenB0RFpwbEFaUFRiU3RGdTA3RzNzRWxONFdRM2JkNTZJRHowZm1sUGx5eWRqUmJsYV9XWVJ3cG1YSWw5YWd1NlpvdWpRbFlUVTkzalhSVUhLRk0zX0dpdFV1ejNoX05fVlV5bkJjQndQTHpYeDZsdFRoUWdod1d2NGNDc0dBLUU1RGRYS1BnSGoxelU1eHE0RGpmTmVBb3c2Y0kyWnlPbUFhdnEyMTJnOHN6ajZ1akxlNGRGVjA3bnJLSVY00gGIAkFVX3lxTE5yNnRxdTAtM0V4TkZMWnRvZ3NUbDlFM28wR1FXMGJZaFB2QlhxY0tYWDNzTWtLZFhHeUpPMnV1UzhjVWxFTVFnUm9xZmdDRVBjbXhzNkpWd2p4eUJHNDM4OEJYM1N5ZHRHTWhEQmI3ZzB0UmczbzFjeEdWdmVfd0piQXJlRDE2cFY0eXY4UWc4VVFRZFA0bHRsTF85MUJ4QXIwTnotajBKSENCcE02SmEtU0lIU3VSUW5HWVVsRDhIOTROUUYwOUgxVDZYYkhNbmI5Y183bjI5RDg1X05SVW5tSHMweVN4UFdnWl94dk81VWRNVUdCTXd2RlRGd0RfaEZoTTVYc2NyQw?oc=5
+- **Source:** India Today
+- **Published:** 2026-12-14T05:57:41+00:00
+
+## ‘Let’s Act Before There’s a Catastrophe:’ Microsoft President Demands AI Rules While Dario Amodei Calls for Pause - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMEhEd2FBZDBxdHI2WnlWNDkzbXFqNFl0OV9yeG9FUmRhdkJVU0F0cnAtZTFFUk1peHRreTVneGlMTnUtRFVUMEx1S19kTEx4X0tNcDltNkNUTVZNWVU5bkZfcGJnMnlaanBqVDNkendvblVtUkdiVERsU2JoOVNpTHFlYXhXMmJGamE2X2VHSmV4YnZWRF9WOU82cHltT091STNsSTlhaDkwTFIzb2ZuX3dBTTEwdE9oTEwzRjY2Ynp1N2tVMGx4cUtYdmU1VXF3ZjRIQ1hUcHA2c3pIZWx2ZkpKZWNwZlM1S19RVmpHcG1HUWM?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-14T05:49:38+00:00
+
+## ‘Let’s Act Before There’s a Catastrophe:’ Microsoft President Demands AI Rules While Dario Amodei Calls for Pause - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQjk1U2tuMGo5UFBTWkYyRWxlVEJGZGxsbDFUeHpnaUtVRGoxQ3NEQjI5LTAwNEVNOTZvdzN0b0xUbllUbFFwLXJvSUt0U3pWZHhNUVdtdnUwVnVIUzRxWEpmT3Z4eEt1VFNIYzV6T1c1ajdMZWd0cngtVVQ1UFBtRGN2RzdmUkY5LXRmRWF5dTloLVFEQUEtQnc5SXRQRGRlUWdLWkdDQm5PSWZfU2EyOGR6cU9tUV9aQUQxSWpSajlBbnE3Q1VTdUhPUFpXQzBOdU4wdWJhbWt6WFNRSmZnU2NPMTJEcVZJZU1nZ1VObjE3RXJYSVIzcUY2MDBEUQ?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-14T05:49:00+00:00
+
+## Why did Microsoft Azure go down? 5 things to know about the major disruption - The Indian Express
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGNjcXhxbWZrNWxDeThLVm0teEI2azZvM1NYZWV6a2hlY05xNUxPWS1LT0NsLWxwMU1XR3gzNVFZU0RZTDJucDRNcHpyZG9mRm0tdzNPb1ViN2stMXpQOTdkcXJxX3REVzNwaDNubmhlZnZDcGRDTE1qTWRscUVxMndBSjdzME1XQ0FxNXJsUUdwOVlxLVZjVGJ0ekZhTF80ek1WQWF6bjNfNVdQUVZuclJfZW9FQdIBvAFBVV95cUxNRUJ6aVdtNGM1cFdjSVpGRzNHdXp1eXZ2clBIMHlNTU12TElfMUljTXpDTG9tTnJraHc4em9iMk1DcHpUd09PSVJJbkFFVXFWSE5iZEwwbHNBS3hoZk83QWxLUmhtbXZxV0hLblMzNmVUMGlIaVo5VVBPM3Bocjl0UDJYcnp2YjRDTVY0OE9Hb3Jkb2VfcUVVWE5qNy1EcmQxaWFfYjJ1Mkx3U2xmZkZTZmJZSV9lZzdPOW5VNA?oc=5
+- **Source:** The Indian Express
+- **Published:** 2026-12-14T05:47:54+00:00
+
+## India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage - Reuters
+
+- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5
+- **Source:** Reuters
+- **Published:** 2026-12-14T05:46:45+00:00
+
+## Microsoft Azure outage: From cloud servers to cancelled flights - Gulf News
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmtQb19tTm14S0xrYnFoNmhhSnM1T3p6RVo0UHlZVmtSdnRmTVlFUGlUQzVKWXdMUFBrS2lZSDlJdlZDcXN6MzRRS01rR1FyVjAydFctYjJVT0lnVW1ycXdRX3paNnhzSmtIa3FQRzRTbXR2YzVtaU1mWUI3V1BJcW9lTXlUY0kwdGpXbWo0MU04cmxJSi1wbV9Za3ZhME5qZjBMX0w3bjNnWExuRktz0gG_AUFVX3lxTE5KVk9HbzBFMGpCd2VjRWdXeFVqWUY0cnNFYml0SWpYWktEYndFTXZIeWRBeUJfV2ZBR0ZOWTRZS2duQUNRQUVJWUg2ckdLVFBRMFBlYWliMTQ1UTczc0lxZnFTMFNhSmFYUi05LWMwSDlWd0FlcEFZRGUxUExMZWIxYk5xYWtKel8yX2JvZHlmMHVqbGI0QllIU1YtQnFLNWk4NDhfT3FkZHJFaEowUURxMW0wam4ybkZmSUU3SDln?oc=5
+- **Source:** Gulf News
+- **Published:** 2026-12-14T05:44:54+00:00
+
+## Microsoft Azure Outage Disrupts IndiGo Systems, Over 280 Flights Cancelled - Brut
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxNUEw1N2w2UG1FaFlYUEM5VzJnRm4wcXRUWWRwTVpETGN1Z1RqS3o2aUV4WGV4bkZtaUM0UnU4eElOTS1neC1vNUdBMjc0Q2ZRSTEydzhiVjRwSzBpUGdNTHJyOE96dl81VWtZWFJUaHVvYU9RQ3RGc0lOU3dkWDJTUWJ2ZV8wWFZCWmxweTRYRW1uQ2hEclJGOFV4R1YxeWM1SmJhaUFTSGJ6QzZrczJQdEczNTVVQWNCRW1XNFVIRQ?oc=5
+- **Source:** Brut
+- **Published:** 2026-12-14T05:42:28+00:00
+
+## Was the Azure outage a cyberattack? Microsoft sees no evidence; first review due by December 17 - Nacionale
+
+- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3RIbHk1TmY0dVJlWDUwcVJwMUJpaEtGcW5BUmdCY2dWcXZTdHJ3TFBGZGhtWnhqSEVrakVkWkcyN3JXaERKS29wREplckgxcnA0T3ZiSk94U3NsYTdlSm1iNWJsNTd4OGNyNDZGZmI3V0gwbXAyNzctVU05X09iQnBfVWljRmFaUklSVmZwTUhxVWpWRzh3WFRtaG8ybUFrOTJ2endDYXM0WlhnREl4a2tlQW0?oc=5
+- **Source:** Nacionale
+- **Published:** 2026-12-14T05:39:33+00:00
+
+## Microsoft investigates global Azure Storage outage - Ticker News
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE53M0I0MEF2a0pqSmpKY1ZUbHdYOGstTjI0cFotSmpiX0RRc3VjRWVmemIxVnZLWWtfZWVrRVpVWVZQb2RDdUZaRmItVURGeEh5M0hrb0tOdDI1NEd3ZmJhRWIwQXBVTENQaGg2T2d6bkdxaHBfRENGajVwbzhhUQ?oc=5
+- **Source:** Ticker News
+- **Published:** 2026-12-14T05:39:29+00:00
+
+## Microsoft Azure outage disrupts cloud services across multiple regions - Cloud Computing News
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQSkdnLU5Ydnlwby1saHY1N2FxYmxvR0czM2pqc1FITFA5TW5oQ3hWWW1QRGFXMzlHZmZ4OWNXOFMxeVB4aTZ0c3lDTmxjVWZkTmxlQ2FSb29fM0R4dVlwYmU3eGNlaGZnajhMc0RXVmFCT0FRZEY2TGg2X2ZfcWdoQjAtYm5pZw?oc=5
+- **Source:** Cloud Computing News
+- **Published:** 2026-12-14T05:35:21+00:00
+
+## Microsoft Outage: IndiGo Restores Systems After Hundreds of Flight Cancellations - Coinpaper
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNLVJGcXJyMDJ4U3lFR2p1d3g2UGp1QW16aHd2cVpaUURCeGF3eVdDX3I4VUllOTF2NDJzOXdlNVlNV20zMnNsRDhPVnlKOUNocDdMM1FGWjV1Qk9tY1A4c2d2eTJaY1oweUhLMVloVzFxZnRob0lGMFR3NEFTbXpfNDlxcGRUdUJJVzZhUV84ZUphTGFsR2JYWm10c0YzZnlfc0hvRk1oVnlTZFJR?oc=5
+- **Source:** Coinpaper
+- **Published:** 2026-12-14T05:35:11+00:00
+
+## Microsoft’s president urges US Congress to accelerate AI regulation - Anadolu Ajansı
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNUHJObEVlTG5aODlLc3pPTXU5OHhpTXVLZ2hjSHFxNDhVU3NDbTlzS2xjU20yU3piWERyOS1INTIwUlZvTUIxMWNpbDNxOUZROVBueWN0SWNlMUh3QUI2QUp3SWhnRWpGcEhtRWF2M0JxTktsOFdVNnhuSFFmY3dGOEVyWFR4RTBwQ1QtS2Q4a0d3dnBObTJVUmlVc1ZRTFpQZzhiRHZwMHRYbVFiN1E?oc=5
+- **Source:** Anadolu Ajansı
+- **Published:** 2026-12-14T05:33:44+00:00
+
+## India’s IndiGo Cancels Flights Amid Microsoft Services Outage - Bloomberg.com
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjI3U0xkSndRY2tCVDUwaHFHWnJZTlJsRXlqMExuNXVsSVRKSmgzamk3bV9XdGJENnZrNkNBR1dKcWNiTGhDQ0x3akYtVkVBRVpiZEwzYm1YLWdnMEJLTEdYa3lsaG1qS3NqLVFaZ0JQMlhhalU5X1NsUmh4UTZOY29HZHZsSlpGOEVQQ1RwZXJKSDNIQTZYLWY1UlFIc2c2a015M2VIQ2E2bG1OMlVKTU1R?oc=5
+- **Source:** Bloomberg.com
+- **Published:** 2026-12-14T05:32:00+00:00
+
+## Microsoft restores Azure storage after outage disrupts flights, school software and business apps - GeekWire
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ3pBTjJ1djlablFVLWhaYWhvb2xMLXFNcEp3Q1ZBV1R1RWhsbUVTQWhiSUtzNHlMSFJQWEpXNkVDUTRNVFRZUDFQNDlBODNyZFh2ZlMxNGFjdWZPVEN4SUtsV1BGYU90cVU0bGRLZEw2SXR2ekZybzFjX3pGVlQ1QzZPcE5ZSmRfMGlXNE14UklHdGNreG9Ka2h4SDh0SVNjR2lETTB1Y1c2NmZNZC11Q1RPbGJaal9hZC03NzZ5Qzhfb0JBRFE?oc=5
+- **Source:** GeekWire
+- **Published:** 2026-12-14T05:27:03+00:00
+
+## India’s IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage By Reuters - Investing.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxObHQ2czVKOTVOVmRDaG1BUWIyTTFhSmRsa2pxeGg5dkNHdmFqWHpiZ2VSelR6RE9ESlc2aUJiUUloRkFQOWl5aVpKWl8zVndFS1FHN0tSVzZwU2hpcVRuVHBKbEpBWW8zWldxaVZ4bXprTHJxS0YycGQxVngxOFRhT3AyRU5UVER1ZmJvYXNkcU9nTjZYdTRTN1FuYUxMbFBYRW5yRjc3Y2JhSlpzb2pDbHdncHNzWGFZa0M0cDFlR1VNMG9OQ2JMQjRhSEtNT3FVdVZQNg?oc=5
+- **Source:** Investing.com
+- **Published:** 2026-12-14T05:26:06+00:00
