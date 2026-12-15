@@ -1,8 +1,200 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-14T08:55:11.801717+00:00 · 50 articles_
+_Last updated: 2026-12-15T07:23:35.891827+00:00 · 50 articles_
 
 ---
+
+## General Fusion Group (NASDAQ:GFUZ) Shares Gain as Fusion Demonstration Programme Advances Toward Technical Milestones - Kalkine
+
+- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMEM0LWdPcVpnbFludXM5d0ZTWEN5OGhjeDRkd2xndGhjeGJJN01OV3R4dzRNU0FXVXZkMHphOXo3d1BWOFdiNVhEMkpmQkRBWUxSLTJ3UmtXdHVRWU5pQlZRcC04Umk1R3Q5aVU5aE1JTnhYMlFtWlNIdVNsYnEyMjcyTWZlcW5vb3F5NkQzTnN2Skd5eHIxd2h5Wmt1TmVYR2VFRnh1TktkXzZKUTJNeWVuM2J6MW50TUtFT0kzTkEybTFDNUtGeUV2dzJIeDJmcmFZNXBhVi1BcVlJVWs5cGF2TQ?oc=5
+- **Source:** Kalkine
+- **Published:** 2026-12-15T07:12:00+00:00
+
+## Trump Media Shareholders Approve Merger With Nuclear Fusion Firm - Energy Connects
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU09WQWh4X2xaNElNbFZnY25jZlJPajRzZEFDYmZydVdmVFFmbGtabUlvcHpiWkg0VmlIV2JIR2ZNVDlFUEM4Umx3U1Q5VWJYZ0tyekp3UDR4MUg2X0FhdVE0Vk81VXRiOC1SUGhEbjNobHlkZnhGaFhzVWJBQ3o1WmhtN1dhZHZ5blVsUXFuYndLTzdpNHJpaUdtS3d2VFpsZ04xN3R4bXZ2bVdlZnY4T2xEanZ0ZGMwblFHcm1HSWptV1k?oc=5
+- **Source:** Energy Connects
+- **Published:** 2026-12-15T05:37:59+00:00
+
+## Fusion moves towards commercialisation - Utilities Middle East
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxNMjZEU0dSSXNUVGY0ZDdDa0h6bmVKeUFLLU1XRHJhRG5oLWIwZTNHUVVwUTU1Uk1CTkgzUm9tV043dUppdTBQdWV4b2pCOVYtUFMtMmdIZkZFMUhhc2xHZTc4SDdBbklCa2U2MEtNMmlXcXZoRUN3alFLUmtwamJPTndmOA?oc=5
+- **Source:** Utilities Middle East
+- **Published:** 2026-12-15T05:00:00+00:00
+
+## LaserNetUS renewal expands capabilities for discovery science and fusion energy - Lawrence Livermore National Laboratory (.gov)
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkFPM3RVbUhGODNrczFDT1BkekJOWElRcjl0Y1BsXzV5dERoTUtESW54WG9tQXhFSDRSWnhZVjBzQmJ5VXZXUG5kMU93Z3RTOUdQLXdNZUVlbjA5WGhxdHJYT0dUUG10N3RFQTRVY3ByeEN2dEk1aVVUWThtM3JLWU1YcVl1czhyOG5TWTRqSElxV3lQcGwzYjRpall6dFFRQUNaQjBLQlZ2UQ?oc=5
+- **Source:** Lawrence Livermore National Laboratory (.gov)
+- **Published:** 2026-12-15T03:56:15+00:00
+
+## Firm unveils fundraising for indigenous fusion research - Vanguard News
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQYkM3ZTJOZXljRHlmemllckhTZDh6UjFHLUhhQkttbjFudTJLOG95ajhSMTFoeVpvN01ueU5WckN0eDNaaGpfOGpzZFY5ZXV6UlE3aF85azZJTHBnRS1WMmpVelVzdzJobzJCem02RmJ6bTh0a1JxTE1aSkRXb09GOEh0ZF9EaDhkajdPQkVsUnFSTzZ4QnVZ0gGcAUFVX3lxTFBrbDY3OEhadkJkUms2a1FRQ2JfUHVScWUtYVNtTDZ2VkVuNXJfUlNJaGdkVzJHMzNBN25aWXI5T2MtNUVJS2xaZU5ta3k2LWprb014VUQtZlZLX2lBM2VEdGplRHNmQTBieDR3UWpDV0hIMHpOWHZ1OFl4YkpXTVY5eUFxSVptaW5TNWtTQWl3WDhBVWlleHNEUjNMYQ?oc=5
+- **Source:** Vanguard News
+- **Published:** 2026-12-15T00:44:07+00:00
+
+## Trump Media Shareholders Approve $6 Billion TAE Technologies Fusion Merger - gadget.qoo10.co.id
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3YxaDgyRjVkV3JHRURTOWNsX3F6MmdZeWFXV29peVVvY1BqbHF2TG1qVUZQV3pFamE5NUhBenVuNG5veUFwR1pCSkp0NmYzOU9fMXlUcjRGNVJIVGRGNlFqNkRtcTIxTG1vZ3B0N1RHVU5pX3Q4OGx2NGY2eWFZQnVlVU10c0hwTmNUTHo1U0NrLXU0UEhXQlFKMmVqcWJY?oc=5
+- **Source:** gadget.qoo10.co.id
+- **Published:** 2026-12-15T00:18:44+00:00
+
+## Trump Media Shareholders Approve TAE Fusion Merger - Demokratis.co.id
+
+- **URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zU1NvcTBpbzVKNXdTOS00UGVJRWd0RmpnQnhidEdaeU5FUVR5MnR6WmQ0SmR6N0ljUFRLQjZMUzE5TTZ5amFvbzU1RzhCR0hheVpYQTBneFBfX1J3NUZhT28zU0h2YmVi?oc=5
+- **Source:** Demokratis.co.id
+- **Published:** 2026-12-15T00:18:02+00:00
+
+## Trump Media Shareholders Approve TAE Fusion Merger - Peradaban.id
+
+- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE15dkZXRHFmT3I5VjBVbnIxQ0V5ajRZdXpYWWx0NFpCUlROdEdlNVhUcmpUZGF1Z0tQdklXRU1TbFluQ3hfSjgyV2tKODJpeVdwODlmU2hEVDM3NzZXZDg3X2kxcw?oc=5
+- **Source:** Peradaban.id
+- **Published:** 2026-12-15T00:13:12+00:00
+
+## Trump Media Approves Merger with Nuclear Fusion Firm - Political Wire
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ0x4TF9MaFRUMTc4cWp6cG9kSWExdnlZV1Buc3FMdHhzSHJOcXJvdVdrZmVRZEM0RllfVERzTUZ4V3Vob1lEWnVOVmNGTmJrOVhwT1UzdzNhT3Q1QjV1RlU1amxuZjlyc3RkQXB0VU1nZEpfMHJVSUlRNnZ6MWpLQlhsdUtJX3JrUzNHVjgtSmpzYzAw?oc=5
+- **Source:** Political Wire
+- **Published:** 2026-12-15T00:04:51+00:00
+
+## How Madison scientists managed to bottle the heat of the sun - Kenosha News
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxNVk5EeDRBZ3VTaGRDN1lUS2I5cUdVaXh1a2FxMUhlcmhZeFZFVF95eDJxZWwwb0xpSU13SkhKVW45UlBPZDRwQk11UVVob3BQc0I3VDY1Yk1jM1dCU3ktLUtkcE5KZlNqLW56TzBfYzJHWXhYUk9LdThPZ0xvdmhFQW5QTk1aMTB6aEhCdlRkR3BEdVg2ejkzQ0UycXdGOTk5WkFfUFlB?oc=5
+- **Source:** Kenosha News
+- **Published:** 2026-12-14T23:20:20+00:00
+
+## WEST Tokamak Holds Plasma for Nearly 39 Minutes - Securities.io
+
+- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMEs4OFcxLWlFOC1qbUVxU1lBSXJKWDFNdzlhS0VucGlONWVFVDJ5WXhlVWFUQ2ExQ2FsYXRadlE1WmltT1Mtd0NQSUl4MGxVLWhxRXc1WGZSUVd4ZHVpM2Uxbw?oc=5
+- **Source:** Securities.io
+- **Published:** 2026-12-14T22:42:34+00:00
+
+## Truth Social Stock Sinks to Lowest Point in History as It Undergoes Bizarre Merger With Fusion Energy Company - Futurism
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxNS3VTUk41V05oRnlHT293RHM5LV8tVnh1U2RDU09LNGc4Y2JXOXBzMjNKWjEwczFCWUlxWTA1b2hXTEI0OWtMNmdPVThaMUtSTEhpX0RJM2hYZGlQTVU5MHR5VDByNkZQbmFaVlZhQnNEOWJSckNpVWlaa0dqaGI0ZnhLUXJYZldKZWc?oc=5
+- **Source:** Futurism
+- **Published:** 2026-12-14T21:37:31+00:00
+
+## Trump Media shareholders greenlight proposed merger with nuclear fusion firm TAE - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUXB2cXBlV0tNMmlkdzMyWVA5d0M4cmVzQy0wYk1DeU5EdmdmUURyNlFEOU12emN3Xy0wUXFycTNDNzJYdXMwdTZvTm5TM1BuYnFXNHk1aXhGNmR4N19TaVJuTlU5em1CTVhlbEpGRF9fZUFnZDVUdWN6aC1udlNKd1U3TkpPZDV1R3k1TW56ZExpTHBiUmxialgycHc1TUNlbGE2VTE1SXBEWTQ5elNjTUdwVzZoZDctZF9mSmYxUGdLQ3VZaXZpSjRQSUpyS3kxSUhVU1Vhc2p0dHQ2?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-14T21:20:20+00:00
+
+## Trump Media is merging with a nuclear fusion company. Yes, you read that correctly. - Dailyhunt
+
+- **URL:** https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMGRySnRfLXNMSWFkTzJ5c3plLTd4ME5Yby1hMFI5WmpwenllcUJnSnc1eGNXbDRxRUhNY2w5Q052Z2xmLVVDZnZ5ZHlSV0s2WUQ5ZlpUa1JNeHEyeHZueXg0RDJtcmdEV1NadG1ERTdOOGxBMWdLSGNJdHNkOTZKMHlIcldtNHhBMmdRX2pNZ2R2bzJzM2xaVWFsRVljbmEyNk9EN3p5a09KWDR2SjlUOWRlUHhETERhTUV4Qm9TQ1lnVF9ZeTNHdURyNVlYd0lpZnVDaUdKR3g4bV9oSGhpcWVBT0o0cjVFQ2MxN0dPOEtENkQ3QzI0?oc=5
+- **Source:** Dailyhunt
+- **Published:** 2026-12-14T20:58:13+00:00
+
+## How Madison scientists managed to bottle the heat of the sun - Wisconsin State Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOS3o1MzJLNnlMQUl3eVJneDZiUHhJa2J4MUVkYlNydU1WV3BKZU1JSVdMS0xLc1lnaEVUdkZiV3Q4ZnFKMkIwMkF0MGM2MmJqWklSM3B4MFl2YXJpTjg4cHpOVDFWaXQ0Zm83bkplVzNPOUo4czBGUEpDV3BUdzdTRXlHSDV1N3NvbnNGTWdaZUl4Qms?oc=5
+- **Source:** Wisconsin State Journal
+- **Published:** 2026-12-14T18:58:07+00:00
+
+## Trump Media shareholders approve fusion energy merger, sources say - Reuters
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdzemJPdVRaNDVlQUQ5T3JJTTkyWV8yLWtLMlRJUEx6ZE40RmlkalUyaV90WVdNRERNaEozbkVuNlVYcHBLa0lyODhqX1B6YW1EZjFHNlYtSDlwLS1RX3M0OWhKZU94ODZuZGxfekNOUUlTWEpXVnpmMG5jMGlzdkhfdmlSS2VSa0hIUlVVbzhhQUxRbF9hVW1Qb1MwTGR5bV9pOGs0cUVHcjd5eXRhUzFsUFBBWHRzTXc?oc=5
+- **Source:** Reuters
+- **Published:** 2026-12-14T18:48:48+00:00
+
+## Trump Media shareholders approve fusion energy merger, sources say - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxOODRtNXNrSVFFTDkzbDc3WF9oVm52NXRnaTE1QTZRTk5lN2h6SV9IdjFURTBTYk5RRE82MmdUMzRlU2lVQVNmdWdEcS0xMHA4LWVRNUJtWkpFQlVUMTRjOXBYcU1CZlRRN2dfMDE1ZmZGMURQczN3dG5iUTJqcHd4czBhdlVyM3dEQzc5OGFLSWdsOEJzVTRtVk42ZzNCU01iTnAzQXE2RUZNRE1iSUJ1WW5CZGtMcTNqSEJYanNHTlNUVlFUVmtuVTRubkxpNGk0?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-14T18:32:34+00:00
+
+## Fusion's Future: Pathways to Powering Tomorrow - Deloitte
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUE9EZGxKVjNWdUtqN2lHQzUyTkJIYXRtMEpwclZLVnRMWHp6X082WHdadFN5dEprTU5rYTE3b2ZuQ3lmeW5lVm1aRTI4OVl6SmJSeFI2bTJYV1llZ1JFOEpoVzJ3ZTcyMDRXaTlKUDM1bkc2TlpILXpha3FQbl9FTHFwSkVObkdDNU1BYnBwTENSZWpTdEJjRnhKbzdNOVR3WkVHMzhscFNHRnc?oc=5
+- **Source:** Deloitte
+- **Published:** 2026-12-14T18:29:18+00:00
+
+## Meet The Kiwis Harnessing Levitation To Build Fusion Power - YouTube
+
+- **URL:** https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CS2lwRDhXNkVjRHI5SDBxb3h3SDZpaTc0NHR5VGVrNjBYZGtkMzduZVdpQTNDZWVqcUE3ekM3Y0J0UEwtSHkxVHo0MFBUazNmVXlYM0V5U3BqeVc1?oc=5
+- **Source:** YouTube
+- **Published:** 2026-12-14T16:32:12+00:00
+
+## China’s HH70 Just Held Fusion Plasma for 5.5 Hours, a New Tokamak Record - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxNamFoU2ZIeFlSWTRyZEtlRU5CY29oYlZXYl9uT0F3R2FaTEp4ZjY0aHZSQmV4b3ktaFp6Z0x4RWpHLUlpdFE1UXhHNnFNQW9yMzYwV1JtV01JLXZ5blZ2UXBpNXk3emFjSUh1dlhFT3lPXzZkRTRmNF9FY00zTjA1aktkQ3RCTWFBSC1zeEdFSnY1eW0wUjl4azhqS0ROaGdNdmZVLXJWNVlWYWJfcWw5QllR?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-14T16:26:47+00:00
+
+## Fusion nucléaire : le record chinois de durée ne raconte pas toute l’histoire face à l’exploit français - SSBCrack
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ25rSjRGaDFQQXdRZ1VzSWNJMlJvMVJKQzZHdUR4NlFtbWJXdlNwLTRheTNOWEhwMHdSNFh5MHB5V1RTU2xuYmhUTVNlcHRHTFU2WEVpMjA0RGNWLWp2RUJUT1VJMnpwanRHaS1qUkhLczZSMWFTUTJNQ2V6U3Z0dnJ5a2lsWVlUdUlvLTU4ZEwtdzdXUGYwT0ZxVklWaUtGQ28zZE5HS0w5ZGdGMHRQVkdrWDdZUW55RGJqTGYwcEpPcERz?oc=5
+- **Source:** SSBCrack
+- **Published:** 2026-12-14T16:15:21+00:00
+
+## Suspected cyberattack disrupts UK’s nuclear fusion research authority - Energy Live News
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWRSeXFwSDhJVVBEMDlCeXVYUXpPT3FvR0ZpT1ZlZEQ0X0hqRHd3MHd0dlFVUHdSMEU1Yk1hRjkwbDlQc2pyM092RWlLNDB6OGN0TGs5QVdaTnVKamo1a1Q3VFAyclZmampVV05HTDY3SXRaZkRkMVJ1SUJabmROR3FXZ0lvZVhKcE5vaWZPZnJZb09Md1BHQ0E3YlJTNFV3WUpuTzJTTGFUVkc3OTRCRQ?oc=5
+- **Source:** Energy Live News
+- **Published:** 2026-12-14T15:19:45+00:00
+
+## Nuclear fusion: the energy source of the... present? - OnlySky
+
+- **URL:** https://news.google.com/rss/articles/CBMiR0FVX3lxTE94Y2wxek5BZ1dwaEpvTGJreXVaR3dtUnZFYXNPQ3lQdmVzY0UxaEpRSGNnQUZXMFJ2Zmg3TmNmcy16VkpvbWpj?oc=5
+- **Source:** OnlySky
+- **Published:** 2026-12-14T13:46:11+00:00
+
+## American Fusion CEO Details Path to Fusion, Power Generation and Enhanced Testing Capabilities in New Interview - GlobeNewswire
+
+- **URL:** https://news.google.com/rss/articles/CBMijwJBVV95cUxOa2ZPM3VCUTdvaFRueGtYQzNvRlFwc2VxcHNhOU5iOG1CVTJVcUdwM3N0ZlhCTWZnUUl5RTNWYXRwUVdId2RBNFJZaC0tQlpBV3lPM0RGVjZmNVRxQW5jcGpXSVNPcVlJeTY0TlR6M3E3NzNDRHZCdTJ2NElKUjhaQ1Q3UHlOOFVPLTFGSjdiSnZ5Q0ZEWWRwNGV6cG5qQlM5M2pzM2lUUjQxUXhYaWR6WkZnZTJJVmlTb3pIWUtMWlR5YmVLcDEtdzBPdEhHSjBMRGpIcHlKbUtBdC1xaVVLUTAzTDJkOWt5VmFKS3ZQUXpvUjBhNy1fVE5fY2xzM2kwdkJocjVfRkpkVmpBVGJF?oc=5
+- **Source:** GlobeNewswire
+- **Published:** 2026-12-14T13:08:46+00:00
+
+## US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-14T13:03:00+00:00
+
+## Emerson Electric stock selected for UNITY-2 fusion controls - AD HOC NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxQOXVZU2toTFZITHZZNzNOd3JlMnJnM0dBMVJlcU95YXdER1pKNEVNRkVZcno3UnFfOC1KeTN1dk1kS2wzTjE3Q0VUNmY4eWtORzVKMU9JSWI1bEZtNmM0YkYxMkRqbFNIZl9VZ1hrZ0sza01KRmswekx2NWF4Zkg0cHN3MjMxb3ZMdHlpZWV2UEVqR18yWk9TSTBIY2Y0UGpaRWgxTmVyaHpvWlQyc0NhZVRnTGx4S1d0Uko3TG83OA?oc=5
+- **Source:** AD HOC NEWS
+- **Published:** 2026-12-14T13:00:17+00:00
+
+## UK nuclear fusion agency pulls plug on Microsoft services after cyberattack - The Register
+
+- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEFwaWx3QnNtVGlGd0dYZmtOaktINXlURnVrUHJkbzlFYUFLZGw0U29MZ184cFV0QlNhMVc3T2o0T3pINnBPSGh4NWkzcjBtTUVjZTlQaEI3NlhLNmZuZW9XamxxQXZHQ1ZoU2FoVFVBM1ppQXl4YzE4MlN6dm02SGFCd19wNWpJNk9DTUs2eGlGSThlZXRsWjhINXc0RjBaWW0xaHlzaTR0cmZ1b3VfeHJiT0NPYVBqYWJTNFZ1bmc2N2taTW03V0VSX21PN1k?oc=5
+- **Source:** The Register
+- **Published:** 2026-12-14T12:34:00+00:00
+
+## Nuclear Fusion Power Supply System Market Size, Share, Growth - openPR.com
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOeVJwbGY2Y21KTm9iWXQ5ekJrenhfbzhON1NtNXE2MzJETFNneVRJMHhMTHgtOURrVjE0MVJtb3ZibWhTbHdlNWNWbFVkRGJseC1jUlRFTEVhM0YtMmUtSXh6SU1PM2NiNUR2b1FMYjRlQVpYNHVnTWktaW9QRnI5emZ5eWdkRVRUOHlfeFVNd1duaThYU0pQN0ZWMA?oc=5
+- **Source:** openPR.com
+- **Published:** 2026-12-14T11:05:16+00:00
+
+## Don’t let China cash in on our nuclear fusion expertise, Europe told - The European Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZVVzZ25ic1RubGpNMGtiUzJncllGSTlJcHBwbGM2YTVxNXVGalZuU2hzeWtURnAza2VCZ2MyZklVS29HT0JYakUxYk1QUVRqUVZWZ0NXQkpLSENOaUNQRE9Qc3d2S19WcjBBQlVCS2hHWEY3cFFKMjVFNDRLbVYxUzN6WklVcGRCMi1iTy1kMFlLRlloU1ltdC16QWZsc01lcHU0RFJ4bUg1Z1k?oc=5
+- **Source:** The European Magazine
+- **Published:** 2026-12-14T11:03:04+00:00
+
+## Cooling towers demolished as clean energy landmark enters new chapter - LincolnshireWorld
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUZBZEpnNFhMME14TXFvWlJuTXExRjNfN1gwR2ZsR3lpa2UwMmZFV2lQR1g3M21UYXlON2YzYVptY3hoOUxOeGVPZWdleWxYWVRhWnBZeVBFWktPSDdpbExyTnUwTXh0TnNyeGdOQXFlT1ZtZlJIMUZQb0k5VFNoSDdqRHlCZWFNcmNpeE1wcWZ4S09JLWFTaDNLQVRkZmZFOTVYWWVJd3Jub19HVVhVRFFraDVPRGtxUzZuTVdhNXpPRVhmWWpiUkE3dno3eHVmRk9IeG41cw?oc=5
+- **Source:** LincolnshireWorld
+- **Published:** 2026-12-14T10:25:00+00:00
+
+## Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency - Help Net Security
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxONExSYXpsdTlJeUVsZlBVcU11T09ESU4wWmhrQlhVSmt0MFl2Y2RPTnVUeVhFQWx5TXBVMU5sMjQ3elExalJweHA4YXBlRjJsRUhaYVZVSEpZZVBuSFdwVHIxaEpEWnB0WDR2azlPQnZ5N1lqUGlHYlJ1bU1SeFRIZER2eTFGeWZ3YkFVV0NUVkhvSXhpcTZMZFVoWHFCWHFoOERZY1I5NA?oc=5
+- **Source:** Help Net Security
+- **Published:** 2026-12-14T10:05:56+00:00
+
+## HH70 fusion reactor operated for more than three hours - Universe Space Tech
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNLXdJUk4yN1EyMEJaMXd5a3J0b0xqbU1ndTl3Nk9nOXR1dnZxXzJpV2EwaGdGeTJKMzNCbmx2enI3emNyQXJickdUcmVwZGJ1LVdlWWl0amljbmlmbjNPX19rdGttMGxIRFZBRmdJdlJiQUxwclhIc0JsbTREQk11b21ldmFBWmxWT1dvY0pxdWpMaTVMSGZIWTdVQ2RmU3JOc05lNkc5QnlPMFRlSTFKRnc0eERoX1U?oc=5
+- **Source:** Universe Space Tech
+- **Published:** 2026-12-14T09:35:49+00:00
 
 ## World's Largest Nuclear Fusion Exhibition Opens in Shenzhen - PR Newswire
 
@@ -111,195 +303,3 @@ _Last updated: 2026-12-14T08:55:11.801717+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE8xZDgwVE1INDZic251cHlscHY5cEs5ZE03YWU2TDRGemtLbVJFaVhuZDc2LXZoNzcxTmlUai11Y1lEYWlPV3BhRkNvZ2haendXZ0hHRS1SaW5sWG5SaGtCbGdPNHljSE1pVFZlYTBJcHBJcDd4WEE?oc=5
 - **Source:** TrendyHipHop
 - **Published:** 2026-12-14T00:00:00+00:00
-
-## China’s fusion reactor sets world record for 19,835 seconds plasma run - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-13T22:33:00+00:00
-
-## UK's nuclear agency latest to be hit by cyber breach - Yahoo News UK
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE1VdmZqdlpVM0lEX09KYVZGaTREWWFBTUxmZVk0VHpZcjR1RkVEaEphZUdyZ1g4d2NZOS1HODVxalh1TVNZdVJ1QmhTX21lQ0RPSTFwRGFJUHhoRDFCV3VfWmpfa1hQRnZHb0tzb2JFZHBZcE05T0tIUVdR?oc=5
-- **Source:** Yahoo News UK
-- **Published:** 2026-12-13T22:30:19+00:00
-
-## Fermilab’s 2026: Building toward big discoveries and leading innovation - Fermilab (.gov)
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQODlQdmwxWEliVVVPYmxrd2p2eW1OTUxWdGtRRUhCYW16QndPNFBUdUctTlR2U1VmS0plZ1p3eGp6TURYMVVzcG9CV1FCS0ppMXdRTUZNTkI4cWlGVEdfT3dUd1RRRDBZc0gyajg5bHMtdkU4WHM5Q2VlN09kWmVPWmdVTFlVdGFvNTdBUkFqc3NPVENEaHU0UzhJR1ZyMU1MdWc?oc=5
-- **Source:** Fermilab (.gov)
-- **Published:** 2026-12-13T21:00:00+00:00
-
-## Cyberattack Disrupts UK Nuclear Research Agency As Breaches Spread - WE News English
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE54N1FzMUk3S0k2dzNHU1hZR1AxLXJGNE9BSl9NalJQN1VveHZlOWRNUzY3M01ucVBXa3pKaWdoaEdEYUVpTGtTSGlzeUUzQThHblRudU1xMkptYTdNeHA2MGJMTkx5ZlVvck9MZHNEVWczQy1pMmdMUjNteDNjVGM?oc=5
-- **Source:** WE News English
-- **Published:** 2026-12-13T20:28:57+00:00
-
-## Kyoto Fusioneering joins FAST Alliance to supply core systems for Japan's 2030s fusion power demonstration - Energies Media
-
-- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTE9SSkIwYnNheWwzQTlTX255bkdyaGhudWhhWnFiQXF4cFd2a2xYbVdPcWJuWjZPQ2RUZTlIMGVfS2hKYkRfdUhOOFdBYzh6dV9nSlliRWFSY2c3ZVRmNVpULTRpZlBfTXVETkFqT3NCcDlGQVlm?oc=5
-- **Source:** Energies Media
-- **Published:** 2026-12-13T19:45:46+00:00
-
-## Trump Media shareholders to vote on nuclear-fusion merger as scrutiny grows - Ticker News
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzlNV1FXSjIxSUpaQnN5VVJZOVF6bVVQLV9LM0dnUFF4a0NXejlHT3hXSzkwaGJ0ZmpHdUN2amhjVWU4N1Z4ZzhvS2RuMDRoY0lDdDFZSmE3Z1dGM3dUVmx0NTJFMElnM2dvZVlsRHQ0bmlFNkNaSmpzVlBaQXpsWWpGYlQ3VDNnbDFkMVJtUms4RFJmQ1FUOGlMR01nbEE?oc=5
-- **Source:** Ticker News
-- **Published:** 2026-12-13T19:31:35+00:00
-
-## GlobalFoundries Lands $300M From Dept. of Commerce for Silicon Photonics - Photonics Spectra
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNTzNGVk4xUndFdkJWRHVJR1dlSUtPcldIM3lWQXF6bDhEbDlCazdNT0pkWlUxb2Q4UlZYQ0g5MDZ3X3J2MzE1ZjlvczEwenJOa195dEpNR1JweUZiSmllZkpuMnpJZVFRckxsM1lLOXR3ei1zdmRaTUl3TGFaUHYyZDFkWFc?oc=5
-- **Source:** Photonics Spectra
-- **Published:** 2026-12-13T19:03:56+00:00
-
-## UK Nuclear Research Agency Hit by Cybersecurity Breach - LinkedIn
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNSERwNXNyMDNtcHFuSHBtbTQ5d2JBanExTXdrNkI3ckVmdERGcy1tOTJYMEZGM2d2SDY0SUg1SFJ0elVPVFBrb0NqS2hlbVgtSHJOSkJpam1kYTMtRjB1V1BFY2szTXByV3NWYTdXTnh4QkNBdFVLeUZlblc1eEhhUlphM3Z0eTd5UHcyUXloYnllZw?oc=5
-- **Source:** LinkedIn
-- **Published:** 2026-12-13T19:00:04+00:00
-
-## UK Atomic Energy Authority Suspends 'Critical Ops' After Cyber Attack - Breitbart
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOVEFpWXdwQVAxM0ZHQV81aEI2MDZ4MElXY2cyMTRkSUZIXzJ6aGRWamFDQU1MRnQzMnhxOXRIZF8yb0JRVGI0bzVoSjI5SWFkMU9Xa1hNNWFOY1VWY0wxOGZ4TkU1ZERaR3V4Qm9aRmV3d1NhSnVXMktwOWh2c1dnSFEwZnFKa0JmNkhFbnJudm9NSXF1XzFqNExZODg3cGFqZURadXhLb2h2YU85d2NwYTFB?oc=5
-- **Source:** Breitbart
-- **Published:** 2026-12-13T18:18:19+00:00
-
-## U.S. Fusion Research Budget Reaches 1 Trillion Won, 10 Times Korea's - 조선일보
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcnZyVFAtamRwdVBLRFdKWHdXWU5BOGFGV1hjNHFSUGg0amlxc2lad1doeklVOWdMTnFjbUdmNFotR0tQb21XaEg0QWhoWFNsQW81dHp5cFFqS0F6TTJ5Y3BpdFVrSGJaMFMyU3Zyci1wZnJFN2ktc1RXVk0xY1cwdWlfYThhM241?oc=5
-- **Source:** 조선일보
-- **Published:** 2026-12-13T15:50:39+00:00
-
-## [PSA 10]Energy Marker [E-77](FUSION WORLD "MANGA BOOSTER 02") - SNKRDUNK
-
-- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnJnV2FWdFR1WV96UkJDYkF2YzVsNE1ybDd0ajAxSGUtUEhJbWhWTWg3TWVweldBRWNwM1hIMXk5d29VV3BUZk9sOC04bS14YVp6RHBKM3pFMXNveF9LQ2NCS1dtdnNPdUdvbDNhUktaMFBDWFFLbVUzZXF1ZnpDSkZ5TGZFejh4alZOeHpJaGN6aV83OXYwYTJBSklxWjh3c3cyTXdyZDVwQlFTX3lZc2MzWW9BdlRJaEJieHhyOXJUNzZMZlA0WUtKdnN5MzNxeWc?oc=5
-- **Source:** SNKRDUNK
-- **Published:** 2026-12-13T12:55:19+00:00
-
-## A Chinese fusion reactor set a record: the plasma operated for more than three hours - www.unian.info
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUdTbXhNSXh6anlFRElRVWZhamZvZjYxdFN5a1gxQnFZd2FDamNRTUNYUV9JZlFsdkx0ekhnTzJORFFjRmJ1Wk1HMVV1SmJyWlVMeG9uQTV5ZkxmbUlqN0s3clp1UzVXYkI3TEc0c2hfd1BnYllKLTNSd3YyX01jeFBGTnBfTWJBOTR6YkNEZ3ZaS2dBQVhxT1B3UEdzWVEz?oc=5
-- **Source:** www.unian.info
-- **Published:** 2026-12-13T10:30:00+00:00
-
-## Chinese Start-Up Keeps Fusion Plasma Stable for More Than Three Hours - www.trendingtopics.eu
-
-- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTFBXdTdjb2JEQkdQamRnRFg4elFpNk9FQlVlODhzdTFCTGVrWXMxMDNMRlQ3V3I2UmVGeG0xZ2J2TGtRRm9GTzBkMzVMaTFNV1BPd0trLWZybl9YNExPYWZOa3NTQTdXUU5jZ1RUa21yTFNxb1J1S0FF?oc=5
-- **Source:** www.trendingtopics.eu
-- **Published:** 2026-12-13T09:45:21+00:00
-
-## UK Atomic Energy Authority Hit by Cyber Incident - Israel Defense
-
-- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qVjVld3Q2MmJ4aS1XWUJvMnVGZ2l4U2o2bGdMdXVhNllubFNpdV9HOWtiOWFxbU40dzNpa3NCUFJ0SGRXY3NhQjdSYnhWbFVQYlMxeGF0Tnc?oc=5
-- **Source:** Israel Defense
-- **Published:** 2026-12-13T09:39:18+00:00
-
-## US PPPL's 100 Million°C Artificial Sun NSTX-U to Begin Trial Run in January, Emerging as Solution to AI Power Crunch - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE05eWswNWJodUF4Q3czNTdkSUtwS083ZFNHQ0txRFRWVnN4VkR5alpMbWl5ekxuLTJiS3JXOXZmcXNCd2tnaDlFUXRaOV9UZ1Iwb3k1OEowS0NkZmE2a2JHU0lNcXFNdzhoNDNwaTBHUTlhQWxNSmc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-13T09:05:00+00:00
-
-## ‘Artificial Sun’ Takes Shape at Heart of U.S. Fusion Research ... Potential Solution to AI Power Crunch in Focus - 매일경제
-
-- **URL:** https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SQVZrZ3NLWUVldWdfVkQ1bW14MWVqVVhRanNGZXpyTmJOOEFISnZRQU9OdlRMQUZ4SjVYTDBReDlKV04taW8yOHZpY0dkcDA?oc=5
-- **Source:** 매일경제
-- **Published:** 2026-12-13T08:14:55+00:00
-
-## "Economics Is Key to Fusion Power Generation ... Korea Will Be in a Favorable Position in the Future" - 매일경제
-
-- **URL:** https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XbXZmeXo0bTFCNUI5c01JY2dTTGE3MlFOZWdsVU5KSnpfaXNxdlpRZ1NDOERGOVhRVnQxOGZPTENEb2FISFJrMDl1T1llXzg?oc=5
-- **Source:** 매일경제
-- **Published:** 2026-12-13T08:14:55+00:00
-
-## French WEST Tokamak Sets 39-Minute Fusion Plasma Record - cwibc.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqS1BpR2JtTkVwTVFfTjVSNlVXZlV2VF80T1JzMkNJb0RVVExDaTVBYXUtLUZ3Ti0tVlVibHdxUm80VjBUMk5vOWdvUjdEM2hPc19jeDhaY3N6bkdoYm1PM1lsbnZUMlk?oc=5
-- **Source:** cwibc.co.id
-- **Published:** 2026-12-13T06:16:52+00:00
-
-## China sets new milestone in race for nuclear fusion energy - Daily Times Of Bangladesh
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHQzZVVYRUpHNTFtTXhXMEdzenU1QTBpbW1zY1RCR0JxUWxRTzVxNmpadm10eG91cjBvbFVmWVd0VnJONWtVUkFrZ1VoTHN2TFVTei1oSE5qYUc2TTU5Q2FaT1hKS0FsWU9EVTVhZE9iS1NCV2FuUUJjUVF2LVBhYXJn?oc=5
-- **Source:** Daily Times Of Bangladesh
-- **Published:** 2026-12-13T05:19:13+00:00
-
-## Princeton Fusion Lab Director: "When Artificial Sun Goes Commercial, Nuclear Powerhouse South Korea Will Have the Edge" - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9JX0hZY3JRRlhaVFdxYm5FZTFXNHFoTk1sS3o1X3B4czB1Mktvd1JGdlcyOHJMMG5iWlp0T3hqOGEzVjlIaGUxYTkyVWJ4TUE3RnNhMnhfRng1SkI5V1FlSF82bUtyRTBIdlZhem00Nm1tUURqUHc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-13T04:35:00+00:00
-
-## Cybersecurity incident that hit UK's nuclear agency 'contained' - Chronicle Live
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPdkN2N2xHZW9hbTk3MFQ3dURZV0duUXc4aXJhZUdPYl9YSThpQzhRcWRTdzltbnUybk9qVHR0enhmVGN0U05ZNUVEdkN3eWxtM0N5VDBIWHB5d1ZwYmV0TzhDa2VuMU9KYzFKT1dwSjVleC1PNm5MRWdobDVkYnB6OHBKY1FVNXk1bENTZzR5Q2RCY0MwQTFz0gGcAUFVX3lxTE0tNEZQU3VxUFUxVEZWWU5QQXFyUHpPWXNnNDdXbEs3bUhxdFZtX09USFE4WjM3Y2JaN1g0MUh3LVVTUDl4R1VvQkN4SE1TTWZWT2Rrc055WFJUXzVZWDF6U19PbjRjLUFOeDFSRTE4TEVlbXZTNWlrNy1vbnpaVXhjb2tTcUl3MmJ2VHYzOVhlZy1rOUxXLV84WHRMWQ?oc=5
-- **Source:** Chronicle Live
-- **Published:** 2026-12-12T21:13:00+00:00
-
-## Cybersecurity incident that hit UK’s nuclear agency ‘contained’ - The Irish News
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjZheTJIOXFlSndQYThrTGs0bUNwV1J3b1I5a3VtNHNVRlFEY1Y0Zk4zM0x5N19JMUltLWNQUVJKSXFPSWxtM0piU1kydk5GMVo1RG9ZLWtfZ3JHWFpUdUszalRRVWE0Y1VqYlVzN0RrX19vRFZ3TG53cWwtMjRRU1RJSGhaZ0lCR3RuRVFtQVhGM3FGaExjSmpCS19oYkxmSlhjd3JqVUhPWV9pSGZjZmVlTWdVS1RxNWVheW9lQQ?oc=5
-- **Source:** The Irish News
-- **Published:** 2026-12-12T18:58:54+00:00
-
-## WEST Tokamak Sets a New Record for Plasma Duration - KarloBag.eu
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNRDYxVUppdWw4bVpJcC0wRTNLYkltUXZuQVE5Qy1tQ09LUzYtcGlpdXlJVlBZbV90TVdzZ0pKNm1ld0R1MTY4ZTF6cUM5Vi1VRUtieFNtdGdqcEl0dm1WTDN4cmpXZGxwY3BsYy02MlFlU0s3ekYxc1dObnFGMllSOGNsY2JIcFFtUEktVmV3bHlNd1F5Vzg3aFBtOG1jTUZVTnZYMEdlSkNySTJJSTlhdnplb2N6czBjUlh0U1RB?oc=5
-- **Source:** KarloBag.eu
-- **Published:** 2026-12-12T18:18:34+00:00
-
-## UK Atomic Energy Authority hit by ‘cybersecurity incident’ - Al Jazeera
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDV5ZmNfc2x4MGtnM2dYSVdzWWZFWEtlUFZ4VWF5T2xWcHZHYVl3U0JCa25ucHU4N1ZaMk90UDFUMk00Y0E0VmZxRDFMVUJQb2ZBcHBqT1FIN3pmbGhhVDRhalV5U0xZaUpjMzJwWEUxQndmM0dRRWtQakpCSW1qWGRuQ1hTZERSNUZUZWFwU09BYzFnd3RtZFA1SGRHX2PSAaQBQVVfeXFMTXNKcjN0dThHOXVLS0FhVlBVQmZ1QlFuOHl6V1FhcTJ3TUI3clpNaU9hMVRYSE1mY0FWTHNQTGQ4RXd2eURnQkdzbFh4bUFzWHRJaFFBOHZvQ3E2VUpxTzY3Tzg5Q2tJVjZHYzJoenBMSlctTXZwVm1SdHlWd25IbklqTHR2TWpKMGhoeFZsZVJwTmZHZWpoNUJidTRjZnRkZHdEMXk?oc=5
-- **Source:** Al Jazeera
-- **Published:** 2026-12-12T18:15:57+00:00
-
-## What The Uk Atomic Energy Authority Cyber Incident Actually Means For Fusion Research - ИФЗ РАН
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQR19peld2R1NSdTFYWmh6ZWo5UjRzc1NrQlQ3QVQyYXQwdWttenBneTVhSy1qUEEtVXVIQUZBN2dnNXFQb05ncUFRdXB1Q1ZEV1FpSVVQLTlCYnlkYkRrSTdJQnlPZ3RFNTdRMWVJdko5bUVhMVdMUm1jQUpLUkhjNXNCQm5zbXdqNURXdHRKWDBPc0NYZ05TX1JKVmRhQQ?oc=5
-- **Source:** ИФЗ РАН
-- **Published:** 2026-12-12T17:57:24+00:00
-
-## UK’s nuclear agency forced to suspend operations after cybersecurity breach | Cybercrime - The Guardian
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUZVZ2otc0FwY1BMdWR2akxKTnYtdW9uLUtnLWJOc2RMQy1TZWdFbjFYaHVNZFl5Z29QaDh1TGFGa3d2bU1HX0l4QnpyY3ZlbkxEeW5zNE1HbUozREpjc3ZvOXBCZ1Z4TjhTS1JIZW92UDVKVGZOWk1EbDN4dklUc2dSOTgyV1hpSWdRdEVtVldsS04taEx3ZlhSYlg5SHM?oc=5
-- **Source:** The Guardian
-- **Published:** 2026-12-12T16:29:00+00:00
-
-## UK Atomic Energy Authority Hit by Cyber Incident, Microsoft Services Shut - UrduPoint
-
-- **URL:** https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV1FyZlNOOFNHVVpGY3YycGhMZG9QVzhock1JVmU3aEYyOGEtZ0ZMdW9DMjAxbldGamN4SEtwWTgzdmRlNGs5LWt3bHFXY2c0Wk8wRnFxVjNSX1U5TWdqVVRzMGR5QkdpaFZJb3pBUVdtWWVTVGhFaXF3SFNwdVhYc3Z4bGU3Vm5Zdk1VZTc1bXdxVFVNUEpCM1FkNmM3SnNYVVNJdkZHT1N5TTQ5cHlsVFUtMWtsU09mTC12QmtRTGt0YjRRVUdLemNzY1FNaVhnQ3ktbnZhLVV4bGc?oc=5
-- **Source:** UrduPoint
-- **Published:** 2026-12-12T16:28:01+00:00
-
-## UK’s nuclear agency latest to be hit by cybersecurity breach - Metro.co.uk
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHF0eGk0Mm1aSFhsbVVwYmMzWnNqNnNRc0hxNUc3NnZKX0VoeGhaNks0Ym5KelF5SUs5TzFKcHJBZWFYZEdwZXB6OGtIakt0ekNZUWhxM25MbHRvcmxhOWtNclpzN1E3MmpJdDF6bXo0VmlfaUowVDVNc3RHZi04STNwb29xTzVjemtfUk1ZVE1aN0tZQ1HSAZsBQVVfeXFMUE9FUXpoRlZKQWUzZWlrcWJrSTVzRm1fZG5FLUR6TTZLMGVWQ25RWmt1RlBNcGJPYjN4UENUZXp6ZFVySDEzZ1lHNUVNeDI0aVhoNTRFLVJTR2tjVmdqZmZqNmZCSDRUZWlocmFNUGNTbmxfT3kzcFJNc0Y4MTl4TGJHeE8ydzFMX0Q0eWN1bVdOMTE3Smg3ZGFZQzA?oc=5
-- **Source:** Metro.co.uk
-- **Published:** 2026-12-12T15:48:00+00:00
-
-## UKAEA Confirms Cybersecurity Breach at Fusion Research Sites - Demokratis.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE40dWZOVUpyYmk4LVYwaVFHRDY3TXI1MkR4bWlZODJOZ0gwU1ljUmJBV3dlTUJaSVM3b2VNZERwZ1lkQm9iRWJhaGRzdHRJX192WkhSOWdvbTJLaDBlZ3o3cHB5QlZINTFYQ0pUQ0J2TEs?oc=5
-- **Source:** Demokratis.co.id
-- **Published:** 2026-12-12T15:10:19+00:00
-
-## UK Atomic Energy Authority hit by cyber incident, Microsoft services shut: Report - The Financial Express
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2t3bE1iSXJ5Y2tNTTA3Uzh3Mlk0NG9UMGhEd0oxVnhjczJfYzRHNmFOTGFwZF9PcmR6VzM4OGltS1BBUGtIakxha21GRDhDOHEzWkdUZkEtTjh2UWpORi1Pc25TZlk2Y2hiZUc3ZUY2UlZXUERxRHNTdVBLZGJPVEtia3JPckczS3Z2YThaaldsTVhjbEZJMDFFRVYyVzl5c3JDOHMtYjhDeldqMjdxN0pHdTRPMDVnX1RLM0JJNV9heWvSAcoBQVVfeXFMTXcyUGJuWkJkQy1YakZnSjFVTUVidTBoS2NsWUNhWlZTMDdyVEU3bWNIaGRsb215OVJzRHpEU2tIcnhkN3JGTXp3ZGJtdWlNekczd1ZHSm0wNHozR3JNd1Q0cUlqU1FEcVhySS1WMW5KR3lJdURlY1lNQjJRNFF3bi1NVmVibTM4VWxST0RFYzhiaWstYkZxdkhDaVZyb0hjWnpiZXQwTnhzM0pnb2t2ZlVETWZXWmM4QWxQZERIRzdkRDlLVDVKSFctZw?oc=5
-- **Source:** The Financial Express
-- **Published:** 2026-12-12T14:53:38+00:00
-
-## UK Atomic Energy Authority hit by cyber incident - Reuters
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1ZMR3UxOEUyUFQ1RzJzSDdFODlza2F2TzhxSXFMS3c4YUNYczJnQmZNaERZQmNaSi1hMnlKT1dxS3hEUHZFeEZadW5qLTV0SnZiMFc2dWNEa2RMYjRFU3hlWkhuQzhDTndMbUxBY2Znc296OTg1bkJPOUxYTmwzTHpPTTY3YldNbklGTFh1YVVVWXpveUFmTUY5Qk9tNHk2V2pTcVF0ZHpxbE5zUkxicg?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-12T14:03:45+00:00
-
-## UK nuclear fusion agency halts Microsoft services after cyber incident - FlipItMoney
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQT0sxbjF2bW1Tb29wLW0wM2p1YkdSdUplSmY1QXV1SXNqSmluWWR4ak1pVzFNa1RMSTlMa2RHNk1QM3dmSUF4eVRwS1I5OENRNzR6eXhqMnJoYjZtcFkybmt2dTFRMzVsZ3JObFhUNmFzYUtzbjg5NktyMXpHUnd0a25LRFl4UWFKeFRuanZ4NGZqa1N6T1ltMU1Ydk5KZw?oc=5
-- **Source:** FlipItMoney
-- **Published:** 2026-12-12T13:51:39+00:00
