@@ -1,305 +1,305 @@
 # NewsWatch — Oil News
 
-_Last updated: 2026-12-16T03:30:10.541075+00:00 · 50 articles_
+_Last updated: 2026-12-16T15:07:40.408268+00:00 · 50 articles_
 
 ---
 
-## Palm Oil Paused After Five Straight Gains - Finimize
+## Can An Olive Oil Shot Help People Manage Type 2 Diabetes? - Blavity News
 
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE9sVVlobW14VW9MZHpORVhONjNncC16RXVmcm1aWng5VE43cUxpcHRqY3p3SEtjYnY5UXBDZHAwUm51LThhQkFtNFB4VnJLb1c2VmJJeUVlSnpWeE1TeHNyUUw1amxwOTVWd1hwVE9hVFQtYkhKc0hycGpn?oc=5
-- **Source:** Finimize
-- **Published:** 2026-12-16T03:08:10+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE13SkFKSTMyNEQxWlhGUWFIOWpURHptbnpvR29pR2lJRGRzcG9UQ0VlUkJtOEFZZFh2YnEyOG05cU11eWN4VUtEdVp0aEF1d3dHSlRacGdqXzE1c1Mtdmk0?oc=5
+- **Source:** Blavity News
+- **Published:** 2026-12-16T15:05:05+00:00
 
-## America produces more oil than any other country. Why does Trump want China to refine it? - Open Magazine
+## Masirah Oil brings new Yumna infill well onstream offshore Oman - Drilling Contractor
 
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNdHltMmhjNS1VTnZVcXhYTDNKVGRObDdzc2FIcHc2djVpaE4wc0F6QVB4NWg0VDFxcUxQcjJSSGZwdlY5Zk5WVXk3R3BpanFCc09aLTU3TGt5S3NpLVhfeEVaMWFDeHlwajI3TXZSWXAxMXF3Ni1DekVCeVMyOFZvNmxsU0d4TzZ4dmRUekp4V1ZVY0hNWkFSV0NJc2pwUnJBVW9LOGZXU1AyZThQYndnU3JPcE1uV2FwZzNTLVl3?oc=5
-- **Source:** Open Magazine
-- **Published:** 2026-12-16T03:07:27+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0hNdmtTNHZiZm5Ud1F5RmZLaXZNU3pSZXpjZ1E0eEpjcDk3d3dqLTY0YWpPcU5MRV9Sb21XeDNHQ3BHUm5JWlZITWxwZ210WnZxam1iUUJnWHBvRzFWN2tIVjU1M0V1eUE2cXBudWk3LWpxQjQ3aEJlUVpUWTF2dXBSWURvSE4zNW1wZnR2dDJwOWl1LU1mRHNRQ0ZXal8xRWc?oc=5
+- **Source:** Drilling Contractor
+- **Published:** 2026-12-16T15:01:06+00:00
 
-## Japanese futures rangebound as stock losses counter yen, oil support - TradingView
+## Wilkes Professor’s Research Published by The British Academy - News@Wilkes
 
-- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUEUtenh1aVRxNFVsX2doQzdLWFpCRndtM0g1UVpXNTNKeEloNUNBR0VsblpYQ3RrNnBFd1d5NWIxc2dzUE1hcklraXhrc2NZWTJ2d3p3WmJzbi1oeW44cng0WXI1eS1VNVVFbm5PUktyODFMMkotaU9lWm13ZzFya3hNUTRwaDRqQ21PX0pjdExIVHJ0cUxFZm1ycDlnM1VkSDdjblB0VV9MYU9XcFVQdjRQLUQ1YVZ5N1YwV1hHbVFfU2lrd1hiU2N1MWNWd0s1MEFv?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-16T02:46:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNbG9LWExvV2lWUEdldTdQSTZzcG9kOTFTT1l0U0dSZ1hEOGt0Ymkzb1g5dEpaYnByZjZhaDAxU2tSdXhTUDF4cDFoTFkyMTFSX1ZpQVNBLVItbVliTkY5THlsVHBBQjVfcGIyYWNpRVBMUjB6LXJZUWlnNDJ5amY2QWJ0T3RuajlRRnhMWG9xVDBiOUp1em5JTEprbw?oc=5
+- **Source:** News@Wilkes
+- **Published:** 2026-12-16T15:00:00+00:00
 
-## Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg
+## MEPs press EU commission to speed up delayed Russian oil ban, before descending into row over German war crimes, Moscow visits and nuclear threats - EUobserver
 
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5
-- **Source:** Bloomberg
-- **Published:** 2026-12-16T02:45:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiggJBVV95cUxNMjFmakdIZ3dXVXhVMi1zekNYN213cFl5YlI0aDNJUU84S0RxUTlwbXI1NzctVjctRTM0VEtTU0lteXFzdlV6Y2h4b0oyTHpVZGJpZk95RFNMLUROOTRHSFVXdUd6RWs2Mm1zQVVzcEJzM2JSNm5TS3VCdjJWVjBtSFk1cWwtX201OE5sTWNVeWw2c3ROb3ZiMllCX004QV9YU0JDd3NvbFljN1NFMl9kTzc2dldZMDJiYXZQbzhzdk50a1M4eDhnMnM3YUs3U3MxVTMxSXI0R0NUOUQ2RTlkQUlzWFBEZ1laUTctTG5mQU12djhxQ29IVVp3UFRiT1JqR3c?oc=5
+- **Source:** EUobserver
+- **Published:** 2026-12-16T14:55:55+00:00
 
-## Indian shares likely to open subdued; lower crude oil prices to support - Reuters
+## Cheaper Oil Was Supposed to Lift Stocks. Instead, Both Are Sinking - Inc.com
 
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3hacTNQRlIxNW8wSldrUUdOVTZPYmNOY2VuNTZrMG9SdENlQ0VNMDNDNWhQR1hLUE94WC1nUGZ3eEhRMy1TRUJDeE9YTUNBWlo0RXZGOTRXaDI2ZzZMd3E2VGU2X29pTVJYRGJ0UDVFZUVfM0w5S09oRHRnZUFwMDFleXdGNnhwZ1V2LUpJbERnX1Z1OVVXNzNsQk92aEsybDlPMjFrMXpnRWZvZjB6T1Fn?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-16T02:29:43+00:00
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNTENISzZrMVFlY0ZBVEpaWHBEVFZNN1J5VjZ2aVU4dzdCbmRNR0hpWGIwMk1MMTctZGlLVkNSQVRxM1dWeHdjZTU0NnBDRnpzUlU1T0hyM2RWWmR4VGVoLTQzbHBBRjNXQkh4MU5Jd3ZhNEZoREc4dEFha2dqcVdwbVlfVWNSSG80TjRZQ29kdXFVanJhcFE?oc=5
+- **Source:** Inc.com
+- **Published:** 2026-12-16T14:51:42+00:00
 
-## 1,005 abandoned oil and gas wells plugged in New Mexico, sites restored by operators - KRQE
+## Thor jackup well strikes oil at Su Tu Do structure in Cuu Long Basin - Drilling Contractor
 
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2FIWEQwTURUS0lPb3dpNTJveTRVai1PcFJYQVhfWUFIbnF4VU1ZMklnWlpFWG1sa2w2a1UzN1NwVHcyMXpWcUdkUVgzUFRxS0pNR1J4YWJVbGgzX21NdWlFWXgxOFJYTHJfYzc3RWxHRUlfUElnUGlQU3JfeTJDRTItVTVGb2l3VldydmlnSVRqb0I0ekEtSWJWZll0RmROaTNoR2FiUVd5WXRCYnZKUnhheXp6QzlUR0Jr?oc=5
-- **Source:** KRQE
-- **Published:** 2026-12-16T02:25:02+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1FtOHRxUTNGTl80Slo0Y2dzZG9oMUZKQ2VjTFEtYURYd2FvM1FWYlVjRUdoa3NwcG9KNmpEN1VfcnVQZk1zY3ZWZVlnWkhBVk42c2xrc05XNHY4aDlLQkFYXzNKaE9WMVpxTUt5Z1lEVjFOanFyeDM2N0FGSlhuOWJEZ3NhLW93LTBqNHM0WXhmcTNqNEhOZGxuYmQxNllpWTg4LXM1akg?oc=5
+- **Source:** Drilling Contractor
+- **Published:** 2026-12-16T14:50:32+00:00
 
-## Rupee set to hold near 92/$ on fading oil worries, edge over Asian peers - Reuters
+## BP banks on growing oil demand, brushing off investor concerns on economics of exploration - Net Zero Investor
 
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPYy1sTmFRd2dITHowRHdqelhtYnhJVGVKWmlLUXpXRDR0MGhndTl2TFdlMWxGMEtrUUFlbEJTRTJ1MEZMMnNqcjdJQjJHMGRqZm9jRW8xRE43dEhxWjY0bGVXTGVqbExvZ1hqZUZyMW55Q3I1UWhCNjFfb2lXYTdfNDdLTmk3OUkxS0tkR1kyRUY0dnVlSDJ3MXNhSHVSYm12djB6T3Rwd2pPSG5qSVloSg?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-16T02:12:51+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSUdCQS1KZkR6T3VpLTg2X2tiWWYxeUd0M2tUb0UwTG93T3NGbENxYl9jWFktUUNCd3ZiWDhmSzlfSzhTVVdjeGVDbzlHdTNvS0VTSWxPb0FUbFJkQ3ZrMkJtSG8yZHlrSHV0T0dEUnNGOVYyUXZXZjloOEp6WDRmd0ZmOXl3SnNaQjNSUjRTeW9CSE5QYjhTa2VPLU1OLU04ZXpZYmR1dWNmd3RTS19NamJxV1p5LW93YmF5M0NGV2x6N09HS3JPV2ctMDV0U3k5UWc?oc=5
+- **Source:** Net Zero Investor
+- **Published:** 2026-12-16T14:49:00+00:00
 
-## Oil holds near 4-mth lows amid supply glut concerns; U.S. inventory in focus - Investing.com
+## Report: 2 Oil Tankers Hit by Drones Near Iraq’s Basra Port, Third Targeted Further Offshore - ASHARQ AL-AWSAT English
 
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHdDRDBGcEJQT1RyLUxpUHZ1UnRKMWxuMHJTWXhRN3p3QW16WXVnVzI3S2lGeWZSSGROT0VldVVNT2MtZWl6Tk5nRGs5N0NjSFF0aWFPU0k0eTI0RVFNdS15ZldfSlB1QTlEaXR5Z2FfcXcwWExPQU8yX2NWNm1PS1k1OWhrTVVrWXc2SW1GRTdrTWZRUXRDRVUzaFRRWFZMd0hmNm5zRjRPTGt3NEM1aUNndkpfU2o3bGd1ZGk5OFZQUmp2ZTU4?oc=5
-- **Source:** Investing.com
-- **Published:** 2026-12-16T02:11:50+00:00
-
-## Oil prices edge higher on US inventory draw - Reuters
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-16T02:05:45+00:00
-
-## Oil Prices Bounced After US Stockpiles Fell Unexpectedly - Finimize
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxNWDRaNTVlMEtOX2FxRXo3M0NGal9kRS1uZEZ6UVBJWm5hVmhneWd1S2U3dGRTcm9xRFE1NS1MY25fYkp3N0R1czIxNFNsNDBJS29tX0VYWDlxU3dJOGRCWWd5YzBVRnB1OGd4UzJDNDQ3cW5OWkhSekZxT0FTRUNCUmNJdWRMZWRodUkwQk1B?oc=5
-- **Source:** Finimize
-- **Published:** 2026-12-16T02:04:17+00:00
-
-## Oil prices edge higher on US inventory draw - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPR0hOT0FfVFFjUGdyTVVWTVA1YUtmN25LYXNPY3R4ZlhoTXBuQ214cHl2RlVSRFJUMDF6ZndLZnBLNHJrelJ5SzlQdzI0UzdnQmw5RWkzdm5vZGhEMkQyOFdHVWVJemswUHRBRS1OUnQ2NVlsMVNsNEVhTzhaa2xKaHZENllhU1pHSTR6cXpucVZvdHN4ZEEyQzRicDdiRDY4MWY5eHBLeGp5MnJDOUZPMkVvcw?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-16T01:59:00+00:00
-
-## Rescue efforts for oil-spilled birds along California coast - cbs8.com
-
-- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxPWHlDYTE5bWRlWHNySTB5dUFEcDlCN0J6TGVRTnQ1YXQwcmNDek82VGRFMHBXTk5ad08yV2h1YzFzVWZFakRoOS1ENmVZM0t5bkI1MVBOOUpDN29aeXhncTlXR3BBZWZjYXV0WmlGOEF1WW1lejhZcFRFWjBSZXJSYTZhMkRLeGpFcVVNSWJsUGU0cEQzSnJkMUtMS01iRVB5QzVJVUFKZ2NYQi03OTk1aUhIaHFPOE45SmN1SnJTRVBYT3d5SkU5TG9OWUo?oc=5
-- **Source:** cbs8.com
-- **Published:** 2026-12-16T01:35:00+00:00
-
-## Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation - Mongabay
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2lLYUtnSFNhcmJad2dWVHNOX1VwcHViN1g5M1ZkWU8zQXR6SUZSQ05FVm8wY2hXQVpPY3FYYm0wYTctVG5QRDg2YnlGSmJoZWY3MF9tYkc0TEUwYTNQRzIxWXJhZGR1V2V1S0FTQ2RGWXNoVUwxNzYwenZuZnBrbUIxUHEyUk1IdWd3TDZOYUNQSUhFR1psV01VZFZWNGQ4ZjE2ZzlrOGxOTVpKcUJBalZFbEN6alpLRnVJ0gHAAUFVX3lxTE0yUlB3SkhIdUNDYmstYnByRmMwNDBjWFVrcW9nODdxeVhfVVlSd0t3VTlsU0tXVVFZNC1PQVI4cjk3bXJ0NmRES1F1QmlPa2swRjdzVnNsWFQ3U2xvc1kwQzRrbkUxbW8xTnVlb2JHYTZ4V0dGenotRzRPeVlZNkRhaXVSSXhWakQxVjVlRkszTU5ET0lhSHJfVGRUUl9oaFJyOW43RWdxckJBYVc5SEdNeXBnR0s1d05SbEs3eE0tSg?oc=5
-- **Source:** Mongabay
-- **Published:** 2026-12-16T01:11:45+00:00
-
-## Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient - Bloomberg
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQUEhRSC1RZDI4a3lkSVNPa0JOZXRSdTIyZ0N0bjIyNXFTb1UzNU5PdmNPMmRGdmpycGxibDlObWs4SDlHYWR0WU1iblFKNldlWHJlYlVwYnl2OVBBU0lUaHVqSGVFMUlEMmdlYUhjbEYzYU5FVGRlQnJxRUNoUjZRWldFNFhMckhfcUEzcFpUYm1UTXhvRHdwWS1vSG1Ndw?oc=5
-- **Source:** Bloomberg
-- **Published:** 2026-12-16T01:11:00+00:00
-
-## Micromem Technologies Inc. Enters Collaboration Agreement with Ultimate Energy Oil Recovery Services - Nasdaq
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMDJzaExEa1VzQTZzeEI3SjZnR0c1dlZ2bkdJR0NLNzVnLXN0MXZodnQ5WjFVUWhTdWlRLWpWV1JwS0NmUVlVZHhmcDA3anM2ekhwTTlCWk9fQnVUWms0Ml9kd3ZlQzloSlJRLThjTXJMZ0VTaUctMUlWckZmWENrRmtTaUM1OW1MdjRfeTFBT3hOSmhoQWRCQ09DUl9ha05sWHdfenV0ZkJ0V0hWWmRlTTd3dExSUUY4?oc=5
-- **Source:** Nasdaq
-- **Published:** 2026-12-16T01:08:00+00:00
-
-## 1.25 MMbpd: CPC oil exports fall 26% in November on stormy Black Sea weather - Pipeline and Gas Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxPYU13ZU5OWUhzajQzNlVaM0ZVWElGWTY0aHB5NWtMd0hKanFUaXRETlVhd20yZGs0Mkl0Q0hyeHFZS1BJd3pNaGR4RGxiSDBFa25rcDZFOF9uOF84TDZTU0g1bW9WRU5BSzE4XzZpUmFnUWNJeVhmVHV6YXVOek9NeGRMOUV1RTBUYnIxbHBmajZPTi0zNHRzMFJpWXY4N2NHb29HZmYyNTJmTXlzUXJUdXAtaDY?oc=5
-- **Source:** Pipeline and Gas Journal
-- **Published:** 2026-12-16T00:54:21+00:00
-
-## 1 dead in Teton County crash - Oil City News
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE1PYjdFSm5qblU3ejd2ZEhJcFVrNElZMXlEbmttSXpSV0hPOXZMWFRyVGlVLUt6b3RubWptZmM3ZkNuSkh4akJGd3djSFZ6UFVkM19razhTckhJT2JkWFdSVWFsajhpNndoNGtULW9HbW1tWGVWaXdzYUlvbw?oc=5
-- **Source:** Oil City News
-- **Published:** 2026-12-16T00:53:00+00:00
-
-## Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Retreats As Traders Focus On Strong Supply - FXEmpire
-
-- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1owS2JQcHVzTTlScVNQbElpM2xwM3ZLN0s1c01XUTBwOGtjSkNNQ290Wk1sSjk5ZnlrN0w3VVY5SXdLdlB3QVIta1ZPN25JZVVXejcyQU5VbVlpV3pCS25SWEFZdzI3UlB6NXBnY3NDQ1IxbkN5VUFvZjk0S3p0Um1jRzUtLWxwRWhETHRiUVo3ZU81bDhzOVpZeG5hYkJ2Q3VjMmRaVzNTQUhXdThPVFJYQWpaTkZOcmJ2aXdfOGM5ZmFfMU5aTFBiTWhXd2laLXJj?oc=5
-- **Source:** FXEmpire
-- **Published:** 2026-12-16T00:48:40+00:00
-
-## Oil hits four-month low even as Iran orders forces to target US warships - investingLive
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1hvcU1xSjNabWpuTHNyVW0zUFFUWVZsaU45YmVzMDVZN0RjaFR4SGhFRXFCTnpwbHlFTHg0OFYtaFRlLVh5NnFMbnNlX2ZramlSZUNfMm9RZzczdHhKSkRIWEdRLWE1akI2WlRUV0MtczRRQTJDbEJVcWlxdnlrd2tyRy14am1oQ3BqWjFjWnhSOXBOMnB4cVR3TGdYRk1RVU1pclB3MVhmUDhCM181VQ?oc=5
-- **Source:** investingLive
-- **Published:** 2026-12-16T00:41:37+00:00
-
-## Abandoned oil and gas wells are getting plugged - 96.3 KKOB
-
-- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE44MENhRFlMZnBvSWthZF9JUEJoYm1nZTdmVG9ZYUhWc3BjU25kUW5iSlVmd2FPYnJCUEdpaE9udkZ0UFJUa2ZFcUdaMXVJbHBXSWtkakUzaVBkVlE?oc=5
-- **Source:** 96.3 KKOB
-- **Published:** 2026-12-16T00:27:36+00:00
-
-## Alaska Delays Arctic Refuge Seismic Oil, Gas Exploration to 2028 - Bloomberg Law News
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUZfeGdXZ0s3elBMZXlpa1RuTWVwaVh2RWRnZndyOTFkT3pvV3IxWUxJUnZkYjdCa0pHZ2ZKQ2dJS2JiZEw1UlRycHhvQzNBZUVhcERKejN6YUlPZVdQVFY0ODRxNkxYWnppN0pWeDE0T09TZy02T0ZkZEdwTG1Fd2NFTDRxVWV0ZmRRZUpVam03ZkJNbGRwbTJKVnBPclJORlptN0tYZlJrX1R3bXloTmk4c19LMlE?oc=5
-- **Source:** Bloomberg Law News
-- **Published:** 2026-12-16T00:23:00+00:00
-
-## Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTGNhWFBBRl82MTJfN2lkZHdZQkV6VlVqQXlCTUV0ZnpqTF82aVdSSzBxWVRvcWF2TXdiTURXdmN3bDlVMnRiVDl2bXQ5WnF4NEszZEVpRmtGVFFVYnBxMWNlWmhURFlxRXlPZS1XYkNmU2hxX0EwUndzVVJzM0k5ZWo2YjgwbjFpYkVrTlo3bVE5UFRSd19DNGVtRTZndy01M2tQZEdpZGk1c0cxODlEcWlRZHFlV01ZcmVNYlBseFpwNmM?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-16T00:15:54+00:00
-
-## COMMENTARY: BP's modest ambitions still hinge on high oil prices - Reuters
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYW9tRWRFNFF4TGtrTjRCRTRFOU5DNU1fVmFkM1pXelVwRE9STDczSnJVb0c0eHg1MXMzamV1QWhqY3ByMldoR3hubnRDaVRNWERhRVc3RURMRmlLS0NkNmFiLWxMREtMSkdJSlFRRXhWVWlfSU5GZXJFeEppRllGVGUwY0FlQmdOdngwYmlTQi1mMl95aElnd2JPMEtWc2VyYm5ERmxIMlNDbWFnWEppaEFzaWdLWUFl?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-16T00:14:01+00:00
-
-## Woman, 19, accused of throwing hot cooking oil on her mother & man in bed: reports - NBC 15 WPMI
-
-- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUVCOVhMRXJub2JxOG9IYzZhY1ZrX2pTbk43QnFPR2pGVUE4VVc3TFVTMWMzd2pxdEw3Z2pKSUhpYW5HU3RVclRLLXhJVzJCSy1VOVJwTncxRm04M2E1MUpSTndTWkpObEJwLWZaLTJWUWNEaUFENnVSOEVWRmE1V2otRGRQaWlENGlPUXpaTTRjQlA0dkNzQmticmpYaDlkMzQ1RWZ0UlIxai1FRFFCZldGUDRTOWZ3YmlqUFVBX2hDVzhpS2dpaGlTQkgwcE85bThTc1d6LXQ?oc=5
-- **Source:** NBC 15 WPMI
-- **Published:** 2026-12-15T23:50:20+00:00
-
-## WTI Crude Oil futures hit August lows despite Saudi cuts. - CME Group
-
-- **URL:** https://news.google.com/rss/articles/CBMiggJBVV95cUxNYmVPYnBEY0NIRjIyYVhBY1d2UEVqeXJjYno1YWstUVlSV196R25HTlR2Z3ZUSFVuYU1lSDdhQmdBWUF6a19fWnR0aEpfQXhBdVdScUZPb1owLXAyQVBzX0hwdGFVZHFtSHc3NUtZOUh4bFMzVGhFNXdBSExmS2EyUHdJbTNqeC05Y1FSdXZKOUpncGN3U21fNW1CdWZoMXh3dHl4UFU0aFhkS2sxWUZDRWQxN0pzbkF2X012N1VuSlFRejM1ZEE5WVMzamlZSUNQaXE4X2xpRmtCWmtXdXo3bmpYS0tmVW9WcGxFTmZXQURRTjduVWpCa2FBMi1hdlU0dEE?oc=5
-- **Source:** CME Group
-- **Published:** 2026-12-15T23:43:42+00:00
-
-## ASX Preview: Australian Shares to Fall as Oil Hits Four-Month Low; Cobram Estate Olives Produces Nearly 10 Million Liters in Record Californian Olive Oil Harvest - Yahoo Finance Australia
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRTBsdmpkSkpyWVl6YzRzRnZObUlUQlplSDNONnAzdUJadEJ0cDRocjZ6RzlpSVJwUUJTVXpDeDlIcDBaN2Nza2lJSk1mREZBV0d6TDZOQ3o5NVlfV3VORmZEdjVNQ1VScG1hVmhPcmNMeEs1eWZXM3JsUDQ2bnpYS2tZaUhITnkzWHMw?oc=5
-- **Source:** Yahoo Finance Australia
-- **Published:** 2026-12-15T23:18:33+00:00
-
-## Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns – Kitco PM Report - Kitco
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEw4ejhYMVNGaTJsQzNUTWR3Sm9TRjN3YnIwVzVtcjVUeDhfUE9IMjBvV2N1MmwxTGFYNW92Z3l2bXMwcV8tOW95cEppdG1JLUpXNXh2QW5MS3hIRjdFS3U4Uks5ZWtibDMwZmlpMlc5ekJub1NFNlpyZVI1bkFPXzZ0VDBmajZicE8wbDNTRTdGbzdPYVZUckttTjV1Y3VmamF5TE9aaW1pcE1kMHJqaG9B?oc=5
-- **Source:** Kitco
-- **Published:** 2026-12-15T23:13:08+00:00
-
-## CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5
-- **Source:** EnergyNow.com
-- **Published:** 2026-12-15T23:11:33+00:00
-
-## Montenegro’s Ancient Olive Groves Threatened by Highway Project - Olive Oil Times
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQT2dLNVd6MG5tNkZiM0FMaFFCbkZFN3FiS3RvdjFQa1RGbWFCbTlkSnQ0bGJVMlVTSUpjd3lIMXVFMVNiME44X0xfUHFyb0xZNHBqd251cG1PMWFDeDB4N2ZvNVd3YTEyR1VFLXRubHMtbGhRMHdNUG1WMTQwMkJOLXBqVG1OUXVub0x2eTg1b1dpVFpzQ0RyY2dxeUhJZ2c1S3RMWnJpS3h4aTNT?oc=5
-- **Source:** Olive Oil Times
-- **Published:** 2026-12-15T23:10:33+00:00
-
-## Cobram Estate Presses On With Its US Olive Oil Push - Finimize
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ2FoSXlOdTI1Qk00NHp0YnIxSFFpdHR1cHpmYmlVajlReWU2UFZYWjRXb0xhZ0ljR3RXM1NzTXB6SE5EVlBxaTd4R0EwcWl5TXE5cFVLdzBXZTZQcmo4dWNRQ1l3T2FVek9qUWo4VW1yeE51aGRKdEdIRS1ya0VxbHV2dS1vdzg?oc=5
-- **Source:** Finimize
-- **Published:** 2026-12-15T23:02:08+00:00
-
-## Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUJsR3hBT044M1ZyS211dXVSZW5QVzloNEhBVnJOR25lLUo5a2V4Q25QWEVKNnhURExyZjgxLTVhYldkWnktV1dIZnYxMGVGR2pfRnBqLUEyZTNrempBUmQ5XzZUSzRJelI4dVBTdEUzTGs0RGQ1Z2J6NWpnU3JROXlSaVE2aUVsZnc?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-15T23:01:19+00:00
-
-## Drone Hits Tanker Near Iraq’s Basra Oil Port, Officials Say - ASHARQ AL-AWSAT English
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOTENLenVZdjBCNTRpRF9obWU3Y01lS3Fhek9oaF9uRklLSEFvRDNuVEoxdzdZSXZMZktZOC1VUmJpQ1VkcnlpcWFrM0g1UWJVazU1NHVYMmxfNzNwTWdjX0NuOUpfSXh5aHdXZ3JFWHJrSmVMdW1TNUl6LVRTTVlpNlpCVmYtQm1yeWZ0dHM0Q3RBYW1wLXprd1pXYkFfUV9QRm9mMHZQOEhfU0Z0U3JhTFpn?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxPNy1WMWNsdW83Q1ZmTUxILWhRd2dTcVE4cDRxWnliZ1ZhWEdlMHd4Mlp5TDZMNjIxTkFjRWtGMzM2QS1WY3JEWU92X0FIdnhDb0tBM2lLRkNvQkVDZHZCeG1ONmFWSnBpeGpBUVRhOVN2MVBKbU1pQUFwLVBVVHFMYXBGSWZxN3JvbG1NUTlhb2dSX3puOHBfQ2UtSjZXV3IycFRabFFSbG1RcDEtU19wVEtucElxaWVTVUx0aEpnZ1llSW0yWV8zbDZZbw?oc=5
 - **Source:** ASHARQ AL-AWSAT English
-- **Published:** 2026-12-15T22:51:50+00:00
+- **Published:** 2026-12-16T14:37:18+00:00
 
-## BP refocuses on oil and gas production with 2030 growth target - Oil & Gas 360
+## Chevron Advances Talks With Iraq Oil Companies on Field Projects - Bloomberg.com
 
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQdnd0YVdVWGJrZ2dTS1hyTXBsa3VhSk0yMjVnMkFPc05iSDN4RGFualZIWTdFd2NSbFBfVFo4cS1ZM1F4RF9EUnRMSnlrbnZCNFZ3MmpLUTJpTnp3VnlFSVptVGdMUFVZZ3VhS3U5NTBPYUJwcURPSHJ4YkxBT1V0VjJ0dFVkZG5NVDZQYUwwa3l2TUtJeGcw?oc=5
-- **Source:** Oil & Gas 360
-- **Published:** 2026-12-15T22:34:48+00:00
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxOWHdJRDE2WUFac2VhbklNNVFfd0hfd1FkcnVmSmhOeExYQ3U0YUk3Vl9JN0t0U2lSMlFDX0czaFV5djBleEJKYWRUUWtXUmhhNkRKaXkxMGhoRE1pM05WekRZMVlTNm4yV0hJOEx6SzhUZkMxVl83UmhRMGVtTjZIR0FNZUhPMXhYUWx1Vl9hYTVpM3RRd0wxNzFPTElzZTJLSlJKa3RzVWNEVThaMEM4VTdGektsZw?oc=5
+- **Source:** Bloomberg.com
+- **Published:** 2026-12-16T14:34:59+00:00
 
-## Canada's Imperial Oil forecasts higher 2027 output despite weaker crude price outlook - Reuters
+## Saudi Oil Supply Rose as OPEC and Saudi Arabia Reported Opposite Production Trends: 5 outlets compared - NewsCord
 
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1pzeUY4ZkpRRjBXXy1pN1NUN2RJazlDQS16Y3VPVWpONW1VbnJCVWJsZUJQMUc3UW5HOVZYZ3Rqa3pJX1JiTUpvOFJ3NkRGbF9hWXRMMU9MaDZGQlZ1S2lYMUhRbUVfMlhYS0JLYWhJbXVBaDl6ZFJJN3NSRG9sQ3I0d0Y0c0FTN19kNFUwdU5iSk9rOXJBdVp5NWYzQU05dlJkb2ZlbFlxbmhmZlNGNg?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-15T22:33:36+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYjZnb3NZSXQ1cmR0WG9GZTdFT2pPZVZORHFPa3BmMHptVGo0NzhMV2taVGNaYk5jR2pRZlZzaUV2TGVzakViakVSWXg1YlFaeGUxaTJGZFA5NnViOVBLTEEyaVJmSENwazdXMWJRMGd6RVVzNjZ0MC1DTm5LRVhFTXZDenh1dDYxX0h4bjk5ZjE4eThhdmN5b1YzSVRXMXJXNXB2VmxjNkVZVmktVG82Qmp6bjk2MHBGUzNTZklBR05mZFB3Vjk5Zld6dFFHb2tob3dYS3c4TU95SWFkQm1wcXlSck1PeGRYaVE?oc=5
+- **Source:** NewsCord
+- **Published:** 2026-12-16T14:23:48+00:00
 
-## Oil Speculators Turn Increasingly Bearish on 2027 Outlook - Energy Intelligence
+## Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - Yahoo Finance
 
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE94RExEM2Y4b1doQ05ZREt6WnJpNTV5SDNLMmlvMkw4OUhCdmhUV3Y2b3NqQUZpVkZiZ0hRemhGTFZDQ0RVUURWUFVKZ09RLUM0aEVmazdBSWtfT1hpeWppRVdMYWlKTWh2ZXg2aFRON01NQQ?oc=5
-- **Source:** Energy Intelligence
-- **Published:** 2026-12-15T22:32:11+00:00
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU1WN0wxSGhsdDI1eUo2Y0ZPTE16emVZWG5zZ3R0MVo1N0twYkQ2NDExLURhN3BHLWRwZGdLSFJ0SFdEb1JVMXdBOFpEaWVtc3AxbER1Ylh3VWhGOGFocVkzcEhlSUY2bjFPdmlyLV9qZ1JTTl9ma2hPd0MtV1I1MHBUMF9PdFE4R3BTSGR3Y0E?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-16T14:20:06+00:00
 
-## Alaska officials forecast $1.2 billion in surplus oil revenue, driven by Iran war - The Iola Register
+## Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - 24/7 Wall St.
 
-- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQRDNPcDlDT05LZVNna2o1NG1GVEJ3bGV1Mm9CYl8tXy1hSWJyZUd5QXNpZDZqYkRZWmlEOG9WQzIwWGh3enBvZDBIaERfNXF0UDl4cDBlbGJtdDUzbmozeGlQei05OVlrV1ZGc3hkdlk3YjA4YjhydlNEUTBiX1dwV0ZZYVNZMTVSbG4ycjhRSDNmTkUtM1pycjdkclNULWw5UEtwenk1WmpEVzRVazc2MUhlUlI1ZkIxTDR0UUtpVm1ydmxKM0E?oc=5
-- **Source:** The Iola Register
-- **Published:** 2026-12-15T22:23:47+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmRFeHdQd3gwYWlpQ3Nfd3NWZ1ptN1AxcG5NSnNydkN2dnc2Qnp2RWNKcFpFQmFHdENMZXFYVXBJZVpqeEJSeUFkS21BbnJNejJYVl9LaHhETnhOTjI0LXNRS09BVGlhT3ZwMGx6NDN0bkNCdXg2ZHNDa1pkQnJLczhIOVFGcnBFeU1nN0JUZ3g4c0djMWlxbFhvTmVqdUJ5clpUbnh4LWZ5UU01dWtWS2ZQNGNJUDUzbWxWWEZ3aEE?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-16T14:20:00+00:00
 
-## Oil coalition seeks solution to ‘widespread’ Bakken contamination - InForum
+## Global Oil Crisis Accelerates Electric Vehicle Transition, but National Policies Determine Who Benefits, Researchers Find | Newswise - Newswise
 
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaXBnM0xBZ010b0tPdzV5ZzR3ZGxabkRDc0taX2JHdDc0MnJxbWdxTGdVNTlCZGF3UEhiQ2dGV2wxaWJxT3pXeDRJc1UzeF9VdHVQLWNxVjYtdGVYcWJ4bEVldUtpVlhzc29oMjBublNHUThRX3l3emdRTTQyWjVKN09lWF9pS3Vzak9fS2NHM2xlUHJPNlVyRmxEWEthckNDR0VfT0Z4Szc?oc=5
-- **Source:** InForum
-- **Published:** 2026-12-15T22:14:53+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM0dKdHByQVgxeDkwLVpOcnIxS2YwLWRDa2ZCQUlLNmpQNHNVVnJNbWFIX1QtSnZZRURHbUV4ZUt5ZHR3V0NCSm9oUXRCTkVOWHJKMS1tTTFSbEk4MC03SlJ6cWJKNHRwY2ZBc3NzV2F4ZWVlUXROT0wyQXhrMXF5bk42LTZXVVFfNzBBSnNLM3BNOEZjeUJibUNsQ1pNcTV2eGZfaE1xSGZxRHlqbHlqUkpkM2pUVWhRSElEcWhCZUhlaGkzQXRRSDRxMHpleTdWM21hcFBLeVV6S1JZS1pXSTl2NW1URGlo0gHoAUFVX3lxTE0zR0p0cHJBWDF4OTAtWk5ycjFLZjAtZENrZkJBSUs2alA0c1VWck1tYUhfVC1KdllFREdtRXhlS3lkdHdXQ0JKb2hRdEJORU5YckoxLW1NMVJsSTgwLTdKUnpxYko0dHBjZkFzc3NXYXhlZWVRdE5PTDJBeGsxcXluTjYtNldVUV83MEFKc0szcE04RmN5QmJtQ2xDWk1xNXZ4Zl9oTXFIZnFEeWpseWpSSmQzalRVaFFISURxaEJlSGVoaTNBdFFINHEwemV5N1YzbWFwUEt5VXpLUllLWldJOXY1bVREaWg?oc=5
+- **Source:** Newswise
+- **Published:** 2026-12-16T14:15:00+00:00
 
-## BP to cut oil production by 200,000 barrels in 2027 - Semafor
+## Supreme Court of Ohio Clarifies Pleading Standard in Oil and Gas Case - Court News Ohio (.gov)
 
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNeENVRlU4bWdyNzVhSnl0NXhBZE5UNEwyVjZacEVPUGRidWlyREJoQUxjbGlRMkY2YWxzemZWam1HNF9VdW1teHowTk9NNW5ub0VySjBSbnFIS25ib0tfR0R4MjlOaVQ3TXRlQ1A0Y2V4VS1QM0FSMy13Y0dzRFNGVHNIZXV4NDloR29tM0JGREo4T2RHT0R6SQ?oc=5
-- **Source:** Semafor
-- **Published:** 2026-12-15T22:10:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE9ISXdnUFlXbmstbnNVdnRRaFlCY2Q2QnpFZGJjZU5PSWhWUWdFTFRhQVB5MjdKenlhM2dLSExESmM3SlFqdUhVcHI3N0JDcTRGdFFMeXdlS3RfU1NhYko0YktnRXpZN0FGZE9XWQ?oc=5
+- **Source:** Court News Ohio (.gov)
+- **Published:** 2026-12-16T14:14:45+00:00
 
-## US Crude Oil Inventories Drop Despite Expected Build - Crude Oil Prices Today | OilPrice.com
+## Airline Stocks In 2027: The Lower Oil Price Trade Is Overrated (NYSEARCA:USO) - Seeking Alpha
 
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTNZa19sZ3pDTGo1ZUQ1cjdlQXE4T2Y3TWVPTFQySTI4UENWUlBoOFZvS2lBM0FIR0ZuSjg3aTJOdVhwdkpjb1F2VEUteHVOMy1tb3puVjJYemJBZXlJYVdKb3ctYUxkWmpqVVFQZENKdXNSVVJrUWViWVVSbFJDcUlUYWV0bklwVUtiX2xOQWNPNEF6MnNLSWljdGtWZEZkbmE0NUotZWVRWGs10gGyAUFVX3lxTE9ubHpnOU5sMDNrcG16SUFJZDRGRS1EWEhrV3JxTDh4V3VZaG5xek8ybFctZFE0Qlp1T1NVMFBGeUQ5amdnM2NRdlVPNUdWZWVJdkZVVlFzcnhxbDBYbTFVQWZVVW05R0NXdXpIRnZZVFpqaENuNzFSeDNZR2pEVF81bVoyamFqN2gzSGVtYnBIVVdlTGtMX0lsM3lrejRaaWZ5VkI1YmM2RFpJQ2RvRmlHaGc?oc=5
-- **Source:** Crude Oil Prices Today | OilPrice.com
-- **Published:** 2026-12-15T21:58:31+00:00
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPM1RYcTZoaElOT0FaSGlpVk5LQng2NGdMWVR1R0VDQU1JYUFyTm4xSV9CNkNzNjVNNTBfaWRZd1FFQVVsdFpjckxqc215cGh4SnFvTkJOR2VULVVoVDN3UXVlSGNiZ1hvMTM3cHdJNkJ0WkNEZ3B3SnJleV9TWVl3NTlyS2RsYW1FQkpJRmFnRlM1NW5sMVl3S2xLdktOd00?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-16T14:10:00+00:00
 
-## Arizona oil and gas lease sale draws zero bids, wastes taxpayer resources - Center for Western Priorities
+## Oil Prices Lift Energy Stocks In Early Trading - Finimize
 
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1VQRnpLRjFzTzZZWERnaGljenFLWXg5UTJ1eF9PSmRIQ253a09uOEJBVmRkSl9vSlp0eG1BTmxwNEo0eTdmMkRqQVRxOFJtZ3B0bXdZV0lxMVNBQ0xMamxzWmd0WEtsRmRiblB0dFI3V0UwYUMxRWtYX25UMW91clJNcEpWcGF6TkF4T29lQXVpMGVnN3k3NkFZd3M5T2FFQzYyYS16TVRTc2QyblN5Yg?oc=5
-- **Source:** Center for Western Priorities
-- **Published:** 2026-12-15T21:55:39+00:00
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxPUW5GUDhKS0VLemdIdlZ4cEpsYlNocXJXWlBtWGxMWjhuamJWOC1MVEpta2VKR3V0WFhuR2NFU2cwTmpmUUk5dXFuZFlfQXJzMUdVeENYRnZ4LUlmZm1mbHBSblNEYkx5RU5pTWRKWEF2WnhYQWM2ektpZEFpRzYwNQ?oc=5
+- **Source:** Finimize
+- **Published:** 2026-12-16T14:04:25+00:00
 
-## TSX falls as oil falls to four-month low - Reuters
+## Money Matters: Oil Prices Fall & Brazil, Canada, and Mexico Partner Together in Response to Tariffs - WKMG
 
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmVHNDlZdGpVT2VTVnI3bG5EM1RDZzh5aVJQTWRXYVVvZlpqSXpEeERoMTR3SW1ZQ2dIR21TOU9WemZqSHNZMHJDcTRSM1kzSFlEUFNKM1B0bjVsdjhub0xnc3FaYWN0ZDVlSUVHb1RKUGl6bGV4STJSWEoxMm1UVjdtdEluYWZwYmphazM4MnYzY0RUTHZHcGFmZ3c?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-15T21:41:59+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxONTNkc0QtaDQ2UFp5SVdnc2pPdFdmTUt1SHg3Mk9CTC1CemJiTVdpbU14OUg3YmplalNBRlh3OXh2bDRJZlpfeWhpWHF0cW52ekxsbVBCMTI0bnVxZmNkM0txNjZlZzNOcFFNZXYyTHoyZHdDdE14Y3hOQ0MtWkFzZ0luckVhM1FWS25JYmctMTM4bGFUNnlpR0FyVTlNa0JaTENSc3NCeEZfblpxS3N0dWxjUkt5MnAyVTVpMU1ST1pYTnQyQ3MtblpVNWZUZEpwdWR4RC01TndjeDlOT3g0?oc=5
+- **Source:** WKMG
+- **Published:** 2026-12-16T14:02:48+00:00
 
-## Tourmaline Oil Corp. stock falls Tuesday, underperforms market - MarketWatch
+## Oil Prices Rebound, but Still Face Resistance - FXEmpire
 
-- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeG4yTmdMSzJRNjhzLWZnQXhqTG9wQW1yMGpKdGhJTWdQUDlnaXJIVlIzeE1MN200aC14dkF0MkRXY3JIX0dmWkZBaFdZaFB5S0taTTBpU2lZdkdnbE9VV0hsVEtmY21yQnJGRU1NUW1Vd05waWRxOWw1aGFMOTdSeFpfejV1cE0yTkhsSVVWVEJxMjBKa1hMdGxESG1vT3pVaFRUY0dvTGs1ZnljczBlTUVHZS1EUmlic1A2YkpEZ3RHcV9xc0RWU2FsZFVqaERua3RaaQ?oc=5
-- **Source:** MarketWatch
-- **Published:** 2026-12-15T21:35:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzhJOFNiaUFGYlNTbGNSTzNlN0ZrejE5a3Jlc0trUjBvTmFfb0tsVnYzQmgtM3dpUWM5Y3dLd0dTV3lsUzY3MmdjMW4xRF9TSDIyVllQelYxR0ZmUHllQnR0N0Y3TDkwQ3N2ME51WW8zU0xqYUlQTmE4Q2VyQlNfQXhBT3RRQXd6WG5BV3NkYTVRNEo2RkV6Ukg0VQ?oc=5
+- **Source:** FXEmpire
+- **Published:** 2026-12-16T13:51:15+00:00
 
-## Imperial Oil Ltd. stock falls Tuesday, underperforms market - MarketWatch
+## Your Wednesday, Dec. 16 Guide: Five things to do in the Oil City - Oil City News
 
-- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVjIyR29ZVEg4Z1hSOS1NNExlM3Bqd05pZzZQN0xsSUQ5Si1uV1ktVlZNeEJVZ2RNM2p1d2xtTHgtUnZXSl9SNTFBMWRGeXFBOFZBUExvYWMta0FHaEpyMzVDeWxRUXBDbThkMUt0bURRdzd1c3Y0WTdOZEFrUkFvX3hSeUNYOXQzQkFkSUJ5Sl9vWENvcDBtY0oweVNtV293Qzk1cFY3cFlhbFpyVlRWbHBuNE0tcllZb0RObnFuTU1jeFRnZlVNUXlXOFBvQ0tx?oc=5
-- **Source:** MarketWatch
-- **Published:** 2026-12-15T21:32:00+00:00
-
-## Hundreds of oil-covered birds found along California’s coastline - NBC News
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzJIZVo3Mkl2ejNIZUd4aS01cXZldTFoVGRIS1cyM0FOVnZMd3NXUnJmV1M0QVV1QmZRUXFOUU9mOXZvNE42Q0d5MHhtWEVaOFZRRXVmNS13QmFIVTVjUnRlMG0xSzJOeXROZ3otRFhaYXdvM0dvRHd6cWRJSEV5RmtzaHFpTEFOTmNMQnIyNFdESTV3dURPMzA5MVhyM01vVWZWbC1BUEpEVUxQZFE?oc=5
-- **Source:** NBC News
-- **Published:** 2026-12-15T21:27:39+00:00
-
-## ICC panel decides billion-dollar claims over Chad oil assets - Global Arbitration Review
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFJVUGRLcHNZdEFNVjJjTklpMkVaN19NRkQtdWlQaDZ3OFg2VFhDZTgxLUJ0RGtwWFhfaWVJSks3bHdPUUZHb2JkbG9PMHpDOXZ0Z2tETjdicFVsQjJRMDg0N0hLX2t2ZDc3Sks5UUVtUDhKdlNtaHFpMG5VWVUwdmd3RU9hc3JHQkZ1aFVDbHlBSTZzNHozTTFlYXdPVDFuUS1nTTJRcw?oc=5
-- **Source:** Global Arbitration Review
-- **Published:** 2026-12-15T21:14:40+00:00
-
-## Hundreds of sick, oil-covered birds appear on California coast - NBC News
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOdnUtX21qYlNFeWtSX3M4UnZfcHBCNHJ0dzloNUhvTzdfZ3JsbVpYMmRvX2trbU43MUJ2aVg3NGtQdWp6T3ZRbmhtVm5lLWp3dloyZklCeWZJSnNzRlh4T1dCZlFxV3A4YnVYZERlSTZTSTRTSlFnazh3R3plbnVwZGxmdW5Objk2dG5tZVBmT1ZidXQwRXp6VkdCemwxQndqdmhZV3NzNA?oc=5
-- **Source:** NBC News
-- **Published:** 2026-12-15T21:07:03+00:00
-
-## No Takers in Historic Oil and Gas Lease Sale in Arizona - Taxpayers for Common Sense
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnQxby1zSHN6M3pRd3RzVDhRYmdhSERDTmsyYlNndnBBYXFIQjRva1pBaEx3MnJYTXlkVHhXVXp5WGdVME5GRjc1b1FrRFJ1em1VZWR6MkJvZ1NvX2syd3A4RmlrOFdTQndWdlEyTU1uLXQwcDBObV95TTdhVlEtbGQxWWNHekd0dmIxT3FablpTTWxXTHd0bkV6aUFLT3ZMUUJsMmhDcGRmZw?oc=5
-- **Source:** Taxpayers for Common Sense
-- **Published:** 2026-12-15T21:06:00+00:00
-
-## Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNODNPbTlrTDk3MmROaUdxTnNzSjZXNjFaR3VDMWZwMjlWMDh4NksyUUZBYVBfUWp0R0Z0WnZtcGVzVDQySW0xa1R6QTNVbzZWNmphU19sTE9PaV9vaXVVMlBCcW05RlVrNzRtTGI3NGVKTi05cWRETE1pSTFvZFBja2FHVEJyenhkR3N3SXFWbVBPdVZiUWZfVThnZEN0NTQ3WWtxVk05aWF3WlJm?oc=5
-- **Source:** WSJ
-- **Published:** 2026-12-15T20:57:00+00:00
-
-## Oil Slides as Glut Fears Eclipse Tanker Attacks - Rigzone
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPb3hXbFp0ZXp6UHVLc1VxTjVQWEduc1k4ZnIySnVDeFFEWl84cTZGblFxU0k0cUtmSlczYmxwSXMwd3AtWUd4WnY2NUFVblgzZ2NobjFQcnZTdHF1NjEzZklWV0Z5RmcyaFdCTjZJcGNGdXRka3VTMVlXamt4LTBFVnU1YWs2TndJZGp1eWlrVUFqNGdtU3VIb0VDeVRCei04RXptcTRYbmxGTHFTTHc?oc=5
-- **Source:** Rigzone
-- **Published:** 2026-12-15T20:55:00+00:00
-
-## ‘Tis the Season for Toys for Tots - Oil City News
-
-- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWpjWXFRTGlQM0V1a1ljeWtHbFNxTGdFUE9SS2hxNWExd2w1X3Mwck51NWRaZVVuSjVQY2FWakFJMk5pSGM3Vkt0VWtpSHJKNFVQN3ptbmpFVXl1eW9jSTQza2VMZ0VQbDFSbTlXaEVaUUxJOG5QWWpaTkd0Y21SYQ?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjVxd216LXRpR1IzYkQyemxXLTNvQjd4RDFYeHFmNzFnOFpKeVVNS0tlZXg1N2JNakh3WktjcXNySWVQZF83SnNkaGxhSkdLUW9haFN3aDZLaVFQUkd0WExYdHpkSGxRTnpjV1A1TDJjTnRpVlpLM05pOEY5N01MWVA4NzRtN3hTb2tFY0VHLWZONjhadU9RR1JLMTIzZGcyWEllMXMwZ0FoLW9qWVRpWQ?oc=5
 - **Source:** Oil City News
-- **Published:** 2026-12-15T20:45:25+00:00
+- **Published:** 2026-12-16T13:50:00+00:00
+
+## Behind the Fading Oil Risk Premium Are Fears of a Supply Surplus - www.stonex.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQbV9JempoUWJSVFp3eTkzMEtWZjlCR2hxb01XMEJTbEwza0FoamZaSlBhNGxXbmIzbExPZDFudXhlSzE4SzB4THQ3emdHQVpOWnhkSFRFTTVWUGJncWtrX0kwSUlFc3czWk00cUIwOTg4MXpDb0o3OVdEOUJuV0gwdjV0S0p0VkJVVENSRUJiOGp4TVlLTzdaMFVfNldlUUJuWkE?oc=5
+- **Source:** www.stonex.com
+- **Published:** 2026-12-16T13:48:16+00:00
+
+## Iraq’s term sheet with Chevron (CVX) aims to raise West Qurna oil output to 800k bpd and Majnoon oil field to 970k bpd - Newsquawk
+
+- **URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNGZFQXV6NnJicnJmVlJuN21JbWhsYktlQzZHeFZvWXd0UF9FNE1SS3h3QXBTNWpqVDROc2dqeDhMTnVTWldiLS03WGxnRTJsSUxQaFJjYlJ3X1VpU0FYX1dYNDNZcXpjaVh4M2lQZF8ySTZEV2xzSXlaaXZfVmJPYnhVZTRrcmp2eU1aT2pxYmR5U3ByZ2FVUVdwTzQxYWgwcUt0NzdSdnRlX0lZeFp6cHJSMW5NcWVNWXlMS1N4M3IxMm00ZTdCU19iY01wazRtd2xVYVhSV0lzMFlMVHBYTWNkXzRhQQ?oc=5
+- **Source:** Newsquawk
+- **Published:** 2026-12-16T13:45:31+00:00
+
+## Oil prices rise almost 3% on Middle East tanker attacks - The Lufkin Daily News
+
+- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMXczQUJBeGoyOHNMeUw4cHAzZ0JFUjY5RzN2a2xHZTF1WTczeFFfTjVYTHhWOXZTLXZzX0RmaWVrZFFXWDJiVE91RmNXcGlBQ25VeGtJMkwybnJaM2lLaDQ2N0xnNnlDRE44WW5wX3dzTFNjaTRpdnJwbFFEM3pOWEJpS283R2k5aWdWa1JTSExvaTlvTEZvTDBiZWdSMi03Q3pFQTBQUFdBM3dNOF93LTlYQ2FtR3FtR2toMkhmYmtKb1VkTFpSR2FuMmx6SW1PYWlyOTFDQW9jX2tpR09xZVUtUko3Z2JoekE?oc=5
+- **Source:** The Lufkin Daily News
+- **Published:** 2026-12-16T13:44:46+00:00
+
+## Gothic Garden - Original Oil Painting in Surreal Con… (2026) by Natalie Toplass - For Sale - Artsy
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGlCWktaRWZva05ScjhKLWRWTGVOWVROcXRxdEJfWmF0M294alh3NWkydjM1UlBaMTlWNDUwWU5mbkczcnJiR0IyeFBlWXByTlNaZFRGNlYxdk9qS2c1ZEVlVENSeTR2RU8xX21WNjNyNFBwRVJqSDlPNE90SHVTa0ZMUE0yZGszTjRaanZKcGpqWHdWVDZQWkVaOGZwdEVOZWNGSGZ5N0lxQVpuWVRWbENXQWJqSURQTjZv?oc=5
+- **Source:** Artsy
+- **Published:** 2026-12-16T13:41:49+00:00
+
+## Diesel prices drop nationwide, but oil market uncertainty clouds 2027 outlook - FleetOwner
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaXh1N0RqRENOUEotRkJVdEJrTFFhbUwwODMxTVJYbWloeHN3dHdYby1JbVNCUGt6VURpQzRrbHB6Q1A1OTFCX0Vfcm9seF9Ec2FEc05UYWstcU5hdW1pN1FjNG1ZaVZWUEFzZnR4MmgzTE1fZlBEbG15SEdOUDJObGJYUUJvd1ZKOTkzM0w3d2FzNTYwSkxGV2FXRF83RXhlTFdZV21pVG5KUWdsQXdpVlBnVzF4LVp2aGNVcDJmRWJjdWF3VGlaTEZiY0tUV0Vl?oc=5
+- **Source:** FleetOwner
+- **Published:** 2026-12-16T13:40:26+00:00
+
+## Nigeria offers oil refineries stake to Chinese consortium - Semafor
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNvOVhMc2lNam5FMVpzYXpoSjVnVHdKZll2SS01Wlp1cTZPY0RGbHVTN0FxWW1FRXVyMHZseTNqSEs2ejJ4ZlAzbjE2RFRkZl9NN3dKd1B3THp0SFduR3k3SEdWU3pJajRTUTdBdjZ6SDdKTjhiWkM1MDFETjd5bU1JNGVwTFdlSUs4TWZDRHlFRUpJV3VXemJlbzVENFo1VmEtM0czZVRsTnc?oc=5
+- **Source:** Semafor
+- **Published:** 2026-12-16T13:39:00+00:00
+
+## Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low - Crude Oil Prices Today | OilPrice.com
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOZEx6RUtzU20zMGR0dGdPcXVYOGtRMlZMYUNEQXllcXllMXptVkRGSzdTWEZXMlRWc1M0eUJDZHBVZlNZTXF5NVNmejhrZVE2c19VdklfOHJ5ZUN4S0dYaU9YU3hpbWpCdlE5S1NtWUFqZDJCZ0pYQmlmV2FuVDBsU3d4NzNmaldOY1ZyTGVKTjloTlV1aDNxQUQ1bWs3WHNJUVdPdWdZYnF0X2lOa2wxcEt30gG3AUFVX3lxTE1jUFFrQklId1hlcVhLVFVxOFI0MW1SaDhMZmJXNFdaaXpybW1QU1pFa1JyM0gtTmxWZ3dJQ050ekZNQlBjLVZSc3NSd1NBM1FXRkFjdi1UZGtUVURKaWQzeVMzVEJBa2dMMEVVN2dnXzZvbWQ5NzZiM2pEWVc5Q19KNGVZeFRuQXByT2tZeG0tTm9RQm9rSkpkZzdkV2dZOEoyZGw5ZG55X08wWV9SZHE1VW92Umdkbw?oc=5
+- **Source:** Crude Oil Prices Today | OilPrice.com
+- **Published:** 2026-12-16T13:30:00+00:00
+
+## Oklahoma Corporation Commission Under Investigation by State Watchdog Agency - The Frontier
+
+- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa1RNVDNSUi1kNW5FLVVKODgxSDNPYlZtYXZBNmV6NHgyYXlNUGN2MWZxQTN2M0JZUWVmX2hUWmtLZ2d5aFBXZm1odUJLU0Q3Mk4wUHV4N3g1V2xDZzNYRVhLWDBPUnN2cTVEVzNXak43RkdhTkhTZjNNVHV4dDlHdFdFU1V5NmpjbHlDYnhnU20wNFNqbjF0UERHTFBEZUxmQ0VuYXcybHl0dXhVYTNoZzhOcEE4NnVqQlJUWG1KTlJnNHVJdGxvNXM3VEdfcTVBekFRWkxtODlXeTJCcklPNXpCNTVBZGlC?oc=5
+- **Source:** The Frontier
+- **Published:** 2026-12-16T13:18:45+00:00
+
+## Oil Slides Seven Weeks Straight on Supply Surplus Fears - FOREX.com
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ254Ni1PejhzOWp6VUVtMlp6dmhkZ0V4cjNHX0U3dldzQi1PbXU4cFhPZFRLSUF6a1FIRk4xTk5aVDZGdGZ0Z042eXhGVjZIcENBLTh6cUJEZGxhRC1wUUZKRlU4RmtaM3laV2dPaGtYclQ1amJtbmRVV095ZVltUF9OYlU3YjhWbV9kZmFYTkNSMDlxdlk1TmZNY3dzb2ZnYVVfdA?oc=5
+- **Source:** FOREX.com
+- **Published:** 2026-12-16T13:17:44+00:00
+
+## Landmark Legal Fight Over Oil Tanker Rates Ends With Few Winners - Bloomberg.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXBSTjNhM1drdW44eFR1QlUzMWlFZm9WcjhiNHBTZ3duZEtEZGJpYmZvbTZFUVFvV3IwMDhSTk5HbDhBYWdlWXlvbkV6T0oweGhDVE1LTHVWalgyR1FLLXpHWTNIdGxURWk2V2lCRzRQWXBPTzY4Mms0alVJMWhmNXdtMkVrdDhTUHVNclRxRnBoTHRyQmFYUlBRT3BDMThzc1ltMTliVjJ0aFFVUWUwT3JZX3BiT2I4LUE?oc=5
+- **Source:** Bloomberg.com
+- **Published:** 2026-12-16T13:16:21+00:00
+
+## Questions remain on contamination in Bakken oil - Prairie Public News
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1c0UW93MDNMZms2T2pHRk1HZEtVM0ZaTkhnYUJIUmsySFR2a1RqOTFqMnYzMlNrbVdQd2xXanNJOXY4MHdjNVlicy0wSkw4SllYUUNRTjhOODNNS3FSWTN5MXE1MFBrVzVkaWx4R3Bmd1NGZ1JLRGcySG9SeTllOWllczRXOXZKTU9hOGdVVzJDS09CU0lYaFhVZlR6Ti1LRnc?oc=5
+- **Source:** Prairie Public News
+- **Published:** 2026-12-16T13:02:22+00:00
+
+## Corbion receives GRAS approval for algae-derived Omega 3 DHA oil - Pet Food Processing
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPVWFSNWxZTm5fN2tKdXZvbWFTYUtTdENlWTd5QW1sZnB3UnNSWTE1MVA2b3owbXZ3aHNFMFN0dHZ3S00tUHk4amFYc2ZuX2UwNUdQZWRWRXFuMnRHaGZWZXVRWTl3MjBybXRqa3ZEbDFLRGs0YnFuRzN2bHF6MXpieGhXdHMwYkhsX2dISEJ0UzB6WXhndXozeDBqNjducEw4QVpTeUR4WUlkVGw0YUFpOVEtOA?oc=5
+- **Source:** Pet Food Processing
+- **Published:** 2026-12-16T13:00:00+00:00
+
+## G20 calls for more robust oil reserves to withstand shocks - Quantum Commodity Intelligence
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxPcmM2aVp1Ulllbk1NWHRLUEdibzBTTzR0M0xiWTRJRGNob2NyR1M2SGgxVFE3aTVrTkgzUWJFM3RUZEcwcVhiRkZCVFNzcXBNb1UzbDNndnMwRExzZjBFTHExcVVQNkJOaEpWWlpMSHgtOVhHSnI4WjNCd1hmcHUtYV96eFJGY3c2QzU4ejlVQm9rcE9GSnZoTWxsZW5ZY2tHQjRR?oc=5
+- **Source:** Quantum Commodity Intelligence
+- **Published:** 2026-12-16T12:47:44+00:00
+
+## Chevron and Iraq's Basra Oil Company sign term sheet for West Qurna 2 field - Reuters
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkVHaVRPYzU1ZW9ncjVrcUVqSDYxRjZBTG1kSW1iM0l6bGtmSF92aGc4R3dOdmlwSmtrY1p1bTlKa2R6bDhSMkRGM2h5NnlveXp5NmhTNl9Qd0ZLcnpLeFlkeDduNUFVbUFtMU4yX1dPbC1hQzd4ZGdqWFYwVHBjNFlXVUZnYnY4VWZDbFlKME1LUVdMcDRDT0xhOFgzREpZZUp3VjQybE53T1Q3SWhoTUpJTWdrSGcyY0E?oc=5
+- **Source:** Reuters
+- **Published:** 2026-12-16T12:47:15+00:00
+
+## Oil forecast signals MAJOR relief for fuel consumers - Fox News
+
+- **URL:** https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ua1BkMkdFVElCc0w3X0lhc3hzcUJjZU02WEctcG5aSWhiN0s5eVJxQ2ZGYVVkb0NxZkhkd0tWck14R2dSSFRoNFBNNWw1cWRvR05XR0Zn?oc=5
+- **Source:** Fox News
+- **Published:** 2026-12-16T12:46:23+00:00
+
+## Trump floats surprise oil deal with Xi that would send US crude to China - Fox Business
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qZ3d3aU5sZWNYLTdxYi1ETGtrOHNKRWZlanZBcjBoN2JpRUhUQ3YtN1RIYjFoaDVBLUZDWWMyblJ0ZHVoQ3pNT3JIa1ZuOC05NlJ0dU9DYWx3QXc?oc=5
+- **Source:** Fox Business
+- **Published:** 2026-12-16T12:37:40+00:00
+
+## Oil Rebounds After Tuesday’s Losses Amid Gulf Shipping Threats - WSJ
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnhhelk5eER4Z0FrV1huWVJpUmg3bUhnLW9IUmdLWEFaOTFTSm9nYUpySm5NOTBrNFZZdzR6aHZKOUQ4LVFZblYzVGI0aEdVWm02SUFUZkVYVUx1dHpzaGR4Si1XWG5WY1MtOEJSbDM0cXR1bml4VzA3dVRaTTBDcHRmWUhlYVFFSkJlcnMybWNXbFo3NENhc3JIZ19vQWNrRHZIVlZZMFZ0S2gweEZr?oc=5
+- **Source:** WSJ
+- **Published:** 2026-12-16T12:33:00+00:00
+
+## ExxonMobil at $153 or Chevron at $198: Which Oil Dividend Giant Would I Buy First for 2027? - Nasdaq
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxOTW85eVdXd01VRmpOblBvNEF5V0hGbF93ZnJWeklaNHBwQVV6QUlXRGMxNnAyb0tjcFc0RzVIRGlFTnFubEh3VjI2OFNsS1BsbGV1Q2tVMHUyQU5RRjBDRzVjVFN3N1lVVDlDXzhBcXpFNFhxcGpDSnpvSjlHYmhHZ0MzdFJ6eFk5c2VKNGhRWkdLazdzdkFtMVljcTZ1cURGSGNfc1AtLVBqUUVHeEE?oc=5
+- **Source:** Nasdaq
+- **Published:** 2026-12-16T12:27:00+00:00
+
+## Tree-to-bottle olive oil makers bring 2026 early harvest to Murphys - Calaveras Enterprise
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxPejBCeXQ3SXdsMHVCemJwZ0VVR0ZMTVN0emYzZS1LYVQ2MktWd1ZHT1JfcE9qQjRocUo4UzlxcnVhQ0g4MnlZVHl6aXN4TGhFUllySnFlQUFRd0ExRzhkY0pNUVVpUjVlX0FEZU9ZQk9nZzlyUE9meTFFakJsVG1MdTAtNTdsbTBKeXdvV2NjZXNmNzYzdlZtc1FfQ0JFTkVxakh2ZVVPaHdvMVVXOHh5alJ4UmJTazNtTFRxelI0WQ?oc=5
+- **Source:** Calaveras Enterprise
+- **Published:** 2026-12-16T12:23:55+00:00
+
+## Grupo Carso closes purchase of additional st... - BNamericas
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkdGWWFfWnRRckF4NjdsTzI5dGZBSjhwRnRqWnR2OThTMVlLQUZhOUZYdk1aMHpEWU8yT01YaThyTWlKclZYTHNjRkJRTG9tU3NneTdsR2syOWFYNUx0SGJOUFk1aWpKUl9VNnNlb2NsTlNFNFZQaWhPazlPcjY4Qi1SUzJCVGs2ZUNyd1JzZ2s0NFc3amJLZGduV3kxT0dJeGxQTGRHeG5NZWUz?oc=5
+- **Source:** BNamericas
+- **Published:** 2026-12-16T12:23:43+00:00
+
+## Silence – Miniature Still Life Oil Painting with a G… (2026) by Alisa Diakova - For Sale - Artsy
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVR6U1JudmlWMWhCYWhjQ3YycUEzeGMwNHJqUnVBUl96QVNsR1ppWWxHdlBERXV2V2JyUGlMYjc0cGNNUWU5WGVTLThPY0RNVHVGR2VTVFJ6bTFlZ0FsSjdCZGVsdnFRMXZ4UnlNTk54Y2toZWVCM19KZ1EtNEFCdEVrWVRISlE1a3hia3hIMzM2N0ZRamFVOGRSWm9kaWM3d3dUa3E3a3VIU0ZTNWRPSVJnTnlpUVV3?oc=5
+- **Source:** Artsy
+- **Published:** 2026-12-16T12:21:03+00:00
+
+## 3 High-Yield Energy Stocks That Collect Oil Royalties Without Drilling Wells - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNX0IzUzhEX3oxRFp0azFxR0hIcDNMbldaMEpEVXN6d0pzNXZyNE5iNVlaU1FlcC1rV3cxYkQzVkU4TEFTX1l0U3g2OTZRTjZsLU16YWhweGlzZnBBRk5QZU5fNC01bFZhQ2hWWlI5c05CV0FqcDR1OGNTU0E5d3VmTWlBa05oUTAtWWdFY1RQYlhnS05lMWlKY3hJWmxzVkY3VmRSR2RIVkRScXdGR3pzVVZwdFp4b2FPdUh6UQ?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-16T12:17:00+00:00
+
+## TSX futures slip as losses in precious metals outweigh copper, oil gains - Reuters
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmpva2RqTDFxVzNpYlhjT1g0OVVWRkJlcVJacjViM18yVDJUa2d6SExad3phMGQ4UWFwd000RXNVM3huMUVfVnp6ZzZ1aFhYcTROQWhyUGVmTFZDMG43SzZGOUk1SHA1dkFtMnRUSE15LTBabldWLTR5WDNBQk1ldFBVR1FJel9wU214T0hWNGtBVGVMTGdmRTFJbTNFVjhYSjM0SE9rakRxMVEtbHhiRG5rY3Q0SzA?oc=5
+- **Source:** Reuters
+- **Published:** 2026-12-16T12:08:42+00:00
+
+## Current price of oil as of December 16, 2026 - Fortune
+
+- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVFRGbEZiZEs5akdsMng0UzVSVDJvaWgtZ3ByNkRDNWgwczZrOThkOFZTeERIRE80WG1jbXl1ME4xNF80MFlXMC1fVXUwQURUeHBTNndRMWkzWW1BMWpiVG93?oc=5
+- **Source:** Fortune
+- **Published:** 2026-12-16T12:02:07+00:00
+
+## Lula criticizes G20 for ignoring climate and calls bet on oil "poison" - Plataforma Media
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNeDF0WGRyTFJtRTBWVGdKbV8xc05ZMWxVeEowOVJZenNVaklleXlNbjdjc1hmVHpVTUxZOFZ3NDhLdUlOSUFhUjBEbkhZYVFaR010a3kzb2pIWUwxUURzUUNlNzVmOHhVU3JRR2tBbGFRUldSc1JfTkJ1eE4tTzRJWkgybWgxRzg0aFg2ck95c1BEOXlsRUoyOVFkMHE1QzA5UVJmOXRvWmM2UlNWUlJFdFVrV3Q5Zw?oc=5
+- **Source:** Plataforma Media
+- **Published:** 2026-12-16T12:01:23+00:00
+
+## Report: Colorado oil and gas wells using banned, toxic chemicals - Kiowa County Press
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3p3a1E2NGVCVDI5X0V4VjFCOE1PT1lJXzgzTkNRZThoYkEzcUlCZElSV0tGUEFJY0dRZ3Y5dDlZNGs2TmpZOWtaVERjTXR6clZoSGp1Szh3WWNtejZQcjdGR1hueHZ1ZnhuNGhOUUpWTmgwNGF0YkZsX0pRSGlsVWNPeWNoUUc4c3YtYkgzY2VuaE5vTmp5eTdfcHhnZkxH?oc=5
+- **Source:** Kiowa County Press
+- **Published:** 2026-12-16T12:00:00+00:00
+
+## WTI Oil ticks up amid lower US stocks but remains capped below $77.00 - FXStreet
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0piM2IyT2VjcjZjVjU1dkZ6ZkM3VTZpNFY5S0hwVkJDM05ZRDBwU2R3N0FRU3JFUFhVWjNISTJ1WXBMYlUwejVSU2MyUGJYOXhkM3gtQzYyQTUtaDFEVUU4M3A0azg1MjJ2S0xwdk9YNmloa0x2THlMcDdkZ3ZkRjhtRnVFaWQ2YlE0a0ZLTUZqNmtyWS1Scll0MmhJaDdONzVKMXVPN0VaRFg2NTEw?oc=5
+- **Source:** FXStreet
+- **Published:** 2026-12-16T11:53:56+00:00
+
+## Avocado Oil Supply Chain Models Reveal a Cost-Environment Trade-Off - Bioengineer.org
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTBiQlZ2Wi14ZzYxb1pxZDlBVE5GUFBtcUpVcFRuUDEwV0FremZRTXpSY25uUDhBNU0teG84My1OM0VUQ19Td0N3QVkwNExnZEt2eGwwQmFZeVBKbEJfMGw3RnB6M19ON2JvSjRYOG9FZHgzdWdQblZOMTRLekFURFRzTXdVR3diNXdOQ1FZYldYcm41LVRj?oc=5
+- **Source:** Bioengineer.org
+- **Published:** 2026-12-16T11:48:45+00:00
+
+## [1.0] - Incinerate Frostflame Nova Oil Grenade Chronomancer - by Ignatius - Mobalytics
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDl5MkFDcENWSEpidkZxOC1aSy14Z3ZrdXl3MUNMaGZVeHpDM2FxaE80RkZyNXZZQ3dxdXA2LUxPcWFKa1NiWk5EWTRXR3BoZnJZU3VKYVIzYWRqaldkcW9Ock1FTTZHLV8tekM3YUpzbDZLc3FUb1hvWUg0Z1BnSkd5U21BbXdtN3BJMlh1cw?oc=5
+- **Source:** Mobalytics
+- **Published:** 2026-12-16T11:47:25+00:00
+
+## Invesco Oil & Gas Services ETF (PXJ) ETF Price and Holdings - Business Insider
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNVEh4RFNnM2NJaG55cGEyYndvYUtBdm03cUVXSWZoNUJBZ1lyUmRkb1pucjZhYUtidUo0cHpJZTV3SGtyVGVuWVdnbTljcUhoeGxfMVpTWGowNXE0Y2VscEMtWE5qQTF0REtsNzFyd2hJVF9yeFh2MHFnN19pc0g1TUhTYzJMSXdqejA1dnIzbw?oc=5
+- **Source:** Business Insider
+- **Published:** 2026-12-16T11:46:40+00:00
+
+## Cooking oil stolen from Ricketts Glen Hotel - The Citizens' Voice
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOWThQZVJKVnZsSWlTSnlWX09zS0xVNTl3dkt3ZXZzaHAyRmdxMVU2cndFNmN4OTJ2TFJFMXBERTJ2WGFJT25aNThtaFNxOXpLbjU2WWJLNm54UEF6Rjh6S1YtMzktbFZEdldjNm13cDNPU1g0RVpfTHJ5NFRPMi0wZ1hfTHBhYzJTeG1PM1Zn?oc=5
+- **Source:** The Citizens' Voice
+- **Published:** 2026-12-16T11:40:12+00:00
