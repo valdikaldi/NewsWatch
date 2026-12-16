@@ -1,8 +1,110 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-16T15:07:37.150103+00:00 · 50 articles_
+_Last updated: 2026-12-16T22:55:09.853324+00:00 · 50 articles_
 
 ---
+
+## Best Time to See the Northern Lights in Iceland - https://www.thetraveler.org/
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPQWIzTmY1LXZfWlhmQkNaaVdRc1BXcjU2U1BjQTNILVUwcEdrem9sVHlHNExGUlZzcTRyd05iU3VkLWVKdENPY1pySFFMRVpNYloyYm4yNVlWVGNQN2NVb3ZTM1c2YnE2MnJ3ZWRhUkVwSFpDU0V4czlwc3hLaGdRUUFB?oc=5
+- **Source:** https://www.thetraveler.org/
+- **Published:** 2026-12-16T22:33:11+00:00
+
+## Is this Iceland’s most festive street? - mbl.is
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0JWVTBiV3ppTzd0dTM2ODlPRnF4ejNUbU9aT1M2d3lHVl9OV1ZxTi1STTB1cWlRTzRLVU5OY1g3czNKTVlyTFV3V0lfMTlHTTZPeFJoOXMwWlFYUldOLVVuNXQ4TUtrX0syOFV6TklHbTBIalZVV1lkYnVDOFdSZkxiS0hwWXFnVTk2RnhKMlVZZ19lR2s3czA1dw?oc=5
+- **Source:** mbl.is
+- **Published:** 2026-12-16T21:22:00+00:00
+
+## Pictures of the Golden Circle in Iceland - Guide to Iceland
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3F2bktoS25ReHVOallYaUdGQ181RUNOUHFmLW1HMDBlTFkxMnRnbnkxT2lrVk5uZDkwc2NLVDJrYUNMdmdNZW1ZRzBTMmY4ZGdzQWF0cTJkazNjbmEyTDl3bUE3NnVqUUl1aHBmWkJzeWdWcEdTdlRrMEt6SXA5RjVROTRhVDFrRHhMUDZQNk9lZElaRUZUc1F5Xzd4Vjlv?oc=5
+- **Source:** Guide to Iceland
+- **Published:** 2026-12-16T20:48:35+00:00
+
+## Campfire Songs For Difficult People: Kimono and Alison MacNeil - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1BNcjBKa0UxS0NJaWpHNkdvMWdOYTMtOVlCRzVaemRxNWpIZFNjbHI5NTRocFJKMU41NTFQZE5KeUpXa1JuX1A4bXB2UmVyZUtqSXRPbmUxMnBjOHJzMXRPRjRJUE8wYkRsMkk1STNtSmhGdVlYLW5RZldIYnBWZmtQN1VxU21KR29xSjNDUHc1V2trd2NNTkxqOENESGJOR0UydHFUcWlodVV1Mk9oNXRn?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-16T20:08:22+00:00
+
+## Iceland Backs 16 Projects to Keep Children Safer - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQOEZnSTBwZng5QmRIQW9EWmdRUmlVUTdTWHllWGRwVVZNVktsZmJzRWRjYndpd1NGQVVaQVBhVEVDSGQtYk5FcEE1Vld3VWFjSUlXM0pHS0RlVm81ZFZENnI3UVptNzYybnRzUXFrNWFNOHlpdzNJTnRkXzExa3F5MQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-16T19:00:23+00:00
+
+## Iceland - Transfermarkt
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkczQXFoUWE1V013ZFF0SXR4R0VWT2N5dEpXeV9Ub2pDMlVlTE5xak1OWmNHckxzYWJaTnVNeC1aWklBRFNBRklscjhmNXJ6YVd3cUdrLWVHbm91SGx4bnlrR0dFS19BMkRyYmpBR0hPVFFMV0syMUNLZXh4QlkyMHR0OVNma1BONWRPNkVCaFAzc1FqRW5fSTNTV3NNWmRnWEtv?oc=5
+- **Source:** Transfermarkt
+- **Published:** 2026-12-16T18:59:27+00:00
+
+## Coca-Cola og Íþróttasamband fatlaðra framlengja áratugalangt samstarf - Coca-Cola Europacific Partners
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcFZGV3hMZ0ktcjZSNWJOUExhSmZncUZwcmR6QUZVcURsSWh1OEZaOG5mVzh0dHMxUm9YY3JJcUxxcjdmX05KMEhvVWtGeDQ1TzZHTllSaGxCal91R3ZWRmFfeGthdllMWmV2MWN0U2lacWpuZVBBY0k5LTVHYmJlOWdreDd4ZENvOGozRXZMSFh5ZTcwVThmbE0xdm9KX1FsYnJVdElsRm8zS01sbXRqYllBbHpwVGo4?oc=5
+- **Source:** Coca-Cola Europacific Partners
+- **Published:** 2026-12-16T17:57:32+00:00
+
+## Klappir hf.: Nasdaq Iceland Approves Delisting from First North Growth Market Iceland - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxONW1SVng2TThoaWQyQkJYSGo5clNFWXZ4YnZCeHJ3cnZVbHNwN3FXQlljYUk0YWU4M1dIWXFrMWNfamM2TzJ2SGdGdExjZXJ4Nm5XZVF5REpYZXpUa2pPQnY5ZHhFTTVUX2FaLUJnOG9aY19uYjdNNUFmNlYyM1h1RUtZT2FXU3FidEROUmw4UU1uRmZ5UUhkaVFnTFpHaEkzQVZvaDBuTHM3WFJJM0dJUkw3bEZEeFJVSXNmUnJsbkJIS0JDd2RCajV6bWlxc3RQN1h3d195anRadTY4bnZsWldFVQ?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-16T17:51:00+00:00
+
+## Klappir hf. (KLAPP) Shares to Leave First North on 10 February 2027 - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxONHdzY2VvdGZyMHJXeTRVbldHVUlvVW1JUjhKcnFHRjdLaHVwZEpWcHBJS1RDM3lYeWZIWWtIMTFrbThqUWQ1RkpDU2Y4Sll3YVUxVmNPNW12UFhKT1JqQThyTXRQelhya2tzY1JGcXoyYzg1X3hxWlRQME1RNmZWUTF0M1Z3aFhFU0RGQ3FRM1V6WlBwdXNjRnZleF80RXRwckRhNkk1d2YzQXdJRjRMaml1QlpuU05VTDN2aVRBbjg1Tmtp?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-16T17:51:00+00:00
+
+## Niebezpieczne ruchy zbocza górskiego Svínafellsheiði - RÚV.is
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3ZJMjUzajN4Y3BEelNRaUFHZndkazRVVVNJeVh0cTFDYW4xNjRYWDBpX3FxSjVuU2JUZ05FSF9mWHgyVXpVa1B3bEpHMDdiMmVmOUlWMUFQRXplb1AybW9BdFI1YUVfZzR5UlM0SDExVDFraWdVYWNGN3pQUzc1b2hTaEUtSHl2RkFYS3FNMUxZTTVkQ0ppd3VkZjE?oc=5
+- **Source:** RÚV.is
+- **Published:** 2026-12-16T17:50:00+00:00
+
+## Genre Keyword: Cyber Thriller (Iceland) - Box Office Mojo
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3lPSTFjN3F5X1pDcEVoN190WTBTbkRydlFPM3Y3OFMwaGpYaVQtVVI2U3RtbW9qS1h4S2xyRG8zUGNDWXNCMjdNR1dDSWE2cWk1bTA5c3ljVW1OWDlMVDRIYVBZcXdiWFdNWFJzUXFhNG56NlFMM1pmNll1cHFaRjZzSXo?oc=5
+- **Source:** Box Office Mojo
+- **Published:** 2026-12-16T17:31:49+00:00
+
+## Diversity of Iceland - Guide to Iceland
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlRfb3lzbFJnVGxvVVJDcmlTQW5HOXRTX3JFS3ZISk9YMUlxRXB6Q2haU0k0R2NJckttZW5Kd01sMW8yM0tMc2xfSGxuVkJzU2xCdHlVWWhTOW9VbHNuR09laGZVaEY4Tld1QkF3SWxJbHFSRnlNM1Z2YlVrQ2VEMjh3ampkcXplVHRUQk5yQlpzOFJBUUZFNk5Kd3R4dTcyT1ZLZUphejZMSV9LS1dxcHhoTHZ0dw?oc=5
+- **Source:** Guide to Iceland
+- **Published:** 2026-12-16T17:14:47+00:00
+
+## Major UK supermarket chain is serving up 230 party bites for £10 ahead of Xmas - The Sun
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxOZEJ6cnRESGNoSjJjNXM0OGV2WGlBWjVUN0NjVVgzT1Jrc1IxZmJNTzBKRTFMeDJjR3RqN3R3Z0taMTF2cml5cjJrbjVLWmVXeWRTaDBXVUtxbGRERVBmT0VfVGdrZWRnVGFOQlVKRGZyNlNIQVMxZW5oZ3dfcHVHbmhuc2k3YzE0UVE?oc=5
+- **Source:** The Sun
+- **Published:** 2026-12-16T17:03:00+00:00
+
+## Reykjavík’s New Road Link Is Fully Open - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE1uNkpoMHk1eHo3WXgxRTlzRWdFUXU4ZGVOTjZTbmduT0JMQWpIdHZ4dC1BN1RxLVdVQm91bnItbVF0YU8tb1c1QkN0cnI4RlJYRmhWRVRnZTRwNDJUbzhCLXRFRFZUY1JFTWRfbHZDRVpJOHBSNmxPNnRB?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-16T17:00:50+00:00
+
+## Weak mag. 2.1 earthquake - 9.5 km NNE of Grímsey on Wednesday, Dec 16, 2026, at 02:42 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGFtMlQ3Q3c1dGdfNE8wc1pobXdsNUFlWmdWUmhPNUNlaFV6V1pQQnVZbTNOVkxGYWtVelg0NHVsR0JkSVloX3FBMWFFaGtyMU5ZR0t1NlVlR3N1TXRLMENJU1huWmwwMlpCZ3dDZUtCaE93ZmxlUy1tRDd3bklaUGpRcDBWS3hLLXF0MnRPRm1mU19jNXlNQ0JlZm44VmoweHZWb1lSSDdVYmFqV1NKUkxJa2k2a2tPVHVJdA?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-16T16:24:26+00:00
+
+## Pictures of the Westfjords of Iceland - Guide to Iceland
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNZEt4YnlVRi1DRnFvT0JIaUdBUEwxeVdkUXotZVRRMGV2RWVqRWQwN0VGYUcxd05ReDNyV0s2bkVMWDJLWnYwNGJYX1VKbjBhZTh0a3puMG1fM0xwMThXaGRQdEZCNmhybVVnTTlJdjAtTnNDaU10OU9fUlFqMDBwaG1EdF9PZ1lUSmZxY0VHZW95UHY5ZElGSWNReEF5Z0JrVEhoLTNQNA?oc=5
+- **Source:** Guide to Iceland
+- **Published:** 2026-12-16T16:16:16+00:00
+
+## Greenland Mines (NASDAQ: GRML) Signs Letter of Intent With HS Orka to Evaluate Renewable Energy for Mineral Processing in Iceland - TipRanks
+
+- **URL:** https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUmYyUWhBaUtGZktPVERjNUFlLWpiZXZaTFAzLW1jS3BlYU9Qeldvc0FDOEtwUTJoSm9xbDgwQ05NclJzY0hibmhHRExJbmVJNU1mWFZqS0E1WmsyaWlDWi1qV0RRNmdVWWxvUW9mdDdjTGpmWWRQSzFtc3pPYWZLMm84YVZjaUh2aXkyMWVUY1F5Q1VlUWJxa0FLblQ0TDVFdXVrQk1Sc3RfcEZiTWpteTlGeF9iSzdQM0xiSVNaUkdVNjY0ZmFUcU1kYkpJRjlQYldKcWp3NVM2dnlCeDdyV3kzUTV0aURmZ3pzZGltLXNIQmYwUHRrcw?oc=5
+- **Source:** TipRanks
+- **Published:** 2026-12-16T15:50:17+00:00
 
 ## Uncertainty phase declared over slope movements in Svínafellsheiði - Iceland Monitor
 
@@ -201,105 +303,3 @@ _Last updated: 2026-12-16T15:07:37.150103+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5Mc056a0ZGV0c1X3hqM3VOVWR2Y2JZQTU2ekxzS1p1ZXduel9aRk1iclBTQ1U5WFFhS2dabThPbVdoRmVWRzJkZE16QVdydmxLeURnLW1FVkRid1ZkbG1scFA0clJHRnFKTGttdjRUS2QxeC1ueXVIRzNn?oc=5
 - **Source:** BeritaJejaring.co.id
 - **Published:** 2026-12-16T06:48:20+00:00
-
-## United Airlines Cancels All Flights From D.C. To An Entire Country In Europe Despite Launching This Summer - TheTravel
-
-- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxPanZoOEd5alNlQUlMcXpQM2x2dXVWS1paN0oxUkp2eDNDM3pHZUZpYWhRekh5bFlBOTVWWXZfSWxJWkh1aGlLRlN3QmVlSXFxRnphNTFXVGpYOEo3M2cweVNVSXZJek0zeVFmbzFfWkpvQkd0T1A1aXpmVkF1TU9RNDBFOGpoTUxvSGRlRGRZMVFfbTF1QUk5WjdhcUJTbjQ4OUlGODVRVE1IQTl6T2lKNXRzTUQzaWJNNXpFdUhIZlZQM0ZjRjBMR1FIREt0TDdBcVltNUZ3?oc=5
-- **Source:** TheTravel
-- **Published:** 2026-12-16T06:19:19+00:00
-
-## Selling a house and cruising Iceland with children: ‘The Faroes were jaw-dropping’ – Part 3 - Motor Boat & Yachting
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxPTXhjWkMzOTl5aWo4ekhCMUdERVBfeXo2bnlpU1d0SXlaczNSZTBRUDAwWS1rOVA0OWsyWE1wc292M0dkVkdhbGtFeHJWM2lYTmVXX0J4MFExQXlBSlhkdHZXcWU5MngtSE5ibi1oN3BSblZIVTVZSzdPR3pqaWxwaF9WUkMzQ2Z4c2lkYzdzVjJXblJjeXYwN0luTUhKdXFXNm9yS3RZVlk2YjI1RWdaU0l0Mm5INVhTSm5tWV81cw?oc=5
-- **Source:** Motor Boat & Yachting
-- **Published:** 2026-12-16T06:00:17+00:00
-
-## Winner Netherlands/Portugal vs. Iceland - Live Score - October 04, 2027 - FOX Sports
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ0diSVRQaURaR3o1MFhtdVN0d0plWjlad1lMeldtbnU0emJFVmV3ak05WHdQZl83T2s0RDhiTTVjd2V2cnNiMDVaT2dxNHlnam9Mc3F0bjRka3BsVU9wTm1qNGJJU1c5QUVFajJSSElnQzl2cWdaMUFpa3FleUU1N2ZVR3RMb05BRGNGSUF0bHQwaDlXNFhXZDZfS0p1TUlvM0NjVXdFZ1BBYzdrbmc3V1d4czl6bHFpZzBaRw?oc=5
-- **Source:** FOX Sports
-- **Published:** 2026-12-16T05:36:07+00:00
-
-## Grytubakkahreppur Earthquakes: Latest Quakes Past 24 Hours - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSEc4QkxVdlJmbF85REtJM0JJTVcwX2MxRW45ZmRKQnRLdlRRSjBkYkpXaW0wSWRIYnh3UnU2TTd0M1dwcWU0anR6eURCZFNqR0VZS0s2a2M5ZFA5MndCX0pOUVJQSEdaYWpuMUhKY2RURkI0eXFVdXE0cU53bGxmLVVHTnVFSU9yaDc3MHk3aE9BcjNCWmpVUHlSdnVudWNwc1FyTldEVk1pSkR0QjlnWXpiZDlLTkdTZ3VLN0d6UjJ5WjNmNEVLem9xWFhkTmVKTmlyU3E3UGROZldFdmRLd1dlWHBQOTZhWHFmWHliZU16ODJQQ3hkOF9DampXZw?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-16T04:46:49+00:00
-
-## I'm flying to Egilsstadir. Track my flight on Flightradar24 - Flightradar24
-
-- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTE1nQk1WbjlEVWNOZ3RlbGpFOThRUDUwMkpJWEg3STlzTVl5a3h1clFsTHREM0VyN2FDYTZrV21LcW43bmNweE4xaGJPS1hNU1pBMUh6Si1sekNhb3FFYjhZMGtaeGNuWFR0R3JLekNvdFJLeGtNdUZB?oc=5
-- **Source:** Flightradar24
-- **Published:** 2026-12-16T04:31:52+00:00
-
-## Serbia U17 vs Iceland U17 live score, H2H and lineups - Sofascore
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE53TlF3b2QxcGZCWktkdUJ2bnBsMWM3NFQzaDJHWWZtcVNsRmd6ZjFIZkdmVnV2THBVM250T2ZyeEw3RnBvclliWWI3ZWt4N0RTUFJOUkhkdGxhWmhWMWdFTnluNmhManRYdFZHOENMa3JmTHNCVEowczBkYw?oc=5
-- **Source:** Sofascore
-- **Published:** 2026-12-16T01:34:31+00:00
-
-## Minor mag. 0.5 earthquake - Iceland: 12.8 km W of Grímsfjall on Tuesday, Dec 15, 2026, at 11:14 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxQU3BPazBYQ3VVZDFPb21rbGxQdEVoeTJBV1lPOTJibVdCdkVUY0s0N291WGlJb2xqSnBLd2J1a2RRbVJTT1NpTVFCekU5YXhXVHp2TEF3QmJQenVKaFpmQVB6NzJBdGlUTVM1SnJLYUItNGFQMlpBWUo0RHVBaEU1WDRTdnJiaGdWMnVnNXBzOTdYdDVqd1BoWDBhRW4wVEhGZkp4OG1Id2dKUXMzOC01ZV94WmppZDUwUUZ3UGI1OA?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-15T23:25:00+00:00
-
-## Sale of Húsavík Airport Terminal Dropped From Iceland's Budget Bill, but Repairs Not Expected - Avi-Go
-
-- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE90MG5PUWdwZGZrcTFlVlBJVjRKQkRjZHVsN1NFbXdiWXhvRGRmSWtMaTh2eXcyMG42cEZwaG1lZUxERVRua1JROUFyb3MzOS15dGVzWFlRV2Fyc3hpbS1XR05vaDdxbS1PZ29kXzJLbUxHbDQ?oc=5
-- **Source:** Avi-Go
-- **Published:** 2026-12-15T23:12:44+00:00
-
-## Sky Lagoon Iceland: Complete Guide to Reykjavík’s Oceanside Spa - https://www.thetraveler.org/
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFY0U3o1aG9kTTdLTG44U1JxNTF5OUIxd2lKSnVwWTNDTGp6UlhOUXRBUGgtV1BERk1veENkRFAxUzRCcVV6a2ZOaFFBZVNOWTJYdmM0ZldPOWJDZ0NocXhVNXNUdU84cm9rdjh2N1FYOUNHT240OTY5T19Ualltek5IWVFJSENULVhhZ2pKOWl1cWFM?oc=5
-- **Source:** https://www.thetraveler.org/
-- **Published:** 2026-12-15T21:37:21+00:00
-
-## Iceland-Bulgaria | Women's Under-19 2027 - UEFA.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTFBVbVRtcHVFMnJqZjkyWmVXNGZlTXJZdVp5T0V1YkpSUjNSSFRPU0VlM2FNcllLSDd6Q0lvbzROX3d4MUNBaXNCNC0yQmJmUndOUXFMQ3ZBaVF6RDVaQVdoMV9TU3FTZTJIdjFnY1hSZUhUQ2ZUNHVQZnNn?oc=5
-- **Source:** UEFA.com
-- **Published:** 2026-12-15T21:01:13+00:00
-
-## Serbia-Iceland | UEFA Under-17 2027 - UEFA.com
-
-- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTFA2aEFoSzNpSkdyZ3MwUHdDM3lRSEJwQTdZT1pudk90OFpOZWFVZ1dtZHAyVWV4TFBNRUpaajN6TnBsQ2EzdEJ0RXVWN04yVHQyUmVuUG8wVFJIMVpoT2hjdWJ1VmgwQXZsNW83RFo0cw?oc=5
-- **Source:** UEFA.com
-- **Published:** 2026-12-15T20:13:06+00:00
-
-## Iceland-Lithuania | UEFA Under-17 2027 - UEFA.com
-
-- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5GNXcxenBtdDJfQ3oxZmFJZ0k5RmZOUVlTcHJXbVFoVV82T3FUQVBpbzRtNGNpTTc4RW5DaHFOUXc3OUQ0NDVibGRzWmRRRTlSc3ZFd3hLZXJSSTJ1SzB3eWMzeUZhTWpJdXdGLWNOcExxN28?oc=5
-- **Source:** UEFA.com
-- **Published:** 2026-12-15T20:13:06+00:00
-
-## Mbappe out of WC qualifier in Iceland with sore ankle - New Age BD
-
-- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTE1LMXdnTnQ0X3NJTWxvN0IxZjRkRGhtZmFFdGlEdEZsWTFsSm9ONmFteDZ6V2Foc3VaYlJIUUFtYl8xZllKR0gxNi1KYlBhdjhwSjAzbU8tTTlVNmZVLWVyaU1lOXotRWdpUnY4ZUZ0eWhrMnJF?oc=5
-- **Source:** New Age BD
-- **Published:** 2026-12-15T19:36:56+00:00
-
-## Discover the film locations for Supergirl (2026), around the Cairngorms in the Scottish Highlands and in Iceland. - The Worldwide Guide To Movie Locations
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1USUEwakZRMEFZQ09IMEw1eFVfdVBtRUhDZ3dJaWhlNlUtelFfQ1B4OXN2UVhTY0V5SzJpSmNJNXB3UFVlZE1UZ3hwVmJ5ZVk3bzRkVXE3aWxkREhEQVpHWVdvMFV0Zw?oc=5
-- **Source:** The Worldwide Guide To Movie Locations
-- **Published:** 2026-12-15T19:22:23+00:00
-
-## Why Americans Are Packing Bags Full of Uncrustables for Trips to Iceland - WQOW
-
-- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxObDZGNGowMmZtdi1ucEJsY3ZuMUc2YWQyQThtbi1hczFDX0dkRUJYSmVpd0VGV2pGREQzX0tRcnp4T3pHUW9SbUJPeDhLNGVBY1YwMVNJWXdBTnAwbTFfWTNiTXFnMHVpOWd0TnVmVmtENTYtOFduamozM0M2RFhsQXNINzlaOXVhMGJhV21MN2lMZVF0VTlOSy1tMTdsMkxmbk90YVRaSTZNM2VNZFQ3ak1WUGZDUUxKQTktM1ppajR2aHdqNVFzV3NzV2x6ajFaNG1oVkZYaGRQMFN2bTljWA?oc=5
-- **Source:** WQOW
-- **Published:** 2026-12-15T19:13:00+00:00
-
-## Report Urges Iceland to Strengthen Transport Resilience - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1otWHp6ZlhHcFJsSVF2Vk1Nbzl1LXRPQmMtX0pJR0xfRWFkaVN4UTZ6NFFnc1FGdTNGNjl3eHZGeE1xTHowX0xTTW5hbXB5cG9Cd1hJVFNPRnpZWVdGSXVBYnNJcXhQMExMTV9CTkRhS1RqbzY1emFkMVlINjNsYXBIUzItSGlLZC1JM3pLZndadw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-15T19:00:54+00:00
-
-## The Ultimate Guide to Driving in Iceland - Drift Travel Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTFB3NDItX2JnSXNFZ3IzT1RSRnNxQjdhVGVvc1NmVGVVS2xNWlNncEdzamgyU01XdmQ3WUFtYklUeUVZM0JIQnM1bzlBVlFqVWU4M254emVjVEFvc0FONHRVWHZNS3RyM0hIZGNDTGdEUUxwcE3SAXhBVV95cUxPTW5YcHpSVzBwdFphS0VXUl9zcnlJR2gwTUpxWHE3ay16NGlyUmZHcVkzM05yc3lXZ2I3MTdXbDZ4XzA5LTYxTlg3bXZXdTVGeTJkWUp5eFhoTXF3T0U5SmdPaUgyenpmWVpTdmx5b3Z6RU8zbjRLQWg?oc=5
-- **Source:** Drift Travel Magazine
-- **Published:** 2026-12-15T18:09:11+00:00

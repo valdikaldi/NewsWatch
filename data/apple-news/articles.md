@@ -1,8 +1,200 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-16T15:07:33.831307+00:00 · 50 articles_
+_Last updated: 2026-12-16T22:55:08.704146+00:00 · 50 articles_
 
 ---
+
+## Apple’s Donation to Trump’s Ballroom Under Congressional Scrutiny: ‘American People are Entitled to Know’ - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdHBWSjJ3b2ltaDlaLU82ZGJSS0hLUTdNU0pHYlF3TGxXR05VTnFSbDJZZ0tlX3dBSnlPNW9aLWRnR29OU3ZDeThCdXVpTDBZN056aHNoTmJ4ZThTRnpPUFVMb2w0WmEtaWdxSDl0dmlUVEU1ZXlkMUF3SG91QzZNU0xWNzRPeUJ6SlZ1TXdIWHlPemZkY2VIb1pFSWt6TWl1SEh4S21lRWxaQnkyQkNfV3lDMEoyaDBzSUFOUHpUT2xKNTNTdHoyYk53c242RFI0VDNQWlpqUQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-16T22:13:26+00:00
+
+## Chip Stocks Add $530 Billion as Micron Jumps on Apple Deal - Micron Technology (NASDAQ:MU) - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOUTBEQ043OTFkSHF0ZldBNTg3SDd2TWU3Z2IteTR1bjZ3MURPZVYzZ0wxYlJlbEsyTnpkRGJTMVFSTDB1OEM0bVcyTHlUYl80YzhJSmJaT3c1T2p6Zllmd0NxUnRfbk9jUHZXY2xkTWlxaFlGX3BuRkgxT0xXZ0JodnppZEtOSUNxdjF6SEZMdnZZeHc3VkRQWVlfbVpTZ3JzeWs2V25zT2VHeVNNWE40MA?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-16T21:57:52+00:00
+
+## Micron Shares Surge 7.9% Following $8.5 Billion Apple Supply Agreement - 재경일보
+
+- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE94UFB3M3JqWF9GOFhOSHdndW1OWG9majVGWW1WdENHY2NDR0RNVXlCc1dCUlI4R0lIRUw4M0tTNmROdVVfNkVXXzNSWVBmU2pId01UeXpUaF81cGpfclRZeTJB?oc=5
+- **Source:** 재경일보
+- **Published:** 2026-12-16T21:47:00+00:00
+
+## Apple's $8.5 Billion Bet on Micron Could Help Rewrite the Memory Chip Cycle - Nasdaq
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxNZEwxd1hSVlh4M0ZoTkRXZExJWnlPS19scHk2YndGaklGeU9yTFNFRmlpYTNoUy1BbVRwVXRUT1c4bXBLcnhmRk1JcUVZV3Y4UldKSl9vVXBfdkV2eDRGaVJ0bFplUVNiV0VXMFRieVQtcXdTbV9ZaEJDUS15alhLRzB5Uk9KdTdUaE8yVUw5b2ZjZ0Y3YjNpR05zbEZOdw?oc=5
+- **Source:** Nasdaq
+- **Published:** 2026-12-16T21:45:00+00:00
+
+## Apple: 20th Anniversary iPhone Lands As Ternus' Device Masterplan Unfolds In 2027 (AAPL) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPZk9uUVl5QWhCR1dzN3pSWWZ6MTY4dFBDbDZyYXFxS2hBOC1zRHVzQm5sUXJCbTU5ZUJRYzFOZzBnQ3lCNWRlM0p3UHB0RThDWV9zVkVzdl9USDE3RGlsRE5hdnJhQjhpMUlJUHVZamFHY1dRWEZNdFNFeXRLaURJN2sxa0xQUlJ6OVM3R2V2cW9ZSHdWR3dJSXdUejM1Q3AyMnJJSWozVGM5MHhMS09XdTlvYjRUeVl6RlY0Nw?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-16T20:42:02+00:00
+
+## Form 4 Apple Inc For: 16 December By Investing.com - Investing.com India
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0tWNzlGSjl0Q09PLWZieW5HaGU4UXNMaGI2NDFYYnVmVWhnWjEtVElMbHQ4aUx1ZTRybDdWVlQyUjY5VW9BYWdKMDR0WUdJOFEwRTNSYWlZaWFFbEJvYy1nMXRIWlNJUXFXMUhydTVhemR0bEZNdmNJcnJieG1uMlAzdXJuT1Uya09IR3pWU3hmeTV5RWExZw?oc=5
+- **Source:** Investing.com India
+- **Published:** 2026-12-16T20:08:58+00:00
+
+## AI Stocks Without Dividends? Direxion’s New Amazon, Apple, Microsoft ETFs Target 20% Income - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZG03bV9VMFdrZWRBMV9VZUxPbzM3X3RuZ0ZfUWdvMXhfNXRMQTVXc0NsZTFVNWhnNHZXWlJneUlXcTRkVlpaeTRRVGszVDdqRzhSYmZWZ1R4YkZQODhRT2FQUnZBdzZ6TlpkMXhLaV9tSGQ5NUVxeGpkblFRVk5YYlBTUmgxRlFVbmR0WllJMDVmQXBJazh1ZFVBdVZGNHRBZ2dGUU5nWUl2NW9YU1ZOY2NtN0lVeHZIYjFBVVNsN2p4S2lNUzZQR09UMnlqcXloZUFROTFZbjRQYVkzaG44?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-16T18:58:22+00:00
+
+## AI Stocks Without Dividends? Direxion’s New Amazon, Apple, Microsoft ETFs Target 20% Income - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaGdoNTc5cllOaVZBUXhvQ2lwUkxGMWJjVEFfM203MC1fdFhMN2N4bmdyM21FdVB5TERTVDBGNjY5VkZtV21HZkM2cXdXdkctN05pN3Y0SUFWOEgwaFdXN0JqY3lZT2NWeHJINVdXRUpZQ2NhR05KSm5NZGRsN0ZqMGlhTGI0SnRrRWdIUF84YW5CZDVhRFRPRVBHUnFsdzhxTzFYUlZON1ByNmFiRjBNRjBFcUhfaEdpY0E3bWdXMmRBSExMTGJERHBUb1lRbktuRm1CWkptaw?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-16T18:58:22+00:00
+
+## Remembering the Oracle of Omaha Through the Four Stocks at the Top of the Portfolio He Built - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYm1BOG5ka3p2emtxeHF3MmMtdzlZYkNwNEtEU3JuTGs1VGdsaVhsb2NpdW1rSExXa0kta0dHSXhyYWtOS3VDM0Z3Qm95VHZ0TERwaXo4OS1mNTF4WEVYWTE0UTlCVTNDeTJBdGkwemJ1b1BCMXRUV0dseHpKVmVNMk9OVnd5ZU5nQjhlNnJsVWxWSzEzY2phZ1NZVEUxdXFfd0J0X1dGcEVCVFVzMTJwYUZwaXlHWlNWNU9vZzV0XzlhR00taWJoRm9rc2hicUdZSDBXT0UzYVJVSkxMQWxlWlV0NGk4czJE?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-16T18:25:00+00:00
+
+## Apple Vision Pro fades away; unavailable at 99% of its US retail locations: report - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3N3ZTUxcm5HRDA5UkhyM0d0a3puNVpqdDI5WnR0UWxSeXBQR0M4RjlLcVFKNU5GR2d4UmI0ZF9BS1gzTUV6ZnJxSlRZNVNrUllwelFDV2JRemxDdGRlWmpDRGVYNDdUZDB6Zk5oci0zM0tZRjVnQW4zMHVRWnpUUmpHTDBaUWFZdTJWZW5YNFRqa19wY1h5SmFGWnNlVjZDa1ZVQkk3dXVQN3RWbjlzWVd6Y2k4d2xD?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-16T18:24:12+00:00
+
+## Apple and Micron strike $8.5B deal for US-made advanced memory chips - Proactive financial news
+
+- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxQckZNRlVTU3o1RmlDWGxfVUUwdXJrWWJ6WV9xMUpwQjd6dkN1NXVJektwZ0stdjZIOTBuUjlMOWNFVlBESTBxeWpjdEd5Qnd6V1VVM1RRZnZvUnNZV2djalVOWFl4R3dmaXBzNUMzcjBhMEhDRTZKY3hmY2xIUnFLUlpvQmx1RkpKTEdWdk9TVnJfS1F1QmIxWnhsbGktMHdZMlo3WEFvZXoxZVNwZ0NlN3JPaVJEdU1kR2tVd2x5Qm9KbHpOU3ZDN1N4Q0hXODhTZlpnNw?oc=5
+- **Source:** Proactive financial news
+- **Published:** 2026-12-16T18:17:00+00:00
+
+## Billionaire Warren Stephens’ Stephens Inc. Reported a $9.1 Billion 13F Portfolio Across 1,319 Positions, With Apple on Top - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXZXYWlmbXlVWkxEeENNdUtqeFpLNDRXMzlkZGNvUXYxbzZzSTE2MEVHeENETVNYX3hPZUstUVZGQV9vQ00yOVlJYU5TeEhGMUk3eFJYX0puZG1JRFdFVFZBUTd0RWk3MEVuOWRnSG5YN0RsVzRkd1ZmRm1aOGhjc0JQd2Q4M1JhME96dXRrb3c5Z2tocFhOT01nRTIwVVhvdVNYbjN5QmU?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-16T18:14:56+00:00
+
+## Stock Market Today: Micron Jumps on Apple Deal as S&P 500 Fights to Stay Green for 2026 - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGFpdWx3SWdzejc2cm5jYnhTZktmT3JvZ053dHRSOVVvTDhXSXBmOGRDMzZnOWc4QUZ5MjhlRlpDbTdBTnRfQ290S1Z2bnVmWmNHdWw4YU9wSi1DQ0R6WDI0N0ZtS05ZNEZBYnVPNEFKS3NMTXkwWDZaalhRZDBHOEtLN3l6N0RUcFk4Y1JTLWFreU9QRFBDcHJ5akJ3bjd5UjJVQ3lVQ0xpUklLOS0ybWFMUGx0emNZS2taanVyQklWMWVfMDV3Rw?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-16T18:00:49+00:00
+
+## Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future - Bloomberg
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0VuUkZjMFdjV2JtMkJGSDB1RFlLcExjcEhrbFBjdTFybG9MQy1oUmxENW1lV2oyYlZ2c2JZcTJWenVQNnU4NjRuV2JIb3Q4V3pvZ3dPSHA4WkIwa01TV0Zv?oc=5
+- **Source:** Bloomberg
+- **Published:** 2026-12-16T17:57:31+00:00
+
+## Apple Crashed 8% Over a Month: 30% Gains Lie Ahead Per This Team of Pro Analysts - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNMzBlbzNzcFZyZ2NFTlh5TU1uVUFUUjZxdzV5UWxxYk81LVdCWmxWaWtfWVZCVE44ZktZVTYzMHROSkxqSmtEckpnaGd6bFNWT1d5d3VJalBVaDhVYUlOQ1RucUNHenVOaFpaVUdramRQeEdxN3B2b2JHTTZwMXl0MVRQTGoya0w2eC1VUGp4MkhDWXRmaUwxNlR5RlNNWWp3M1FvR2FXUDd2Q2RWdHUzRUo5TnMydEVRQjFrX3N3?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-16T17:53:00+00:00
+
+## Apple Faces $123.3 Billion Services Test as Costs and Fines Mount - JournalArta
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPTTBSTnBZOC00ME0zLTFrMXNrNHcxRmd4N3J4ZVlVWG0zcXdrTWdnLURLR0hvX1pYYkJKaUNINEl4UktZUTIzY1dfYXVtdnMwNmp2NHpTdFktYmFqLWx2TlpBaXNHLXM4QTNyVmRMd2hvVi11TnhEbkF3TzZuS2hYYWdQcmxDellrZUx5R3lMeHAxZw?oc=5
+- **Source:** JournalArta
+- **Published:** 2026-12-16T17:46:28+00:00
+
+## Apple Home Collection Goes on Sale With LG Cameras, a Smart Lock, and Climate Controls - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OR1pVRlRBUGx1SElDQzQzcl9jTUk3NnlxTm1UVVByV1lCaE5DSFJfa0ljMy1tOG1ja0FtMlNhX3JrRkxleGxZWWJUcGNyVlk5cl9uVktZa0V6WVVWYWY4bEl1enFybFHSAWxBVV95cUxQcE9ucDBfVTJaZE92M0pHdjRVOW1qY25YRnU3NTdhUU9HQ2lPNXZhT3UxTXlmVlRfZ3gxbVRiRGtreTlsdzZmcDVDdnpYdmV4Q1dwLXFJSlEwdlF4cEsyUXlod2ZfQ0Y0cHp6aTk?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-16T17:22:09+00:00
+
+## Micron Stock Rises as Apple Commits $8.5 Billion to US Memory - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkZkb2R5RllBazBGY29qb3IzTVdJYk9yMXpRX0FHbms4MzcyYXV5RXpfNGthYlZwQjhsMWJkdFNXX3RaWllTaXNRcjVfUk9WR3JCckpxT2VkcXZpbHBuN1cxdFVJbnVtQmZMbzdIS2E3RGFOSzZxZFlSak1GY0F5eWVTUnNIN011WXhXMnBMTGVUTlRMWFpwYmdCdWJURkFCdlF3MXVETXduNDZRcm94RlJtR1ZHODE2b0tFQQ?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-16T17:21:27+00:00
+
+## Apple $250 million Siri settlement claim deadline arrives on December 21 - ARYnews.tv
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUpQOTUteWEzbktJNXZNcGxDbGp0LXdzUm5PM1lBcTFwajNSdGgwZFRUcUNCUk1lM180TV93YVIwSEg4R21oNjZtUW5iOWFBeTBwUlk2VnFib0pmUkRnamo0cWk4ZnE4QkNMU0lRRC0wNlE1QTAtN0xUTlpLVzZDM2NieEh5RmxoVWxpdGVma2tNWmVC?oc=5
+- **Source:** ARYnews.tv
+- **Published:** 2026-12-16T17:15:05+00:00
+
+## Waukee P&Z OKs second Apple data center - Business Record
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTFBRcWw5d2JUbXBXdlhjVGVfdkJLYVVxWjJVSTBTVlhqODE0WmQ4SUdESXhhcTFQWm1FV1Vta1YwbnlJVHlfaF9aZFhWTTljeXlRTVpJOG9fWWdBMnRvRjFubE9RRndJWGJmclZZVUlYU0FLa1BqNWxQRVF3?oc=5
+- **Source:** Business Record
+- **Published:** 2026-12-16T16:50:18+00:00
+
+## Apple Vs. Micron: Which US Manufacturing Push Holds More Upside? - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBfdWl6Uzl5a1o3amNTaW4xTm9BT0VyY3FSYXl5Y0c0YXZORFduVTg2MmdnTmFrTjhDdHduWm1ReTg1TFh0RW9TN0ViSGR2bkx5cE85ekdlSXM0NnFBQmxhcDFEUm5zd1l1QmJvUEI4SnNfdUtUV1prSjg2Qk1XTlF4bVhPVkg2Qk5mQWROZmN0RHNtbXNTYlFiYUVZS1pPLXFvZ2ZlUGV3U1RidGU1NGh2cWgxd0NLekZQdA?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-16T16:38:05+00:00
+
+## Apple Vs. Micron: Which US Manufacturing Push Holds More Upside? - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2NKdUhTNmR6SkFaM3R1cVhYS0xXMk1Qdmxvb0ppaTlENDRPS0dsdHRsVmFsTDVwT0NMUENzMkFOTHpzb0xGOG1uQS11bXVMVmx3dng0UktTVjBXY0JWeEJTVTI1eWllMG9fVl8wenZWWFpHYXc1TUZ4TEhPZHBRZHpMT0Q5Z3ZHQnR6Q1p3?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-16T16:38:05+00:00
+
+## Apple Tests How People Use AI for Health Information - TipRanks
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOa25rdy1vRjhkNXZzRkZrY04yMFZTbm5HdjJMUHFUd0tEWXV3OHpnRkVqNFhtRUpPWThwQUY1cUw3WWZUbmoyaHFBaEI1WnJaYUJQRUd2dHJRb2h1QjVTOEl5YnBxSnlVNGtmRmRlUjNqdFJwZTI4ZGxuZ2ptTHo3dG1wU19XYnVkS3d1X1BRbnJyVDlfZUdoY25lWVktckk2TGVOV2wxQQ?oc=5
+- **Source:** TipRanks
+- **Published:** 2026-12-16T16:31:37+00:00
+
+## Micron Technology, Inc. and Apple Inc. Expand Partnership with American-Made Memory - marketscreener.com
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxPeGNIVV9VMmx0TDNXeEJ5Rk9qeXE5NTBnRTRvVWhVMHRzWHRLemQ5SWtVZ2U2bkV5R25HcjB5djFsWnd6cE82U0x4WkdUNm83bHFPTWFiY1AzcE1XVFdqbVlzM0NXUXMtYzUtVEEtbnlwVUFpaU5kYVk3N0l0cV9GT0I3dl9vX0JYaFY2RlptWXhFOW9XWXNueF9PVWhkV2dFV2N3cm13T0t0TWhHQ0REWHNFX3M2V011S3RmQ0RiZ3QxUkxUZ2lqcTA5N2VYdw?oc=5
+- **Source:** marketscreener.com
+- **Published:** 2026-12-16T16:05:53+00:00
+
+## Apple Stock Falls Despite Micron Memory Deal - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlFldUp3MTl3OU1UVTktTG9yUTZMMm5iZWJCWWYycEg3RUw1UHphdEhHMGc3MTg0TldoeWJGeU5rSWFLQXRhUlV5eXkzaDcyb3JIOThGaEYzMFVUMUZ1dWpWN1h4RDgyNGNDTzdwWjdSTFpCZE5OeFhqb3phRGh5bFowYVZSY3ZIai1hUDcwd3VzY3NvalVlUFlnYUN4R2ZzNTBKNUN1VGo?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-16T15:48:56+00:00
+
+## Apple enters US$8.5 bil partnership with Micron for memory product - The Edge Malaysia
+
+- **URL:** https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ubUJYaXBjV2ZhamdVcTBHbEQ3SzlNczJLLUxtOVNkY3ZLdmNlbkk2UlVGVVpOMUlobGpBVElHMlRaUnl4Z0IzcDlTOVR0MWVZ?oc=5
+- **Source:** The Edge Malaysia
+- **Published:** 2026-12-16T15:41:43+00:00
+
+## Here's How Much $1,000 Invested In Apple 15 Years Ago Would Be Worth Today - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPQWJDallHbTE1cXJEYkJXeG1RZ0ZBX2tHNG8ycjNia1FqSG5ESHB3aEZvYndQaVpodlFlTUVEbkRqcDdqNDRwWV9sZW4wX2JXVkJNMFh2eWdmVFgtXzVhUUZlcUJJREkzblJobmhfWE9zdUt3RGNUMW5EQWZBbUNHMzFyNTRvVF9UVmkwS19kWW91WlRCbVNSR08wSDBvNENMLUtXNFJsNXU5eWtHNWtqTGtPZGw3U2s?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-16T15:40:13+00:00
+
+## Apple Conversational Search Could Bring New AI Tools to Music and the App Store - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5sdG9ic0VNSzRvbHdGN0p1OTZta3hCMG8wZkVJbjJqR0NnclAxcnhYOWwwd1g5eWxlWlg4MDJLUkZvOUFKMEZsQVFfWDA3QXpCNG81Z1NjMVpPaEZIZmZQTmsxTEVHeW55eUpOWS1lNG9ra1Zkekt2bG9B0gF_QVVfeXFMT0hpVm90ZHVraEE0UEphb0VGc0M2dkh4N3JaWTdyUFczZUJmM19qOGhqV3ZyQklTcVJPWlFSQkloWnFIMUw1czJLbjJ5Wk9wWkhOdUN0czBaNmJCNlZEUFYxajlybC1rWHVrUURTOHBMY29GU1BuNlZYOXo1cThZSQ?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-16T15:34:30+00:00
+
+## Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure - NewsBreak: Local News & Alerts
+
+- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxON3drMWtuQ1piLVZpeVhoUmJIT2N6Tl9TcUQ5Mk9uSDlxSFBPS2pDNkRZNXJ0ZXRyNTFkbXBWOVZXdnV4SGhNdlFneXhWY01PY013MFI2SUNVaF9CeDlDY0FEek5Lbzd3RjM4d3Axa2pwVXcxY0ZTWHVJR012WWVPcHBmV2U4aXZlTGx2SThtOFpPanEzenpuXzNCMEV1WnFnVHl0dkZiaUNGeDBzSWp2QTFwbHZFNjlveW5SWllNMWIwdE11WjJQTzJndVBGdEJSWlN3TlYtcjNmamhWQ3NBQg?oc=5
+- **Source:** NewsBreak: Local News & Alerts
+- **Published:** 2026-12-16T15:28:15+00:00
+
+## US OPEN: Semiconductors drive Nasdaq rebound as Micron and Apple strike billion-dollar deal - XTB.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOS1YSEsyalFsbXVRenJ2eDVjSHU0TVZXNHNOUXFZMEM0SFdLRTFPejU2UTNIMzBhemtUUnVEelNZSjd1T1czN1FfRlRDWUJPUndaS3pLN3BoOW4wS2pEWDlTVTg2azg5aFR0bkhkX3d0N2tqNnNJcjhtRWsxcTFZdXgwb2J3QXZjUkM1bWhPT0lWZE9CWFEyb09TQjAta2h0YlVyRW1sZHVYdk5VdFE5T3lfM1hlMlVITTVzZzNxQXhwX0Q2YUpocw?oc=5
+- **Source:** XTB.com
+- **Published:** 2026-12-16T15:21:47+00:00
+
+## Apple iPhone Settlement Claim: How to File by Dec. 21 for Up to $95 - Around Prague
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmdfTXBjVWVtdjU5UVIwYlhYdFJpR0ItQmJ1eFJTVFZsUzJXZ3R2VkNNVE5TVk1rTzBRVlVDTzdkNWx6Z1BrWGtQR1FWbnprOTdqUGNKZENabTFKVnVXZ1B4VGxKQWl6M3JYQWo3MlY1Z2o4OUZwWXpBRlM1YUJqTzBEelpteEk0Vld4RXQwT2V0akVrdkdRNldWU1JaT2t5RkczUUNsMA?oc=5
+- **Source:** Around Prague
+- **Published:** 2026-12-16T15:11:01+00:00
+
+## Apple Shares Hold Gains as Citi Raises 2027 Price Target - cwibc.co.id
+
+- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE80bkVJdXJ0QTNLMGxvZm80ZjhwZ04xNW5UMGNYREJpOURRc2VZNXhuTmpwN2hqRV8wcU1udzkzN0pDeHJKenJ4ZXJCcEYtdXZhV1E1LUROZ25VemdYbktSSHdoSQ?oc=5
+- **Source:** cwibc.co.id
+- **Published:** 2026-12-16T15:08:22+00:00
 
 ## Micron shares rise 0.49% ahead of earnings as Apple expands memory deal - JournalArta
 
@@ -111,195 +303,3 @@ _Last updated: 2026-12-16T15:07:33.831307+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE91WUpNSlgxMlVCTVhFUTdieGJCRGtYUXh5MUdqN0sycjV3cGtFRmVOekVoR2tqZTZmd3V6elRuN2piOVp5ZDk2b2NJWGtGQQ?oc=5
 - **Source:** MEXC
 - **Published:** 2026-12-16T06:05:24+00:00
-
-## Nvidia Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Amazon.com (NASDAQ:AMZN) - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUJidEI1YXhmMVlrWXNTRWZqRjZOczhHVW5QX0luaU1hNGRMWkcxWmQwai1xc1NRODJuSVNzbUFvRVJSMmRUb0FNX05ZNE81bFU0RzdMakRGQ3BOV1ZTYktoVzhCMUFDNVp4cnc4ZkJzT01MaHl1ZjdDdklqOUJrU2pRdE94T1VWNV9uRnk1eGdtbktVekZwZ1QzYTVrZzdaX083MWhwUlFtbG9hcW12X1RaWGVfZw?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-16T05:44:53+00:00
-
-## Apple: A Closer Look At Its Growth Equation And Margin Pressures - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXVBQk5OYVg4cExLNEJxWmRyb3lGaTdYRVdsSG5CRHVjdjg5UzQzMlpMMk91X25HaHoxMnFFUWxTMmppalQwYi1ObGZ1bVpBNGFqWHJpZ2dkQVh5eV9ZVGEzblNlenVnV1FRV3V4ZzFCb2k3ZGRtLXd4QjVIUkhQTGVkYVFoaDU3eUd4UWNsYVpST0R1Z1FTNC1peDRuV2RLUXZyVmpzcw?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-16T04:49:02+00:00
-
-## Apple begins Mac mini final assembly in Houston - Quantisnow
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxQNnJIbnZmVnBuSWd1RWExYzNYVVdRaExWNEp1cVhrNjd1Y2RydU16UVc1cHlsY2huR1IwSWhkRFRycHRfM0xhNFRBZkpKWXJQenNVS0xUbE1MWlJsVGdYa2pEdUxDTnlueWMzSk1CWDJ2N3VDam9QZUhBNTliYlY5QUotOE14SGFyblZqcXF3anp0eHBa?oc=5
-- **Source:** Quantisnow
-- **Published:** 2026-12-16T01:25:38+00:00
-
-## Apple Pushes High Court To Nix Contempt Order - Law360
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjV0TTl0Z19EeGZXZGhCVW95SEN2cUR3RnBrcVBQTEdaV2JkdFhTZFd5NDI4cmJsZmNaNjEzRzFWa3EtbG14TnZ1Tk9nRXctRVIwXzlnOXBCdFotdjZ2dW9pMlFnb3ViYkt5UzlDVWFVRExpLXluU0g3aVpRUzVUOW54TFJhSVBneXhvX0I5WEFnZERDNnVkZ3RRU0RubUtMWTdqRVUzQkU3UWNUVEtHejRfdTBFUdIBVkFVX3lxTE9ETF95QzRXTUppTEl2dkU3bDYxQnUyZzlScnMxYkM1Q0JCdUVBOWpMUlYxQURXc3Fha3h3QmRTRHcwR0ZJbU1RU2g3N3gtTmk0ZVIzN1Bn?oc=5
-- **Source:** Law360
-- **Published:** 2026-12-15T22:50:53+00:00
-
-## Apple Inc. (AAPL) Stock: Slips as Houston Begins Mac Mini Shipments - Blockonomi
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWVSb250SE1FdF81TW1mMlNEV3A5ZXgxMjhVeUZ1cmFpWV9PcHhnVnVZRjltRWhFaG53dnJIUmR3alV1RFlSOWtUX0lrdGJhM0t5TE5CTXpGUXJSdGlqQncwNDV0NkNWUjFyNGRDYXVkRDhCbl96dXNGLVV5TUE0eFV1SkxCd1dUa2tIWHdaYy0?oc=5
-- **Source:** Blockonomi
-- **Published:** 2026-12-15T20:33:58+00:00
-
-## Mac mini Final Assembly Begins in Houston as Apple Starts Shipping - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KLXNNVjFNY09nQVpaQWZ4M2lURVRmR0o0ZmQ3QmwwbmxkdmRNUTJJc0hYNEJtSE1leUktUmktY1FzamlFaXJmeFZNVVh3Wi1EeHloUWNhTDdaS0lFR3g00gFkQVVfeXFMTUFvWHlJNFBuTjZHU2w0b2RQTzYxc2pVRjNKVkRYUEV0ZkNQWEFSeDVvb3pIa19JcTF6QmsxTUo0Wm1MNVZQZnJlS1hwZEVHWWdBY2Z6elBROWRPUEh3TEpJWF9ydg?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-15T19:21:14+00:00
-
-## Apple Music Selfie Sing: A New Way to Record and Share Karaoke Videos - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DWmVmbVJEV2VCdGlYNTlmaEx2aHltZ0RweWVoQXpkNFlnd3FjMmlyLW1BU0E2amhMRXVLa3kxd1JjS1IxUERQY2ZNY0JTcDF3Z3BkenZ1TDYtSmNJdlpIYThDVjgzVHPSAWxBVV95cUxQQW9sdXFMZkJZdUp0Skl4YU9YZHRTSkpITzktNkNYODN0Ymg2NFF0S3RhUXZhQUtFdHdQT3lHMGJqZ3Y2UTNBaTF5bmJoUmhVenEzZFN5cHJSVlR0RU02SUhGbzRiLUdUNTFWTHU?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-15T17:46:47+00:00
-
-## Bola: Apple Reveals First Look at Idris Elba’s New Psychological Thriller - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTFAzbEo5TC11VFRHaDE1NlVsMVpWaDhVNTJCeGRJT3oybmtKMm0wb0MzU2ttQkhFOW9BUXlGRWVXNWZEVnBwVGxIN1JrWXV4Q1IxSXBOeXpidFBmV1V3WWRJWXpDbWtmN1p4RTYw0gFwQVVfeXFMT3E1ZGRnUHN3dVFXbXNwSUhJV0Q2WGxqWEVVR1R0Y3NwWGlwamQtcG0ySUQ0Z0JaZWNOVC1qMkhQbDA3Q1lpSGpuX1FHcS1ZUXhfQ1RmZ1VrUHRZbDNQZFpEdUdCbjZZNUxBUlVvX1RNOA?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-15T17:33:41+00:00
-
-## Coinbase launches US stock 'perps' as it takes on exchange operators - Reuters
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxObk9IZHhCb3N3alhwa09BNm85YTk3c29ZZUVhNWYzblJVM0o2QVBzeTVrUUJ4LUtJR185Q01nN1JHUjk5dDl3VTZJNGFYV3Z3R1RkbUJMMTg0Q0NTOFZReElrd1Y2cW8ybHFVLXB2bXV5ZDludFBkdkNsRm9KVkJYVTRrWk5iNDBJSFJBTVU1djBscVp0QzZpMDVuVG9WVExuYlIxWDBGLWxTY3RtNUR4M0VZTQ?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-15T17:12:04+00:00
-
-## Apple Inc. (AAPL) Falls 1.77% to $332.67 as Memory Costs and Fed Rate Hike Weigh on Tech - JournalArta
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGo5ZUh0RjBTMWt5VWtzRm5TUV8xam9UaUQ3bGtMY3A0R1NUWE1fdzlJUGlweWxtNEVTbHNSSGpxUk40RmFzSTlWUGFmQ09tZzZmb29fQUFUTVlzYWh2RUxFMmZHcFdqYXN3bFQxcVJfX3BWZGNVRXV5VWZlN3RPVENNMGFLVTVJOXRBcjZNQnNiOEJ5VXFUT19haG14VlBZVDRSNkd3QWI1Uzc2N3AxNEtUUmM1VjlwTm1Nb3Bxdw?oc=5
-- **Source:** JournalArta
-- **Published:** 2026-12-15T17:09:36+00:00
-
-## Apple (NASDAQ:AAPL) App Store Dispute Puts Blue Chip Status In Focus - Kalkine Media
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxOaURNcEJVQ3YxV19Ka3hobDY4UnFBR3p5aGJULTZRbDZlYjVoV1QyOXlvRi1nX0FZSWw2QjJ3TkdINzNOblpnT1hlTE1ZYkhnM0tIQUp2MlY3cldjWTBZaTBLZElnZS1UVTVIRkt0SzB0Unh4aC1tSXhxcl80VjJPTktmRFVvaFZfUVN2TVBzNVBQWVZwazdEN3M2d1JhSHBnelh5SnRwdkxJckM5ZXc?oc=5
-- **Source:** Kalkine Media
-- **Published:** 2026-12-15T17:06:00+00:00
-
-## Apple Inc. (AAPL) options chain - Yahoo Finance UK
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxQUEtRd0ltRGtSQWluV0V2aHVDWUJPaGplZmJWd2drOS1meVFPY0E0LTlaUEZDUUZqZUVrS3YycDJjd1ZNVGRCYWEwQVNuZUQySDE0U3Z0UW9WZWdyVWdpNjB2eW5ONDZRdkFUNnBYVXJKLW5SNGZMSUhhcnY2M04wNXBmTlFWYzcyaXdXMDh6SHRadw?oc=5
-- **Source:** Yahoo Finance UK
-- **Published:** 2026-12-15T16:48:53+00:00
-
-## Apple (AAPL): Disciplined CapEx Strategy and Double-Digit Segment Growth Drive Rebound - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVhVODlUSDk4R3FuUk1QU05ZMDNLZEM3cHNvNHEzcmdaLUxpal9TR1ljQ1MzdmRRdU81dWZNUU5JYm5jck5mVHdwZUpLbUpKYnRTMi1wc0wzaFZzOUVLQlhBZnIwS2hleXFMdzNIWC1rdlR4UzdHM3RNaS11LUNHV2VUaDRqMWRmNmlqSi1FOEd4eVliejJWZmV6aUpDNVVHWWtFWQ?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-15T16:28:31+00:00
-
-## Apple Expands iCloud Plus Bundle to Seven More Asian Markets - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE81S216eUFqYi02b0psUWpnbVBLWHZ2MHVVU1lWaFJtLUYtX250NEpDSlFpWGxnRFRiQjdiMFBfTlc5VjdDbzFSQXV6Z2pCLWppMmZpaVJuTGp2YzZCSmNXYlRNaG5YMVlfS1AyNXhYeHVQbmkwalE?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-15T16:25:00+00:00
-
-## Apple Loses at the Supreme Court and Delays Siri Features - The Globe and Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdnF4VUJPUmNnZFNTUGVWdXZ1YWdqQUJxbkp0dnNBakQ1dW5kSVFIS1hPNmx0QXJrcllBOWF3TjNWQl9IcmJvY1JrdXdBX2tLS0EtdjVfZGQyVF9uWW53M3FFbldEaFNNV0ZwTjdFbzVjZW1qLVlLeFBpcURlajJaOHNRN2JDTWZuRUFNLVJYT2FtcktkTXRpMEx0ZXh5bXpKZXItSW1LbWlaa1ZFMVdnMTAzNU84OE5FRXoyRVphZkNTbEJPS0VvY3RxM3ZLSURoQjdCbEFIYnc5dw?oc=5
-- **Source:** The Globe and Mail
-- **Published:** 2026-12-15T16:16:19+00:00
-
-## Apple Delays Siri Recap and Live Rewind Beyond watchOS 27.3 - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5uNDQ4VWhIdk5vMXVzZmF4MTk4WlZIUzFreHVJbm9fQXFKX3pQeE5mUklJcU9RcC1TeDRiVVVGTVlnRG9CYURFd3ZQQUxGTUhMOWMtdzdvLXRnc3BfV01hNHRGSVlvN09tRGpxX2FxdUxlUzDSAXhBVV95cUxQMmtVMWcxVmozbEpESWNRV04wNzNRelpDRV9qYm4tNXFmVkd2bXNtbVhHSUZfMEhuRXlLeElZa3RvUkNLQXE3S2ppNjd6ZFFBWHFnLW9qckNLeUR1TklnbGhSOVNMVDJ2bXRWdGp4c2tvbHhUc3ZUdWg?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-15T15:09:28+00:00
-
-## Apple's iOS 27.3 Reopens iCloud Private Relay IP Leak Weeks After Security Patch - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE1zdHZYX2ZUSFE2RDdmODB6SXhwNEVlRWRwc29mMkhGYWN6NXJrdWhmdHZTdmNHNmxMYnZQcDVVcmZWcnVMTE10SHhfbFNSeDBUaF9jV193c2VlR1R4bDlvbFhMTVdlTnBGcFJaV1hwNjhmczlwWFE?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-15T15:05:00+00:00
-
-## Apple Has $137 Billion It Doesn’t Need - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTVMdFBYeFFtSmlFYTJIbGkyYlVIUWt0UHZIMmxHc1QtbllKc0lXY3l0a1ZNOWZWUXpmQWNUR0E3ZFB4UUlBUzhXT3JteEJleENmZmY4eWVjUjBaYkVWUE5XWi02TGduWWh4c25hZWpGNzU3djdncTBvQ0p0a0NoQUNCaUl2UTg?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-15T14:58:00+00:00
-
-## Apple stock outlook: Weak momentum and seller pressure limit upside risk - Traders Union
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTBnZnRZdS1WOXBsTjV2QmxEbDJHV3lEc0JNYXM1LUtjV2QzUGZYSlVZNGFfdDhhbEJ1Ymt2eUcyNzUyZEVpN1pXVmxRbkQ4UEJlWE84OWZTRm5vR3d6dVhZYUoxYldnQk5FRnQtMjZQRnJsQ2U2NlJ0enkzdU5aZlVHMTk0SkItUWppclZEVUs?oc=5
-- **Source:** Traders Union
-- **Published:** 2026-12-15T14:41:39+00:00
-
-## Apple stock: Mac mini assembly begins in Houston - AD HOC NEWS
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxORGd6UnRVcmRHcGo0dUx2RFEydVZwNE5fN1ZXRUFCaEcwa0M2TE9HY3c0d1pZUXRWTE10WlFyTGRqVWRKcnhGMEVTc3NYNi1hZTJMcDZscjJCcEJQM01BYU1jLTBuVWVkNmpUUk9CYVNTSDlnLUhTd3NMTUZodFlTOVprOE14Z3c3WWpwQVNJSVhDOUZZWEdXRzBic21qYmZQVzFTdXRmTWNSd0VrNmZZ?oc=5
-- **Source:** AD HOC NEWS
-- **Published:** 2026-12-15T14:41:17+00:00
-
-## What Citi Sees in Apple (AAPL) Amid Smartphone Market Pressure - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOektUREtSRFZXc0Y3MDFEWDFnQ1A1Umc2QTg1WjIzcGpDeTJ1UGJsWVVjQTZuZjBnSU55V21LTlpxbmsxZVJNQXdGYmFUMXI1WUYzZVZBVjFDSmNoU0E3UTZDaURjdkJuNEREWTgwU1laUkktXzNyQ094UGhWTld6dVpmWHhoaHZTX0oxVC1QemoyRmJp?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-15T14:15:42+00:00
-
-## Apple ships first Houston-assembled Mac Minis as deliveries to US customers begin next week - The Business Journals
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQLW82bGZiSktFRjZFbXVveTJiSFotcXdpWHE3RkNHNTg2WVAwMm5PS2NqcjdBSURMNWM0N1NxX0xEa245SEVfWkt0Rk9FLUV6MDBFTzJ2aDJNclhhVFFFTWY4VGk0aVhNY2V2S0lvREhoc2R5cURwSWh0TlllYWVlU1h0Vkkza2hTMS1SeHRENGVFVWE4RUptRlFIcFdndEhwbkNJ?oc=5
-- **Source:** The Business Journals
-- **Published:** 2026-12-15T13:56:00+00:00
-
-## Apple 27.3 Updates Bring New Siri AI, Safari, and Health Features - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE1oeFFiQUZoQ3VFbzlxN2JmdnExV3RJUVVhT2dvZ0tVa2UxcDh4TWVic3I1c0NnNkVRblpPMDl5RldCbXFrbEF3OF8zOGVqZHVLQ0pvNW5lVWlFcGYyQ3phTXMzd2JfUTFpcGfSAW9BVV95cUxQTzEwSjJnalVYQm9aMTZUNHVuSlcwekMtTTJjck41T1UtTHRfaE53bDcyX1A2R3hQSGRtUFNHT0RqaHdqa1lxZGxtMzNSbGlMbEdDU0ZqYUdDMXlPX00xMjh1a2JqNkdwRTRGQTI5QTQ?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-15T13:45:34+00:00
-
-## Apple Begins Shipping Mac Mini Computers Assembled at Houston Manufacturing Facility - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNWThQZnE2R1V4TjFjNWxzb3l6QkhxaHN5bW1SU1RlMWJvQ1lQYUNNT2RQNEQ3QU9hRG5nenMwYklqcF8xRHBXTzFyR3pKdW02YWk1ZzJwdXB5OHhoTWdiS3BwZFF5OHdVeFBQaUxTeDZheTM5NlZQWVR2TGJyMjBBeUpzYnBMbEcyaVYtRmV6NWJTZGN1ckE?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-15T13:24:34+00:00
-
-## Redesigned Apple Health App Launches With New Insights and Health Age - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTFB1M2lJXzBpSEwyeXpkbXRoMkk4MlRVejBheUZ1VC0tbzhxYk5SV052REE4bHBIcERoa1JQcWE4Y2EzdHBzMmpfYW9MWnl6am9VSng3TTdUZlB3N0trRUsxN3BDOEtQcGI1QW8wMmtB0gFzQVVfeXFMTW5XTm9fak81UVNLOFB6WWFfNExhYUJ1emZJZDlrczNjdkozT2ZsUmI2RkNYV2ZHd0F5aXZsNFRLNnBDZmF0bnh6dkJiVUJDYkdrWXJnV08yTkZBT1JiUnlyRVBBZmxWRnRVdU9USXpheFE5VQ?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-15T13:21:24+00:00
-
-## US Supreme Court turns down Apple Watch import ban case - PressReader
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDNnQmcyRTdGSUFHZFM5SHJGaFlkQ2ZZMjZTREpYM0k0UE9uZU43UHpkU0pTMk40c1hhSDdVUmE0LTQyUWNKYXhBRjRMYXJ6dzlZcS1vOHY2aW5veWlCQkhzRi0yeTIwX2lXUGpZTlNVZkJGTkwyWW1salEyalBhQnZDUEJWTE4zVG9sb09fbw?oc=5
-- **Source:** PressReader
-- **Published:** 2026-12-15T12:51:01+00:00
-
-## Apple Begins Shipping Mac Mini Computers From Houston Factory - marketscreener.com
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxNX211aUxBSkd2TnNZanVGTnpFeDBETllROWFyZk9kWFNFUWVEeV9GZ2tOMVpJVjFBLUVVTWlvZU1DVmVYNDJYay1QZFYyMDJlTTcwY1ZhNW5DeVJIVHdRSWFqcFFQWmN5ekhtalR1X0JIYnRkUV9Jbkx6c1QwRHdKaTlXbklBT1FhbzBUUUhSZTFxZks0RWVNZUVBU2FBWnUzVy1mdmlTb0Jxa2RrdHVrRFBCOTI?oc=5
-- **Source:** marketscreener.com
-- **Published:** 2026-12-15T12:50:29+00:00
-
-## Apple Just Had Its Best Fiscal Year Ever and Still Yields Only 0.32% - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ2Y4cUpvRUljU0QxUEhPYTF6MlV1Vlo2Vkd2ZFd2OTlja2p2VDR6QXJGa3FmVDNqSUN0QlBQeVl3ZGtUZnl6WW45SVdnWlJDVDhBMVdyWHVjUE16Sl9CY3FsZFJnbktSajdxVGw2MmFGRjZpeWlkMXdReHhqUTdxSHhWRHNiQVNFZkFwZzlmUXVkd0t0bFdiYnJpbmhCbDlZbFFZY1FwREVBSlU3RmZLZA?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-15T12:47:00+00:00
-
-## Apple begins Mac mini final assembly in Houston (AAPL) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxQUUV3U05idDdRMXFHc3d0bFdHN0hBNjVNN0htQTVzY0phU1ZMV19lSThkUU03LTVrd2M2TUNGZlhMSUMyMU1IQnd6c2Y1NzZPR21SaFVGaUVKbkFEeHpYOVhSSU1IVkdLc25TM2x1U1pjMllMc3k5eWNsYU9pangtWTBOUTRiTXdKcGhHMEJn?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-15T12:42:22+00:00
-
-## Apple starts shipping Mac mini from Texas - Breakingthenews.net
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxOaHFLYl9pZEVCd1pkLUF5eXBJd1lyNDFDVk50aVV4U1AxM2MwTWtFb0puX0ptNFBRM1BIdXc5RlN5b3lzOWVMQkNicXFKTXNXX3J3ZU51N01JcURYZUh6M1RWQ0Nsd2E0TmtpYzFxTnZ0VVZLME1WRmRSYm9KZUprZU9XVkZsQ2IyTWVkVEpFOA?oc=5
-- **Source:** Breakingthenews.net
-- **Published:** 2026-12-15T12:20:00+00:00
-
-## Apple (AAPL) Begins Mac mini Assembly in Houston - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnI5ckl4cnNJVnFMOG5fYzFvSXRhNHZkUUczOVNQbjFYdmxBZXBNZERldW5XbXFHcWdsUzdpdEpmVTNDYVZEckEzT1cxalYwRUpZZWxVZVM4eUZLQVpXcnFLbkplV1pqWlNMTlg1TnJqLWVwT01xQkRPS2prZXBIWFhfQ3RiSUJaOUtINU9qdWlrcjkyY3hLUkVlMXFZYi1Tbkl6eVdxbnBxSHFs?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-15T12:00:00+00:00
-
-## Apple Starts Shipping Mac mini From Houston - StockTitan
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOV1YyV3dadmxfSjlyeDlFbXdFYU9Tc3hXeTNsZllncFA2RGxBemwxb0lpVmRleWMtUkIyZExZU183NUNLdm5LRk5kV0NkQno5RWc0NWx0cVVjNUp1SUtGZ1hjMmRwbzhGNHhKb3VISERRa0F0bUhVSVFCRVgwMU5mSjh1R1pwYzFWT1pMa1VTdkhNR3A4cC1TZ2tn?oc=5
-- **Source:** StockTitan
-- **Published:** 2026-12-15T12:00:00+00:00
