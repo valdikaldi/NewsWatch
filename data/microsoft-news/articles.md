@@ -1,305 +1,305 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-12-17T10:48:23.446526+00:00 · 50 articles_
+_Last updated: 2026-12-17T17:43:33.967409+00:00 · 50 articles_
 
 ---
 
-## Microsoft Investigates 365 Sign-In Problems in Europe - The Defiant
+## How heart emojis on Microsoft Teams allegedly led to Bay Area arrests by ICE agents before warrants - ABC7 Los Angeles
 
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVF5djAyeXlDYnpUdGRaaDZndW5heXd6SUk2em9LQzBCV1A1ZzBwNW92X1BHMGt2MVF6T0xUZ0tzUDhhTEoyVm96Wm1hbDNsQkJjTktCaWliU0xkUmhLOEtIVERnN21kWDlGbmtMM1lTalFJNXBTRFFYa2NhdnlHdmt6SGIxWnB0dlNXaUxvTUt5Ui1nU0FuRnB3aXdjRU5h?oc=5
-- **Source:** The Defiant
-- **Published:** 2026-12-17T10:40:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGdlSHp0Ty1LcHM0VGlLdFgyVGVuQ2dUWUllbEdsWW9wNDJfQWRleGZ2Y0ZFTlhPN3JJWm1iS1FwVjdFUzBaSm5EMGtQYXYwc29fd0JVRkRYVTBDbE9OV3c4akRJSmpKaG5rZlRFSDBtV1ZwbzUtdTd4dG9HSzFPa3R3a0U5NWdHNXdQVlAtc3J0VG9xZENWcTZKY1F2MFp4WG1rWmh4X0JHN0pKaVdRZEFOUHZLVm93Q1N3d29wTFg?oc=5
+- **Source:** ABC7 Los Angeles
+- **Published:** 2026-12-17T17:26:15+00:00
 
-## Microsoft outage: Company says probing sign-in issues affecting Microsoft 365 apps for some users | World News - Hindustan Times
+## Microsoft withholds Copilot seat figures as growth reportedly slows sharply - Crypto Briefing
 
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPOEZ3OUR5QXpVcGlEMW5lczlKaV9DeWtZSjdVVm0tcDRZbmJ5N2VMVjVnbVEzUm9ZQXlrOHYtR0FXelhIdTZiYzlSQkNkQm1ONEh5LTFETEdidWpoZEhLMFUyUHhMc09QS1JrU0djY05XbGlidHREcC0wN3VfMnN3c196UG9FNF9lTnJOMHh0TjAtMlhTTGh5VzA1TUE1T1g0ZFdRTUJHUUpGR1dIa1NlWl8tdXhhRVHSAbwBQVVfeXFMTml5SWdBUy1oeWo1T25TODY5NVNuZmdFRHFSdkN6OGphSFNJTGQ3M3hFYUdhbTBYSXAxYmt5end4U1VUZWIyYy1kbUZQeURpNDZPN05QS0R0R0RxYWFlTEwxa0FGbEtvZXltd3BWNVRMTjBsVmJoS2ZVaXR5VEZDSDE3YXlmb1RKZVZzRWN5Qm9BaUFOVTB0cEZrTzVBcFJCNW1VeXd2akttcDJZX0p3YjhXMnJKSnU5MXlIZ3I?oc=5
-- **Source:** Hindustan Times
-- **Published:** 2026-12-17T10:36:28+00:00
-
-## Microsoft systems at US agencies targeted by AI hacks; DOJ alert system breached, data stolen: Report - Livemint
-
-- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxOck9iN3hhZVlxekkxMG9ENjhnRHJjTzR4aEJrbUZtT0ZaWTU2S0dzbW83amxjdS1DaUtsQkRtQVBpckgxZFBycWE5cnh5NlJZTHI4Y1pkazV5YnJNNGxQTWc4V0wweDFycDYwV2VtZ3pJVTliWmlYYXJzSERxbHVnUEt2ZTZxOEZ1UERscDN0ejZkV2lGdzhHT0x3dFYxdFUyLTRNNF85RjBvMXptVzIydkN1Zi0xY0F6MmFtN0VlODJNR2FLelRSZ0xiRDJDWUhuOVZuTWVVQWlLMDR5TnJZV1NPeEw3aWZfTVHSAe8BQVVfeXFMT3g2djBmVHgxWUItTzQtcmRlS25JYVBwT19FM1czbmRyOHZoSE1udWlpTWxjN1hEYkp1OW90aS1CUlZ0S1MwY1F1VVJfbjZFZmxLSF9WQ2FXRVF0YWd3N2ZJWWx1RjB6a0hOQm12R1lXTzRsRi12SlZsQ2dsQnktQTRqZExrUWhqZGh6ZHRYX2YwYmpXcHhpclFocVYzamRJbkx0VElRcG4tZHh1NXJVU0RrMnA0eEJQbklqa05IQVN1ZzE5UWV2MkRsMks2NjhiZlFvTjluWG9NTWp4Q2MxYTl2XzlKbG50Y3ljOEJqTVk?oc=5
-- **Source:** Livemint
-- **Published:** 2026-12-17T10:31:00+00:00
-
-## Microsoft 365 hit by fourth outage in six days as login issues persist - Crypto Briefing
-
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE05VDdwVmFzOUY3cktpUlNyQnZERmw0U1hiUU54RTBKNkxVemVuTFUzcDE2TTV4eTlfZ1h6c2FTRGdER0JrT2FNQ2tQcGN4UVZnT3Z4TjVZVzhxUl9NZVpoeTBZd1k1ekhUZEF4NDE5UXRNUQ?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTFA1TXF5UEdCUHE3dnJnZWRGYkM0SGViMWhFclFrWm5lcUx4M1dzS1NsU1c0NlhyN0oxX0dJVTRCMEZ3VE5nOGdxaHZ4cU1XOGNiV3BwNTU0QlNLcTA1M3g2UFVwMTF5a1k1eFRFM1dCay04Qmh3Yjdv?oc=5
 - **Source:** Crypto Briefing
-- **Published:** 2026-12-17T10:16:37+00:00
+- **Published:** 2026-12-17T17:26:09+00:00
 
-## Amazon, Microsoft Join White House Superintelligence Accord - marketscreener.com
+## Amazon, Microsoft join Trump’s push to regulate AI safety through voluntary pact - The American Bazaar
 
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGFaczNWQkdSZmY4czlyVDBGVmlhV2pUN0hnNFlrTFIwaDVOdGo2NGphYnFEN20zTi1uWDVtUlE0TzB6M1VoakIxVngwT1lhenE0aWkzOF92TkNpNnp2TmloSGdMTHlDbHBBQk1UeEd5LXp4b3MzNHhCeE5haktJNmZRMWN1YVN6cmFEa1p4UzJOeEU2ak81d05sVEJuSXZISG1lUU56aEhoaVZOblNYaA?oc=5
-- **Source:** marketscreener.com
-- **Published:** 2026-12-17T10:10:37+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQTNkZkoxSFdGbDlnVDAtdTVRNzNKNHN0WEYtLWNpQnE2R0hDcWkzdTBGTjZabVlJRnQ0N29yZEpzWk1mQnM2cTVUY3dQNnFqVy1xdWJ2WjAzYVZsdzZraGhvaHdROWpzMGYtWTllM1lydm1zQ0NLaW5oOVVLSG4yREFzcEVMQ2lFZ1VxRlBhUUVvQlhwYnZwOFJ0VnQ5V2pTc2JGT3pSY24?oc=5
+- **Source:** The American Bazaar
+- **Published:** 2026-12-17T17:20:02+00:00
 
-## Donald Trump lets Amazon and Microsoft sign the White House AI accord - The Next Web
+## Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply - The Information
 
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxNTHNxV1laUTVNeEZVbHJvUzhPQTlhMkJESUFfYkh4M1dWZWQ1T1BBcGtxZzA0YXp1RW43aV9CTGtPRWZYam1saFZBUnFfZUM0WW1tbXdRUmpRb1JIUDMyNGNmOGNyWExrMTVVNW9jU1NJR3BhSjFVYWwzUGRNQzVmR3ktTHZ3S0otU2FLRm5SY3VZbWpOS3VQV0I4RjFidw?oc=5
-- **Source:** The Next Web
-- **Published:** 2026-12-17T10:09:05+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjlIamhUWlNkdjh0bFluSW1iWU8wT3lzUlA0cHdUSnZjYk1hQ0VFdEw4WTFIeDBHQmJJdUtwbjZyOXlwLW5WYV9LbTgyMlpzZmUwVmcyOHNUR0QwSzUwR1BEZkpPbXpsZmZWRC0xbVVacGxtRVdobUI2dXA2aWJLdkliazRqRUhxdmpVNGlNYnZUUGRPaDZRUTBtMEZrR1U0U3c?oc=5
+- **Source:** The Information
+- **Published:** 2026-12-17T17:19:00+00:00
 
-## Microsoft 365 outage: Company confirms some users facing multiple login attempts and HTTP 503 errors - The Times of India
+## Microsoft Office 2024 Professional Plus is 84% off with code GIFT30 - Android Authority
 
-- **URL:** https://news.google.com/rss/articles/CBMijwJBVV95cUxPMnZRa20xZ2laZE9XcjlUQkk2TVp1MldSLTNhdWtNWGo4aHNHQlAxZlR2YmVlNlpscVUzZklJaXFSeVZBT0hveXJPbTNMMXhuNjRNdW5PNVZjSjhsalVmTXRjRUhSaGJ0RkV6bW1PY011M0NTU2pSdXF1YW91S0hQSGF6TTktb1ZyZWhkcmdsa195bDBRNWNRcjZiZ1VEbGllci1pU0pUVzQ4ZWZsbVd5Vmt6MGNhdHNtSTdZVlk1T3QtcWhFd0dVemRhY2xtakRHVHEzc1ozcFdRWHE2OTAzRkVGYlVyaEdHclJJLWIwd0ZqMlk4T2NCOGZKT1E2bmFEeks3UmVnS2Q5OTV2U0lr0gGUAkFVX3lxTE5jS01JVmtuR1dta05tVU5jTk1PamtQSlMyOEptLUpTT1h1NGhfcE5valN6NEcwRGxtdG9rNC1LTUota2RfbHcyemU3Zy1qR2lBWjFSUURHQWYzdU9fWUJVWFAtNXFYMld5Q3ZYMEx1X3pvYl9jN1NnRDREeFB1MUNnQ2R1S1d3a0VUbXdSaEROUW1xbFFCOWN6dy1ENmhOTm1yR09VanFpb01LVlZjRERfX2MyMVRlSUJWbXJ1bEhpc2lsV3hHbGZzMzB3T1RWTENxVEJGQ3hrd2RHMmRSenZuZlZsc1hxT0hFVXFzTEJuRFNMdkFRV0FhaWdSbHF4eTlkQ0w3bVMxcmpOZzVOY1lvSEpDNQ?oc=5
-- **Source:** The Times of India
-- **Published:** 2026-12-17T09:56:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUR1LXdiLUk2dUFkTXBOaHE1RFR2Mnl0UW1UakJLTUN0Z0NGMExZMHd0UjNfa2hlbzMwOHU4NXlQTklRTkRLSUhTaFBXejVjUDBMSk43RWdyMHV5R1NlRko1cUQxMEhVWndmZ3FsWDQ2UVVUcUFYUHhqOFNJeFRXazgxa256OWJKb1N1SWwwVQ?oc=5
+- **Source:** Android Authority
+- **Published:** 2026-12-17T17:11:00+00:00
 
-## Microsoft 365 hit by another outage, users face login issues, investigation underway - India Today
+## Now Microsoft is Rewriting Sysinternals in Rust - Thurrott.com
 
-- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeXFzQ1ZBVmliQ2RaYjBCdERUQVpzZ0d6Q0FJMkVqN1FhZXNoU2tJdzQzaWE1WUotZHF2YW1ZS1dEMUM4MnU3Rl9DMnNVbjVQZW40YjBIQTlpWVRhSWV6WWE1N1FjM0wwWnlvVlFCTzJwbDBqd2hib2tGZzlYMDBwaUZvejZ3X2xiZTVjYk1TQnpzNmdlNnhlUnJQbU5XVkRjbkkxTzg4OXM1TzA3LVZFSm5vWGZPcWRvZ1lRVUUyVXREM2R6U29ORTVZU0dxdTZ0cDRvSkwtdFZFdTZJc1Q5WFpMY9IB6AFBVV95cUxNeDdHaDhGZ3dCNUNjSVc0OGhxcHpMdUxJMU42akhhWEhZcVJBRnNTS09qMDhSWERLY3JSbkVuYzk0eHR6WHBGOHpzYmZhc19Zc2pYRnl1OW8zYTRTYlI0Z0x3VUFtTXZSU1dnQnVJWGR0R2NoSkUzRWtUNHdHOGZZZHlUREdrclBaYlU1WHBsUjVPZ0Y5MWtLR2tSSVhwandmMzZKenFpcmdoQy1zMlRMdDh4TVFKT0JnZzlKemNWekROcDRWNk9LNno0Wll6VTctZDduVnlRYkJJY0JrQTVBU2ctb2JtS0V3?oc=5
-- **Source:** India Today
-- **Published:** 2026-12-17T09:45:58+00:00
-
-## Microsoft Falls Below MAs Despite JPMorgan $625 Target - TradingPedia
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNajZCb3gwZmFzRzRBX2NObDBiOVc4b2ZpMTRDNkZzRC0wcm9iV2FxanRMeDlialNaUVhYRVFLTTFfZlB2aHJFR2pSb1Z3d2ZrVmJMSXZWZ1ZlcHhXTFhLYTJHa0d5THZ3Vm82czN0NnNheDFtd04wdHdsa2FPaF93YmVZazNoYkpZenFvUzdoS0pXQVZES2JwNmJB?oc=5
-- **Source:** TradingPedia
-- **Published:** 2026-12-17T09:42:49+00:00
-
-## Trump lets Amazon, Microsoft join White House AI accord - Türkiye Today
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxObjlIOE1PMi1JUjhUeGp2RFV1VzlMWjBSVjVnakxiWGVMWVRRSFNVcDFhUEllRGh3ZEdpdGJrcy1KY291NHZjVG5vME83M1JReFFRODN4b3ZiakZ0UmF6bnZJZTBvMG5YQlZvRmkxelhJOTVyU3g3c0NUOEh6UFNoakFpdGZxMmpXUmxjRzZESzZMdUN2alhpNjBVZDkwTzBubkltMmlYdw?oc=5
-- **Source:** Türkiye Today
-- **Published:** 2026-12-17T09:20:52+00:00
-
-## AI Layoffs Are Piling Up. Gartner Says Many Will Backfire - UC Today
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ1hvY2lhcmZjMVZ1YmRsbGx6cmFlcTRTSXRpMXBubHhZcm1xQ3E3eTdxTUhiWnpuWkw5ZlVqY0p4Y2Y0RVpHSU1OOXFiVURKV250N0hPSllyWGJhbmpRY21XZVA1SmNUVWhQbjAxbXQ3b3lOUXhzSUNuVFJ6ZkVUdVN3?oc=5
-- **Source:** UC Today
-- **Published:** 2026-12-17T09:03:40+00:00
-
-## Trump Opens White House AI Pact to Amazon and Microsoft in Bid To Expand Tech Alliance - International Business Times UK
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxQNEZCYnZjNmdZOXdhZldjR0p5U1ZSMkdRTmVHNTFPU2pKVWRPTDVBU0ZPVGFhckdnUHR5aTJQX3lXTWFiMXVjYVpJUVlsVTBpWFoyMnl1bjh0YTFpclNLbGRtM3pEUzNrZnNsMGt0M3lSLWxyd1JHcGViR0lEVDNTb2pFb2g?oc=5
-- **Source:** International Business Times UK
-- **Published:** 2026-12-17T08:39:58+00:00
-
-## Microsoft says AI speaks in a secret 'neuralese' language - Mashable
-
-- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDVYNXJVZ3VYWXJEU2JITksyazlsYkwwa2ZEbnVacXcxTmlrSG9STzdGOXlGbnN2d3N4aHBaeWNmM1VGNXFCWVlzd0x6UHNyWl9TZTRBTy1aaDAzUWR5ZG9pR1pES2NMOUdCTlhabS1oTnEyaTU0VWlhU0JjVnkzeEZLTQ?oc=5
-- **Source:** Mashable
-- **Published:** 2026-12-17T08:23:56+00:00
-
-## Bill Ackman calls stocks ‘stupid cheap,’ sees opportunities in Microsoft, Netflix (QSR) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPWnVudU5VZktCbGV2TGN4WHNiSTVsWDJ1UVdBOFhSejY2YkxEb3ZLUG8xZWxHcHgxZFFCNC1PZHFLR3ZPNW11OU9RbmRJWTBZVFZnMU9FUmdjeWg0bmIyRzlkWDhrcWt5OU9vQVdjYzlGNHQ0VE1RZHluY0c0WEI2djFTR3J0ZDRvUzFybjBPLTBScThSRzBKWFpRZDRvX0ZfYjNzRHdNck1pYlRPcG5GRm82MC1MZXBmX1FvdTZn?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-17T08:20:11+00:00
-
-## Microsoft Trivia for You Game - Thurrott.com
-
-- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWNEd0ZqVXRlcFV1MVVhc01xSFpoRFNDSVNCdTQ2enFxLUVnbTczd2luc3BCakpGYTc4UVZCMnJHT1ZlWkRNbGpSc2F4Z3Q3Mm94aUtNNUYxcnZhWG95STBXN3dWaHlIV0d5TmJjZHoxcUcxeFNnX210aTFPRXZyU3A5TkVFMW5hdHNJZkhiR0RQamxnazVva2ltRTNpbHJZWlh2cHpGQlQ2SnowUHlHS1MzY1hXakR4RnlVVUdKX1NlVDd0dzY1QmhZRWdfU2t5UHRhVUdvcw?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkZQenFlcXNveTJOaUUzUHJkYWNPVm4wV09jUTV2WHY4VlM3Qy1ISDRMVGp2WkI3aUpUWThwRnpjdnRoTlA5NFdGaktPc25ocllkaEhwaVlVdFF3VGFLdFV2U0o1VFVadm93TWpsWVZ3V3I5OF92Q3VMa25YMmxFcGF1QWljRzg1dzNwdGRIYmhzSGVxSTBDenVvTE1vRDg?oc=5
 - **Source:** Thurrott.com
-- **Published:** 2026-12-17T08:15:29+00:00
+- **Published:** 2026-12-17T17:01:47+00:00
 
-## Hostile Harbor Phishing Kit Targets Microsoft 365 Accounts in Seconds - India News Network
+## Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale - Microsoft Azure
 
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNLU9zMU4tTkd5bWZqZXBuY0FZZkZrZkI0Nkoxa3FqUVNsbHRrM0F6Z3FWZTU3YkR1WFM0MldYT1pIdC0zUTAyUzBkRDRMaHpGYlR2N3ZWVFNMeU5QdUhCR3pJRW51YWMzX0F5M09OeUdDdVRQUWw5TnlOaVN1akMzWmFXZTRuZy1halVxMENkMm1QNzhkNE9raVNuUHdNcXZROFFHSTc0bFRDNTFCYVpzWA?oc=5
-- **Source:** India News Network
-- **Published:** 2026-12-17T08:10:31+00:00
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDNad29qbWx5UmEyeFYtdmxKazNMbHowR2ozZ2xNZmROZnVUZ2psbmNvLTdVbEMxSlpESUpLZXpqVENuTGZGTkVscW14cGRtR0o1M3AzWGFDVUpZZXo4UTZyVE9XMW1TTU1CNnJ4N0RPYjhidHJjRFZjamRFWm1JTVczRnhPUVFJYXE4ZEt2dnpSZFRGRFlEYUozUHdaWmNqRVo2aWQ3Unkyak53?oc=5
+- **Source:** Microsoft Azure
+- **Published:** 2026-12-17T17:00:00+00:00
 
-## Key facts: Microsoft Azure grows 48%; joins AI accord; systems reportedly targeted - TradingView
+## Microsoft Extends Support for Classic Outlook for Windows Until 2035 - Thurrott.com
 
-- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU2s0YUVBM1ZROG9Xd1RpcEE2cXljUVNrQ1F5cVlJQ0s3YTRtSnp6cjBVMHhma1lHRzNCMmV4dzVKRDNYd0hqajlURFpmdUlrdHdDQVR1ME9zV1UwUXdjU0dKM29BeFRIN256eEhWNTNIemdtdlhQWG1wU1YxTVF5bHJpT3F3VnV4X21DMDRmTW9xemZaUVJ5alRCV1VIQTkwdTVYblJyQWdkdDZYYktoMWs2TVYtUnJWMUlFcGlPU1dDRjhaNTFDVGNlZnk0ZkVPTWZWSWMxdw?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-17T08:00:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOOHNIc1JsOWt0c1dWRktrb19VUjJub29GUDBUdW5SMUxNbUlYVGd4UDhFSEtMWHlmdE1rQXpVT2VuZ0J5eWZlSTVOWUtFYWEzMEc5Ulc4blI0RUVYeDBCcUhOSC1PYTc2eV9kSHRBUVVBVkFUSERvblAxRDc1b19IQ3FveWtBT3BmbC1CU2FFQXlPNzgwX1hQN3lMR3liOVBFOVVpSS1VVWdVSGZ4?oc=5
+- **Source:** Thurrott.com
+- **Published:** 2026-12-17T16:57:46+00:00
 
-## From lab to laptop: Inside AstraZeneca’s AI transformation - Microsoft UK Stories
+## More than 250 Publications Join Copyright Fight Against OpenAI and Microsoft - Insider NJ
 
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxNRFF3TXBGVTRzSXRrTzRLaFZkaEVrc21Pb2xsRC15WnFFQkZKZW5XMnZYdDgxTFBtYXVqMDl6aGVZUG5BRnlqOXdMa1VhWjhVNjh2NGZiRFppNlVJRDgzakkzZ214NDZ6aUkwdEtaaFJsN2I3c3l5bDBJaUk2R01XeFdaNXVmWHVQYWlGaXFyOVFfc1VMaWZWS3Y1ZGEtQWM?oc=5
-- **Source:** Microsoft UK Stories
-- **Published:** 2026-12-17T07:43:05+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTE40SEN1X1FtOVRGSGU3azllUk1FNEptcHR4SHNadlAzSE9Cb3pPQ2NLUEhLMUVFVlF1c2VWY2Uzb05EdVF1VlVuYXFzWmtqZmZXUnRvMzhudzFqeDdRbXU4S0dKNWdoSGxwSkNNZDFKendoMTBlU1liSHhEbV9HeWVRRVBLWUpvYmFCTjFiOTNiOC1FUWhfVVRJN1FFem94TUVPVW41ZTRscktONXZUUEpWT1dvYlN6?oc=5
+- **Source:** Insider NJ
+- **Published:** 2026-12-17T16:47:00+00:00
 
-## Microsoft faces pressure after outages and attacks on web servers - Chosunbiz
+## Go.AI Partners with Microsoft to Scale Secure AI for Financial Institutions - FF News
 
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE1yUlpLZ3JQYTVDdHhFUmVMYVhvN2JwVldXcXplNHlqVlFfcnJycTJxcUVSNVNXWE5uY1JxOEphSXV1TC04VzhWSDNCdm9DdEVudlEwZFdLbXBMZWY4UWJhU056OUNETmRvSm1xSmhUNGE4dGVqbTF3Q3J30gGOAUFVX3lxTE9CSTQ3MGZsNzh2Z1FJdmVHajJEbTU4RFQxZkxKUERvTEtaTzVmTElPNW1BM3VoUmY4Vm1Id1lIUkNFTXBIRTF1ZEw4dGFKdEJTc3dmRTF3dEFZUFM1NUViRzN5cWhvNlg4LW5uY01uNnc2eUxyRWlkYll6ZjlSZDF2MUszbXpyTWw2OVJTTkE?oc=5
-- **Source:** Chosunbiz
-- **Published:** 2026-12-17T07:36:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxQTTVDRmRTWTBDRDRDSEtmTUdIeHh1Z2NoQ2puQkF4NGZXanE5QjNxTWxUYTN6YS1veDA3OS1UUmpRbzd6cmg4T2k1OWExSnhVNW1FWm1mU3NqOXdGSUVGR1d3R3F2b2NTbHU0dF9LVkxnSFZ0NXVvX0U3SkpTSFZ5enBvV3RnT3lBRmVZNU1XRmpGV2NQZHd0Vm5fbGU4Ui14UFdzZFRNVERlM19sNzNmcTdqaw?oc=5
+- **Source:** FF News
+- **Published:** 2026-12-17T16:41:28+00:00
 
-## AI may become better than humans at office jobs by 2028, Microsoft AI chief Mustafa Suleyman warns - MSN
+## Microsoft and NVIDIA are redefining where AI runs - VentureBeat
 
-- **URL:** https://news.google.com/rss/articles/CBMiogJBVV95cUxPRTZJYnFDN1puS19uVkdNV0xtX2ZpSWFqYm1OTHpFNWxjdFBFQXZaYk9HTW5hd0ZySUw3TVI2cTByZ0F2U0dONXRlM24zSnJ0Uld2OVlSYUk3dWtTQnJ6UGl2MjlLaHdWQUVmNnlhWHRTLWhMUHFydWJib1JrLVpkLTZwS1RTdHFfNUpLMDVLdGZJWmlmQ1RYY1k0U2hTQjZSakowLU80MTZSLVhXR0ZXbThaQ1ZwZlN6em10XzVVRDlKV0lOdlRYZjR6N1kwX2p5cGxfZ2ZNWGQ0aTRXT3hZR2tWV1hLczB1b2M0eXRwbDMxZENXTWlaQU5mT2MtYkhVUUFpTHBsVWwwWENoQlVqa2FvSWRSbWVzVDZWTjRwSUN4dw?oc=5
-- **Source:** MSN
-- **Published:** 2026-12-17T07:34:32+00:00
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPM21HcGdlZzVvRVhFcHdDYndaSm9MeTFVbEZHNEhjd3JSbXJyNk9SeVowUk1VZWc4b0NjakF2ZVBvVXNmd2NFeUhkbHczRFE3T2s1c2o0QXBValZaZmhjSlpvV2xVb0xpOFU5UjZYeVB0ZWI0VXhJdGdzREhCQlZGTHl0ZXRJYy1QWVNiOVFDY1hnUQ?oc=5
+- **Source:** VentureBeat
+- **Published:** 2026-12-17T16:30:00+00:00
 
-## Microsoft may begin spinning off Xbox into a separate company in 2027. - GameGPU
+## Trump says Amazon, Microsoft will sign AI accord - The Hill
 
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2dTN3N5SWlPX19qanU4eWZtS29paXJmZVc1dHRjSEpzampZSF9lYmdjcnhudXdDQVZORUVtWHBmYjkzTkpzdGVtdDlPdmVUNlI0OUlxR3dyZXIyZE05ekh5Z2hHLVFhWkdqZnBibGNWU2xLb21veTdrN19EMWV3V3MwRE5HZU5MRE5oVGhQMU1rcEgwZG9zeXhxU1dSR2ZqUVhVMkJ0TWw?oc=5
-- **Source:** GameGPU
-- **Published:** 2026-12-17T07:20:59+00:00
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxNRlRISnFrbkJLdkFqVk4tRmtVVUJDal9RUEI1SzlucUpjcTdIYVBRb1NKOTZIZVpiUGFwRjZUUUZ3SjVqRGRsVDduWm5RYjJZdDJBVXMwU1dCRUttNW5RNDhVQmd5OU56cFpSdmN3cTVQNUp3M0JhMHFDQUcyVDQzUzlKUlBQQjJfd2JfVmpyT0xDRFJh0gGaAUFVX3lxTE4zVHYwckVDOWNwYkw1c1hZT290VkQwN19KTm5vaXMySkJqM1lTUktXdmlkbnBmU0xMaEoxOFdMWElrY2FqdXp0eFlCaW4wXzZKdEdjdjdET0g0c1dqV0VobjFOcjg5SDhJNU03N2U5VnRwTlBmeTNhWE0xSDBYbHlCRjZwWXRwUUFMdVItVEk4S2ZueHN1LXM1YWc?oc=5
+- **Source:** The Hill
+- **Published:** 2026-12-17T16:27:00+00:00
 
-## 3 US AI Compliance Stocks Worth Watching After Microsoft and Amazon Back Trump Accord - Yahoo Finance
+## Microsoft Outage Hits Teams and OneDrive With Repeated Login Errors - Coinpedia
 
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOek9PckdDeTRuc3AzbjNMOFgtbzdpWHlrbGpTWU4ybXVNVVNzYURhZ3A4OF82S2JzSmRsM1RKdVFraVd2aV9NZFI1M3J5ci1ZLWFWV1Bwc1FTS1BFNE5wMkYzSlcyd0hSdmhFblNwT0Q4em1RQ2ZyczdHWjE1ZGZUaE16NEp2NVJwcHdCSjl4Z0VCMVU?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-17T07:14:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTc0NjFQVHRQQ3ZjSklBb0twZEFfYi0tYkNEVEhrdXE2N2dOSC02Sl9nTGNWTWhYd0FNU0g5dkZldk1pTnVXdTAwdGFMRFJnQ01VVGZMX1YxZjJQUS1QR3M5dlVLSkNrbnJMS3dLem9uWEFsM0xNTTZfQkxXSzNBMTVhRUpPYlY5Nl96VGQwandURUlXWHJISVFJTnEzb0cxRE45WHlVQWR0S1d0YjlHVNIBsAFBVV95cUxNeTc0NjFQVHRQQ3ZjSklBb0twZEFfYi0tYkNEVEhrdXE2N2dOSC02Sl9nTGNWTWhYd0FNU0g5dkZldk1pTnVXdTAwdGFMRFJnQ01VVGZMX1YxZjJQUS1QR3M5dlVLSkNrbnJMS3dLem9uWEFsM0xNTTZfQkxXSzNBMTVhRUpPYlY5Nl96VGQwandURUlXWHJISVFJTnEzb0cxRE45WHlVQWR0S1d0YjlHVA?oc=5
+- **Source:** Coinpedia
+- **Published:** 2026-12-17T16:19:54+00:00
 
-## Microsoft, Amazon Join Trump AI Accord; Cyber Risk 10x - shattered.io
+## Amazon, Microsoft join AI pact after cryptic remark from Trump - The Seattle Times
 
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxQZm9JWWJfNlNfcTZZN1NIcFh2SmFVd3liVU5zZllzSzd0LW1XX2tOR0NUWjRPbV9tdTZIRjFWMlJWazJnd1AtbmZGZkozamhIcXVzcUNDVURxQUk5T3pSUG9oMWZEZmxBNjBGaUtxV2Y4WDVVQTZmdVBkS0tyN3NieTBuSnR0M2twQ3VrZE5KNHFzQXowUjhKYVRCMzhRVFE?oc=5
-- **Source:** shattered.io
-- **Published:** 2026-12-17T07:02:01+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1ByLW1PM1dYb0syWXVPZXpUcTZsckxRbHFIM0JENFp2NFA0VWd3b1diWHFaRWxHa1h1Q1NRR211WEliZllJZ2J1T3R2NWU2SWZ5c2UxcnBPVzRvRnRJT01OMkp5bDFOLThrUFhnSjBicUdVU21KaGFGd3l0SHAzaDQxbnRpVzNKblUyeTRQNEdScXNIWDNMWjJFc09YOGlKMEgtQTBqSVhYUQ?oc=5
+- **Source:** The Seattle Times
+- **Published:** 2026-12-17T16:18:57+00:00
 
-## Microsoft ends SMS and phone verification - TU Delft
+## Microsoft 365 Sign In Error - Coinpedia
 
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmk4MG9kTXp6R1lWR3RJUmd2SjdWbjdobGNkSlZreE1ycnUzeDJjTG5iVU00LTBQaGd5UUZkQl9GS2pSYXZrX0hfam1HNXJETUNGZWUtcU9Kb2ZUU2ctU0tlVjJYZjBMM0VlYnVCdmUtbkQtSklDalVLTEtWUEp1Yk1YaWJ6WXpkSE5mUmpQNzI?oc=5
-- **Source:** TU Delft
-- **Published:** 2026-12-17T06:25:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE5seFk4N3JMbnZZelltQ01WRHNmWUJRTGF1TUJmMHRkRWpsa0VEaXZGNzF6VUdrNlk3TXcwWHJZd1BpSlVtRzlFRUU3b3BSUmNKWndGWVZiQ29WcGU4SG9FU2NoNzI4aU9BTnZIX2dKVDR3djdiYWxHMGdGc9IBe0FVX3lxTE5seFk4N3JMbnZZelltQ01WRHNmWUJRTGF1TUJmMHRkRWpsa0VEaXZGNzF6VUdrNlk3TXcwWHJZd1BpSlVtRzlFRUU3b3BSUmNKWndGWVZiQ29WcGU4SG9FU2NoNzI4aU9BTnZIX2dKVDR3djdiYWxHMGdGcw?oc=5
+- **Source:** Coinpedia
+- **Published:** 2026-12-17T16:14:44+00:00
 
-## Microsoft and Amazon Join Trump's AI Safety Accord - Dawan Africa
+## Is Outlook down? Microsoft reports Outlook outage, email errors. - Mashable
 
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxNNThiVGFPd1VJbTJva2MzS3d6aGtJU1Zsb0hqaVBHYjN2b2xaX1d6aVFoaVFMX2JmNGFQSWZxSWZWa2huMG1MZkg5YUwtY1F3eTVyMnNwZmktbXVlcWVWcjhLdzVaRlRjQ2t0cWxkU0VlZVExLUxabFpSWERYdEJiSlF1OFRQQQ?oc=5
-- **Source:** Dawan Africa
-- **Published:** 2026-12-17T06:09:41+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5
+- **Source:** Mashable
+- **Published:** 2026-12-17T16:10:16+00:00
 
-## Is AI Coming For Your Job? Microsoft AI Chief Predicts What Could Happen By 2028 - Mashable India
+## Microsoft Rewrote the Xbox PC App in Rust, and It Skipped WinUI to Do It - Hardware Busters
 
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0JQWXItblhmUndLNTNucG9ZUUF6RDh3OTdDWXE2SHZodFRvT0Myb19PMVoxYkpRT2hpYW9ZdFRKM1dkZUo1UzB2ZnZzXzJ0WmJnZXhtamI0dnZFSGlrdF9DX1ZQcnEwc2FuMFRCUkhibGFNeDZNRVVFa19GVVV1dko4Ri1MS2xxWEhxd2NvRFU0VzJrWnVHTGdTR1JVeUpYalFtN3kwNGRJdEphMmg5U2JDcHlSZw?oc=5
-- **Source:** Mashable India
-- **Published:** 2026-12-17T05:55:19+00:00
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWd6TVFUYUZoZk1RMDJmdXdWZzQ3SmZHUl91eTVIakU1VjVEc053U1dBVGNtVXprb1NzUkgyX3hGWFR5OFpwN2gyMlNOekE3WE1RTm9JN1hfMzZ5Tm5DWHphZkNzQUd4V3VkcU1PWkpfRHhrcV8tNzBQdEp2Q1JETjh2akJkWlh3MC1tOFZ0YnFFZmhqSzdsS1hBVHlTNHdK?oc=5
+- **Source:** Hardware Busters
+- **Published:** 2026-12-17T16:08:37+00:00
 
-## Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D - The Times of India
+## When propaganda becomes entertainment: How AI is changing foreign influence operations - The Official Microsoft Blog
 
-- **URL:** https://news.google.com/rss/articles/CBMivwJBVV95cUxNTThPZE1nZk91MlJtU1RER0drRDBwcG55Rk9neEI1ZHkxbVJ1MHZSakFUV3FjT204cHlCeGFKa2J1TFROVVk2aWxELTdBVXpwdVVJYUdYdHRyeGM4RnhWYnJob2V3bFp2SEFNZ2dUWHNVQ1VqWE12RDViVUdwNWVCdFhudzlKcXY4RFNkcmppWnZoN2xfY0ZFaDJabFNNemN3em1kVHFwNVhOZDktbTg1blVGOWw3NXhOdzEzWXNaR0ItZFdUNVVNVkFiWklBbl9DMElOZFVwdzRGeWtzeEQ0QlkyLUhBQzdwRE5KQXNjTWtxQ0h0bGx0LWtOMHprYWJaaVRkbjdydW50Zm9HQUtWVmVqRFlvcUdvcEtaQUVYQlM1djlURzhZdnZMUWZ1YTM5SVZ6SGlNRUhwWVBubU1z0gHEAkFVX3lxTFB0bzRsX29SMjJnQzB2bnk4SkhNbXhUM3dpa0xidjhuSjcwMkI1TnFqVk5wWnBFOE0xb1QyVnNCaE9ISHVkSDZfQWVQMVRxb29XUlY2UVA4RTJGQVJaZEcya3pDTW5EOGgyZnFCendPNUZwYURWU2pZY0lZempmMHpHTkhoT3ZiTm9hSFl5N2JmYzNEcW43bzhkWUc1akkxa2ViNjdyaUhkbzAySHRNUHBfTTcxY0FIRDFoOTNUV2pldEZEcFprbkVER19veUpvSHhMbnJoUDJseGNVMGVqbERoTEhJdll6YnFRNC1FcFNGYnk5VFhwWl9vTlR4X2ZBOHJkMFl2ck1oc2ptbzZMclVKZzJ1SlZ3dlUtQi1hRlVvWHB3R1NPZ2Z1b2dUY1o5X2dyQ3M2cE9RT3g1azdDQi11MmdUMg?oc=5
-- **Source:** The Times of India
-- **Published:** 2026-12-17T05:51:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNFJ6MnYyRjliWmxZZGt2azZyTHZoRmpKalJmV3VFWDFUZmxSM3UtRHV5M0tPMzhYN1VwMm9BU09iaV9wVTk1bVNSN2kzWFNrRWRDRE1rRG5nUnM0aC1vdnZuMFhmS1Jnak1WZUw2TlJnd1pHdmpVdkg0OW1aaGhmT2VTZGxkWFNMcW9NRFJraHZSMTJHMFRHcWJOaUQwempSSkJmc011aTVMdktGYzZUWUp3VmUyUGo4SGp0RC03bGN4ZFd6ZE9VNm42SDFPY2ZmS1NlR3Rn?oc=5
+- **Source:** The Official Microsoft Blog
+- **Published:** 2026-12-17T16:02:29+00:00
 
-## Microsoft’s Azure cloud stumbled across six continents overnight, but it wasn’t a cyberattack - Yahoo Tech
+## Claude vs Microsoft Copilot in Outlook: Which Has the Edge on Recurring Meetings? - TechRepublic
 
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDY2TnpFYnJZMks2M0ZTaGhwcUtwdXU2Q3lMVEpYU0Qxb3lNWGJRQzhRUzAxTTVCQncxVUcyWHNSZHo4RmhlU1h5RkZxaGdtTloxbFpCMXpRTVZtdl83ZnBJMlZTNUc5UVFaaTk5aFhVaVJGSkNxbFYyOEpzdFVRM0FTdE13UkFsQmpoTFFIQTNWSFFyWmFJSnhB?oc=5
-- **Source:** Yahoo Tech
-- **Published:** 2026-12-17T05:14:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxPYVlGU2stSmhaX2pwTzFrdmZOUWt4TkZxelFzYmFsX3hXMnRIUFNoal9DcFZ5UGdIUTRqa0ZNZ1NWUnBQbUZJdGFmWU4xcGtTVUVnSVNkdmZNVXFrRVJIYW03eF9MNG9EcFdYdURjdGtwS2xCclRkUDV1NjVMS0JtVl9vRQ?oc=5
+- **Source:** TechRepublic
+- **Published:** 2026-12-17T15:58:13+00:00
 
-## AI Is Breaking Windows Faster Than Microsoft Can Fix It - PCMag Middle East
+## Is 2027 the Year Xbox Breaks Away From Microsoft? - PCMag
 
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxNOU95SVZWanFRS2ctRDVkWjM2d3E2SmZ4V1NBR0E2dTU4NmpuT3ozb3dULVoyQWxvamFUVmZ0Ul9Ec19hZXAxVWJTT0RGX05DSGtqWUhMOVdhNGRDOUs2QnBKT1pwUWN6VU5fTW80bzBfTkJPSHQ0eFR5blRBZXh3VnpfY0d0THhtTnNaR096S2ZoVTg0UUdoS2xBTTVxTngxMm9jal9lZGpwXzFzZ240?oc=5
-- **Source:** PCMag Middle East
-- **Published:** 2026-12-17T05:00:39+00:00
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2dtckg4SDRSaXpyX0JadzVUdENjUzUyM0QxakNldjB2WVNrS3lBb3N2dHFmVjltajRPaU05dEltOHNXUzJwSW5kQlVzbmU2WVp4S0RDeWJ6UVpnNjAzbXlFX0NDNWNrOThfTlNvc09iMzZKYVlfR3ZRSzFrbkRwWQ?oc=5
+- **Source:** PCMag
+- **Published:** 2026-12-17T15:43:16+00:00
 
-## When Comms Went Dark: The Recordkeeping Risk Behind Microsoft's 74-Country Outage - Finance Magnates
+## Direxion bolsters ETF lineup with Amazon, Apple, and Microsoft offerings - InvestmentNews
 
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxPQzBRanNDMFBaaElWZ3RmanhleWlrRnFVWXoxTHF3cXJ5cF9EaEFLU3ZhUHdFRVVDN0tXeUxTOG9BT0pFM1M5NHFUa2lyODdXTG9TZDhnb2JJRzNNbVZFVGp6Mk5kUjYyUWhPQS11Z3NuN004WXlPUW83NjUyY2ppSm1oalgtWXNqTVlFWDlsaFZ4SzBta1FNMnpxeXozbnJoaWJnWndqVHpFenVMYnQ3TVp3Tnh5SjhWMlE?oc=5
-- **Source:** Finance Magnates
-- **Published:** 2026-12-17T05:00:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGdaMm9YWkRKRmthSk84MUJ3T0NTWWNfQ0l5WDc2ME9XMEJYbW5iM1UtNXdXWG5ucjFHOWVtRk42eWZLeGExTV8wRFk3QWlUaWotRFl5SGVjX3Z5M1hLdzFtU2prTU9LT19ZZjRKR2ZVbDljRDdZWE1IajVERTdyd1JUZ0dfejN4OVBLXzFWRUlkMjVvazdfdUdJSU4xOXBmaWIwanRwRmQtbVQzWVRueW9OUQ?oc=5
+- **Source:** InvestmentNews
+- **Published:** 2026-12-17T15:40:58+00:00
 
-## Microsoft, Amazon Join Trump AI Pact Amid Cyber Threat Surge - The Tech Buzz
+## Hyperquake Delivers Immersive Experience Design For Microsoft Experience Center One - Live Design Online
 
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHJNNng0SllPUUtRbHRCN0tDYVJHeFZTVnNIV2ZOR2pzYjZxZGdXTkxPd1JSQW1CWTk4V3NBTURPeGF0UUJGZ092WjA2TDhjUUxVd3ludVpneVM4WWtVRHY0Yko5Yk5uWDFJczA3TE1YdGpGSi05eXFkMlBhVE93N0hMOTJCOTVxY3lFZHRacGRFQXk0QzRN?oc=5
-- **Source:** The Tech Buzz
-- **Published:** 2026-12-17T04:30:01+00:00
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFB0VmliVGNjcGliX2tzMUpPMEp5NUVZWEJvZm9iZ21LMWlNQjJVUWRwam5HS0FVam9fT1R5LTVrMkozNTFTXzR1WTFURDlJbTNEUjVRQWJPbGxzODhQZkhSTVJBLVh4ek1IRkNDRUtxbm9ZaVQzdzhBVnA3d2xSLXFxWUJXXzhoU2Y1NmE1LW5leFg4eWNzbTV2X05yTFVfTmIyVmZEaDB4eFhtdTY0T0RlNkliX0pO?oc=5
+- **Source:** Live Design Online
+- **Published:** 2026-12-17T15:35:33+00:00
 
-## Microsoft Flaw Exploited in Cyberattack That Breached DOJ Emergency Alert System, Stole Phone Numbers: Report (UPDATED) - AOL.com
+## Classic Outlook users can now expect support until "at least 2035" — Is Microsoft's confidence in the new Outlook eroding? - Windows Central
 
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXd6cl9JTERLYnAxemFIQ3prblhVOVJSQS04aUxmbU9KZ0hKcjNWeGlRMEFIWnhvXzQ5Q3hCWlR5UzN3ajMwdC1GRENlcy1BS0RtcXN3QllHRWNpalUxeXZuWjFuU3dENWtRcGpNSjNPUmNXQXZ4cmpaWWhpLVY1VFNVVk42WG05WVFtZ3ctLUs0TXM?oc=5
-- **Source:** AOL.com
-- **Published:** 2026-12-17T04:24:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUpRM0RST3F2dXNSSjhrREkxd1ZHMGNMVDcwODBIOFFINHN4djhidml4eGxTV0txekN2ZHZpckZMX0dKeEFEZlNkMHBkQ1JBaG8xM3paVnFnQUlodTBZNkNBMjFHZGxrcUxCY1IyWlo4MnhSa1Y1NWVyVDlveUNsVUVYVW00VGtrYUtsemt2WmxVN3pqTkduUWQzUldnOURU?oc=5
+- **Source:** Windows Central
+- **Published:** 2026-12-17T15:19:36+00:00
 
-## Amazon, Microsoft join Trump’s Super Intelligence accord, commit to safety safeguards - Open Magazine
+## Microsoft Stock Is Morgan Stanley’s Top Software Pick for 2027 and It’s a Bold Choice - Barron's
 
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUpCYVIyeHZ5MmNVNXBzOXlxd3F3ZHBuUTJGVFpmSVNTMVhtdFptUEdaWVl4eUFmV2NMTktQd2gxMHp6NmoySEpTNExxOEdEMFZtaVl6Mlp5RGdUX21tOVpiUk55MGZhQzUyVEhSaTdLUVVpMHZRMnhFTWsxVGVFZDNycjBiVGV2UEVuNEVWdy05ZURneDRWRHZQcnhMTW5uMUV6SlEyYmljLUFua1BHQkxkLWdWUms?oc=5
-- **Source:** Open Magazine
-- **Published:** 2026-12-17T03:30:13+00:00
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPX29mTTZKREtHbGt1ekFaRnhBeDFNbU1aZWc4SjNpVi1mWWRqNUJSSUU1UkZuemFFdThaSjNHRl9CejYwd3NOcVREWWhRQmk3d1YzbnFLSVVlVi1YbUVNczAtSVJHbVBFVTY1OXVKWjFscW9rSHN3Qkl2bFZPLUR6dE9XOEVfWVA5R0hqWko2TlpXeC1Q?oc=5
+- **Source:** Barron's
+- **Published:** 2026-12-17T15:13:00+00:00
 
-## Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks - BBC
+## ReelSum - Video Duration Calculator - تنزيل وتثبيت على Windows | Microsoft Store مجاناً - Microsoft
 
-- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE03OTRNYnBzLV9Db0dZejR6YlhJRzB5b0hHb2dsUlNFZlFSVjBfdHhFdU1kRlJuU2RUampHUmNtdllLV1Y1ZzBWdmlnWHppc3Nad2pVWTZNOHdlUkk?oc=5
-- **Source:** BBC
-- **Published:** 2026-12-17T03:28:01+00:00
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ2kyZVozWkRQdWFPS2N4LWVTS2pPdTFwdE1UcmRaVjdZSlhoRTE1QVAwWGFHSFBZQmk3QjhQX0Q5Ylk1NzVGb2JJd2pZc3d0XzVISUZUU1dmUFM5bTJrY2x3ZjM2Z0IyUkdTblV3S2l0dGZZdUJjSHlnT1E3b2xUR1gtMjhHd2s?oc=5
+- **Source:** Microsoft
+- **Published:** 2026-12-17T15:09:53+00:00
 
-## Amazon, Microsoft join Trump’s White House AI safety pact as signatories expand to eight - Firstpost
+## Microsoft dropping Legacy BIOS 2027: Could your Windows 11 PC stop booting as tech giant warns users amid - The Economic Times
 
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxNcE5JRzJ6b3BtaEJZNmVlV0JmV0hBQjBtc3NjRklZRm5UUk9TQ1Q0V19Od24tWHg1RGdHZUhOdkpqSHFxeE02R1RtVVNtS1doV2RiYXkzVjNzVktCdGpnNnlxUmdQQ2VzMDg1YTdvSFZndTd4ZEFaN0RHNnU5NWhWVXJRN21ieG1aZ0ZCMU16TU1tLTdHclFTMFMtMG1YM1EzUVlHSXkwTHpHRmhUWWcycWVPZExqZC1OMnRmX3gzS1lMTXBZZ2VVVUswQdIB0AFBVV95cUxNNXpwa25PYXdYWVRkWTQyS1g3clRvZEgtQ3RPRE1sckQtM1hQcFNzVHhVRE1BUGRhQXpHTTRRSVg3dUlZd1dNSzhsdFVVOThjeUdXSllTYlJmV2ppUEtiRExySHFpM2FQcW55OW9HdmdldUZWMGRqa3d1WWZCR2xWa1NhVzVBV0MtT2pOa1NTRGE2dnZMbk1OSnRmMk5WbUxfTDNHYS1zNXQ1dEFadEFZd2NvNUlZUUJQbjY1VkR6QUlVVXlZOEdFMWE5NlZNSnY3?oc=5
-- **Source:** Firstpost
-- **Published:** 2026-12-17T03:12:37+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi4gJBVV95cUxOS05uZHJaT1VfMlBuSlllNktIcTJuN25SdXVuS24td2wzdzUycE11X1QwOTQ0eXA2ZFM0TmFySXpBcGlrQlhmLUZ6ZlB0dERGeFZFZ19tR0RTbHdJSjBtVndnc1llUEI1MXFneVJwX1RBZnFNTkpja1R0aDl5d09ON0QyQUx5SlIyd1Vlci1uakhTU2IxdW5NWGRKaEN5Y1VWUHZESWhJMkQxdnhFWkVCdFVhVXBkQ2pDVHRPcE1melVWTXVTeW1YZV9ldzYyRThiOW4zcFpXQ0JWNVllM2tQVUdlNW1sTmZrVVJSazRtYXhIRkFzZUozWjlFWjhuQkEweERpUHFZZmlGMzR4SExHMDc3VmtRUWEtTU4yREJ2YkRzV0ZLYjNBV0k4aHJHdHNnY0N5Y21KNm9XR2tvaEhVNEZDSko5OGliSkFnX2Y1Y1hERmF6bmwwci1fSmhIT2ZtbnfSAecCQVVfeXFMTW9fQTBXZThNQzJYQ1BTTUhISkcxbEpJYi02OWpVYkZfem9vZEhqZEx1VE93eXNBZ3B1MTNUaWo0QkhRQ2pZNWVka1RjSjlfNG43T0ZBeWZmVm1NSVQtNTl1anliOFBvZlNfMF81TFRqNlVGbnR3a3VzRXVFVy10aDhDQnlZUExlUnd3cEpWT0JKTDdNR3daQ2pyN0hxZWVSU1lUd0Zmc2NrMkQtSjVPQkxxNDRac3habEZxS2NGSGI0MnM3bWZSQkZubTczcXFJRk9fV1NCYkgzVi1VSEZac3lGdWVVUi1CM2JySWpsX2I4NFUyaG9CbkRtX2xELTFzMm81eG9ORHdGNDR2Ym54OE5rRFZVazRtbjAxNTRiemVRVW8tOVUweDZIY0tSR2laajhJV2ZFSFk1ai1lLVJWcTRmWG1kS3Bndm5tcXVEX2ViYUo3akM3b01HZWJFTEV3VmhQMEVJZ0k?oc=5
+- **Source:** The Economic Times
+- **Published:** 2026-12-17T15:03:52+00:00
 
-## Microsoft says its own security scan set off Sunday’s Azure storage outage - GeekWire
+## Why is Microsoft stock rallying today? - Investing.com
 
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXM2RVl0RnFwUzhHaXBhMXB6OFMwaEZDYUE1Y1FvdHB5WnVWUk1iaDhNZDlZQ3FnVlg3NnRjMUMyMDMyTlFfNWQ5N0xxRllfSFVMTHV1SERuTGVZNVlkYXlUak0yQkpXSy1NZzZIU1loUVJuTklpN0FES2w3bGFWcW04OUFTU0hEQW5tQUpiMzlsMERWM0hUN29heGFBeFZaRVhwU044RQ?oc=5
-- **Source:** GeekWire
-- **Published:** 2026-12-17T02:28:43+00:00
-
-## Microsoft Flaw Exploited in Cyberattack That Breached DOJ Emergency Alert System, Stole Phone Numbers: Report - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWkdpYng5QnlfWWdUdXFCRFpOcEFnb2xwcFhpalZZaW1ibVI0UzR5cVBsLWZraUtlX3BUSzNOWlNZSzY4SHJ3U1ZkVTdJQTBQNVhuQy1RNGVyVnlOOHVpQUVDckNERkVjNFRERnVsNzlKb1BjcExYYndycUJ2bmNjVVVGbEpkUk9s?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-17T02:24:04+00:00
-
-## Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQbm1wMjBPTWM2WXprLWdhQzNBUE5pTW4wX3VNVnpDaFB2bl9HQzg1LXVMdzFKZnBWUkVjM1VSU0JMR2lUSGFiTlR2S19CdjNBWG5ETlJ1eHRGd2N2RmhlWnl4Y19ZVGllQ1lROFBYM0ZwT1pZanVGejl5eXhOT2gyUlFzc2ZSSzZ3V2hqaEV5UmJtYjFyWlozUE91OVc4UQ?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-17T02:22:00+00:00
-
-## Amazon and Microsoft Cleared to Join White House AI Pact - AI Weekly
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQelJZSFVuX0J4S09OS1c2ZjcyTzl2Y3B6ZU1nc1M3SUE2SUYyRmMzNWt3SVJ1dDVubHhWa1lxTTY0WEJjWDJFOFh2UjFIQ0pjZUhRRXI4enBJc1E0V2VOdTdpT19JVndzekswbTRNR2NIUXA3a1ZmZGd5NDJrUmh4cmZPZTJtLXpsY1V3?oc=5
-- **Source:** AI Weekly
-- **Published:** 2026-12-17T01:59:56+00:00
-
-## Trump Opens White House Voluntary AI Safety Accord to Amazon and Microsoft After Nvidia-Era Six - AI Weekly
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3Rxc2lQcjcxOGV5djBnc19Cc1dxS1l3bmZkcWc0MG1nWEppQ015TkNoWlZXYVBDNXZqMWVMeHplaU5yR0dhU1YtNUFnT0hJUUozSGptTzYwbV8tWjBJVDdUVDBEMW54QlRWQzdTLWk1Y3ZrbUJaalZ4NWlDOFBkb0d5U1pianl3S1BxYkpQZFZJY1hkdjVQMUpOelFCNk9EVXU0?oc=5
-- **Source:** AI Weekly
-- **Published:** 2026-12-17T01:59:56+00:00
-
-## Trump says Amazon, Microsoft will be allowed to sign White House Accord - Reuters
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-17T01:36:33+00:00
-
-## ‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUzAzVnM4UkRpRGJCcTNEdGx0QlJTVHd5c3YyWG03Wkx6QmVTUW5lVzQyeFVWamdpWWVrU2tQUTNxRlFZRVRqRGY5WkRsUmk0OHV1VXYwY1pfRmxtVmROd2VUeUJXejZQZUhGdzdFRExSdWpOQm0tTFo4cnc2V2d5OGtldjNBZHBrdG54TkFsYTJJdFg3Y3RQYV9rYkttdmthQXhjRzBKaF9Za3NqUmx1ck92VXczaTFUTFNrMXA0OUgxaHAwS0pmbXZIb05lY1FiR1JuRTl6dldydWNWNTAtT1ltX19hSlVVQ3pJbHFmcjFmSlRDVHZyV2FMbXMxZw?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-17T01:35:32+00:00
-
-## Trump Allows Amazon and Microsoft to Join White House AI Accord - Unite.AI
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPaHpmcXZvRVVHNlV1Vnp6dVpScTVRN1dGR05RYWZuVEgxcjVNdVdmNjZzRG5uampFM1dRWEhaX3F5ZVcyYkFtQVZaZm9WUmlGY09GeEJfUWNhRGpYRGFJdGYxWFA5dUR5SjczaTdxUXhWdXk3Uy14RkQ5MS1QVHZZYjZFRlB0SElGUnNWTWdn?oc=5
-- **Source:** Unite.AI
-- **Published:** 2026-12-17T01:35:02+00:00
-
-## ‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTh4dHViUlk2STRNV1REVTQ2QTdmY1FWZHNKWU9JeGlSNUVfb2FuVTNsQzE2R3dIeWxUWXpsaVFUWWlUeUYyX19fWUpqeDc0YVdLdGYxSUJuMnFKSWxmNFV6RGRNMlg1aDlicUZiOE1hQUlHVnJ0Zzc0aUx0OWliTDlwSXc4X3hlUUlBSXNhaTZxajBDemowTnRCcnZWYVpJ?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-17T01:35:00+00:00
-
-## Trump Clears Amazon and Microsoft to Sign AI Safety Pact - The Defiant
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOdmpHc3Q0SVBYS0NHOGlqaERaVmN0dlo4NUNOVEg3YlRZZ3FKTWZ4SnowdVZ0aENHZXRlSmdGU0lnZU9QU1N0RWktVUhpdUJDRWVSNkJLaTVvOG5PWmplbFJBSXZJM1FjdzN6Wk5rdEY1TVJaY1hVbmJMZnBfSXBFc3dpOGVXNlhtYkhRQlJoVHlfZjJh?oc=5
-- **Source:** The Defiant
-- **Published:** 2026-12-17T01:34:30+00:00
-
-## Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability - Recorded Future
-
-- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVGFDU1Izb3BMQ2pfR1VoODVSQnZUUGlnQzF6bFpVeG9sN2FiNzhnclA2RmpMSWNvdzRVQmdNdlJLemlRMGFvZC1PaGx3bVQ3X1pNeC05b0tFYXRqckRyNE43QkxzMGlObXBIWGdZdw?oc=5
-- **Source:** Recorded Future
-- **Published:** 2026-12-17T01:28:29+00:00
-
-## Microsoft joins White House AI safety accord - Breakingthenews.net
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWVTRWYyNVNNMTZFLUJkMmI3VjlNa0RuX2tnRG5NSWN5eDNzNElXSDdWWk5FUXBBYXE3eUVzdEowMmlyMUpxaDRxeHc2VVc0dDF3Q3RYeFJJaHVNYlE4OWpVc3Qwdk1RM2U5OFJsUzRDVTNfdk1nbm1ieXJoQ3hpRl9fQTRSRGVhQkVPUFFMT293UDg?oc=5
-- **Source:** Breakingthenews.net
-- **Published:** 2026-12-17T01:26:00+00:00
-
-## Microsoft and Amazon join Trump's voluntary AI safety pact - CNBC
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5
-- **Source:** CNBC
-- **Published:** 2026-12-17T01:22:00+00:00
-
-## White House superintelligence safety accord expands to include Amazon, Microsoft - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmNxVUdCN0pxWXl1RVoyNXJNN0pMY2JyWXozS2VPQkJPTFFucXNSb0NudVVOclhCNjR0elo5Und4dUFnSWZkdmx1YWtoUTZ2cDJGUTlTQ29OWGNheHRmZG1qQXVEdUctSTk3OG5rYm1sLU9yUkMyUi1STkFRRjNMMUREeFJSNnVYOHNUN3dncTFQWGdqRGU4anhzakpzNWJpVGtn?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-17T01:10:00+00:00
-
-## Trump says Microsoft, Amazon to join White House AI accord - Investing.com
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOYXZJZzI0Y3RwelJfbzNoZ25jN05vV0hSeXdKdUh0TkU3aW1lX1RfYWFvY2pQVlptZ0oybTZWQ2ZSNS1ycjZHaXJNMndaZ2lJTTVtYktRaDFPOXktdWF6X3FMdVNZVnV1UUYyd2RvWTd5MWQwYThXMl9kUmZvVnhKSGxQVURUOTdPUER1VHpxbUQ3TkZSdThtb2VGclNpWndkVlpqZ0E3aTFiazhPYzdJSWhUbnQ?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOWXRRbDNKS0RncjJLcmdIaVFsN01udUdFNThHZVNZLTdPZzYzVnZjMXN5Z3J3OFFib2sweUFTOHpyaWVFXzFSNF9uZ0ZLZTV4RzV0S2FmWG9SVy1MU0VTckc4Z3JoQUs2UU5jRDVPV19pcVFoQlh5blRpWXJYSklocmUwd2ItWjI3R2tXSlh3OC12NXFQVGZJU1lsWFBkUjRS?oc=5
 - **Source:** Investing.com
-- **Published:** 2026-12-17T01:06:25+00:00
+- **Published:** 2026-12-17T15:02:59+00:00
+
+## Microsoft Warned of a Security Flaw. Within 13 Hours, Hackers Accessed 80 Government Servers - Inc.com
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVBCSklWVXdSZkp2SVNmczdQbkxEUzE5ZWhlYThIZUEzdVN1UWpHT2FydzBGSnRFN2JZcHNDTjRsUXJqT0J1eC1pYTBiWER5RDZkOFZYci1Ba2phNUdPbmRPN3JxM2Q0anNGZkI0eWppaVFWcmZkdDU4NlhrcURjS00yNWVSQmp4bm44MDFBTDdpQ21SZGtfY1hzQTNLVUFrV2twLXhZcWUyRnNmVjlfMg?oc=5
+- **Source:** Inc.com
+- **Published:** 2026-12-17T15:02:16+00:00
+
+## Microsoft to Disable SMTP AUTH Basic Authentication in Exchange Online Starting January 2027 - GBHackers News
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNenNFOXdkMDVCMDlTYVdkVXVWaHdkU3FMVVY4VGdwSmswODR3TnZzNkcwVkc1RXFYZHpVR0tKR3NwbVZ2SmtadzZtajJPUk8zM29wTDk0ZGlpTEhDMnk5LURhRXN1ZllreTB2TVZHQk9LTnpnY2JxdS05NW1xWEx1UWZZV2tmZHRhemQ4WUVOaEQ4aVRvRG03MdIBngFBVV95cUxPS01SN0JtYzVYajJ0eUdaZ29EQUdlVElCVXY2VmpDY2NaMjc1cnpzU0tGZy1DQ3g3OGR0bWZiVzgzWmQtOGVEc0UxNXRGRE0tMDBveEUwX3VhQWVyNnZET2FVMnhtenQwWmEzRGx2ckpkRFRaVElnbUFma05zOFlhdEZZU1loX2V6cy1ITFRzc1V2Zk90UlRxdHZ3SlQxQQ?oc=5
+- **Source:** GBHackers News
+- **Published:** 2026-12-17T15:00:00+00:00
+
+## Forget OpenAI’s IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch - Investing.com
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNMk9qMWdWWGFpLWZLckJZdGtnZGkxdUhLR041TEJXRlJsYkQ1RHpEVjU0YUhhdXZpbHVLOV92Z2F0TXJOVUpZdXRFclhPellXY0JwSGV0VlRlTTNuSkpZNEpMSUNvSF9oNXRPREFUUDFQYlpGanRpMC1fUndGWF9GVUttc0ZEeWZMQ3FlQWdkb1R5dy1LMnJ6NXVWRU9KYWdYbDQ1Z09UMGZCYjBUTnlyWGczQmt1Tzhwcm1fWg?oc=5
+- **Source:** Investing.com
+- **Published:** 2026-12-17T14:31:23+00:00
+
+## How Microsoft Stacks Up Against Palo Alto And Oracle, And The Rest Of The Software Sector - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxQODRTMldweTI3Szhrc3lOQW1EUDEyXzMwYVAwU2NyR3ptZjFTZEIzaGlHb0FoX0VaS21aT2c1bE40NExndWh1bUtFTG5VS1U0YzByN3FuQjFranJkak5WRHE3RnVmZVZFQlltbFM4aEEyY1ZhblRoZ2x1RTFhUzVYSEZUZTZKbzFPUncyX1NvUjBkeTY4S252OTlWXzlYSG9ULVJER2NsUDBUblBiLXh0QWtTZkNvLUhMTTZkd2NydzlwdjZfWXJLUEU1eTdDQQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-17T14:30:34+00:00
+
+## Ken Crutchfield: Microsoft Doesn’t Need to Go All-In on Legal to Win - LawSites
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHVHcFUxMUVqM045UzNXd2RRVEVENjEyUGdIaW5idDFhYzFxTnQydjZZeDZ5UU9MTEpXbkRLYVhVY0lFZkJ5Y0lzb2E3X05GdW5IN3MwSTI1V3lPQUIxUVZxSzNBQlYwT0pIRGdTeEtaUU9uN0E4Ukl6M3dJTFpyeURZb2NYbEZjQzJnd25aMnFoLXFKSW9WejlubTUwTnBJeUgweGpR?oc=5
+- **Source:** LawSites
+- **Published:** 2026-12-17T14:29:21+00:00
+
+## Windows 11 Update Stuck At 99%? Microsoft's Fix Is To Reinstall Your OS - HotHardware
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPNlpvb3B0bldBd1dYMTQ3dlItcXRXWDY0NkxwR2d4czJtQUhqUFR3ckkxV3ZNQmNEcW15V1VaUXp2dUxkRk1Jcm9qYWREd0tDeVc4R2pCeV9tNkU2NllzendJT1BWY08tNUZ4VkYyMHdmYmgydjhTVE5GWXF1YWZSMG1lQTFjcFdFcDlPSXVmaVRtSVVi?oc=5
+- **Source:** HotHardware
+- **Published:** 2026-12-17T14:29:00+00:00
+
+## Microsoft offers some buyers E7 at E5 prices as renewal costs rise - TechTarget
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUo3TnE1R2RTcmVoTkZLN3BySVZlM21TRk5hOVM3aTdKc2JwWnlNbEN0Z1RrTVZRWE1Ecm1HTWlaTV8wSkpzOTdkaDFyTUdNY3gyWXA2VUh0SWRobV9aTnlKZ0hHUE8xWWJrRjk5VmVRVHJfY2ozcUdGenhTcUdLdUdmYnNKdVRJcERsVzEwRW9QeFdmM19RVHhsSEJJN1cwOEx6VW1GOVJsUQ?oc=5
+- **Source:** TechTarget
+- **Published:** 2026-12-17T14:26:59+00:00
+
+## Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app - Ars Technica
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxNU1ZWc3RUX1F4MFNJUjlBcFNwT3M0Sk95TEJjcWp5OVJsYXFLXzRYNWJZUWN6ZEpPVWNNeGkyNGFYVm5MZkRIanB1dTA3dDctSEM4RDRGVGZ4V0tXTmYzZXFMTlFlYXFibnJBb3FpT0ZOajdlamgyMHplZ1k5Ujd4VmhvQnZUM1NFQ1RZV18wNmZBYzNEOThXS0ZSRlVhSU9fR1hBSlRR?oc=5
+- **Source:** Ars Technica
+- **Published:** 2026-12-17T14:10:45+00:00
+
+## Microsoft (MSFT) Stock Looks Reasonable After A 44% Cash Flow Gap - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlNBdTE4d3Z1d1FSRi0tVjVpTTROQ1YxLVRDQzVFQTRRUjFZOEFRcC0tSU1yRnVtZjNGVG92Wi1KdXhyeG45czNzQ25FLWNOTVpFbi1GNjMxZGQ1eUJiR3liR21tR1E3TDlUdTdZQlQ3ZjE2NmZsMUFXZ01kRVVWMkI0RXVBdFQ0TjZWRVZSbGtRZzRNdW8tTm1iS3hhNHdVVUtjWA?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-17T14:08:35+00:00
+
+## Microsoft Boss Issues Warning for 2027 as Trump Expands AI Accord - Newsweek
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQYjRtME00dkxibVVaTGF3cVZwWmlNbFE2RG9tc3FFQWV3dV9oUWFCeWhhUklwRjZyZTZ5SmFUYUc2bHB1eXBKek5CRXpDLTg0N0c1d2gwcnloemcxYzhrOXZqN016al9ZVmpnRzZ3UTJIeDd4VjRtdF9NcElGQkZJTWV4NndtY1BUMGFzeFhVcjZadk1TaGJn?oc=5
+- **Source:** Newsweek
+- **Published:** 2026-12-17T14:06:00+00:00
+
+## Good news Outlook Classic fans — Microsoft extends support to 2035, adds button to launch new version without closing the other - TechRadar
+
+- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3V0OGx4V2VEMnptQm15dmZfQzNkbkxZYVByVWVVdG9zaW5BY2JmUC1xY3VzRzRMaGNYMzN4NllkenFnZjl0cVRkT1I4bi1iTkt5dWRYNGdSdVVLUC1qaExMMng3djZpTnZNSDlxa0lfM29fOTk3QzF5U29WZVZYTFd0bkRmVm5Pa2VRWU1aSXd4M2pJcF82Z3o3cE1PNi1KNlZTbWRTNG1YWDNFRmQ3S2txZ2lIblI2TlZKc0dLT2FLa20tVWVkT0RoelFpVEFwaTdLdzczOEhaby00amVNcTU5Y25PUU5wZHc?oc=5
+- **Source:** TechRadar
+- **Published:** 2026-12-17T14:05:00+00:00
+
+## HP 15.6-Inch Laptop Hits a Record Low at a Fraction of MacBook Pricing, With Microsoft 365 Thrown In for Free - Gizmodo
+
+- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVUJ3eVZzdEhQVExTN04yN21kcEVEbG9VQzIyVVF1Mkk3OEpLQmxMVHFTMEJ1cDBYbW9Ld1hHRms2VXR5T0hBZnJuNkdKdzUxZERXeEROTXJ2em9vLWlETFVLRWEzMFEwT1VnWUxDRlVDX19YWUpWUXoxaG9sY1pJalNaejFaall4Y1NYdWh5MTNCWS1DRmJ1VjhOZkZxNUg4V0lINy10X3Q2WTJ4aUxVNHlvSi16Tzl5N0JBNVRyeGZVN2FNQ0JnVUR0ZmRUcktUYVVnRTVB?oc=5
+- **Source:** Gizmodo
+- **Published:** 2026-12-17T14:03:58+00:00
+
+## Thursday's Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT0paNEY2a2RHcGhmT3NqNlpxWlRzUklQdHp0TnNRdjJLUExGVXFyeHFieGtHRE13ZW83bUQ4T3RPS29RdzhVYWN2TnNtOWRlZkhSYUNlWE9uNnozTFJQMDMzOWotaF9KYjBnZjlHcElqMlpuS1pPZ2dhd2c0T0tpeThVQ0xVbmpzekpLdFlqenJaa0kyZnl4TzBXR2N1QlJTaW55TVB5VnhqMUxpcUN2Q0Y5Y1lYOXF1Q1lpS3o5TTljdFNZQXNGOEJITzhYWkVjay1PUFd0blUzWHc?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-17T13:59:00+00:00
+
+## Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxQSHNvOWFhRGJ4ampHVWVmdU1aU0p6V1NLdGFsa0VtU29QQ0wySUx3WG5Ja05MVElpMTBudzFrSW1laER1MFpQQkdjbTI5V216RXN2RC1tSkZRTzVvSEhrRy1KaUhKOU5uenpqSHhGUUp3c2N3VW1nQXJMMVJzNnF4RmtuZFlqTDZjd0JsbTFyVGtja2NPczZEekZsOHNvaDg?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-17T13:55:00+00:00
+
+## Microsoft 365 Services Fully Restored After Hours-Long Sign-In Outage, Says Company - NDTV Profit
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWgxZHRaU3VQWU45YmZTMlNCMElyQ0UxVHJWRFZtSHUyODV2ZkJ1aTVtaEF6aG52bU9fWmUyRmt6ZDR6dkthTk1TYTVudkhfNzN4ekdCX1kxWmMzcF9JTEZDWWY0UHRnMk1ZQkp3XzFKWkdsRW51YjlXbU1tQUpqUnZIV2JLVG1hZVdUcWpiczV5OUlMWFhjOFphTXQ3SGFLWERrOUZkUThONW5IWlJPekNyOHJCelltZXZjTzlrWGVFdHo3em1xSA?oc=5
+- **Source:** NDTV Profit
+- **Published:** 2026-12-17T13:45:46+00:00
+
+## Tech Bytes: Microsoft software pricing shift means higher costs for CIOs - CIO Dive
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQNVZMV3FyWG50cmZnaVAyVkphaVVkWk03VDZLNG85Rjlmalh3QUljZGphV291aU5ONXlkUFdkYWxDb1NBbEMtb1VnY2ptRDNVeFF2N2dSdGNxbUhtNndxS214NlJCeUNEaTJYLWowSk5ITDdUQVhOV2dabFdPME5jNTBFTmFrbllpUU1xWHRVWnp6ekJENXFGNlZITE1Mdw?oc=5
+- **Source:** CIO Dive
+- **Published:** 2026-12-17T13:37:14+00:00
+
+## Microsoft Ties Azure Storage Outage to Its Own Security Scan - UC Today
+
+- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE14dFpvY1pkT0E2NnJyeXc4VlNGZThqQ0EyTVg1VjJ0cWlmVHR2QTI0cWI4d1IzYVlua1RyYS1oRzNYX09RVkcyNU84ZzFLSGJ4YjNhZjVZSGh5RWRvSjY0dTZwMlNtVmFGYlpBSERRcC01ZU0?oc=5
+- **Source:** UC Today
+- **Published:** 2026-12-17T13:31:54+00:00
+
+## Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more - CNBC
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTRpZnFXQkRKdFRpWTRleGV3MGRFUWdRU1dqbWp5UXNUTkdtUkNIX0NfWG1qN0RUQS1QTmZibkJJV2pPTXRrVGFnM1F6RFNJOEs5bXIydXYwSi1QLVRXQ0I5NEVveElZQ21XeHBnUUpWZE8xT2VXVjB5MEVkbE9HTG5ZdWZ4S0JDYkJ0ck1jelVlLUozRjhoQnpqY2kxbXlSX1NF?oc=5
+- **Source:** CNBC
+- **Published:** 2026-12-17T13:28:36+00:00
+
+## Microsoft Has 55 Buy Ratings and No Sells. JPMorgan Says the Selloff Is a Buying Opportunity - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnUyTTdKTjY4bnRjaUdvZ3g0NnFMel93ZDFGVGtJQWdfVU1XcDZaTGZQaFUxblBMQ254UV9ETmI5RjJySDVqbmtsM01fSzk5Wk43ZlR0R0RYdDJ2cHNVcnU4M19YNWlHSlNwQk83a3g3NXZvdUZudTF2eXEwbTNMMkhoOVUwMHJGYlYzS2U4bjAxN3FLekIw?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-17T13:17:37+00:00
+
+## Microsoft IIS Vulnerability Linked to Cyberattacks on US Government Agencies - Tech Times
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcC1lY3lOanRsMFJYbWE2eTY2Zm1QdzBYLWNBck9ia1RWTVd3czRpa0xpQkJGdG9xaEpfdjlGZ0RoM1U5NzFzZHp3WGVSSXhYcXVCSTZzVmZ3d3d2ejctMnRxRWRVNkNKR0R3MTJlVWtUMlRqTnJydFNfby1RaWd0SGJlNDhwRURVVEc3NnBVblJmQW9MNEozV2ZvcFlDQkdfdVRnbFZvLU51cm5Sb2JZc1JPbHBjSVlQcGdJU1VHN3BJR2s?oc=5
+- **Source:** Tech Times
+- **Published:** 2026-12-17T13:16:19+00:00
+
+## Exchange Online Adds Custom Message Trace Retention - Petri IT Knowledgebase
+
+- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5BX0FhdzB5OF9qSlBkWWNGdnNYRWRVT1QyQlp4bXB4U21wdHd2UWZFS1otbnB1em5Uay1ReEZ5OW0tVWdZSW0tcFYxMXplbmd5WnBfQ2txNXFFaG1rNnFHU3JQWWp3c3lFcnpTV3FkQ09oVlk?oc=5
+- **Source:** Petri IT Knowledgebase
+- **Published:** 2026-12-17T13:07:48+00:00
+
+## Why won't the Windows 11 December update install? Microsoft's fix for error 0x800f081f at 99% - Nacionale
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2ZubzVhLUx0UnJNeUlMUldDOTk5UWVJYU05NUpaZEp4dDJxLVJmWnNlYm9XWVZEaTBJbFgwSWZLdGs0d3RXd0lvNHRaMWlTeWs2U1FPQUJZQldsSG95X09QS01Lc0FrMm10UmtHbV9zdzJKeGVpaXRnQy1tbjhJUVh3NF9HSW5wQjU5ZUM1a1prWFlMOEdpbS0yeUZJWnJfWjl4eFhlT1dQU2tGeFFfYVR1TVdmdDJ4WDdrWlRYSUE?oc=5
+- **Source:** Nacionale
+- **Published:** 2026-12-17T13:03:34+00:00
+
+## Microsoft 365 Outage Hits Users Globally With Login Loops and HTTP 503 Errors Again This Week - Jagran Josh
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUMzWUdhRlpSdEg5cEdyd2hFTGxBY0p1aVZMcmx4VXNkdldKNG12QTZmc2swMUdnSEZSTl9EYkhfeUhMMnlCcjZtR1Ffb1NoVUpWLVBPMzZ5MmNUc2xsRWxxZnpHcTczSk4yUlUyX1Fyc1dHTW5rdWhUR2ZTbUE5cXlaTFpfWmhpV0xQanJ5dVVmVVFJckdqd3hQOHBkdEE0RGI5Y2s1WmpzVnY3VGpuWnZiZUw5YV9UeFdrcllIdmxSOERt0gHLAUFVX3lxTE1HZlBRMHdOMEE4cVdoQlJLQlVEUUpMMUpmQlRVUDZDdTc3ekx6Z3AwVWpuOU5jNGUxYlZjbEhKMWQ2dHZNNFczRkJMMWpTV0NVYVF0WmwyZjQwR1puQzdwSG9pcEtIcUlvRTdTVi1Wc2M3QXNPbHNEaWtJLXMxbkdnS3J3a21DUnhNRFBMSV9YLVVQYlA2dUU3di1qYS0xejR0Y3RfZC0wNXpkZXpnaVZZSGpqNThHbENZOU5DUjV3Q0VSdHVBSkpKek1z?oc=5
+- **Source:** Jagran Josh
+- **Published:** 2026-12-17T13:03:15+00:00

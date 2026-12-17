@@ -1,8 +1,44 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-17T10:48:23.252907+00:00 · 50 articles_
+_Last updated: 2026-12-17T17:43:31.298617+00:00 · 50 articles_
 
 ---
+
+## Apple Gets ‘Long-Term Supply Answer’ with Micron Deal: Dan Ives Says ‘Another Building Block’ for Tech Giant - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwJBVV95cUxNX1Zwbjk5WHpfTkc3ckpSd29fTHJCYlhCbno5Y25MaExRUHE4UFZBUXNtVDJXUlIxX3Zqb2tMRjJyclRxNnVwT29MakZDMjBVcHRNRllxczMxVlpWSkM4aEZtVjlTY2NWQWlkajVFYzBGQm1wa2RXNWMwd3lfZXo0VlNicG5PN21kTjVlNGJOOWFDRERLalRCelIxZHhNekZaemZydGhlOGNzSTRfSHFtWEw1SjQ0YzF2eW1hdlQ2SnpMVUVpcTRIeTFsM0lKTDVFcmppRzlTMXJHUFpmUGtPbklGNGZDRHMwYUkxSXRJa1B0QnBRb2hoaGxpWmJ5cnFKYUV5YWtKYlViS1k?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-17T17:05:03+00:00
+
+## How Apple Stacks Up Against Dell Tech TX And Seagate, And The Rest Of The Technology Hardware, Storage & - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUEpnVlNsV2NsZ0dkYjhFMUlNekJpLUs2UUJuQ2NmeDNxWXVvSlhtdVB1S1dRcVNWUlhVYzYwejA2ckVfd3hGa3ZzdTdvQnZGc0pSa2pvTEhwYzIxTzJBTVJjUF9WU1YyS0tNRDVieUNnQWVFcHp0YjhSbVJBLUVfaHVxbDhzRU5uZV9xVnBlM2dRb3RSN3FTQUdRM1JmdExJZXJDaDVtTjRGSHlIUjJPNjdSZ0dfNjhUMTlJQXdwVTFLMXhySU9UTTE3MFJCLXd1UmJvSTd3OHY3VnJuQjE4TlJpa21kLUU3QUFTWWFnbG14ZnJYeDhF?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-17T16:30:44+00:00
+
+## Apple Inc. (AAPL) Stock Price, News, Quote & History - London School of Business and Research (LSBR)
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE1ERTBmTTZud05paFpYOXlBUEZqMnZwTG41U2NoVVhxcDl3VHZpbWNiMmVEQ0Rhc21FUzFsTERqVC02YkNFRTNSZkdPSUxESnNfcV9xelpmSk1BbEZYbldsU1pnUmlDejBsSGRDaGY2OThFU1pEV1lYM2hB?oc=5
+- **Source:** London School of Business and Research (LSBR)
+- **Published:** 2026-12-17T16:28:28+00:00
+
+## Apple's Lead Over Alphabet Just Hit a Record $1.7 Trillion. Is It the Safest Big Tech Stock for 2027? - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa1FRREZWc3BHZkRKOG01dHFGdHNlTXIzVjVqNkFqWThDckE1ejJhQjliQWpjekVfaWxTVFFJM1dTZnlWclI1YklhZzUxTlRFLWdvUjRMZHJlaVh1UnRoS05vR0puV3JqRDFmNnI0RjBVN0ZrRXl0RTdacDRhcko4NzlheWloSVdYYjA4djNMNEJZSWthUVhZXzRUWDNDQ1VmV2pNVFM3ejQ3dm9rc1NOREh2LXdtLXJjaVBFTEtzV25jZUl2YUNCNm94dVo3V3V1X2ZHMFMwdWo?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-17T15:17:00+00:00
+
+## Apple Vision Pro Stock Dwindles in the U.S., Raising Questions About Its Production Future - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5WbHlCUkFXb1pnSXlWOGhJM1hETF9hR1YtTC16S2E5RHJSUkxuZmNBaVU5dGdhcjA2M0NQaFQzdFZocjVidWlXRktFdGdJRUdfdm05b1JJU3NMWG1MdG9XRWo5NHU2QjEzcldLWDJkOUlkeWpCOXfSAXtBVV95cUxNaGo0NkxlUjE2czR3RzRMR09ETlpuNC1FNk5YeWI1ZjVmT0VITkxqck56aHhaR1MyRS0zQm4xZ3RHWDVBM3JZUllrMkNzMTdsczg4aTZYRl82TWMtMDh4cnZPbmJRQlZHUFpEMEVoLWJ4NjJRaG5Jb3BjcFU?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-17T14:02:04+00:00
+
+## Apple’s Creators Call Brings Final Cut Pro and Logic Pro Lessons to YouTube - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE9KUlVRU3pjNkNxajRvdnlQbjhhTHVRTmpQMnBBZE1FQ0U1Ui10SFBwc2gwYjVkVXVkOTdHMWZRcHd0bjRzQ3NaSEx6aGcwNUV6cE1Gb2Z1Z3RIZFYwckU0cDJVMlgyRndLZkJZazVyRGRndGROTlJrVFNB0gF_QVVfeXFMT1lQRVdNcTFLZV93VF84T25kTTJLSGNJSzBlSURNNlo5VTlSTjZlRF9TWFl4bHJFQlllNnBKQzM4THh2NWdOQ3hCNTUxN3VEZVUxR3NmQ09OcEczT1BSSUFtX2pWblRsM2YwWTk1Y2JXS3lCaFl1czI5b3JjN0MzMA?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-17T13:17:12+00:00
 
 ## Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance Singapore
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-17T10:48:23.252907+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxObGt5T1plZ1owVWpkXzJhZ18yaTdHZThuV1ZaczNjeXVxbnkxLVIxLXUwREZ3SkdsR3FKN2pSX2hoTHJ0V1JsazlPRVJvcm9kZUh2eDc1SGx6bDRJdVBrS0pFWVkxdXc4U0VobWVhNnVsYjZKQ2ljUnBlSVZFT3poQzRqUU9NeUgzcXc?oc=5
 - **Source:** TradingKey
 - **Published:** 2026-12-16T14:47:26+00:00
-
-## Micron Technology Inc Stock (MU) Opened Up by 5.40% on Dec 16: A Full Analysis - TradingKey
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUlUNmw4VUN6anFPcjliZ1FPbUpHWGtaMnpKdEVONTNDQy1rV0ZaWVFKRW5zYkd0SXcxZS1uT0hpUExFYk5mLTcwbUlJbi0waUFDNWxWMWlkUm92bGo2akRaTmlQa3BVUjVQVlBEckxRSTdleFNDYXMwb09QM2h3bkFDVndnYmV1?oc=5
-- **Source:** TradingKey
-- **Published:** 2026-12-16T14:47:23+00:00
-
-## Apple shares technical analysis: Consolidation persists near $314.45 support as weak momentum remains - Traders Union
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxObU5COUFPQXBmQUxlbDFQbWxKaVlveE1QOHBEOWVRaWNlZ1lmRFJCNEEwaGdKaFVxS2xmNWJNUVBtTG9zRVFRdHIxcnJwWnUtWTJDWlZyX3dBMExJM2VPTm9qMGY2d0p4Z1RTVm43bFdMaXRrQnNCcWVieXJqV2diQUxCcnpkU3NCeXBkTDhaTkdhdw?oc=5
-- **Source:** Traders Union
-- **Published:** 2026-12-16T14:41:38+00:00
-
-## Micron and Apple expand their partnership with about $8.5 billion in commitments to produce LPDDR5X memory in the United States from 2028 - marketscreener.com
-
-- **URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdWxJWXo3ZG9PUVZOQkNwb2dtMXJhN2w3ODFUQ1MtYVJ1WU1kTWJMRkdRTDFLQlQzcTYzSllBMFNnYTFkMV9malk1WWJGWWY4YVYzbUl5azMwY1R0ei11QXNCMVNqSmd4OW9pbjR0MlpTSHVLc2lZR1BwTlFrQmc4X3BHR0Y1YmQyWndFOFkyeE5FVTZlaTVHcDZfeVdIcjhiQWJMQ3lZYkN2SWJEcE1ELXJxX29YUEJMUTRZZzc2dm9lbnNqUnpzbkE3czNpbWV5S0hYQmc3Y29GdzROR2hvcmRlUDZ6UQ?oc=5
-- **Source:** marketscreener.com
-- **Published:** 2026-12-16T14:41:04+00:00
-
-## Micron Shares Surge 6.8% Following $8.5 Billion Apple Deal for U.S.-Made Modem Memory - 재경일보
-
-- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UVXY3OU1PcGZydENCTmpsSFdta1JNRVNXZGdFazIwcGxtR3p3T3Y0d1Nnei1pZjh3czNhTEVaRjJhQUljWXp4Mk1EM1YwU05iNnJpdXFUMWJmR2R4UDQ4MmdR?oc=5
-- **Source:** 재경일보
-- **Published:** 2026-12-16T14:40:34+00:00
-
-## Apple and Micron Enter $8.5 Billion Partnership for Memory - Bloomberg.com
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHV6Z2o2Qlk1SHZtSnpTbTAwQlhROXJxNU01ejdGYmVGSmFLbGlpZDhRbVJEVWFDWkpheUdGa0daRTJuMmFmR2I3cUN6NkRDbkt2UDRZeFRpNno5NDhpWlJta0FaNXI5Sm8yc1hqclBwRFBQNUtIa2JoTlNJNUVLMmtpSFlFVEVIdWYzMWp5Y29ZbEhaa3RYalVfUXpFd0V0RzMxNjZ2MGYzamNw?oc=5
-- **Source:** Bloomberg.com
-- **Published:** 2026-12-16T14:36:00+00:00
-
-## Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUhwMEpUZ3JiN1NuQ0V2dDBFYnkySjh6ZFo5SzM1NDYzbG9VNlVIazU0QnBmLXRFZTRObzA3NElaUUtSNHBuYjlrNEk3Nm9lM0NMS3hkeV90MDhoazdjZF85V0lhSWxfU21pb3d0UXhvNHNVRTlXdkJYRmN0SmRJeTNFcUl0UFNiR0ZpZFVhTXliVjF2a0xvWi1pZkR4S211QXlhMEFjcVRKSk81Rm42UkNzVTVzZmI4STBudDNNSmFKdGNsYjB3cm1rX3ZOeWpSZ0NKa1dRVGpidWxlelA3WQ?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-16T14:35:00+00:00

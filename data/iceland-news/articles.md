@@ -1,8 +1,158 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-17T10:48:23.949915+00:00 · 50 articles_
+_Last updated: 2026-12-17T17:43:35.689042+00:00 · 50 articles_
 
 ---
+
+## “Returning home must be a realistic option” - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxPYXBCck9HNUk3cG1DYXRRaWJXblVIVHNqNGhkdHdnUTRwSHFNZW4tMUMxY0NibFhlMHlkM0xvYldzTEczNUdMd1pkdjZKRVljYWRTZ3hOMXlSdFhoUDgyNlhGdHpvZkJSV3RENnk2QkF2ZzJzNEh1ODVJUU5vZkNtU3J0TVprc2JGanNMaGo5ZTc4Y3hueS1xRA?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-17T17:36:00+00:00
+
+## Iceland Eyes Greenland’s Critical Metals - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxObGp3aFhJSllHRFZuZUlHdDhRMkVWZEVWWFkyT2FJdDF6OGJLTU9kTTJGeUpMbkdvRGlpT3gzVzE5NGZkQUlHT3I3enZoVFVwX1g5VzM5ampDSWpnazhaOTVYVTBkSS1JV09hdTVWR00wclB4aXY4SVc5RlJCeFJfSGxwYVE4MGlQNE9LSk9ndw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-17T17:00:59+00:00
+
+## The ultimate Reykjavik travel guide: Where to stay, eat and what to do in Iceland's cool capital - Cosmopolitan
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPTTUwcml0LV84VkMxMF80STFkUThuR0p4RE92TWduZVNFUlJKM1RfZnd2M25CUGZNZlUzd1dzOXJsX2FIWVFpYVlxeS1EZW14N01BOTNxdHlVU0FaZnNZZGt6WlY4d1BhbU81a3pFWDVReWlibzJEc0NfOG9xTmtlUFBobGVUZWdValFTeHg0QTdzR3FweFQ0THJIU1RhME5aZk5BZDZRb2thYjNK?oc=5
+- **Source:** Cosmopolitan
+- **Published:** 2026-12-17T16:56:47+00:00
+
+## Supermarket shoppers can get 230 party food bites for £10 – here's how - Howl.Link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTE9SUHBaTk1CaGYzNHpSLXF1WnVtLU43cHhsQUNEeFB1dDNWUmlLMDR4TTQxTVNsRkRyMHZF?oc=5
+- **Source:** Howl.Link
+- **Published:** 2026-12-17T16:38:19+00:00
+
+## Greenland Mines (GRML) Signs Letter of Intent With HS Orka to Evaluate Renewable Energy for Mineral Processing in Iceland - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPNmxHSUZqc1lHakJ1TEh6aDhocThQSlRQbkhZMU9RU05PaEtIbm1KaVZMWm1DTGxnQThSdk04MEw3dV9vX2dfbjRHRVJGZmdlQWZ0SHBfY3dFbjZlSTBiYVFUWDJpQ1dhejZEYVBGUG1aWjBPa3dITGszemJOaDN5cVpmSTdiS1NyTGdfYnlzLW1NSUJM?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-17T16:02:00+00:00
+
+## Genre Keyword: Dinosaur Adventure (Iceland) - Box Office Mojo
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOeVpIdXI5RVcxeGNMVFozLU1jWmdfQzBkSXRQTVVSUFRZbFNTX1Z1d3NUeDB0d1VUdDc4TlBKQWpySi1ONmJjaVBDTFN1OVhYUGRmQUpWTk1lTnQta1JySnlkaUk3RkFuaHBtbzZhRDRGN0pIMG9BZU5JODQtenRUSTRSWFU?oc=5
+- **Source:** Box Office Mojo
+- **Published:** 2026-12-17T15:24:19+00:00
+
+## Supermarket shoppers can get 230 party food bites for £10 – here's how - Salisbury Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmdXc1FDcmFZeVk5RG0xSThWYl9xUHpCQURKVmZBRmRxU0VoZkFzaWE3QmdtaUhPSmx2LVRWaWdETzRKLVN1TERqZmNySk5CcW51aTZXLV9mbkVLYXp4U2hVa3lweUplME9sekpTREs5VmZxYXlKVlVjU2pqdzVKcElaVU4zY0I4SUZ3WmV5ZFVWbjVENUw4OFJKcGpxdEY5MkttSkNrVDg0S0p4TDZoTXFpTnIxWnc?oc=5
+- **Source:** Salisbury Journal
+- **Published:** 2026-12-17T15:10:04+00:00
+
+## Supermarket shoppers can get 230 party food bites for £10 – here's how - NW Mail
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWjFSQ3ZDNVFwc0tzMTI4cFI3ME1jMm9GUG5IUmNrbG43S1F1eVd0SHFyc0RMNFpWTHRjS3ZWa0FBTmVjaWpaZkJXdmQ4SjA0QUh4eE40VWdDNGVSTVVPUVQxLWd6U1YxYW5FLUF4akZQellSSnBJbHNiSzNobXVWZnBNbXZpV1BybHNXLXAzOTdxY3B0U0dab1BHOWVxUkxpZWw3dlowTGFSZWs?oc=5
+- **Source:** NW Mail
+- **Published:** 2026-12-17T15:10:04+00:00
+
+## First Capelin Catch Arrives in Neskaupstaður - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOYjRTRGtGNE9MN1Awak1BS25lSEtkMHp6NWhmRVNaTVQ0YTNBU29rN2ZzcGZzSnZPd2lMS3NDbUN3MnNGVHFZbUZtOElDYmJMZTAydndBTnpOc21Pdzk4S21URWdfdTVidUxsX09uUEIwblJvTVpUS294dm5ISGNodGF6cnFtcXlMUFdUMVpR?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-17T15:00:41+00:00
+
+## Iceland Has a Christmas Tradition Book Lovers Will Adore - AOL.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR19oMjNiWEN1Ml9vbmR2SklnNklMS0pFWWowTm80aG40VHBXcU4wLUFJNUZBV3Rtb3hac3czN20taXRVb0p1QmRLVDg1VzJTWFMyZjdJalhHdnZZbkRpWmtrWDktUmRtMFZYbGk0ZmJMckRmUEJFWWtLSGtzbDZ6Q2pZS2x1d2F5UmtN?oc=5
+- **Source:** AOL.com
+- **Published:** 2026-12-17T15:00:34+00:00
+
+## Iceland (W) vs North Macedonia (W): Live Scores, Lineups, H2H & Odds - 365Scores
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd216U0RPRXoxWXNUOVVBb0JjQy1ORjhQTEluaE9HUXg1Ui0xY1pVbUJVWTdpXzNGUUR5TFV3LXlGcWE5Q3BhMldJeGdvQ2dLbFZMQWlmQjZkbWYzVjV5UHZrZHEyT0JaVlBVNDRSZUFENUxhck5pZUJvbkZjbnYxOXktRG9JRnlKeUk1enZvNWtkenZZSHlhTWxWcFZHQmR4SG1VTWNlWTZZb2x1c0ZhTGkxOS0wZnpsWVVKQldvWHo?oc=5
+- **Source:** 365Scores
+- **Published:** 2026-12-17T14:55:53+00:00
+
+## Iceland (W) vs Romania (W): Live Scores, Lineups, H2H & Odds - 365Scores
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNaW53RGxpTzJCVzJZUVVrZUdLYXFJZkd4aWwxNEY2R24xWkx1VDBxR3R5SGhpZ1BLZ3hISnRwMkR0ZzJRWm9qNWdFSlFPRjdhWURuN0lGcTA4cTVKanJqLUdaWXJqTlFydm1UNWQzYkJoVDM2MlloOGlnMEtIVFd3ZHQ4T1otNmxLX0tfb3NReThZZVZwYzNhRUhxUmxSc0Z2V0lCazMtWG9TQXJyU1pFQlNvUGxMdw?oc=5
+- **Source:** 365Scores
+- **Published:** 2026-12-17T14:52:23+00:00
+
+## Mithun Chakraborty’s daughter-in-law is going viral for bathing in monokini in icy temperatures in Iceland. Who is Madalsa Sharma? A look at her education, career - The Economic Times
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wJBVV95cUxNdjlRSi1xckhOdjd1cEFZWGN0dUQ4ZzNqMloyYmt1c0RFN1RCUmxJNUZtWVYxVFR2OXZHampyUUVBaGVLVzFxTkhhTlZaQURsazBFd3B3Z0VLaVJuUUlaS0ZyTlR6TmlXZm9ZRENPRVU4c2hlTmVYNXFQTmh0dEF3d3M5MFNMbGI5TUZ4MmVkUE5NMGFoWkxFY250cnEtZEZyOFlVQXI5WnNMaHBmalpsOFhPQk1OMjdDYkp4RVRjQzBmLW02Y2FjREYtdTY2cGJMYi1ZR2pYbWJILURyOXBuZmpFNjZlNUVhWWZCTThNUHBOcnNCazZWVkxnVE0wbWRnd0FFOU9kQ3JsdlV3U0w3aGJ4N0hDdVJFSXBfN1lieXRTRkJEazRQcExPY2V2VS1DSmRnSEJiM2JLZTZaNUxDc3hOak9Cd2pVV0JtenJsQmoyTWVEYVp3?oc=5
+- **Source:** The Economic Times
+- **Published:** 2026-12-17T13:39:34+00:00
+
+## HOKA and 66°North Give the Tor Ultra Lo Three Icelandic Gradients - stupidDOPE
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHVWZVpSLVk4bXZpdDROb245eE5QMVZDVEcxZHBRTC1weTVEczlaeGo3MDY5Y3RYSE5mNlRsU2JoMVhzZG5mQWFFWFRrUHVqbkV3MUpKeHc3ZDIybFZ3TGQ3eGhtVDNEVTJNeGJKZ3dhOC1QekJzanlCSVBuZGZfYXZRLTNxUkxBOFA3U1V4M09XNWlxRXdQSnJURHM?oc=5
+- **Source:** stupidDOPE
+- **Published:** 2026-12-17T13:35:45+00:00
+
+## Deeside-based Iceland opens store with its own pub in China - Deeside.com
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNN08xb09paWRGVENxSUx3SXVoeWxocXlpOXUtUUI1Uk03Z0pGLVVLVGdxX2Q2Z0lzVGpOY3dDQi15V3Y4Wkc3TEdWcmhheWpUcmMtU0NTQ25Pc0x1MndUUkh5TndKd1JnWmhKS1R1U1ZCOUxxRDdFckVCVjlWSUw1MWJETDVlbTlTMTN6Mg?oc=5
+- **Source:** Deeside.com
+- **Published:** 2026-12-17T13:21:07+00:00
+
+## Similar tourist numbers expected over Christmas and New Year - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHl3UDRWbmNtR20tNlJ3Wm1ZT2lsTHByS1RtWlpkb3BaN1h2LTZvX1JhRVdMMk94cWwtX0ZMb3UtLVgyTGE1V0NHWXJqbHN0a0o4MDB5U1hiZ3ZiQml5cGNBSHpPczlxVzBuMXphODVKVk4wLVpRcHNra1R0Umd1U243VE53cEJhVE9FMkVNZjdmVFozaGRKV29ERHN0RWVEa0w0S2tCVTFzTzFBMUFKNmVpaFhkNmc?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-17T13:15:00+00:00
+
+## Carbon Border Adjustment Rules Approved in Iceland - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2xIb3k5MGtoOFgzaVRtU2t5VHM4RFV3bXZmd3k2dlU3WE00U2QwWmpFSC1OdzlFdG9HT1otSFI4aG5nT0QwS0hMZ1NoZ013UG1XTmxKS0YxMUluakkxeWpPRFlsU3VpYjVfQnkybEVTdFl0eGpaY25QdVh4Ym5xbzBCTQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-17T13:00:19+00:00
+
+## Iceland opens first full-capability store in China with Wuxi launch - Retail Bulletin
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXlOLW44NUxkVUpZNWp1bzJTQUpQT1Y2SXh4aVhPQlNuWDdjMDlYMF90T3NXLTZtdGRBY1J1WFNUaG5OZ0xoeEpPWTk1aldUUHN1a1lDWG9BaXVaMjB6NzU0OHdJR01ySmxYa01SbUZELUVjenR5eWdaOGV3cmg4ZVdYMm5jTkk0d2pYZDNRM2R3SFRCaHV2emNOaG1DVHhRV0RiSmtOd1BzTWpEWDU5R0REVzdXX1FWQzBjVg?oc=5
+- **Source:** Retail Bulletin
+- **Published:** 2026-12-17T12:57:52+00:00
+
+## New Iceland Arctic Acquisition (NIAAU) Stock Price, News & Analysis - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aYWIwaHoyd0k5QkNhTjRzNWRjNThfNGM4Y0NKRmh6Q3kxRDR6NGp4bHotdWZBUTg4T2VvSjVQYXZla2tIX3dGdjUzXzQteGhhdHg2cTdOS2o1R0k?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-17T12:40:52+00:00
+
+## Icelandic Capelin Season Begins With Strong First Landings - The Fishing Daily
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWtoSUtjSDFVQkxkcFJ1WTktX2F6cnFpYkpmejV2WDUzNGxpU1doRFRyLTFXOVdjNmtPel9zdU5oVXM0Z1FmWldxelVxaWtmRUx1VmZRTFJlZkhBNHZ2ZXdiVzZ5ZmFiaHFITUZ3TmpudmFYOVk5N0VoM3NtU0oxYm9ManBCX1U5ZXItc1loUmQwZ0JZd3g0TUM0RnRMS3A0TEZxYXc5WW4yQWtDYlBHSzBGOXVRRnpHNm5n?oc=5
+- **Source:** The Fishing Daily
+- **Published:** 2026-12-17T12:32:10+00:00
+
+## Genre Keyword: Pop Musical (Iceland) - Box Office Mojo
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFlNTmdNb0ZJeFkxVk1YQ1RmaTc2QURZTl9DUVVaSDJSMFU2UV9GRzA3NmJuMTlpVzVfOHAxdUNsN0JuMU1Wa19pOHB4cGVROW15RXBDMzBfaWNWLTZBRFNJQ0pjUzNuVFdyd2pWQWY0aTNWeDZIV1RBRkpNTXJHV3pyd2E?oc=5
+- **Source:** Box Office Mojo
+- **Published:** 2026-12-17T12:10:31+00:00
+
+## Iceland Foods opens first full-capability store in China - The Grocer
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOb3hlNjJlU091bTlrM0ZweHNsVzhBbUY1bWc0YlhwZU10RGRKeUVZWUtzT3k2OGszOWk0bVNjMGF0SDhqVFlvQm5uMXZ3bXROREZudllrcEE2TGlNMWdHbWxjSXUwSTlQdmRuTi14dXpGQkdMNHZXSTMxX01OSTJpUXpLWjRnOGZzcEZ6bE5nYTRZMjBXdW1RYWUwbTFfdkpEVHBKMVVUYw?oc=5
+- **Source:** The Grocer
+- **Published:** 2026-12-17T12:08:11+00:00
+
+## Discover the film locations for Supergirl (2026), around the Cairngorms in the Scottish Highlands and in Iceland. - The Worldwide Guide To Movie Locations
+
+- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1USUEwakZRMEFZQ09IMEw1eFVfdVBtRUhDZ3dJaWhlNlUtelFfQ1B4OXN2UVhTY0V5SzJpSmNJNXB3UFVlZE1UZ3hwVmJ5ZVk3bzRkVXE3aWxkREhEQVpHWVdvMFV0Zw?oc=5
+- **Source:** The Worldwide Guide To Movie Locations
+- **Published:** 2026-12-17T11:49:12+00:00
+
+## Iceland weighs permanent whale hunt ban in 2027 legislative review - Undercurrent News
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOTDFuUlpURW1tTm9tQl8zSFl1RE4yUEZXeXdXRm53Nm5rT2NPR3g5QW96QXpoNXZlT0RTS0k2aHU0eDNzTHNZX29QZk4zVTEtUUhVam9TcVpIdk1Da2xfREdsT2RRQVhYckdLaTQyZ01zTHN3TE5VbEZkVk9SX0pSTHVhRHNRWGhQV3BmOC0yVmdkT20wTHpIelBqdGw1ampkUk5USm9jTUdPUkVaeDRTdw?oc=5
+- **Source:** Undercurrent News
+- **Published:** 2026-12-17T11:33:00+00:00
+
+## Two killed and one seriously injured in road accident south of Blönduós - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlgzWHRTcjdDam9vanQ5MnkxQl9OZzRwOElPaVhxX1FuQ0lWcE9vTGlLdE10LW5vYjJoQ3MtenZZNW9FVWVlUEw4WUdxQlJOZHlRcWY4bGNOLTc3TGJvRkozVktyTHdTVHRTeXp3SWs4Z1MwRFg4eG1HenVaRVBudGt0Tnd4THllZlppS0trNzhxeWl4cmZCUld3WWdfV1F6T2hlcDdR?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-17T11:08:00+00:00
 
 ## News - Icelanders remain opposed to sea cages as support for land-based salmon farming rises - Fish Farmer
 
@@ -153,153 +303,3 @@ _Last updated: 2026-12-17T10:48:23.949915+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGFtMlQ3Q3c1dGdfNE8wc1pobXdsNUFlWmdWUmhPNUNlaFV6V1pQQnVZbTNOVkxGYWtVelg0NHVsR0JkSVloX3FBMWFFaGtyMU5ZR0t1NlVlR3N1TXRLMENJU1huWmwwMlpCZ3dDZUtCaE93ZmxlUy1tRDd3bklaUGpRcDBWS3hLLXF0MnRPRm1mU19jNXlNQ0JlZm44VmoweHZWb1lSSDdVYmFqV1NKUkxJa2k2a2tPVHVJdA?oc=5
 - **Source:** Volcano Discovery
 - **Published:** 2026-12-16T16:24:26+00:00
-
-## Pictures of the Westfjords of Iceland - Guide to Iceland
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNZEt4YnlVRi1DRnFvT0JIaUdBUEwxeVdkUXotZVRRMGV2RWVqRWQwN0VGYUcxd05ReDNyV0s2bkVMWDJLWnYwNGJYX1VKbjBhZTh0a3puMG1fM0xwMThXaGRQdEZCNmhybVVnTTlJdjAtTnNDaU10OU9fUlFqMDBwaG1EdF9PZ1lUSmZxY0VHZW95UHY5ZElGSWNReEF5Z0JrVEhoLTNQNA?oc=5
-- **Source:** Guide to Iceland
-- **Published:** 2026-12-16T16:16:16+00:00
-
-## Greenland Mines (NASDAQ: GRML) Signs Letter of Intent With HS Orka to Evaluate Renewable Energy for Mineral Processing in Iceland - TipRanks
-
-- **URL:** https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUmYyUWhBaUtGZktPVERjNUFlLWpiZXZaTFAzLW1jS3BlYU9Qeldvc0FDOEtwUTJoSm9xbDgwQ05NclJzY0hibmhHRExJbmVJNU1mWFZqS0E1WmsyaWlDWi1qV0RRNmdVWWxvUW9mdDdjTGpmWWRQSzFtc3pPYWZLMm84YVZjaUh2aXkyMWVUY1F5Q1VlUWJxa0FLblQ0TDVFdXVrQk1Sc3RfcEZiTWpteTlGeF9iSzdQM0xiSVNaUkdVNjY0ZmFUcU1kYkpJRjlQYldKcWp3NVM2dnlCeDdyV3kzUTV0aURmZ3pzZGltLXNIQmYwUHRrcw?oc=5
-- **Source:** TipRanks
-- **Published:** 2026-12-16T15:50:17+00:00
-
-## Uncertainty phase declared over slope movements in Svínafellsheiði - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHpOTExHNGFHVVl2STZ6TlV1YXFkd2VXWGQwaHA5eldnVDNhN2lhcTEyc09RZjU5aG9NTXB0S0xaUm5ra09vbThZbG9qa2x1cGxITzVqNnlfWHBxbm1fUXAxQVdWX2hnSmFqTGdhY2d0c05FajBMeE9IMUUwQkItRV9zZ1AzY0NsWlN6REhBRWhpajFIWHl3OWc5VldVN1pJeVJFM2dkWFFfY19xTEEtQnBRb3hUXzA?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-16T15:00:00+00:00
-
-## Visitors Warned to Stay Off Svínafellsjökull as New Cracks Appear - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNaENKaVVxaHNOaWVqaGc1WHdiZUVSS0ZFbGpvd19vYnIxTEhjdE1zR2l2Z2p3UFMxemE1UEtWcTZoVWRZMmZPOFBXVFJrcUE5a2Ztd1dBcHRhcXAzUGozV3Z0X2x6MWJRZDZkZjBFbEpZNGFLZTgxMUFETHBFbTR6aTFWeDc1RHNmdjkxdw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-16T14:08:06+00:00
-
-## "The Grinch" Owes the Blue Lagoon a Billion Krónur - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxOWk9fUDFaeE5jMEpSTVliSkF6TXBaVG5jeFRZQm9KMk5KemgwWE1JVmJHT3I4M29DTDBqRXBSekxfS1Zqemh6UERRYnBXMW5zR1Y3VXhsWFRZQU4yVlg5NFZkcE4zazRsZ3ZWSTZkZXF3SE82YllPRGpFMXUzVFFQcjdZLWxNQQ?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-16T13:46:54+00:00
-
-## Welcomes postponement of infrastructure levy - RÚV.is
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOM21Uem1hN2xUUjA4VFpjS3d4YWd6ekg5RF9TdmZSQ3pZWnd5cXl2OXZ0TG85bHRYek5fejJvM2UzUkVMR0N1YlhiakdyU2Q4bnBSTy1UY2FWZWxVd1RRdXVhZ2VnOHpkbC01UlFXZ240dER6VTI1LWp5UlZWcTVkZnoyYVdGeE5fc2ZnRldLY1RwSms?oc=5
-- **Source:** RÚV.is
-- **Published:** 2026-12-16T13:18:00+00:00
-
-## Unemployment in Iceland at its highest since 2014 - Nordic Labour Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDM5ZjBiS2oteTR3NU9zczVrUG9CMFQtOVBJN1doLUVoRGxrcHlBN3c0ZzV4LTJSVUZNdkJWQVhlV3ZaYXZBaFp1ZUxCOHVzVVZ6SXBUbWlBQ0xPVENMdklsdVVLTXNpVko0N0E3akx0X1BkZy1VYTR5dTlZM3FTMEFvYXVaaHp4Umh1eUtvMA?oc=5
-- **Source:** Nordic Labour Journal
-- **Published:** 2026-12-16T13:11:09+00:00
-
-## Icelandic Basalt Finds a New Voice - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTFA1dXh6QmQ4SDV2YW9VNXdZRjZzWWhsTUNLc1c3eFNLUWVGd212Z2RIV0Q1RHVTZ3lKMGRSOXQteWp1NEtwRjJQS1EyWWxBR1NjYWIxbTJSREJBZHh5M3FWcDNoSmlBNGdnTTM0a3BUa3BVYXBvbG9mRml3?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-16T13:00:35+00:00
-
-## Unruly Icelandic Air passenger taped to seat during flight - Vancouver Sun
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHlLbUFlMk10Z3pNYXp3WE1PelJSdWUzUldfc1RlNGxxRzRvUlpxaHI0TXlfQzV2RGZEekNjQ3ZJc2RPVGo4RU1MRmlyZzNPRlRxVmpVRzU0dUo0T1VIZWNGSFVQR3pvdDZqZE1BWlhRdVdNOHVSM0N1Q0stTXJZRzIwMmUtUndZTGRiOGRZdVptREFmc2hDMUFlZlpiaFRI?oc=5
-- **Source:** Vancouver Sun
-- **Published:** 2026-12-16T12:42:56+00:00
-
-## Critical Oracle security flaw threatens Icelandic infrastructure - mbl.is
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPckNjU0tTSElnbnVuaTV5c0t0Z0lBZWw1MWE2ZjVLRGpuQVlnS0NHRl9GUkFDaUQ0SFo4dWNNejJzNUVxOFd3Z2tybzVFLWVoSnNsR3o1SUhYUUQtbHdpUl9uTGtPakhGaVAxbTBkM1JVRmplT19TaUxBSnpLUHVnZzhIMTBkb1k2VGV3YWdWRkRHbWZvcnRLQlB0MA?oc=5
-- **Source:** mbl.is
-- **Published:** 2026-12-16T12:42:00+00:00
-
-## Pictures of North Iceland - Guide to Iceland
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQcGVqNmVsS0ZHanBOd1VzeGE0VXhIZDUzVW1BS1UtMjd2REJ4X0tBamJjNjVReGg1V1dpRFU1eFFjZkdEcV9PTG5fZlV2WU1JX1gyaHRtYzdwdC1QbWxqaGYzVGJuWEdBSjBTcGw3TG43QTdyR2JNa0NucGZuRFdmNGZaS1Bsc1JNWkZIRDhyWllDdzBKTEZ5c1g2ZGtnYmdySVVEQkRFUllTb2wxaWxHMXRyZTh5Zw?oc=5
-- **Source:** Guide to Iceland
-- **Published:** 2026-12-16T12:38:29+00:00
-
-## Reykjavik’s Lilja Pétursdóttir represents Iceland at Miss Earth 2026 in Ermita, Manila - CONAN Daily
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE4zZHBGN0tlcFIzZURNSXJtZnZtenlGSUlHZUptX3RCejVJWDR2bHFRdkZJSkVNTkE4dGY4a1psS3hSLWRsd0Itd0o0dHBlV1N0ZUl0ZzVVbEZfXzhJRHRwLXZvV3BNcHJ2R1l3V3l6cTQ?oc=5
-- **Source:** CONAN Daily
-- **Published:** 2026-12-16T12:34:00+00:00
-
-## Jökulsárlón - Veðurstofa Íslands
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUzNENjZ5Nl9oQ3F4S09KaS03dFJ5N2ZQX0JhMGplczdhbzFOb1hNdWE0ZTlmWk9uV0M0Ri0yYmZVbFNmVnpXWmlJLVZHUmNVLVE?oc=5
-- **Source:** Veðurstofa Íslands
-- **Published:** 2026-12-16T12:02:02+00:00
-
-## Why this Arctic island nation is now a hot spot for Chinese tourists - CTV News
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxOZW93andXbHhqZWUtX2puZzNFVXUtVV9CMEpKYWxIemh4ZTdLcnRrSFhFNTB4d0FDbGVtY2NjYnpjX0xDQWZWbGRTY3FHWkFjb2l6QUFQVW1nbUs3SjNFS00wQnRFbWEycVY3RGNrVXpQSTFHYmVnd3lZQzRqekY5U0JQWTZybUxTa2lUWklGeHBwSWRvQWZndnBlalppZEdhY0hXRF9tMElMa0ZPczJV?oc=5
-- **Source:** CTV News
-- **Published:** 2026-12-16T11:49:54+00:00
-
-## Genre Keyword: Mockumentary (Iceland) - Box Office Mojo
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVpYYkk3eWdPRzU5NEx3bzBPZ1pnTnZZN1FCQTVCdTFiSVZGblFheWtvS1NlM25ZOUQ2MXJKeE9BRnRpbjR1U2YxUVdLV3l2amJGUTVXM0t0RVliUm8xRUVxZmdkQUs5djZkX2lTckdMdFpzdUJCYnd2d0RJTHRhd0VpUno?oc=5
-- **Source:** Box Office Mojo
-- **Published:** 2026-12-16T11:30:45+00:00
-
-## Christmas takes flight as Icelandair brings Iceland’s mischievous Yule Cat to the skies - Mathrubhumi English
-
-- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxPakpCZk9DRzBOelRwQW9aUHRfQ3BHdzJqcXN4SzFWa1o0VXVWTENlMk5OOXY5VkJ1a2ViaHo1bzJQYXdUU2N6djRjTjFOSlFRR0pJdkNGdWtrVVVHajlPQUdOcWhlUTQ1V3pyMHlmeWNxemxCMzFrQ0c3QUhHSG9Cd21vSndfNTJvSzBUYWRpMkF4S2U2R2I5akJfdmQwNnJOSTZhekNBRmxJNUhIc3ZSdEpUSjI0UDVwZ3lMMEl3R0tYZDR5RjltZWFULUZpOUpSdlhvNC0ySWU2ZWRVeGfSAeMBQVVfeXFMTktCa2tiUXhWUi1kYmZpSW9zVmtVVmUzMFhJWWI5Z05rZDhRN3FmVXhvWDczanpfekxMMVo5SEZMcjFIWmVBblpEc0QxOGRydExPNl9Sc3Jta0hzZ2JoQjM0U2JiUm9OR29MbWRlUF9zSHI5Q2ZXVkIzZk1NRGpjTXVSU29jVzNQQ0ZtU3dVMlpBZ3VwWFg5UlVpSnZweHIyTmEyWnRxbzJmQXVsdVFiOFVYNzZBb0E1WWtKUnZUcndiUWZhZVFKNlRjTTFNeTQ4clhncl85MzdmOGVkdU5odzJJZW8?oc=5
-- **Source:** Mathrubhumi English
-- **Published:** 2026-12-16T11:23:57+00:00
-
-## Iceland reaffirms its commitment to reparative justice through a voluntary contribution to the Trust Fund for Victims - | International Criminal Court
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxNbXF5S1E1LUNha2R1TzBwSmdPV1ZNNE1KaHhtRFBOUkFRRkVNYnBQRmF4Mjdxd0Z0UmVYaXZIQmlBUloxNEY5RG15NlNwdUV2TW9KLTZRM2NJZlh6RlBUVWJPU2pwaXZWUXNvWmNEeWxMVjBVUHZnRVdZaExjMnhUbzBmUEZZbEliMWttUVFhMGM4ZHFCTTVSdk1LdU9aMDgtak1DbGQyZHVjcnZfb1oxLTcwZWJDRUJPZmE0YjBudw?oc=5
-- **Source:** | International Criminal Court
-- **Published:** 2026-12-16T11:18:14+00:00
-
-## Want to See the Northern Lights Up Close? It Starts With an Airbnb in Iceland - Vogue
-
-- **URL:** https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vRFhHdGRhTUlLdXVYTkxRQTd4Qnl1dVNpajgzMFYyZFZ0ZW54N3hBUHpTTC03d1BmcXVoOFZ6cFowWWNROGlyYk1SUVJiY25zVm1ZVV9WekpRWHZG?oc=5
-- **Source:** Vogue
-- **Published:** 2026-12-16T11:00:00+00:00
-
-## Genelec brings poetic touch to Icelandic hospitality - LSi Online
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQUU04SENzMUd5cnRQVm5HcEIxSktQdllfQVlPd0RZdnJ3ekdMNUw0V1JyREd6WkhocjBfaUZwRVo3bjFjcW1QQkNDTkJqTFltU1VkU0VxUk5vemgwRU50S2JidmRJZF81alNZeXlBUFBVeEZmUUotU01VelBFSmxxYzFFQVg1bkRzdnk1cA?oc=5
-- **Source:** LSi Online
-- **Published:** 2026-12-16T10:48:28+00:00
-
-## Parliamentary session adjourned shortly before 3 am - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTVdBdi1UV1hqaVRCUWQ1SG9xNWRLU19MVjBtZnFMbjdLTWZSZkhZNk9ITnJaZmprSXpuZkZDSG1KUkZFUFhyWHdRZXpKYk5uYnVoSXROdUtRSkxYb1BxMFM0a2x6dFZGeU9PS3J1VzFJZWVyNFhnNGhCbFVOcmh5SFcxTEZSb3g3SkpuMGc0amhNcjU5TE1lQUU4d2pPaTNRMXRCdGhhQm1IeWk5RTRBeGxZTDVfZGFHZ1FV?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-16T10:37:00+00:00
-
-## The Icelandic tradition of books for Christmas - The Journal of the San Juan Islands
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2x5TlZhemRJa0F5R29Sek9KRi1JZXhNQnRkbE1ZUVNxOUVvVGVDR1BZZFBKU0Rlb0xZeC1NVUVsTkRRNUVUaHc2RkZjc1dTNEVqcW1NWjZQUnlyRFJuS29mVDZ2RWhfdGduNDJPMWtTMWRYU3RtS043dFFxZlQxZ0xvTkhLZnIzdHA1ZHBzWGdFZWs?oc=5
-- **Source:** The Journal of the San Juan Islands
-- **Published:** 2026-12-16T09:33:43+00:00
-
-## The Yule Lads: Iceland's 13 mischievous Christmas visitors - Sky HISTORY TV channel
-
-- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTE5MLTlpdFVLc1VpVy1faG9ic0Z2ZFJXVDhKa1dZaktwa1B5dTNGZ25TR0lvOGk3TnhuSF9tRy1TczFxMUk4cDgwMnRnVHF3cFA5bVN3aFlzSmtpeE16MmtXU01lV3VTR1VyZ1dyeEd0cw?oc=5
-- **Source:** Sky HISTORY TV channel
-- **Published:** 2026-12-16T09:16:28+00:00
-
-## Iceland in winter by CCH - ePHOTOzine
-
-- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTE9DWFpZbEdUYURGYjF0UC0tMmlCaXdvOXV1TzhkNS15YnpHUGxYb19YMUFENVNJWlZEcmRsT3liNmZFek0zM2o4QTM4aktEcEtWN2xrZVdxdEM2c0s4TE5teDFmSGJSTzZOTDF3?oc=5
-- **Source:** ePHOTOzine
-- **Published:** 2026-12-16T08:51:23+00:00
-
-## What Iceland’s embrace of geothermal energy can teach the US - Canary Media
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVhIeEtsTE4tY29zaXFtYnpRVHBsdEpOM0F2dkhiMU5Wc0xCaVpUTGVBS1A3M1JmUktaM2hiYlYxRk41bFlyZkNUaE0tMXdHYjRKOVBnakVLVE9UNXBOSldPcnFqc0loVlRlSEtNajRURC1xbmJvVWdIOEpnU25HSWNZUTBLand6?oc=5
-- **Source:** Canary Media
-- **Published:** 2026-12-16T08:30:00+00:00
-
-## Minor mag. 1.4 earthquake - 5.3 km WSW of Hekla on Wednesday, Dec 16, 2026, at 12:26 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaFBXaktEdFpkNThDMWtkeFNveUl3MTVudVlXWENBcS1sNS1NMUpRbzB0MnA0cUctNzhsZ2ItOFc1cXR3QWU5X2FjYUdjcEJsMk1pXzNpSXJDZ0JTZ0I3R3JhT1NFTUpEWHM2RmhTcDNXV2VfajlwUVBIRHhPNHp0NEJJRklVbzBsVlhIeGMzaTAyVDlvVzAxd3hmdTJJa1JmOVNVWEdSdDE4SkxrWkFBMnEwUUVRQ0lW?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-16T07:51:47+00:00

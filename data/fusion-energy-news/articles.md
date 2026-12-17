@@ -1,8 +1,152 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-17T10:48:24.422663+00:00 · 50 articles_
+_Last updated: 2026-12-17T17:43:37.348090+00:00 · 50 articles_
 
 ---
+
+## HH70 Reactor Sets a New Nuclear Fusion Record - KarloBag.eu
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXU5SDNOWTg3UkM1VUxKSnY1VjFrVnJEYnBLcmRnRkc3NmlmYW40UXJ1bWVnQXNJT0xQZEJDZUZUX1V5OXoybkZTdVJrVDdlNnd2RWFUUEdxMmhqUmNoRjg2cWV3LUtJYWg0M3lPR1gzOFFRRGdIN0F6aDdvZ2VnSl9QWmlFcktZdzBOTW1ZXzZhWFd5ek41cm9pRk5PYXZkcVRDZXN5NjctT3E1OFg2QkowYzQyUkhVWGlEMXdR?oc=5
+- **Source:** KarloBag.eu
+- **Published:** 2026-12-17T17:18:58+00:00
+
+## Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours - Live Science
+
+- **URL:** https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5
+- **Source:** Live Science
+- **Published:** 2026-12-17T17:07:04+00:00
+
+## Colorado utility studies a 400 MW laser fusion plant at its coal site - MLQ.ai
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOTDFxcE1rSmMyYS1rSnBqZ2o0OUlmempvMUZiRjBKX2xVXzZmRlJ1ZUdITEQtc0VvZlZ2SnBCMXVaQjNvajdMM0F5X2l2QjFXLXh5NkhmNWcyTXJoZlRtaTMzcm9rWnJPRlRSdXZRUGplOGRsT3RSSFNSYTJZellUSl95VUlXeHc2QjBRbUt1UWVUV2Vk?oc=5
+- **Source:** MLQ.ai
+- **Published:** 2026-12-17T16:54:27+00:00
+
+## Trump Media Takes Control of Nuclear Fusion Company TAE Technologies - gadget.qoo10.co.id
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNdG9rdzZjU1NwNEl6ZFdTZDlfMHlqX2o1Q0ZQR29tM3FTdnVjeHM2amtIQkNIOXpUZGRkZExNX21oTHVreS1TVjczTi0zNFBWT0dhemlrZkpEcVRfbThjM2NTek8yblJwdGEtenU2SUJNamJudnZFSi1LcThRWkxPUlVIU2Q?oc=5
+- **Source:** gadget.qoo10.co.id
+- **Published:** 2026-12-17T16:27:34+00:00
+
+## Trump Media Acquires Nuclear Fusion Company Co Founded by Harry Hamlin - BeritaJejaring.co.id
+
+- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTFBnZHN4S1RGeEc5bER2elNrdkZQN3UxU2tvN3lCbjRPMUJzZ0VOWXVBdDFXVGp4aDZXak9scFpXdW5FYVRPcC1TSTVSQ2V5d1E1TGRTWC1iNkFmRGc5X1o2enJvNndBNnRtRllJSFlBSHRiR1JrVC16OGJpbm0?oc=5
+- **Source:** BeritaJejaring.co.id
+- **Published:** 2026-12-17T16:26:21+00:00
+
+## Trump Media Acquires Nuclear Fusion Company TAE Technologies - cwibc.co.id
+
+- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE01ZFRnM1d4amlxcWRLM0RJSFFTOVpsTy0xX0xRbk15N2o2TTMwOVpPdGtFZDdaQXB0eFZDTGE0cWp3RS1aVFFiakFYRUlmbEVrQXBrLXdhWGdJTjVMZjRrUFBqbzFmYy1GREJFdlV2UUw?oc=5
+- **Source:** cwibc.co.id
+- **Published:** 2026-12-17T16:26:18+00:00
+
+## Two UW-Madison Spinoffs Help Fuel Wisconsin’s Fusion Ambitions - Urban Milwaukee
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQbHhZSFMzSzA5S0EyNUdHSWZmZVhRcl9Ydl9WaWdYQ29wNTEwOUt3YUsyZXBwRzlfaERacm9SQXI5aEQwd1dQSFZpaklVYjJDaFhiOXJyOWROWC1yOEEwdFJhVGNjaGxVbDhWTkRETk5MYVk2akpZTnZ1YjR4SEVhNHdjN3ZzSlg0UEp5WkQzdTBCR2FKMmNrWXhkRFpXVUt6ZFE?oc=5
+- **Source:** Urban Milwaukee
+- **Published:** 2026-12-17T16:12:00+00:00
+
+## Exclusive: Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer - TechCrunch
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVZ4SVBNV25qRXJQWWx6aENfWG9qMVYycjF4eGFqNlBCSUZ0Y3NKSWNnem5rbHIzSEp6YUxrcDJOVHg5M1AyNWhWdHNNWmk3cmtIaEo5TnlQRGRFSm1DaHJDQm5CV01aSUZnOThyMjh4Sk1HUFRNSVd6U3dpZU9KSmRJQUw3R0hZNC12OE9tSTZkQkZfbUFwUlhjYWVTSDg5T3ctRzByMTVJNm05M2JGRDZsX0ZrbWNEN2xrODY1N3ZNZ2k0bUE?oc=5
+- **Source:** TechCrunch
+- **Published:** 2026-12-17T16:00:00+00:00
+
+## How energy companies are reinventing power for AI demand – BofA Global Research - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeVI5WEdCUmdKV2lyUUhpcDV6UEY0ei1nWV9SNkRLVFVnQUgzRmQxRVF6YTZ5RXRBcTB1RVd5V1k5YkhaOGdmQ2hNZU42QlhkYkJlVmZmSjVTQUo1VWtRQmNTamNDLTZZWm1pNDlHNlJlSUNJMkw1UWhTTTF4V3I3RHBVck9BMXVCX1hjTy1SYTJCRlZJc0xXRjh1YkZ6UmtBUEZLb1JSSVJHaVpZTFozeGh6NG1aYzM3WkZDZG1yLUFoZ01IUDJOajBvZkk0WmJiUHlmVnVUSQ?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-17T15:57:09+00:00
+
+## US coal site eyes for laser nuclear fusion plant to power over 350,000 customers 24/7 - Yahoo Tech
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUt1aFRaeE9HWjFVQmNiSkdFUmFnUWxsZjBVZE5meV82eElCb1pTVlBGVjdUTVB6bnFKaC1fb2daQng5SnBoNVFMNThJbEFkYUZOX0xHZFlCa2w0UVZtMnd3X2pTSXNYR2dQN1FZeWpNdmVlX2d5d0lkMTN5ekRuVGZ3dTlDMk9S?oc=5
+- **Source:** Yahoo Tech
+- **Published:** 2026-12-17T15:55:22+00:00
+
+## Tesla’s Energy Business Could Become a Much Bigger Part of Its Valuation - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnNnamM4Wmp2Y2IxYzBWN0ZTVkZicTIzdDIwZWFqckVCeGs3STlnZDlPbVcwTlY4dFhJT3BLZWhmWkdpbUd2VkZOQzFfV2F5VXBFWDZIenBBQ201a2U4dHNoZVdmd3dvZEVQWXNISFhjZnJ4dG5IWEhhblhPcW9SQ285SElOQVdwbi1QTHdMYjNsV2NTXzVoNXY5ZjBnZlN3MjRkNFJqSTlqWTFaOUc3UkwxYzNfUQ?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-17T15:47:00+00:00
+
+## Trump Media Considers Spinning Off Truth Social After $6B Nuclear Fusion Merger - CoinCodex
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPUzBrdG5icFk5bHRfcURBVnZjUm9TUVFBRHRGSlpucHZkVW1pUUdGNENTRkNCRWs1cHBpQWZZWURPZm5xVjVTWHpHWUJXdFhjbm5HcGtzS01JZDRtUmFCZmF6LXlPbHVUcm90YVY3bDFWcWV4UVhhWkMzRkFoZmpPYzBnUmVTQ3M3YzNkUXhpNldRRFJ3UHRmV1hDTV95YlpZYk12cjRIUGtwOWFqMW5YeDZyTjBZZw?oc=5
+- **Source:** CoinCodex
+- **Published:** 2026-12-17T15:38:00+00:00
+
+## Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise - POWER Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjRFWmx2eV9PbmR5ZDNHelY3Y2VtV1FwY1BBcV9Wd3hXdnpFSlRiVzlSVmI1WUlURTRYQVhYX29qMDJNT25iZFc1c3pPVzRMdkpfWVpQTjRaUjZNaS0zQUxpRERJV2JjUWY4SnoydXprNDkzZVFiOFpfWWF1Q3Q1TW90bXc0QnlsZVJESDRLWlpkeldMekJCM25USi0wRjQ?oc=5
+- **Source:** POWER Magazine
+- **Published:** 2026-12-17T15:26:42+00:00
+
+## HTOO: Fusion Fuel appoints Scott Reeves as independent director - Quantisnow
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3gwQXY0QkNWT1RITno5Mkt6MU10UTdsWHdhVWpyWHZGd3E3SjN5MzRpTnlqYUFfQnlTc1ZSRnJtZDliejZCVUtUbC1XekJFQWRfVHd6azN5aXpOcHdRcTdzVWtrM1dTdTk1c2xGR2pCUXlqUDRoS3hIdEFQWEdnTFU0NERuWElFajJjbFFtWQ?oc=5
+- **Source:** Quantisnow
+- **Published:** 2026-12-17T15:19:33+00:00
+
+## Fusion Fuel Green Appoints Scott Reeves as Director | HTOO SEC Filing - Form 6-K - StockTitan
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNTY0TWdOM3A4Yy10amxKZmZsZGRycmhwanRhMkpYRTFuRU9mM2pEVWc5VmRrWnJ6SXU1a0pVS2NiNWVKTkVDOTV5N0M0bUgyZU4wd01kcTMwTkZaMVpZd2hLenZ3N3ZFUnNLcHBlbFNhSDBYWUxsM2o4bGdIUGZ6c3BUN3dOZUlpeTNhbm03Q2tkYV95SV9YQUZtSmFSQ0I5clI0cHpFZ21xbGo0VDhQaWN0bV9ncnll?oc=5
+- **Source:** StockTitan
+- **Published:** 2026-12-17T15:10:06+00:00
+
+## Xcimer, PRPA explore developing commercial laser-fusion power plant - BizWest
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPQndBRTFnYzdTYW1HYjRnWm9uZ3NJdWxRSFQ0dDhNVFZST3Q4ckFRelktVWpRS1N6QmtQblpRUlVycTFhMU1FS1VlcnRxS0pMMmFONVhSbFpmajdLT2FuLTZOTllfQURlUGs2aV83c0xpV2lodU5aZGswdFVSbGt0dF9jZGFiYU9vNEZaQ09DQ2JwdVhjbERWeW9UOWItTkk?oc=5
+- **Source:** BizWest
+- **Published:** 2026-12-17T15:09:31+00:00
+
+## Exclusive: Crux raises $100M Series C to help finance energy for the AI buildout - TechCrunch
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOa25hbXUzZFY1bEhBVjlOSDhVVmVqS09YU3pCT2ZTSV80RkVPQ09XaFVjNWlmUF9uYWJOSEw4Yzg3OGhkN2lFdFI3bXktcHBudXZlbmszRENwelAzazhKNmQ4NmxKcDd2X2ZZRU5Jc1h1WXBmY1pCQU9MVHQySXlYdWdrUVpfd0FlWTMtNi1wTjZvM2ZPOTE0alY3OFoxT2FZeWV6bnR3?oc=5
+- **Source:** TechCrunch
+- **Published:** 2026-12-17T15:00:00+00:00
+
+## Fusion Fuel adds securities attorney Scott Reeves to its board - StreetInsider
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkh2NXl2LUVSeEx5d1dCcFR2ODlRMk5OR1A0STJZMk5SeS1ubmdJbXBuQjJvNUJ6R0I2Y0JMZDZyYXRNOEVrLWJ1QlZoUXFQUUhLcVotRXBPUUdaSG9ycUdVMjAyLXpKaDF0SWhhTXZDNEhER1pQRFhxUmdvNTlrOUtPcEQwdFVtVHFoOWtXS0dpaThDQ3l6OU5zUHZpQU81QVlzeHRodzdlUmJtU1dGbGtLZjZxVVZic0lOZA?oc=5
+- **Source:** StreetInsider
+- **Published:** 2026-12-17T14:04:23+00:00
+
+## Fusion Fuel Strengthens Board with Appointment of Veteran M&A and Securities Attorney Scott Reeves - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxOZmNseHlnMHdLMUcxYjNfNjIwTC1iR0JfWGpTQUVsRHRHdUU1WHV4RmpnV3VWZnFEcmRjTnR3cnJ1dTFjTmFuaE0zVlg3MGtES2ZzN09WTVJCVkhpNzlWeG01UEhkX2M0bHowTmJCeHZBOGQybGx4T01LTGp5SXFuaE1obzV6SG9VZmlvNXplX0IwY2psYlRYSFh6RmpKWms?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-17T14:02:00+00:00
+
+## Fusion Fuel Green PLC (HTOO) Appoints Scott Reeves to Its Board - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaVNQSVZMdmc4Z1M3OTVHM1l0amFCcnRrendfdGdaTGlYTHJyUUhIT05PTUxKTW0xeXA5cDVUbmJlU3R5cUlwRXlrR0VYVU0yTWN5UEZDR19NWng5WDE1cFRLQnk1aDBPaWVWQmVDTW1TNlU3OWVCMDREckxhUjA4QklsVk85b2ZlckxrTHhPNWg5MGRMV0FzejdCNXo4S1Nsd0dmQ19mNkoyZ0QyMURmbnlKQzdtRmdDOUpVbFk5VnE?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-17T14:02:00+00:00
+
+## Shine rakes in $310M to fuel fusion technology for radiopharmaceutical isotopes and more - Fierce Pharma
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQREdMc2Y2NjlrTE11aGJ6cDdmMlhHWGdZOVBrNUI0OFVpNUxDWTloNnB5Y01sR1l5Y3NSOWxyMEsxX0JCa2piNDhKMklqRTdfMEhseXBhOVlDblhaaEw0Mjh5cl9XcWFOTmRMZXJaY2xFeFlpUlpsd1dSbXNnOTgwUGpPMndFbklwT3Zr?oc=5
+- **Source:** Fierce Pharma
+- **Published:** 2026-12-17T13:15:33+00:00
+
+## Oscar Mayer plant begins new chapter as launchpad for nuclear fusion - La Crosse Tribune
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkNSazZZX0txSTZHdXZGUVpkM095ckNUcHZPUmN6MVphTEJSTjZOcWV4OGVRS0d1eTg5RVk4MHIwaU15RGM4b0F0Vms4eFBLUjY1cTdLSzBVYV8tUE44VjZOVTFfOUhvT0pZMFNjcnBlRWpLNUlCNm5iR3ZGbWhwVEk2UmRMVnE0LXNBMXg1SlZ3M2VXS0JsaHJGdUFtdWJlanczVzBXcVlSaEU?oc=5
+- **Source:** La Crosse Tribune
+- **Published:** 2026-12-17T11:50:00+00:00
+
+## Trump Media closes TAE Technologies deal, names two co-CEOs - MLQ.ai
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFdrdzhqZE9MblltZWl1dm02X1V3RmJrZUtaMTVOem0xUV9aWVV0N0UzMzFlQXhoWEY2TDYyeTBnQTAwTXVibmtQY2VHbnBHNXBLcnd4Rzh3ekRERFJMdC1OaTFmVWtDRFU5U2R0T0Q5VU1GdTBrTDNrQmUxa2V0MmJfOUZybGNnc1RsSTBmcF8xUGN6V3BBcDVpbHg3dnh3TXNJOThkTzAxQQ?oc=5
+- **Source:** MLQ.ai
+- **Published:** 2026-12-17T11:29:51+00:00
+
+## Wisconsin leaders hope to make the state a hub for the fusion energy industry - WPR
+
+- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTFBPbGNVN2VsNHZtQ1ZYNEU4TUlZSUhBaW54dzR1NDUwbFVaM1J1bzZ0RUlYUWUtVlFENElSdzkxZlJyQ1JxNTE1eENSZzNiUHZvaFZEMG83VTJRSHJKN2o1QmkwOThkY3ZQSmZwbTdB?oc=5
+- **Source:** WPR
+- **Published:** 2026-12-17T11:00:00+00:00
 
 ## SEEQC and Great Sky Partner on Superconducting Neuromorphic Chips - The Quantum Insider
 
@@ -159,147 +303,3 @@ _Last updated: 2026-12-17T10:48:24.422663+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxOQi1Demd3U0ZoOUxnZzdzN3JOMlBXTHQ5RVNGWmlYRWp3TFc1bzE2NVg5eVR0c0QxbHAyU1ZCbmxkd2VfUkRBbXhRXzlETHI0R0NsY3dCcUFmU0xYTGlGb0VPdUp5NTJicXhaMm02X3lrWE5pcUVRblpRZC1Md1pEckpUZ2ljeUF5TWMzenhvaFJLaFZ0aFFIVGxoY3llRFJ5QlhWTGpLYnp4Y2V4bDRGd3pxd1FIR1ZxY0oyN3Z4YURsQmVIZ3d5R25mUkM?oc=5
 - **Source:** POWER Magazine
 - **Published:** 2026-12-16T20:29:55+00:00
-
-## Harry Hamlin Has Unexpected Connection to Donald Trump’s $6 Billion Deal - LittleThings.com
-
-- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTE1QdnhKMWx0MmpES20wNG5UOGJnMlVTUEgzcUhHLU1Fd2dtWUtkcDJYeEFISVBfZlk4bFMyVGxwdjVCNWN6UU9iN21iSUFZMzdGYUxhaXdlamtRZ1Y2ODRlWXh5bmFLTTFMVk15S3RESXNacjd6cDBz?oc=5
-- **Source:** LittleThings.com
-- **Published:** 2026-12-16T20:28:20+00:00
-
-## Colorado Laser Fusion Nuclear Power Plant Advances Through Xcimer Energy and PRPA Partnership - Construction Review
-
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxQVXZzSzd6U1VtSFdEQWlCaWh0dmkyczU0UlJKM0ZrbkpzZGRlZ0hsVjNORUZsMzZXemNXanRnREJWZ2l2VnJBQWlfQ1VOM2xoMmVueXVDY2Npd3E1cmVXa3BSX18xRXFnY3ktdnhmWEhSYWJsOWQ0ekNEUERfMTJtNkluRkhmc1VkbWdZUXRTSVpfZUROT2pDeE5TcHE5LWI2Wk1CVDJ5cHh6SFBIMDRDampBcUFRYVZweHd5MEkyRkloMkFadHRENUxxUQ?oc=5
-- **Source:** Construction Review
-- **Published:** 2026-12-16T19:30:14+00:00
-
-## NRC publishes report on tritium release at Shine facility - American Nuclear Society
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXJVNVRJS1JCRk5JRkE4OEpHX0hKdjZkSG43Qk1DRVlCcDBVWmFteGcxVjlEZndVdlpJRkdzM3JiVTEwbVpKWGVkcTNiOHNVQ1pEOGVYS29oMlpuZzVTUXphUmNhNkdXSlhBMTZwOWpsTUIzVEU3WGlDeDlEd0VSY2JXM3ZIWEw5RkpnT3ZSOXYyQ2pTOWVjSEtpM0M?oc=5
-- **Source:** American Nuclear Society
-- **Published:** 2026-12-16T19:16:31+00:00
-
-## 2026 impact highlights: The next era of climate progress - Clean Air Task Force
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbU1jWndHRWd5bjJJaU9aT0UxOW80OVRwQXh1YVZZTDlNSzlLOU9pXy1Db3J1M21yMjg1T3hzWXlGeVh5RVBYd1B2SnJWNHU0dVJFcktSNlFQVnBGUnlNYWxIT2VhTTJ2NWRpMENmMkR6dEUzQXJOZkh3NkhkV2RLbFRwc1hyRXVo?oc=5
-- **Source:** Clean Air Task Force
-- **Published:** 2026-12-16T18:29:32+00:00
-
-## METI floats letting NEDO take equity in deep-tech startups and fund fusion - Tokyo Brief
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxORkFiMTlJYnRoWUJJbnJLYVJVNTFCNzAtYThQbWt6MVh4U3gxVzdnbVl2QmRyT2x5NnRsbU9OUmJ4R19McFR5eTMtb0F5eEMzTHAzMXlJU1VMTjV3SzU1VWl2TzZkRFJ1ZTBXMFZhOThpVjZGcnl4QVFDSHhCTURxZWx3?oc=5
-- **Source:** Tokyo Brief
-- **Published:** 2026-12-16T18:20:46+00:00
-
-## $300 Million Raised for Commercial Fusion Energy - Tomorrow's World Today
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNN0JubFdzd3c0Vk8zSGo0NWFrZnM2V211dTB3a2tTZU4wWFB3eC1BVXRmYVRHSDVvaWlEUC13bDZpQWtYNVhyVVNrZ1hEQ2V3RWpLUHBqbGk0VGNaZHhmc3h0Uk93Z2d4Ni0wTzR4VGtZZDRCMHc1SVZJbTdxUmJpWkpkVnRCaUMzSVQtM1Y0UElUYU9aRFE?oc=5
-- **Source:** Tomorrow's World Today
-- **Published:** 2026-12-16T17:07:19+00:00
-
-## LaserNetUS Renewal Expands Capabilities for Discovery Science and Fusion Energy - General Atomics
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxOY0QxM3B6MmphZEhnQXZMZ0ZCWGVoY0ZSNlh5V0k0eWFMR2lDb1NtVnBQMVE4V05DY2FnYUkzbVd2UDJUb2o0M3BnYk5PMndDRUF5S2pPYUM3NFZJb1dkRXJxSU1BbmFXbmRLVVhZQjJ6Q1Q1Yy1wcEF6OXN3cWVjRWROYkNXLXVuSFotN2ZqQnctRzZtTW1xZGllLWFXVjQ?oc=5
-- **Source:** General Atomics
-- **Published:** 2026-12-16T17:04:26+00:00
-
-## PRPA, Xcimer Energy working to bring laser fusion power plant to life - The Coloradoan
-
-- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ25mYnJmcmNZTmw4dzMxbkkzWWhqVERuYjRTTjJHaVFlNmgxZ0JUTDJWdHBQMmVIOUZicHd6SUZPWjgwbkZSRm5xcHNmeTJfRnZqME02OU5INy1MWUc2U3NabFRNVTdvaVh1ODhBWnREWElXUXdMQlVQWnVQN2p2TFdmbmZENkFCSVNnSXN6eFlhRFdiaXVWc3YtN05wLWpVUGNZSExSRGdvUlFVeldYVEZ2VnF3VHVYWUhjRkV2eWs3SzdlUXRjbzljNGF3dw?oc=5
-- **Source:** The Coloradoan
-- **Published:** 2026-12-16T16:37:00+00:00
-
-## US nuclear fusion systems firing 46 trillion reactions per second drive defense, aerospace - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQTHJtODhVaVpYZFJyazBMTXRmaXZUNXZBWFppVlZFZFZ4a2hJcERUQ2pmRmhicGdIQWFqRmdaZUlXakEyZDBLWG5JZXVtUUpyYzFqUlYwMzJyUEF6OElQdW1yUWdkU0VBYndjLTRqWThHUnFKWkZRbHFzMXFRV1JNRVpuQ0lXZW9DR0FMdzRzWXhSdUU?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-16T15:52:19+00:00
-
-## Energy Asset Manager Closes Harbert Power Fund at $1B Hard Cap - POWER Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2xsbGYweW9oOTg2dHpCdERxSjlrWWwtS1Q4cEowZlA3MjhzZS1QWGhfdWQ3MkNMNV9vc3BUNEVpR2dneE9aODktcENJaEluT2FIaFpWbVdlWTFLMTB1REJzc2F6MXNTVjEweWJuU2NBVGhQREczSldUQmdySk9KWGJSZGxCNXA5bm4yU293Rmo?oc=5
-- **Source:** POWER Magazine
-- **Published:** 2026-12-16T15:44:22+00:00
-
-## Shine Fusion Raises $317 Million To Advance Medical Isotope Production - NewsBreak: Local News & Alerts
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPLW9pOWJvcG5xd2xfRjl6WDA2TmVrQUJSWHR3ZXRNTlB6LVhrWVY2Um9vdjN3a0hJTnFVRTFwQkdWRnhOb2doZWl3ZVJiNjAxQU85czR6VTgzakh5eXB1OXFkZmxiVENrWXhyVTJaRlJINmNEbGhoR1RDTG5mbFVFMmpXZUVXMGYxTEZRTUZaVjAxemFMZEZCY3Rsb25tcWw1WkJqNzZRaGdNOXREbVZkTERhV25ZZzhjYTRIZE5QanA4TGFPMkMw?oc=5
-- **Source:** NewsBreak: Local News & Alerts
-- **Published:** 2026-12-16T15:20:25+00:00
-
-## Founder of Janesville fusion company says attitudes toward nuclear projects are shifting - Channel 3000
-
-- **URL:** https://news.google.com/rss/articles/CBMigAJBVV95cUxPQkJhS01iTkVyRHlOMGhwSlAxQS1scUV0V08ycG9EMV9YYzd1SmNkdGdUVXY5Q2ZaZC1MaGJCQWtwYmFoMm5yT2hNVmpBc1R2SmhOSkNzelF1TkpzajlxbzBTbUlyQkMzSzlMZGpZZ3RxdGVOLU5HN3ltSmlISW5wcnZKM2RVWU5LZURPN1ZULUlENzczaHhkOHVocDJTa09RUWpYTzBoWlhVaGhNWXN5RU1TMnhOMjFRaHFWaDJhVGVIYTAwRFl3V0FBbENkS19xRW9tdHA5OGUtSGRqWVpvT2RzWi1ITDdNUEZvbzQ5eE1PMWNqT3RuZm5seG5qZXZS?oc=5
-- **Source:** Channel 3000
-- **Published:** 2026-12-16T15:09:00+00:00
-
-## Truth Social stock sinks to lowest point in history as it undergoes bizarre merger with fusion energy company - MSN
-
-- **URL:** https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlOWdDNGo3UWxfVDRZdjlEMmlDTVBuamhnc2FGMFlQOWRkc2RaN0NPdHJpVGNXRmFYTVBZNVF1aDN2cWRJOC1sSHU4dk9xUjdQZ05meHlWLTdCb2xGVE9oNQ?oc=5
-- **Source:** MSN
-- **Published:** 2026-12-16T14:35:08+00:00
-
-## G20 Nations Disagree on Climate Change and Underscore Green Divide - Bloomberg.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRXZFVkU3djVIUVQ3SC1EWkE0NldlUXFlNFFGWXd3S0t1QnByNG84Uk5hRnN0RVRmSEY2bmJrLTBtVmJ4OExRU0lGbjU5X3d3M3Uyd2N0T1o0SURHYzBjNVpMQ3hCYmVwTWZpdGRwV2FIaFVkaTRfcmZNR2dXUnhGckZRQnM4cHFEZ2g2X0JxN0owbnVKZVprR29FRmJ1LUVtZEh4SFZtSjkybHVwZjZXNEoxRldVcDJ2OWN4X0x4SHI1SUk?oc=5
-- **Source:** Bloomberg.com
-- **Published:** 2026-12-16T14:23:46+00:00
-
-## Fusion Energy Group, Colorado Utility Join to Develop Commercial Nuclear Power Plant - POWER Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNWS16VXNscVNHTko5ZUxXYldnRTRoQVNmdFJOTktqUFNTeHN2U0JBbFk0MmR0YmNMUFNhdUxlYmI5OEdfZnc2REsxYTNXSjNCbGVHSjlYN2djYmpIczdRVUh3WDQ0QjdEckNSQzFzZG1tNEdWQ1RxV3dDUS1BeGFHOWJzd1YzMVBMeXU3MEtKeWRSR1FkX0t5OUtmczA2Mnp0UGJiOXBid1NkTy1hS0E?oc=5
-- **Source:** POWER Magazine
-- **Published:** 2026-12-16T12:01:42+00:00
-
-## Nation’s first-ever laser fusion power plant proposed in northern Colorado - The Denver Post
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTFBCSkF2Q2cyTmVmX0JPbDViaDlpZVllVVVYcDZBek5USHQyZmV3TzZFcjh5eTVWMWRzM0xTZnlLXzhCdVM2cWk4bDJ5QU1CM2lMRG9ycHlKVEV6clIzZ0FrVGkyZC1GSEZ2a1R1WURpTkROWW8zMEFtem5ha3d3M00?oc=5
-- **Source:** The Denver Post
-- **Published:** 2026-12-16T12:00:52+00:00
-
-## Xcimer Energy and Platte River Power Authority Launch Collaboration to Explore First-of-a-Kind Commercial Laser Fusion Power Plant - Business Wire
-
-- **URL:** https://news.google.com/rss/articles/CBMilgJBVV95cUxPcE4wRDZQYXoyd29PRFh0UmI4S00xT2d3bU5QWFdlSE91YndnbFMtZlVBTFlvdHhwaEZKdFJTZ29wRGZweDFKeURZMVk4M1hiOHpUMUNKdFQ1YWQzWVg1M2NTSFk3RmtNM3JDLVRUenpNY2JzM0FJZTRLNFJORGxGRFp2Q21CR2FyMGZtUzMyUWoteU5wa2xUcVNEa19yM1ZTTzFPNEJ2UTFna0xJa3pMSC1wSWJ2WVBaSDVKNjN6OTZIcC1HTzQ1ZEI1dVpTenVqbzBtRFIwb2Z1YWtIX2ZiYUlGQ1M3ZUdMNjczbW82eWo2Nlc3M1FwSTlPVTdkX3hVdmFfSTYxMlA4WkQ4Mk9vdDJNNEJTdw?oc=5
-- **Source:** Business Wire
-- **Published:** 2026-12-16T12:00:00+00:00
-
-## Fusion Startup Partners With Colorado Utility on First Plant - Bloomberg.com
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGdwRldYVWhGWmtCQUEySk4yTVowT0lMNVRTbDNDZnBtOW5YNDNoamZkNndxNFVNTlVVZnkyN21rcUZ1aWR0M2ZnOHB4SVJKSkdiU1ZxdjNDYmhHRjBPeGVRczVYNEN6Qjlxa1JWY0hlcWJUTzZaSkhkd0s5bzNyc2lkbmZsZzVJYVItQ29nZzQwa3VpTDFqTVJyMGNDQ3F0R0FVRE82QnVXN2V6UVlNaA?oc=5
-- **Source:** Bloomberg.com
-- **Published:** 2026-12-16T11:00:12+00:00
-
-## EU Unveils Ambitious Fusion Power Strategy - Industrial Info Resources
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOaWlsTUd2VHp1QXpRdmxvTmNzc2FlTXhYZ1RhMGRUcVgwWndXT3ljSlctZ3R4U2Y5VEt6QWc2LUN0SkFscV9TQW9YQmR5cnJPZHlVMDhOTHVIaDlfZHJCaXo0bVNpeHhhb3R3VHlfYWlCLXBxMHJTMEpOS2dRTkNtZktFN3R3ekpoeEo4WHAxRk5pYzFKbU1nSDBn?oc=5
-- **Source:** Industrial Info Resources
-- **Published:** 2026-12-16T10:03:37+00:00
-
-## Is global warming inevitable? Physics, IP and geopolitics - Mathrubhumi English
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWZNbHZxSU9yODR2bzEzdzBBSDJhSkNkUUtuelozZC1RRi03WUZEZTdYY3E2N0ROMnZFUm1lSzY0emlfT25HOWhiT2YybThtZFJGVkswMHdfblJwRG9nQlpZaGhUWWlWZDBHbGl2blh1RDJtT043R1dBbUJVd3JTMDdaa3lRRFhvWEVVWGxqY0JLZmRVdWlpRUJYc3JQcF94VktjTk9yRDVlQW5jbU1vOFlnZHhrUdIBuwFBVV95cUxNcW5BelVFQ016M09JTG1FdXBzVTNnd1pkTVVXa3QxbDN3bXViRWxCbDUwUm13bTgzVk9DSDNCWXpza3FRdERlWVNET0x0bjFUbWl2OGFTQS03Wi1tSzZhckJla3kyeF9La1UxNG12V1J3eDdMQ2s5LWNHcXRZZzZjdFVLeDNtV0U4RFJNSDMxTTY1Si01U2xvVWtURzNIR2d1Zkp0Z2FJR09TQ2ZNVDhSZl92N1JneG9oc2dj?oc=5
-- **Source:** Mathrubhumi English
-- **Published:** 2026-12-16T07:10:22+00:00
-
-## Supervisors to vote on $11M incentive package for proposed Chesterfield fusion plant - Richmond BizSense
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdVJVQW1SZjIyX1pMLUZrNF9UNmZubzJtOXhzLUkzSFluVFBwQkh2T0QxTlJjeFFnQl9oUXM4SmdvOGJaWHVzZWhsSzFFWDRqdVpqWjRPSFptdThnNlBQOEV2c21BVnhkSDdQUTBEN2NhNV9xNk90VWpCSGhUVVgxU0NXTXJhUHhWLVg0bUdpSHJNODhaN1hoRnJNakxFdlJRaFJ2WWh5RllJWFdlR1VKSjlUWFdRRkxjV0FfQ2NjZTRNZw?oc=5
-- **Source:** Richmond BizSense
-- **Published:** 2026-12-16T07:04:42+00:00
-
-## GitHub says Copilot Fusion beats bigger coding agents on energy and cost - Business Upturn
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOWW1MNUF6YzBnM1psUW80d1R1YktUbXE3eFd2dm8zejBMWkY5MEpFTmZUWU5HSXBreFJBRlFxSkFWczYxUTN5ZVVpZVdPOFFROU1UNmtvWkN1YmNZRjRlR04ta3ZzTmp2aDlza1BGRVZVaDFKTlhKOTE4bjhuS05vSklQcV9UU0d1UlVJXzVYWHZFbjVGM1FPc3JuYnEyR2Z1eDFvUUhkSDU2VWlaaVBGMA?oc=5
-- **Source:** Business Upturn
-- **Published:** 2026-12-16T06:25:29+00:00
-
-## Trump Media merges with nuclear fusion firm TAE Technologies - The Mary Sue
-
-- **URL:** https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVkxYZWl6VnlxcVh2cWVTQjAyOHVuNFdPMERSdWRyWnFLS0R3R2RzTWV1bkFnNm9kRFl4MkNRWlZHWl9wQlNya2lzamJDTzVyVmlWRlYyUmxuRDRPaXJxZVlkVVVMNjVmUmx1UERLaGlsMVBaSGZnYzlOU3BrNnJlTVNTbXBjbG9iRXFOVU1YTUtfdzhPeGNEMmhFOTZxemR0RzdCTlM3dnRRVnRZdkVvaEswN3VReTBKU1hYd1VQdjYwazhVakdhR2MwOW02QTFtTmpndFhGdzV6YktvQjl5Ty1ldlppdTgtX0lCeDdVUVQtZlY2?oc=5
-- **Source:** The Mary Sue
-- **Published:** 2026-12-16T05:30:00+00:00
-
-## Germany aims to build world's first nuclear fusion power plant - Apa.az
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxONmsyXzBKRWVLanBMX05JTml6OU9UNFNuc2ZESWNXaktkWmt6N2ZEYl9MZXpQcE4tNGhtbnBIdFdWN3ZVYXpvUWtQZFREVlNRZDZFYmtiaUFSTjhLX2ppSG5GQUNaOS1TOUg3aXBTTkRDOHY2MndlUEhRbHJGLU5aUlJKQkhJdVRYVVMta0Q2cVVBbmtaN0NwTw?oc=5
-- **Source:** Apa.az
-- **Published:** 2026-12-16T05:08:00+00:00
