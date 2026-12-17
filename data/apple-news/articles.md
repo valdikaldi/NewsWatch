@@ -1,8 +1,68 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-16T22:55:08.704146+00:00 · 50 articles_
+_Last updated: 2026-12-17T10:48:23.252907+00:00 · 50 articles_
 
 ---
+
+## Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance Singapore
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pbUxLdFVNSjJfVjFOUm9UYmFBYUVBRmV5Q3FJU3lfblNtbVNvZjI4N1hEdlVtTnBMYWRCMi0wUTVTUGdxMUhDb0plLWlmcWdqMEE?oc=5
+- **Source:** Yahoo Finance Singapore
+- **Published:** 2026-12-17T08:35:25+00:00
+
+## Breakingviews - COMMENTARY: Apple’s iPhone gift will give another $2.5 trln - Reuters
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGlFOWI2dHBva25qdWNabjR6VHNkdlc3cGVwanJ3eTJCY2FMeGNpRmNfTllLT21wejdtaEdjWi1LSjBHREpiSVRlU3N5ZEdzRE5uNmFYOUtNRXk3MkdlRnZrT1NpQ3N4VEZFZ2xYMHFDQXNGTE0ycVJIbWlVWUZIc0NxTGtfUnladjY0V0hlVkIxakZQY29jU19PSFBJLWVhSnROd016ZnM?oc=5
+- **Source:** Reuters
+- **Published:** 2026-12-17T07:03:08+00:00
+
+## Micron Technology Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Broadcom (NASDAQ:AVGO) - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU9lcHktVzJSTDA3ZTVkUjdhbDdQY1FQOGpjbEtHUTRFMlBKYm9aNEROM3BMX1hUS2djcGdmcVpmT3RYZUVJek1MNjM4MGV5MzhGNmJxUFpfckJTYmUyelk4MTc2TXF6MHZpOExmaXBFa1c2NHBpLU9hSUx0TDdmeHlBRkp5Mjd4angyTTF6VWtmWVNNUTdveDBnS0RPQTMxSWJiNGhNTmRxNktrU2xyTg?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-17T06:45:20+00:00
+
+## Apple Stock: Price Action, Valuation and Momentum - Kalkine India
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxPRW5aMkFLa0VQd1hmY3AzTTBONXVuQnAtYl9kb3Z3Z1NIdlluNHNmY2VvNUxSR0RBeHhsbVk3T2VuMXNFZUZxaU94YmwxN2xvaWFzWkpQMEh0ZUdFc2s0empHNjJ3Y1JtcDVtSnF5eWppdHcyRjVJckNJZFdlRlBvMnZWdE1xNkYyN1hCLW5KbUt6M1ZkdkxVVUw1aVVrcWR1STdQdjdPdVItckx6ZzV4RzlmWURidUVuTXh1TmdEZl95TWRlOV9oNEYzOC0tdw?oc=5
+- **Source:** Kalkine India
+- **Published:** 2026-12-17T06:20:00+00:00
+
+## Tim Cook Promised to Put Apple's Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMinAJBVV95cUxNUEF2WnRXUE9oTmpHUGdQZlo3d0dGRmx3Nm9valVHSW5TNGYtQ1lWQ3hrdjYwcmxsNEZLa3hkUHJoWW9fUFNpOEFxdFlSZ2lsLUkyTlVOdi1xR1dMY25ZQ1NtSWlvd3hXUjhfZkhIVVM5U3hSMHk0R2dsbTdNM3prTHlPcF9xbkhwSXc0Zzd2MDVpR2FsdjljeEZQLVlhRFFtYkZpZ0FxZUR0MGVLNXRUT1B3TGwxWHB1YXBlUjVxekFPaG40SW9oX2ZZeUxZUXRjUVM4OEgxb2Q1R1YxTmE4NEt6SVp2MElrRktRYmhkV3N6emVaVFdQS0tGMkp0TkhpajBOWThpWWhFNWJMc2liSzJLMHV4aWtpZ1BJQQ?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-17T02:35:00+00:00
+
+## Apple inks $8.5B deal with Micron to buy its American-made memory chips - SiliconANGLE
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFRDc1g5U0l0NnZDTVJ3VEVRUFI1NDhCVmRucGxQZWE3bUktTFJRRmhnMF85enhvWTFnVVBrVURucTh4bGcxUEFhaEpXZDVJSFhhcGVpd0FuTmthUDhQV1N1dEl3ZFRKdklYSWxuc1dpYmVTX0hqQ3VCNllPY3JubW1INS1EdDlWOFZzVWZEWnZoYTBrT3MtQ2VuZEo5R08tWGRDUV9kTnJKTjQ?oc=5
+- **Source:** SiliconANGLE
+- **Published:** 2026-12-17T02:23:00+00:00
+
+## Apple Inc. (AAPL19.BK) cash flow - Yahoo Finance UK
+
+- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE90cklBMWdNRnBCdkVGZUw2alFJZG1idGF2Tmp0RF9MV3dCRVhHVkY5YXF4SzZFd0pYRnRBZDZOQWtYX0RyZDBtM3pxeEJmV3lURnpOS1JSV2diYTJYY3M3NnJERktPQQ?oc=5
+- **Source:** Yahoo Finance UK
+- **Published:** 2026-12-17T01:59:36+00:00
+
+## Micron and Apple expand partnership with American-made memory - Quantisnow
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNbFBxVWRoeTZsZnk2YUZoZHNJSkh0cFVVZ0hBNlVJTXJxMkVPMTNGSzV2cWtjUHB5aEcxNWl3VnBJYjNEYmFxU2hDai1ZMWwxQnV0bVJCdjlxQ0lLXzF3bTNhdVBNUDVaZmpCbnluZmNsSm11UGE4NWxtMHBGdlBHaFBFcGhVOE9RUDV3aGRwYk11LUctME9JcXlwbUV5elV3TmgyU25aMA?oc=5
+- **Source:** Quantisnow
+- **Published:** 2026-12-17T01:24:38+00:00
+
+## Apple Inc. (AAPL19.BK) income statement - Yahoo Finance UK
+
+- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56cTBScnZla0txaW5rQUo3Y2pNbVpYYzFSYU9LU2lxbTVLcG04WG5TNm1zQUZ1NW8xd0JZNEh3UDJ3NE16cEhlNGFrSEVIT2RHSmtOaVZZQVZPSEw5T1FvY0dPOXNoUHc?oc=5
+- **Source:** Yahoo Finance UK
+- **Published:** 2026-12-17T01:08:33+00:00
+
+## Wall Street rebounds as Apple’s US$8.5 billion deal lifts chip stocks - Proactive Investors Australia
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUVRdDZkQThxZjhJbWtobjZlY3F0dWpIb0tscVVJN0YwV0cxd3RxOW16M0l6X0g4ZmJBaDNkUkt3Q0ktOTNDVmwtTUl6R2dYNVNRamw3TnN4QlN1V0x4bHNzQnpxaExMY1VHUkxId0taczdSMFRCUXExcnhUQ2VEMU5yaEVPTXduaDV3c0ZmSTNJV1RZdTd1YThUSHptWWVYbmFlX0ZHRHJvSTFkUEcydHpWNlplcWVo?oc=5
+- **Source:** Proactive Investors Australia
+- **Published:** 2026-12-17T00:30:56+00:00
 
 ## Apple’s Donation to Trump’s Ballroom Under Congressional Scrutiny: ‘American People are Entitled to Know’ - Benzinga
 
@@ -243,63 +303,3 @@ _Last updated: 2026-12-16T22:55:08.704146+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUhwMEpUZ3JiN1NuQ0V2dDBFYnkySjh6ZFo5SzM1NDYzbG9VNlVIazU0QnBmLXRFZTRObzA3NElaUUtSNHBuYjlrNEk3Nm9lM0NMS3hkeV90MDhoazdjZF85V0lhSWxfU21pb3d0UXhvNHNVRTlXdkJYRmN0SmRJeTNFcUl0UFNiR0ZpZFVhTXliVjF2a0xvWi1pZkR4S211QXlhMEFjcVRKSk81Rm42UkNzVTVzZmI4STBudDNNSmFKdGNsYjB3cm1rX3ZOeWpSZ0NKa1dRVGpidWxlelA3WQ?oc=5
 - **Source:** TradingView
 - **Published:** 2026-12-16T14:35:00+00:00
-
-## Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQRTEtbGVzZURhTlBtRk1TUUpGcy1UN0hJSnJ6U0J3YlNGNjdzQXZrSjBjdkI4R05oZi1HRkxlbjExU3pTYjBwTGEwUDVBRWFfQlBHaTVkazZHMEpWVHFZeE93Sk9XTmNPc0NieGVRLXZSYm1pMl90SURHLWpUaW84VXhvbE14aG1BQ3RMYWxnTF9VMU5vZEE?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-16T14:35:00+00:00
-
-## Apple iPhone Settlement Claim: Deadline Nears for Payments of Up to $95, See Who Qualifies and How to File - Aktualita.co
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9uT3lfRjlFeXQ2bG5sNy1lVXFoZGVhTDZ5WDBhWWxDS2hTZDV3RDhLbXFuTnBrYV8wZXNRVkhDaXp3ajQzVUV0MXZyc2VISFo3VXlIRWRXUTlQS2ZBZzVqRy1lbzBnNVpZcFN3TmNaaUsxbDd2Mnc?oc=5
-- **Source:** Aktualita.co
-- **Published:** 2026-12-16T14:25:12+00:00
-
-## Micron, Apple sign $8.5 billion deal for US-made memory chips - www.marketscreener.com
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzl1bnQ0Y2JmZTRfZV9kR1NibzhFck9ISTRBYnI1bEtVUWtnbjRDWWFGU3N6OFRaRW9VaHdkRTJsZXExcTFPWWlweEQ4RTh2QXJmSjZxenlraFhjc2tUUHhLMmVuTF9vekV1VlIzd25jdXVCY3ZjbHlnNi01aHJBYy1xVUhZWGc5UXBBZ21KWGkxbGFtWlNXMGRDYnVEQ0hhcnNwT3JIbVZobnJTem5UT3J3?oc=5
-- **Source:** www.marketscreener.com
-- **Published:** 2026-12-16T14:22:51+00:00
-
-## Apple, Micron sign $8.5B memory chip deal - Breakingthenews.net
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxONEtNejNRa0tMYmZCX2gxWm9BVWVWLUFQTllYLTNZS3lLMkJDbU8wNjFpSS1rTXB4MXRteG9RYlBGMFFFOGhsZnJOOWR5b0pFOFU1TDNUSXpYZElQZGJhb2w3NW1jdTF5N252MFhHMTllOUxtejVmR3E1TW1mLXY5d1l1YmNqcTNVTFp6a1pVVk8yN0ZG?oc=5
-- **Source:** Breakingthenews.net
-- **Published:** 2026-12-16T14:22:00+00:00
-
-## Apple announces $8.5 billion deal with Micron for memory - CNBC
-
-- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE1XbjFZUDFaMC10VUx1YjY2YkFCUnk5WTM4OU1SSktrMGZRSl9rWGdUWmFOdXU0bXdfRkFuRENsTm1sc3poTWdXMzl0VlFNMVZmVkx3SE92OE1VeHh6d0VuTkd1OTZBYzFMQjNyYlVB0gFzQVVfeXFMUGJQYWdSM3V2VzZDQXRDMlhkMUo4dWNJQ2FfTkpZMkwxMUlzZHgyTkpzRVB1eUZyTmU4VUlDai1zZGlTMDNsVjBpb1pjbXNmT1phYVR5RF9FQzhYX1pQNndGYmRVMHpOcElYWDFmOHNwN0xjZw?oc=5
-- **Source:** CNBC
-- **Published:** 2026-12-16T14:17:40+00:00
-
-## Apple Watch blood oxygen stays on iPhone after court loss - the5krunner
-
-- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTFBneHdoSTYzbjdjSnpFTmhLOVYzQmxJQnBWUnFIN0t1SUFtd2k1TTB1OE11bTc3aDJtM2o2TzVMMGxIYjRFcHhrZ2RkSXJxUXh1NWtIeXJRLTlmYjNmbWdzdlZqNUlaY2l6NWQzUnV0VFdGRVk?oc=5
-- **Source:** the5krunner
-- **Published:** 2026-12-16T13:44:41+00:00
-
-## Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List. Here's Why Some Analysts Are Wary - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRTNreXlXLWJuS0l1TFdfYUdFb2IzYUpzLWZ5TGtRbTd1Z2g1SFNkdHpFNXJCZjQzYWZZci1HSVFJLTFUeFB2a0EyeUJPOXJBVGExa2hLRDVRc2Z0b3huN2k0Q0U4dTNUUjNyWHhnbUxlNFZ3V19ERXIxSThZZUpaTjNobXZRVXcwOXNBbGZ3NWJrYmRzNnc5Y1ZiN3ZwN1gxcm15bHQwYjZnMnF3M0hIS1pzZnZIbDZvMmM3bDJLT0FnM21TNFBnbnNfb3V4SmNuOVVXc2w2RjdfT1BSY0Mta0Vn?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-16T12:47:00+00:00
-
-## Macworld Awards 2026: The best Apple products and accessories of the year - Macworld
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzlwT3BuU2lJbWpIc2VKN0dZdGZpOTl5QkxaR3RaQWpwZ1Z0bVJnOE10aGRSV0FRcFBqLWdVRXA0aklPbXdnenYtWTNGYjd3REhVbFdQY3BkeWc1WWtUZjRpb0Z2QXhORDJQZ21YUkRjcWxiRWVPVmpLeW1Pb2NCdExZTHV5ZjNJV3phbFplTk00dHV6M3p3REltbUpob21mM0o1QUpTd2JPeG1SUFlFUTdMNDZnLWlZY1E?oc=5
-- **Source:** Macworld
-- **Published:** 2026-12-16T11:30:37+00:00
-
-## Dan Niles Dumps Entire Nvidia Stake, Warns AI Earnings Reset Still Ahead - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE1VWF9fSlcxcFVSdVBJa2ZwZTRuck5VN21kVnNSelpZekJkMGxMdElzVmFoNFIxZHlLZEhnR1lCRnlibk4yanVaYVozd3d1NlFzazljc0xMaUdDUkRQaE45OU5oZFpQR3FIeGF6cFY5aFZ4X0FLNVE?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-16T06:35:00+00:00
-
-## NNBR Stock News Today: Latest Updates & Live Price - MEXC
-
-- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE91WUpNSlgxMlVCTVhFUTdieGJCRGtYUXh5MUdqN0sycjV3cGtFRmVOekVoR2tqZTZmd3V6elRuN2piOVp5ZDk2b2NJWGtGQQ?oc=5
-- **Source:** MEXC
-- **Published:** 2026-12-16T06:05:24+00:00

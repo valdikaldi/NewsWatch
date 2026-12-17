@@ -1,8 +1,68 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-16T22:55:09.853324+00:00 · 50 articles_
+_Last updated: 2026-12-17T10:48:23.949915+00:00 · 50 articles_
 
 ---
+
+## News - Icelanders remain opposed to sea cages as support for land-based salmon farming rises - Fish Farmer
+
+- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTFBfWV9nY2MzSnkwWkhTRTJRdGN4SUprUFNzZ2pWQzBWS2hmZGZsTjZGSm9FeG4zNWRqUEtnQ19RRk95eXRlT0ZwX3FZT1hRVXZwZkc1OG54a0pvOUZuWGpBR1IyaXlCcmpuZ0RPbnFXZUZZUQ?oc=5
+- **Source:** Fish Farmer
+- **Published:** 2026-12-17T09:53:47+00:00
+
+## Iceland-Denmark | UEFA Women's Nations League 2027/28 - UEFA.com
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxORXhReEloOVhpQU80dXZqMFpVZWhsMUtRV0I3LVBWRnBOcjlTTjJKeGlFSldkR09wUzhOdVZ1aTJzN3h5Tk54UEVHV3BDNFA2LXJSYXBYQ3g1dmtQYTQxemtfUmV5N0xWRHl3ZkFRMnBObXFYUHhKaERSaWNhMkdhelVwWlBpUEQ5SzRvcw?oc=5
+- **Source:** UEFA.com
+- **Published:** 2026-12-17T08:41:40+00:00
+
+## Where to See the Northern Lights in Iceland - https://www.thetraveler.org/
+
+- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE1WbDN4U2Q5YnhyY1Rqckh1SG9hTU1WeHh5N1Q3YXFLdHJuTzhpWUlEa2hxUkh2aERyRGFMd24ycm1qSi16WHNWNHpKSWx2d3NXemJOaWd4d2RoTEo1SUU4ZUFYNWg2OVFDaFhKMThRd3FrTVVxT004bno1N20?oc=5
+- **Source:** https://www.thetraveler.org/
+- **Published:** 2026-12-17T08:38:21+00:00
+
+## Iceland - Transfermarkt
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNM01WX2liZExxVXNRbHhDaHFVeEZ4azhZMU1XZVZwNXNQS1NGODkzcmh5RUlKOTh5WGdycXBnQkx3a1hQbmpKTnBSekpLRE1VN2VuVEdpN2pYSl9WT2s3T2pfTmViMnhKZnFfUTQzcWJ5aDEtM254N1RUN0xzaEtDREhhWUZPOTNUa0xFczlXVWRPaUVYQ0hpZ0RmbGVYcm9xZ0tN?oc=5
+- **Source:** Transfermarkt
+- **Published:** 2026-12-17T07:06:31+00:00
+
+## Iceland’s Tourism Spending Tops 855 Billion ISK - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFBwVF9ibFlzaFBwSFZZOHQxWVJnU2Z6TEZaSHhmai1ocXFBREg1SkpxbGk4cC1Nc0ZmUm5OSzhFYU5Ob05sUXUtem1nQllMd3R5bHNJQmRqa2p2em5rU3g3SE9vMXVzU184TjJsMHduSnE2RGdPemFfOXVNbVFtZw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-17T07:00:00+00:00
+
+## Genre Keyword: Extreme Sport (Iceland) - Box Office Mojo
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxOeFlqS2RUTUlpZ0V5dU9GNmtlU3gtUkZOQXpFZTZWdG1LN3lYRjYwMU41YUMzM3ZYc0tOVlE4c3pCanBXTlBfMEoydzB1YlNBMi1wQ2MzV2U2UWRFZ3BXWjBTeXZhWjlDc3NSNVh2ZGhJYXFNT0Z6NTBVdER1RXlRaS1kQQ?oc=5
+- **Source:** Box Office Mojo
+- **Published:** 2026-12-17T05:44:53+00:00
+
+## Veðurstofa Íslands - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRXN5ak5WR29aTXFxZGhWbkg3My1NTlRfLXFCTDBJbFVKY3Mya1JFYWpvYlpGN1cyWTlxTVVZR2ptTG1ISm9TdlZITDlHa25jM2hVVFd1ZjkyeEFDbWdfdkZyQU1qM0ZOR3FEc2ozSUtsb29ZWXA1UURINm9nSVZ4YXk1OXphOHE0VzEyRUhEZ0xPXzgzWTR5Um52RFJuckZMNmVMRVhBQjU5c0lTbUZtUF8xS2hoREl3alFWRWxiUDlWbnlMZ0s2d05rTi1yZDZtcUlpZWtkRG9UTklUUG90Y3VPdTZLYjZrQ25MM014UQ?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-12-17T04:21:30+00:00
+
+## Northern Lights in Iceland: The Complete Planning Guide - https://www.thetraveler.org/
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRFdXOVlpaE5HaVZHbGxBbDFKN29DNUFaVU1jUGdiSG9JOG9pZElnVXRWVnFJMmtFZXVBYTgwMl9EUE14cENHU1FfZFB5QWpWcWpQYU9hakdRNDFYSmc5dTZsd1FiTFFfZFRYRUZkTFlrSHJnQnM3NmFUQS1lWmFLN1dRekhmQkctenA0?oc=5
+- **Source:** https://www.thetraveler.org/
+- **Published:** 2026-12-17T03:33:17+00:00
+
+## Minor mag. 0.0 earthquake - Iceland: 1.1 km NW of Krýsuvík on Thursday, Dec 17, 2026, at 02:56 am (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN2l5SDdnbThTdGVPRHd1OXBuMnZ2NTdVeEJGc0NZMEN4blVSYlduU1g4eURXRkdOX1VTSVZjYmJ3OWFOOTRaYzJ5TkxFX2d6UmtWSzIwWEhHbWNzYnVXblNYbHFTR2ZweGVuX2FMUlJhaEFTdnVRaGJSVGxuaEwtYWNGZWs4Y2FpZV9FaWZqZTRQMlhZR0RPQTZmTEk2azdWaUxmVUJMLVZKRWp4NWdJa0VjbkQyOGpxMGhj?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-17T03:06:00+00:00
+
+## Svínafellsjökull Access Curbed by Rockslide Alert Dec. 16 - deeparrival.com
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQaTRVSFV0QjdRRU1uUXo3bllLN2F1ODZaaXRqWURuLURGR2RwZWFvSVc3c0w1RDdMN1pYb3ZxN3hMOExYcHhXLUw0eUpRbkpSMU1wXzM1OS1yaTZJM0w1elVqaUwwSmg4OUhBQ0pfLUsxVW16VVpvS0lxd0lZMEJ5Zmhud3RTUElQVXdsWGJCUHJ0NFhTRW5SVA?oc=5
+- **Source:** deeparrival.com
+- **Published:** 2026-12-16T22:59:15+00:00
 
 ## Best Time to See the Northern Lights in Iceland - https://www.thetraveler.org/
 
@@ -243,63 +303,3 @@ _Last updated: 2026-12-16T22:55:09.853324+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaFBXaktEdFpkNThDMWtkeFNveUl3MTVudVlXWENBcS1sNS1NMUpRbzB0MnA0cUctNzhsZ2ItOFc1cXR3QWU5X2FjYUdjcEJsMk1pXzNpSXJDZ0JTZ0I3R3JhT1NFTUpEWHM2RmhTcDNXV2VfajlwUVBIRHhPNHp0NEJJRklVbzBsVlhIeGMzaTAyVDlvVzAxd3hmdTJJa1JmOVNVWEdSdDE4SkxrWkFBMnEwUUVRQ0lW?oc=5
 - **Source:** Volcano Discovery
 - **Published:** 2026-12-16T07:51:47+00:00
-
-## Sky Lagoon vs Blue Lagoon: How to Choose Your Iceland Spa - https://www.thetraveler.org/
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxQVURwMDEwajZDOG8ySjFRRGVPcXBCdVRzajlzVVI2UEs3YW1kbHowMkI0Qi1ucHNpeVZBS2s0VW1MSmlwNmFTYjh6aC1UTFhxaDFLRUt0YlNaaTdsbUFuTTBMSGlvUk1lZzBIRm9PaUhTZkNJMUdDQ0NONTdhdl9CRlQzV1JFZm5WejFnek93?oc=5
-- **Source:** https://www.thetraveler.org/
-- **Published:** 2026-12-16T07:37:58+00:00
-
-## Minor mag. 1.2 earthquake - Iceland: 6.0 km ESE of Bárðarbunga on Wednesday, Dec 16, 2026, at 06:56 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGxzVjMzbFNMZDQyTVExMVItTTBVZXltbEJJUm9mSVVhQWxrbTkwWjZodDdaaDcxWHJaUlVvdVJOVHpNQ21lMVl0VjgzQjA1T01INjRNUDBwai1TUG5UeHo0RFdqWmxoRE9MRlJOME9PT3poWmNOcldmcnRMbkxsYVFzdURxdHE4T0xKQmVGZWFSOXFmUWgtTkIyR1FEaGZyMnAtVUllcTVnWGl1SmVSNG5zQkRGbG82bURFRGdrakV2Zw?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-16T07:06:00+00:00
-
-## Iceland Delays Nature Pass Until September - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxNOGl3ZE45ekhHSVN6b3ZaTHgtb21fWE05bWtROUJFTkdEUURySkw2UWxIZnpkNG5WR0k5RUQ2UkgwNU9KNGFnSkd6ZmVrNjV5RGpZSllDZ05mVzJKMXpxTi0yUzBhR19sREZwc3hrMkxqZmFxNkFfaXQyQnUtNXRoZnIzbw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-16T07:00:00+00:00
-
-## Iceland Leads Global Stability Index as United States Ranks 39th - gadget.qoo10.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNVHYwb2IzbklIRmttU09oR0V1M2phZktobUZqTkhGcE9aLWJQVnpncDZVYVN4TzZNMGxCNTlmYzZIdWt5WUxhd0xoRUlGUm1Rb3pNSzZULXZfUnFHQ29GdEVRRkNKZUtPcjhjcGxSQThBTmZicGEydnpnaUhDZUdFVExHWTFiMFkxb2d1QlNSYlM4dw?oc=5
-- **Source:** gadget.qoo10.co.id
-- **Published:** 2026-12-16T06:53:53+00:00
-
-## Iceland Tops Global Stability Ranking as US Places 39th - Peradaban.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40WFVKU0pzMVJlMmdWNXlPckl0cC1XNG9DZHlLQ0hBY1haeXdhbFZlcTlGZWNSUkIwSnQ3N1NiNXJQb2ZPRHNZRGxpSm1zRDJCc2RNbkdEZUdJZG92aWtRVlRpWTVBdzg?oc=5
-- **Source:** Peradaban.id
-- **Published:** 2026-12-16T06:52:12+00:00
-
-## Iceland Tops Global Stability Ranking as US Falls to 39th - cwibc.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE5BRllvUU9SeEQwMlgtMDR0LUdYcEcyeVJKeHQwbVljMlhhcWhOTTJOaU1ScFNwVER3N1M3eWhsdGl2ME1ZYS15ZWpVN1g4Q2huZG1BZ0JzOTJHSkoxNDc0cXFjRmtfaEIzV3NCQw?oc=5
-- **Source:** cwibc.co.id
-- **Published:** 2026-12-16T06:50:56+00:00
-
-## Iceland Leads Global Stability Index While United States Ranks 39th - gadget.qoo10.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNbW96bmpMM3dPSGdBMW1Dd2J0eE9wXzNmT1RVQkM0dk9lWko3amROeTdnTjBfTjFSMGZGdi1vdXVNODBIU1dDclppUVpzZlFOX2o0ZEhVLW9ubEJTUG1NZkxPNExBTzZTYTJwaUdDaW9SUzN4U1ByY19hMkd2RGphdTlVNVppc2xpRXpDWHd6RQ?oc=5
-- **Source:** gadget.qoo10.co.id
-- **Published:** 2026-12-16T06:49:32+00:00
-
-## Iceland Leads Global Stability Ranking as US Falls to 39th - bsinews.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MSmVGZzRDN2ZVYzhGdHd3ejJZOTE0emNzT2JNbW9EUUdFNVQ3d2JDdzBsOEt0U1A2dkk3TldFMnBXNFpRMlFWV1NIcFFvaFNGMVVoMUlIMk1TRjFwbk0tMjQ3NFo?oc=5
-- **Source:** bsinews.id
-- **Published:** 2026-12-16T06:49:04+00:00
-
-## Iceland Tops Global Stability Ranking as US Falls to 39th - Demokratis.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE40ZmZKck9WMDd0M2hOZTFsdndEaDVRdkM0eTZwNlVpOGJTUkVVaHdlNVFHRkl1Vkg1YU9sYTZCaEs3bFNNcFZvQWZSWk1ZWGx3bHB6cE93d0doVlhya1J5TTY3ZEJ1Tk5SeEZ2SQ?oc=5
-- **Source:** Demokratis.co.id
-- **Published:** 2026-12-16T06:48:46+00:00
-
-## Iceland Leads Climate Stability Ranking as US Places 39th - BeritaJejaring.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5Mc056a0ZGV0c1X3hqM3VOVWR2Y2JZQTU2ekxzS1p1ZXduel9aRk1iclBTQ1U5WFFhS2dabThPbVdoRmVWRzJkZE16QVdydmxLeURnLW1FVkRid1ZkbG1scFA0clJHRnFKTGttdjRUS2QxeC1ueXVIRzNn?oc=5
-- **Source:** BeritaJejaring.co.id
-- **Published:** 2026-12-16T06:48:20+00:00
