@@ -1,8 +1,26 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-17T17:43:35.689042+00:00 · 50 articles_
+_Last updated: 2026-12-17T21:50:43.457687+00:00 · 50 articles_
 
 ---
+
+## The vivid blue water of Brúarfoss waterfall rushes beneath a pink summer sunset in South Iceland. - Guide to Iceland
+
+- **URL:** https://news.google.com/rss/articles/CBMigAJBVV95cUxOZmR5bFZkeGE5b0R5YlJfY3dGcUk3aG5Gd014eFRzVE9WR296eFFGd0JtNE00UTRodVlhYWIyX3dmTUYyNXluZ1RrVHY0MmNEM3FZTm9vQ08xSGZLMzRwWnpzaEowTGdGNldCYUV4T0NzTTF6R0h0Y2tPR3ptRWJIWjQ2ZkZDTmRJYWxzNmN0VDZYbzdGTnRUZEtMWGRBRnNWVWpjdzU4MFYyRElFZkM4TWJIUzJNaGx6Zmd0MkxwaGNNSmNTUDhFdWlmUW5FZEJQRGRidmFJcU1ESVFURnBIT1FjVlNJdG5CRUNyc0FRU3JBWm5kbFJKbE9pQzlwMWZk?oc=5
+- **Source:** Guide to Iceland
+- **Published:** 2026-12-17T20:49:09+00:00
+
+## Iceland Invests 375 Million ISK in AI That Speaks Icelandic - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUU2YTc1VmRhVDdfcnRWaEhvM3YzLVV3cldnSUdYeTBYLWdDbUR2WndsWXVkT3F0QVJkbERCRHFlS0JGZnlSdXhmbTlZTmZOOTNOTE43X3R0MDlEbkFNQTcyQWM2Tmlvbzh1RmtQYVpQTU0zdGNPMEszRUl6UVZab29JZ0FCMnc?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-17T19:00:23+00:00
+
+## Iceland Foods opens first full-capability store in China - Retail Times
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUdOQUlnNEhNR05kN21UNGtFXzEzUVNWNXFTa1FLWXNTZkVvYjFTQlhnOEQ0RU9hVkpUWmJ2UUtTdWV4TC02bjhFaTVYU1dWREV4UDkxV1dXWlRlZjF6cG10cU9Ic0UtdlhrTDR1a2RValpkZVBYeUtCUDM5TUpJUnNPaWtzWDhobmVZ?oc=5
+- **Source:** Retail Times
+- **Published:** 2026-12-17T17:44:46+00:00
 
 ## “Returning home must be a realistic option” - Iceland Monitor
 
@@ -285,21 +303,3 @@ _Last updated: 2026-12-17T17:43:35.689042+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlRfb3lzbFJnVGxvVVJDcmlTQW5HOXRTX3JFS3ZISk9YMUlxRXB6Q2haU0k0R2NJckttZW5Kd01sMW8yM0tMc2xfSGxuVkJzU2xCdHlVWWhTOW9VbHNuR09laGZVaEY4Tld1QkF3SWxJbHFSRnlNM1Z2YlVrQ2VEMjh3ampkcXplVHRUQk5yQlpzOFJBUUZFNk5Kd3R4dTcyT1ZLZUphejZMSV9LS1dxcHhoTHZ0dw?oc=5
 - **Source:** Guide to Iceland
 - **Published:** 2026-12-16T17:14:47+00:00
-
-## Major UK supermarket chain is serving up 230 party bites for £10 ahead of Xmas - The Sun
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxOZEJ6cnRESGNoSjJjNXM0OGV2WGlBWjVUN0NjVVgzT1Jrc1IxZmJNTzBKRTFMeDJjR3RqN3R3Z0taMTF2cml5cjJrbjVLWmVXeWRTaDBXVUtxbGRERVBmT0VfVGdrZWRnVGFOQlVKRGZyNlNIQVMxZW5oZ3dfcHVHbmhuc2k3YzE0UVE?oc=5
-- **Source:** The Sun
-- **Published:** 2026-12-16T17:03:00+00:00
-
-## Reykjavík’s New Road Link Is Fully Open - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE1uNkpoMHk1eHo3WXgxRTlzRWdFUXU4ZGVOTjZTbmduT0JMQWpIdHZ4dC1BN1RxLVdVQm91bnItbVF0YU8tb1c1QkN0cnI4RlJYRmhWRVRnZTRwNDJUbzhCLXRFRFZUY1JFTWRfbHZDRVpJOHBSNmxPNnRB?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-16T17:00:50+00:00
-
-## Weak mag. 2.1 earthquake - 9.5 km NNE of Grímsey on Wednesday, Dec 16, 2026, at 02:42 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGFtMlQ3Q3c1dGdfNE8wc1pobXdsNUFlWmdWUmhPNUNlaFV6V1pQQnVZbTNOVkxGYWtVelg0NHVsR0JkSVloX3FBMWFFaGtyMU5ZR0t1NlVlR3N1TXRLMENJU1huWmwwMlpCZ3dDZUtCaE93ZmxlUy1tRDd3bklaUGpRcDBWS3hLLXF0MnRPRm1mU19jNXlNQ0JlZm44VmoweHZWb1lSSDdVYmFqV1NKUkxJa2k2a2tPVHVJdA?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-16T16:24:26+00:00

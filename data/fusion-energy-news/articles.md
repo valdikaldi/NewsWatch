@@ -1,8 +1,26 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-17T17:43:37.348090+00:00 · 50 articles_
+_Last updated: 2026-12-17T21:50:43.961599+00:00 · 50 articles_
 
 ---
+
+## Realta Fusion breaks ground on new HQ at former Oscar Mayer plant in Madison, announces project partners - BizTimes - Milwaukee Business News
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQnQtUTh1dWlud0NDOGNQbUZiaW1ib1NrLWI3T2xFTmhtODlDajJUakw1RkxhazAtczZJTmluaERtT0twUm8zaU80aG5QM3pqYnpwenlhRlJDRF92NzIzN2l4ZnNOVFVUcXJWMVdwUm84NklIOWFOWmEwUUVCNEJCQTBtUmtzOGpWYzQzWDZENUdpVVdLc3VRaXBWcEVFLWd4bktVNGVmdmYwMnotdmpSNG15YnFuRk9rNkY4bkVESWdIRTA?oc=5
+- **Source:** BizTimes - Milwaukee Business News
+- **Published:** 2026-12-17T19:33:11+00:00
+
+## Evers, company leaders break ground on Realta Fusion headquarters in Madison - Spectrum News
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDZld1lkY205MUdnRWdHZXY3dTdwbEVhTDRCRDdfeVlrUngydm1PclltSlFXeG16SzZGalpHb0VMUlVKWTNPNkJOOTA2WlFCYldNaXQzcXRjYjVjVkNIUk5ZUUU0emNHNEVsWUlfVW54Ql9oNDdGTERmNlg5M19SbFBid29XT3NqVWdma3RQY0dmZHVhQzFQakxoNWlJeHp4NlhtRzFaWm91ZExYZjJHcA?oc=5
+- **Source:** Spectrum News
+- **Published:** 2026-12-17T19:26:00+00:00
+
+## Why the most transformative tech of this decade may prove to be for clean energy, not AI - EWN
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHFTdlB3RFhKNmh2YVIyaXFfWGxEb3V4Z1gzTzBjUGxRV2UzMEdPRXlIVlM1YVY4T213aDRLUXlsaU8tdnhOV1Q3ZGw2b0lNUmRsUXJZM2RoTFhtWGtQOEdKbTVFRGROTzJOMkpSWm51aGhXZG1zRFNWcFk1SEk1Wlp4VzRETDRkbkpRa2FSVXJjV1hNQ3IxemlHVTY4RXBOUV80ZlQ4dW82N2p4dkxza2c2d3B2ZTV4NVVCVw?oc=5
+- **Source:** EWN
+- **Published:** 2026-12-17T17:48:27+00:00
 
 ## HH70 Reactor Sets a New Nuclear Fusion Record - KarloBag.eu
 
@@ -285,21 +303,3 @@ _Last updated: 2026-12-17T17:43:37.348090+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOd2l3bFQ3d2E3ZzhlOVBWSGloSmkyNHRGTDdIS2VnWklFMDZScmhzX09BQ1lNcE9LeWRFZW9GZ0FkUmdmZVlOVUtiT2VVZE1HNG5QZ1lCeDI5dVNETWRTRXRlclFtWmpRV2R2eEl5S1BHOFFCT2Q4QTZXYkJyZ1R5b0M3Wm1jVFRoMHlUOU9PN3Z5WDlqQ2dTV2t6RHZlMmV5V0h6S2lpSjlWemlDT2FnUFVZVUk?oc=5
 - **Source:** StreetInsider
 - **Published:** 2026-12-16T21:08:31+00:00
-
-## Trump Media Shares Hit All-Time Low as Truth Social Owner Moves Toward Fusion Energy Merger - eGamers.io
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOZG5uOS13NTdiNkVZbER1a3R5U1lfaG5mbmNXODVuS2piWVJ0V3BPUllGQnY2ZGhMYV9RVDFVbGExYk95U0NZc18yNE5xUEFFTHphNFpiVWpiVWk2ZmI4YTM0Y09adlJNRVY3aUxBbFBCT1BMcFhWTGdQeEEzb2p3RUo3Yy1kWkoxRGR3UWRhUW5IOGlkOXBDd2xzZUxpVnRFblowN1ZwSnUwb2EwZFpCYg?oc=5
-- **Source:** eGamers.io
-- **Published:** 2026-12-16T21:00:00+00:00
-
-## Frontier supercomputer shines new light on the secret to self-heating fusion plasma - Phys.org
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxPRERVUEItdzFwUDMtcDJlWEdNelI0ZXZVLTB1bXpUQWFta2hFWlN3RDlRWjB4RGlEbEowNDh3bFZuQmh4VWphWnNZZzRaQ0lwQUdhVjNfc1FTRWNUZzc5SzJfTDhMOG05M2RrUUtIVG1aS3o5bThtMmhDOWhPaHhyZFBaMW4?oc=5
-- **Source:** Phys.org
-- **Published:** 2026-12-16T20:40:01+00:00
-
-## Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power Demonstration - POWER Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxOQi1Demd3U0ZoOUxnZzdzN3JOMlBXTHQ5RVNGWmlYRWp3TFc1bzE2NVg5eVR0c0QxbHAyU1ZCbmxkd2VfUkRBbXhRXzlETHI0R0NsY3dCcUFmU0xYTGlGb0VPdUp5NTJicXhaMm02X3lrWE5pcUVRblpRZC1Md1pEckpUZ2ljeUF5TWMzenhvaFJLaFZ0aFFIVGxoY3llRFJ5QlhWTGpLYnp4Y2V4bDRGd3pxd1FIR1ZxY0oyN3Z4YURsQmVIZ3d5R25mUkM?oc=5
-- **Source:** POWER Magazine
-- **Published:** 2026-12-16T20:29:55+00:00

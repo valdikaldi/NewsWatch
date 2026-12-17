@@ -1,8 +1,20 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-17T17:43:31.298617+00:00 · 50 articles_
+_Last updated: 2026-12-17T21:50:42.380112+00:00 · 50 articles_
 
 ---
+
+## Meta Holds 94% AI Glasses Market Share as Apple, Google, OpenAI Chase - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmx2V2lSV1ViY2xLUU1pSkFjX0kyYllfV3dCajBNWDE1eHJiMngxRnZJN3YtZXpsX3cxTll1NWxOaFRHNnBUYzN1Z0JuRmxUUV9VV2NMZUo1UEcweHdxdVNUODVseWVvTVp4NXlPX2k4aWpnU1ZhYzFuREY5UFNBT1hfa24weXV2NzRKV1BDc29KSVozRHNzSEU1OGNlR21xUDFTSHdVeDdPRGRQWWx6V05nZXdYSW9mSVBEWkV4VDY?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-17T18:21:10+00:00
+
+## Meta Holds 94% AI Glasses Market Share as Apple, Google, OpenAI Chase - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzRJeFAzd3NRSldpN1JYQlU0U0MxSlM5X2d4Rnk0dDlkS0tOWTNEMWpFb1pCYmNTdlFYTHRRbGNCQndhVWVyRC1VaVMxejJRanJvWFplS1NfTzFoaDc5NlF1ZVBndnVVcDZfbzJ6dk5jZUJXRVEtZDNiR2FmYWlSWXpFTU9WQ0dfSG16Q204R0t6UTJFdDZXMFEzVHp1SzdLbzR4aWRsQmtPekJJT1ExbGJEeGxaclBydlJadmRyMmtzQTA?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-17T18:21:10+00:00
 
 ## Apple Gets ‘Long-Term Supply Answer’ with Micron Deal: Dan Ives Says ‘Another Building Block’ for Tech Giant - Benzinga
 
@@ -291,15 +303,3 @@ _Last updated: 2026-12-17T17:43:31.298617+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE80bkVJdXJ0QTNLMGxvZm80ZjhwZ04xNW5UMGNYREJpOURRc2VZNXhuTmpwN2hqRV8wcU1udzkzN0pDeHJKenJ4ZXJCcEYtdXZhV1E1LUROZ25VemdYbktSSHdoSQ?oc=5
 - **Source:** cwibc.co.id
 - **Published:** 2026-12-16T15:08:22+00:00
-
-## Micron shares rise 0.49% ahead of earnings as Apple expands memory deal - JournalArta
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ2JpcUYwZmNYSGk0NUxZSV8tOVVhWG9HZ2M4TEl6dFZFLXU0TFhVQ2JGb0hPRFY0NFZ5a0R5X3hZWndYd0RNM2REOWNSaUpNZGJqc3l5MlgxR3JIRk9WTmV5OVVSTkVaZmF1T0VDVEpJVkZzcV8yNzQ0MTlaTk5NVFl1dTVuZUsyYjg2aTlPdVNBLW1raHo4cG1UMDF4ekVpWEhKREFreGlONjJEV3c?oc=5
-- **Source:** JournalArta
-- **Published:** 2026-12-16T14:50:22+00:00
-
-## Advanced Micro Devices Inc Stock (AMD) Opened Up by 4.19% on Dec 16: Drivers Behind the Movement - TradingKey
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxObGt5T1plZ1owVWpkXzJhZ18yaTdHZThuV1ZaczNjeXVxbnkxLVIxLXUwREZ3SkdsR3FKN2pSX2hoTHJ0V1JsazlPRVJvcm9kZUh2eDc1SGx6bDRJdVBrS0pFWVkxdXc4U0VobWVhNnVsYjZKQ2ljUnBlSVZFT3poQzRqUU9NeUgzcXc?oc=5
-- **Source:** TradingKey
-- **Published:** 2026-12-16T14:47:26+00:00
