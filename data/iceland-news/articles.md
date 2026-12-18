@@ -1,8 +1,50 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-18T17:27:39.311458+00:00 · 50 articles_
+_Last updated: 2026-12-18T21:39:37.218933+00:00 · 50 articles_
 
 ---
+
+## Iceland and Nordic Neighbours to Coordinate Travel Warnings - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWd6cU1KR0tQZXBTTVVFQkR2eGpPVzN2amxfUWo3ZGhCY1dHMWQtbC1ONmI2bk1KQnpBUng2bHN5VnhXdVBLTXpvd3p6dlRHSzVMSGdES0VHU2NRWlZUMTFhS3lzZFJBNUo4enAtV2FwUzVkcmQtU0ZpQ3NvSVU1VGNkT1A0R0twa1dVdnhSSEJiczRoODRn?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-18T21:00:00+00:00
+
+## Supermarket shoppers can get 230 Christmas party food bites for just £10 this weekend - Howl.link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTFBIV1Z2Z205TVladUpITHVydGF3SnRMQ1lJQk02U0d5aWJTQ1JQb25sRExGVklKY2pveHlR?oc=5
+- **Source:** Howl.link
+- **Published:** 2026-12-18T20:38:31+00:00
+
+## Steve Bueckert (@thelensofsteve): "Still dreaming of Iceland…. Be sure to read my article today to find out why! " - Substack
+
+- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iTk1URjROaGZ2ZmNLdFp6UXVMS2JaTjNheEV3RC1sTGFCMGdyVVZOTXNYVExTWTBlSXJCZ1hvdmc2dTgtZ0k0eFZEemlJeVdrY0tpQUxLRUhyMnkwdnJpM0VpVQ?oc=5
+- **Source:** Substack
+- **Published:** 2026-12-18T20:34:41+00:00
+
+## Miami Bound Air France 777 Diverts to Iceland on Fire Alert - The Aviation Hub
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQeEtCVmFCLVA0N3ZKb0RiLXBJTEZTS2hsb290WEVCOTVWNWlxVy1hQmRWWXFTcUNfNGI1UW00cGh4ek9LMzMwYmdpVVRpUHh0dU5Kc0VuN3ViUFFBaGhqS3NETXpVUXQtM3dOamRaeW9xQkVrc1ZWMXNJR21WYXYtTw?oc=5
+- **Source:** The Aviation Hub
+- **Published:** 2026-12-18T20:11:35+00:00
+
+## Air France AF92 to Miami is declaring an emergency mid-Atlantic and diverting to Iceland - airlive
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxNNFdnX29UdG5rWnROQ0F0NHBVLXFaRmtUcmZDdFJOdWRFcXNoeVI4Z3BLSFI4SnhESlEzWHpQMGUxdGJ1V0lXYU1PQ0VZMDdjczBxY2hqUldSVnAzbnVOX2s4MmJXQlJtSE5tZWN0WTVaOWVKVXNnaVB5MWZDblNvM2tFd0t5a2piVEhJRjh1eU11TnR2YXJvMGJtdEN0QTRhRE9kM212cFdaOWF0cmVRY0JCMm1oeXlHbEJLZ3FxbWNQUG15UHk1bDJ3?oc=5
+- **Source:** airlive
+- **Published:** 2026-12-18T19:54:53+00:00
+
+## When to Visit Iceland’s Ice Caves: A Month‑by‑Month Guide - https://www.thetraveler.org/
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGIzRE5TaVZwVzRSS01OTDR5LWUxWDZIZDFXZVhsUEdpLVQzTHFUVlh2Y2cwdHFsX1pVQlZnREhnRTQxQ0ZzQmlPRkJJMm5ydGVMYVpRUExnWEl6TVgxaE9aSVpYdVBPT1psYTBJWlcyQmQzZlF5ZUVtOUt1Z083aEJXNjhaODNMdzdlNw?oc=5
+- **Source:** https://www.thetraveler.org/
+- **Published:** 2026-12-18T19:40:52+00:00
+
+## Selling Waterfalls: The Splash of the Titans - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ0g1RVRZTUtZckxCUDZDR29jOWFZMlo3QkN5bzh4OG9CUEVVMWVHVUYzN1E3VUNvZWZKcUVnQjZ5WUozU3F6U0g5Mk5ZXzI0alhlZktONkoteFJ4Ym9HdnBJMGtoRzdJdmYxUFF5N1FqWXduR0RsNXM2Ym5jZlh6SE84aExSMnBRM2lfa2lJWUw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-18T18:42:46+00:00
 
 ## A New Chapter for Iceland’s Nobel Laureate Museum - Iceland Review
 
@@ -261,45 +303,3 @@ _Last updated: 2026-12-18T17:27:39.311458+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmdXc1FDcmFZeVk5RG0xSThWYl9xUHpCQURKVmZBRmRxU0VoZkFzaWE3QmdtaUhPSmx2LVRWaWdETzRKLVN1TERqZmNySk5CcW51aTZXLV9mbkVLYXp4U2hVa3lweUplME9sekpTREs5VmZxYXlKVlVjU2pqdzVKcElaVU4zY0I4SUZ3WmV5ZFVWbjVENUw4OFJKcGpxdEY5MkttSkNrVDg0S0p4TDZoTXFpTnIxWnc?oc=5
 - **Source:** Salisbury Journal
 - **Published:** 2026-12-17T15:10:04+00:00
-
-## Supermarket shoppers can get 230 party food bites for £10 – here's how - NW Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWjFSQ3ZDNVFwc0tzMTI4cFI3ME1jMm9GUG5IUmNrbG43S1F1eVd0SHFyc0RMNFpWTHRjS3ZWa0FBTmVjaWpaZkJXdmQ4SjA0QUh4eE40VWdDNGVSTVVPUVQxLWd6U1YxYW5FLUF4akZQellSSnBJbHNiSzNobXVWZnBNbXZpV1BybHNXLXAzOTdxY3B0U0dab1BHOWVxUkxpZWw3dlowTGFSZWs?oc=5
-- **Source:** NW Mail
-- **Published:** 2026-12-17T15:10:04+00:00
-
-## First Capelin Catch Arrives in Neskaupstaður - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOYjRTRGtGNE9MN1Awak1BS25lSEtkMHp6NWhmRVNaTVQ0YTNBU29rN2ZzcGZzSnZPd2lMS3NDbUN3MnNGVHFZbUZtOElDYmJMZTAydndBTnpOc21Pdzk4S21URWdfdTVidUxsX09uUEIwblJvTVpUS294dm5ISGNodGF6cnFtcXlMUFdUMVpR?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-17T15:00:41+00:00
-
-## Iceland Has a Christmas Tradition Book Lovers Will Adore - AOL.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR19oMjNiWEN1Ml9vbmR2SklnNklMS0pFWWowTm80aG40VHBXcU4wLUFJNUZBV3Rtb3hac3czN20taXRVb0p1QmRLVDg1VzJTWFMyZjdJalhHdnZZbkRpWmtrWDktUmRtMFZYbGk0ZmJMckRmUEJFWWtLSGtzbDZ6Q2pZS2x1d2F5UmtN?oc=5
-- **Source:** AOL.com
-- **Published:** 2026-12-17T15:00:34+00:00
-
-## Iceland (W) vs North Macedonia (W): Live Scores, Lineups, H2H & Odds - 365Scores
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd216U0RPRXoxWXNUOVVBb0JjQy1ORjhQTEluaE9HUXg1Ui0xY1pVbUJVWTdpXzNGUUR5TFV3LXlGcWE5Q3BhMldJeGdvQ2dLbFZMQWlmQjZkbWYzVjV5UHZrZHEyT0JaVlBVNDRSZUFENUxhck5pZUJvbkZjbnYxOXktRG9JRnlKeUk1enZvNWtkenZZSHlhTWxWcFZHQmR4SG1VTWNlWTZZb2x1c0ZhTGkxOS0wZnpsWVVKQldvWHo?oc=5
-- **Source:** 365Scores
-- **Published:** 2026-12-17T14:55:53+00:00
-
-## Iceland (W) vs Romania (W): Live Scores, Lineups, H2H & Odds - 365Scores
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNaW53RGxpTzJCVzJZUVVrZUdLYXFJZkd4aWwxNEY2R24xWkx1VDBxR3R5SGhpZ1BLZ3hISnRwMkR0ZzJRWm9qNWdFSlFPRjdhWURuN0lGcTA4cTVKanJqLUdaWXJqTlFydm1UNWQzYkJoVDM2MlloOGlnMEtIVFd3ZHQ4T1otNmxLX0tfb3NReThZZVZwYzNhRUhxUmxSc0Z2V0lCazMtWG9TQXJyU1pFQlNvUGxMdw?oc=5
-- **Source:** 365Scores
-- **Published:** 2026-12-17T14:52:23+00:00
-
-## Mithun Chakraborty’s daughter-in-law is going viral for bathing in monokini in icy temperatures in Iceland. Who is Madalsa Sharma? A look at her education, career - The Economic Times
-
-- **URL:** https://news.google.com/rss/articles/CBMi1wJBVV95cUxNdjlRSi1xckhOdjd1cEFZWGN0dUQ4ZzNqMloyYmt1c0RFN1RCUmxJNUZtWVYxVFR2OXZHampyUUVBaGVLVzFxTkhhTlZaQURsazBFd3B3Z0VLaVJuUUlaS0ZyTlR6TmlXZm9ZRENPRVU4c2hlTmVYNXFQTmh0dEF3d3M5MFNMbGI5TUZ4MmVkUE5NMGFoWkxFY250cnEtZEZyOFlVQXI5WnNMaHBmalpsOFhPQk1OMjdDYkp4RVRjQzBmLW02Y2FjREYtdTY2cGJMYi1ZR2pYbWJILURyOXBuZmpFNjZlNUVhWWZCTThNUHBOcnNCazZWVkxnVE0wbWRnd0FFOU9kQ3JsdlV3U0w3aGJ4N0hDdVJFSXBfN1lieXRTRkJEazRQcExPY2V2VS1DSmRnSEJiM2JLZTZaNUxDc3hOak9Cd2pVV0JtenJsQmoyTWVEYVp3?oc=5
-- **Source:** The Economic Times
-- **Published:** 2026-12-17T13:39:34+00:00
-
-## HOKA and 66°North Give the Tor Ultra Lo Three Icelandic Gradients - stupidDOPE
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHVWZVpSLVk4bXZpdDROb245eE5QMVZDVEcxZHBRTC1weTVEczlaeGo3MDY5Y3RYSE5mNlRsU2JoMVhzZG5mQWFFWFRrUHVqbkV3MUpKeHc3ZDIybFZ3TGQ3eGhtVDNEVTJNeGJKZ3dhOC1QekJzanlCSVBuZGZfYXZRLTNxUkxBOFA3U1V4M09XNWlxRXdQSnJURHM?oc=5
-- **Source:** stupidDOPE
-- **Published:** 2026-12-17T13:35:45+00:00
