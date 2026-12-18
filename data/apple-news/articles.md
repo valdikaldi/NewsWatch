@@ -1,8 +1,56 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-18T10:21:37.433153+00:00 · 50 articles_
+_Last updated: 2026-12-18T17:27:38.284072+00:00 · 50 articles_
 
 ---
+
+## What's Going On With Apple Stock Friday? - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxOZHVQcXJ3M3NDNjNyZDJmYlk3alU5cjdQZGZLTWx4aGJ5dHAtN1Y3SFEzYTlNcVpEMFlHd1BGMFJFX1V6SW1JbndNVG9vb2xEMXRJcTZQeWNTbkRPaUtrelhtVVR1RjJPU1ZreEFvUHYtT1haenJGVmhTUnlPUHdOcVRweDZqLTFyVWVIRzhaTTNjN05Ga3ZKTA?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-18T16:10:54+00:00
+
+## Nasdaq 100 Faces Rare Bear Signal; Apple Breakdown Could Trigger 6% Drop - scanx.trade
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNalotV2duenI5UHJfVDF2OWdkcnB4eERHRXRDVktrSVhhd0h5WEdDOTVIUVFWOHZxaGRMNV9ncVBoeEJhODMySFpxR2xualZMcUlwWk8wQnhpWUZWSlFCRmZxSkR1WkVZeDdkbTdjUEc2ajV2TDZKSEJYaXVpb1pDSzZtTlppbzYzVmRR?oc=5
+- **Source:** scanx.trade
+- **Published:** 2026-12-18T15:42:49+00:00
+
+## Apple convinces US judge to cut $110.7 million patent verdict to $2 - Reuters
+
+- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjVMaDVPdFBKY001dUt5ZGR0WVhZQnpDME1fUGZuSEtZSDBQZVN3TklUM2ZtMzhwTTlTTGhkeVNxdV9xSVFuOFI4T0V4VHVfbExVLVdYbmQxT1VxRmNvNFdtQzd2cDZjWFZjV1kxQ0tQRGZiNnNhRV9NaDA0T1dwTDJtVGpBTnVTQ2tjRkhoeDhYcEFuRS03MWdnNmRrUUJvbXlNX2VFMFRJcDNPNHh5aU5IWlk?oc=5
+- **Source:** Reuters
+- **Published:** 2026-12-18T15:32:52+00:00
+
+## Is Symbotic's Walmart Exposure a Concern for Investors? - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnIyYzFFS3ZvNWE1eG1zMHRuYnpYVy1XZ1QwOWRrbmhhcy0wRTl1YnNtVXVtaGFCRTU0aGZmQUdVNTU3eEdyTGwwWWczU1JCNWdPSGpxZF8ySzJBLXI1Q2tSMGFfdGt1Y2ltZUJCQ3Buby1iMzgzNW5aVEROLVZ6cnV1RFhOVEtCbmRhNG1vTkFtWDVNYjJJUXpjeGdUcjRPSFhyUEZCZnJNazdvbGNn?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-18T14:36:00+00:00
+
+## Underweight Position in Apple (AAPL) Detracts as Stock Rallies on Strong Demand - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxORERiS3hMVXBUdVBXWlE3aXcxenhGRWJ3V3ozODJITER5UmQxdUxzMlVhZDNfQjhqcks2aDgxTXVLc25pS0pWQ0lJamw5NURYaVJ0UXYtVmNxVmRfR2tMVkpKWmljd1RWRTNjUWhsN0h3aGFEN2xmMGpQTHY3aTFRbzgzUVF4R1BtR2ZWWmlyZ1VGYlE5N205Rm1zVkFuR1NITjY5NF82ZnM?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-18T14:03:26+00:00
+
+## Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal - Yahoo! Finance Canada
+
+- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE5PYXY4TG1CcXR6WVU4aGpsbTB5XzVOZHVBcldrZDVrWWZVU1Y4cUd3ZUwyc1oxWEpWN0hVbTE3bjcyMGFmOG03TWphSUFyclNGZk5ZbnR6NDk4bVd4VGpoM1RCV0ItVEJFQ181YUxoWmpuMDNKNnMySDFSenZnWGM?oc=5
+- **Source:** Yahoo! Finance Canada
+- **Published:** 2026-12-18T12:12:11+00:00
+
+## HCM Hedged Equity ETF's Apple Inc(AAPL) Holding History - GuruFocus
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE9zdGlPZ0ROaVZFSzVaR3c2VTAyS3puNVFrdGFRWEQxTVdJdl9QbWlfem1MZjFqZ3RHVmxDdnQxT1JwUEhUd1lIYmhuR2JwcnY4SjV4Nk02S2RzWG8zeEdhVmtTaXFzaXFPX180cTdXRDBxMS1ZcV8xdHA5TFpXQQ?oc=5
+- **Source:** GuruFocus
+- **Published:** 2026-12-18T11:56:33+00:00
+
+## Form 4 Apple Inc: Jennifer Newstead (SVP, GC and Government Affairs) For: 15 December By Investing.com - Investing.com South Africa
+
+- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWkkyWVc4dG10TzA4VXZuSHVOYWdBWUZ6TEctU3BkTzJrdW5UaktnRENJSm9kdU9sMUlJWGYyRzBvYVNfOGxiQTNaRVFrekE3dHRnZHEwblhIQXNVTVh2eVQ5OE1YRUhuaWNfZndNb0xfTFh1OEFhd0F3NTQzVTBqdG5QcU01UDVnTnhMWFBMRVVNWlBSb05GQWY1WF9zaXEzQTR4SmR6bHpndGRSVHl4Q3U4UXNvT1NSb285emZyQjZza3E4UHhWNUFrOWV5MW9mQkFzQjlEUlE?oc=5
+- **Source:** Investing.com South Africa
+- **Published:** 2026-12-18T11:50:37+00:00
 
 ## Form 4 Apple Inc: Ben Borders (Principal Accounting Officer) For: 15 December - Investing.com India
 
@@ -255,51 +303,3 @@ _Last updated: 2026-12-18T10:21:37.433153+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNMzBlbzNzcFZyZ2NFTlh5TU1uVUFUUjZxdzV5UWxxYk81LVdCWmxWaWtfWVZCVE44ZktZVTYzMHROSkxqSmtEckpnaGd6bFNWT1d5d3VJalBVaDhVYUlOQ1RucUNHenVOaFpaVUdramRQeEdxN3B2b2JHTTZwMXl0MVRQTGoya0w2eC1VUGp4MkhDWXRmaUwxNlR5RlNNWWp3M1FvR2FXUDd2Q2RWdHUzRUo5TnMydEVRQjFrX3N3?oc=5
 - **Source:** 24/7 Wall St.
 - **Published:** 2026-12-16T17:53:00+00:00
-
-## Apple Faces $123.3 Billion Services Test as Costs and Fines Mount - JournalArta
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPTTBSTnBZOC00ME0zLTFrMXNrNHcxRmd4N3J4ZVlVWG0zcXdrTWdnLURLR0hvX1pYYkJKaUNINEl4UktZUTIzY1dfYXVtdnMwNmp2NHpTdFktYmFqLWx2TlpBaXNHLXM4QTNyVmRMd2hvVi11TnhEbkF3TzZuS2hYYWdQcmxDellrZUx5R3lMeHAxZw?oc=5
-- **Source:** JournalArta
-- **Published:** 2026-12-16T17:46:28+00:00
-
-## Apple Home Collection Goes on Sale With LG Cameras, a Smart Lock, and Climate Controls - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OR1pVRlRBUGx1SElDQzQzcl9jTUk3NnlxTm1UVVByV1lCaE5DSFJfa0ljMy1tOG1ja0FtMlNhX3JrRkxleGxZWWJUcGNyVlk5cl9uVktZa0V6WVVWYWY4bEl1enFybFHSAWxBVV95cUxQcE9ucDBfVTJaZE92M0pHdjRVOW1qY25YRnU3NTdhUU9HQ2lPNXZhT3UxTXlmVlRfZ3gxbVRiRGtreTlsdzZmcDVDdnpYdmV4Q1dwLXFJSlEwdlF4cEsyUXlod2ZfQ0Y0cHp6aTk?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-16T17:22:09+00:00
-
-## Micron Stock Rises as Apple Commits $8.5 Billion to US Memory - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkZkb2R5RllBazBGY29qb3IzTVdJYk9yMXpRX0FHbms4MzcyYXV5RXpfNGthYlZwQjhsMWJkdFNXX3RaWllTaXNRcjVfUk9WR3JCckpxT2VkcXZpbHBuN1cxdFVJbnVtQmZMbzdIS2E3RGFOSzZxZFlSak1GY0F5eWVTUnNIN011WXhXMnBMTGVUTlRMWFpwYmdCdWJURkFCdlF3MXVETXduNDZRcm94RlJtR1ZHODE2b0tFQQ?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-16T17:21:27+00:00
-
-## Apple $250 million Siri settlement claim deadline arrives on December 21 - ARYnews.tv
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUpQOTUteWEzbktJNXZNcGxDbGp0LXdzUm5PM1lBcTFwajNSdGgwZFRUcUNCUk1lM180TV93YVIwSEg4R21oNjZtUW5iOWFBeTBwUlk2VnFib0pmUkRnamo0cWk4ZnE4QkNMU0lRRC0wNlE1QTAtN0xUTlpLVzZDM2NieEh5RmxoVWxpdGVma2tNWmVC?oc=5
-- **Source:** ARYnews.tv
-- **Published:** 2026-12-16T17:15:05+00:00
-
-## Waukee P&Z OKs second Apple data center - Business Record
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTFBRcWw5d2JUbXBXdlhjVGVfdkJLYVVxWjJVSTBTVlhqODE0WmQ4SUdESXhhcTFQWm1FV1Vta1YwbnlJVHlfaF9aZFhWTTljeXlRTVpJOG9fWWdBMnRvRjFubE9RRndJWGJmclZZVUlYU0FLa1BqNWxQRVF3?oc=5
-- **Source:** Business Record
-- **Published:** 2026-12-16T16:50:18+00:00
-
-## Apple Vs. Micron: Which US Manufacturing Push Holds More Upside? - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBfdWl6Uzl5a1o3amNTaW4xTm9BT0VyY3FSYXl5Y0c0YXZORFduVTg2MmdnTmFrTjhDdHduWm1ReTg1TFh0RW9TN0ViSGR2bkx5cE85ekdlSXM0NnFBQmxhcDFEUm5zd1l1QmJvUEI4SnNfdUtUV1prSjg2Qk1XTlF4bVhPVkg2Qk5mQWROZmN0RHNtbXNTYlFiYUVZS1pPLXFvZ2ZlUGV3U1RidGU1NGh2cWgxd0NLekZQdA?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-16T16:38:05+00:00
-
-## Apple Vs. Micron: Which US Manufacturing Push Holds More Upside? - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2NKdUhTNmR6SkFaM3R1cVhYS0xXMk1Qdmxvb0ppaTlENDRPS0dsdHRsVmFsTDVwT0NMUENzMkFOTHpzb0xGOG1uQS11bXVMVmx3dng0UktTVjBXY0JWeEJTVTI1eWllMG9fVl8wenZWWFpHYXc1TUZ4TEhPZHBRZHpMT0Q5Z3ZHQnR6Q1p3?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-16T16:38:05+00:00
-
-## Apple Tests How People Use AI for Health Information - TipRanks
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOa25rdy1vRjhkNXZzRkZrY04yMFZTbm5HdjJMUHFUd0tEWXV3OHpnRkVqNFhtRUpPWThwQUY1cUw3WWZUbmoyaHFBaEI1WnJaYUJQRUd2dHJRb2h1QjVTOEl5YnBxSnlVNGtmRmRlUjNqdFJwZTI4ZGxuZ2ptTHo3dG1wU19XYnVkS3d1X1BRbnJyVDlfZUdoY25lWVktckk2TGVOV2wxQQ?oc=5
-- **Source:** TipRanks
-- **Published:** 2026-12-16T16:31:37+00:00
