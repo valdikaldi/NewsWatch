@@ -1,8 +1,74 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-18T01:15:16.241979+00:00 · 50 articles_
+_Last updated: 2026-12-18T10:21:39.058717+00:00 · 50 articles_
 
 ---
+
+## Cabinet Secretary (CS) for Tourism and Wildlife, Rebecca Miano: Olkaria 1 is iconic; when we are here, it's a fusion of energy, tourism and green energy. Kenya was named the 4th best tourist destination in the world. - Facebook
+
+- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVc1eUdYLUZBTTF3Zlc5dXIyZGcyZTRLTTFJOTBmVVBRWlc5ZXZfQVo1YUp6bEhwN0wyTF94aUxxQ21XQmRaVkE3MXZwb1FscFBRZTh6bmtPdnV6Y0QtSlFOcUlMckFPNWtCdmQxUHBBeUNXLWJQUGtIaEtzMlRJTm9yOVRiZnpQMk1SSUxIUzd4RWpxQ1dWcWkzaW9IeTBRd0NMSXlZaDBOYU80U0JkSTc0Q2VfdDZIQzlvNXYxVHFwb2xLTkQ3R2NGUWt6Y3pFVUpreUtXMEdmbU5zQ0E?oc=5
+- **Source:** Facebook
+- **Published:** 2026-12-18T10:01:00+00:00
+
+## A Fusion Company Put Its Power Plant Design Through Peer Review - WIRED
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3p4bDBuT0l1cGZEZkx3NWF0S25Eb1Y3OURPdVhwaWo0dVQtOElBMW4yZU5xU1ltZWtvekhQOU9aLUtJczlkRTdIRVlNWXE0akprMTd1b0JjY3Z5WU02WE5KYXVoYjVsZWUta0syZ29xMzg5cWl0dFhpb0RtQ1g2WVZ5R0IzdkRtWk5JakJn?oc=5
+- **Source:** WIRED
+- **Published:** 2026-12-18T10:00:00+00:00
+
+## China issues guidelines on nuclear technology breakthroughs through 2035 - South China Morning Post
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHpQX2prelkzMXBzNkM3dS1pOHVtYVNuMnVBeUhOMEppa1BkRVlIdmhzQWYtMkxpc0o5SFhrQ1Y4cE5FRS10WjRGZ1JqTm82QWQxaXdHaTVBaXZtNV9paWQtd0RuSjIwZUlIQTlrMzNjdkxGeFJ3R01SaG52ay1UX1FfSGRqLXZsZUVwUWU2RGVpMEEySTl1NC1QdUFMT3Mtd25ycm51UW93WW0tWEZmMk53S2V5U3lEWHdrWEtCQUtDOE9QT3fSAcYBQVVfeXFMTzRIclRwTFY3WEVlenBZY3k4dEotM2hNZjdsT1dmdER0MUYtejlZQmw0a0ZUdHRuNUc2NTgxb2tPRkE3a09RVktwVWYzeWtHMkltaDJRUk4wS05EalotLUtFRlFKZkJzbnJJN0Qwd1QyRndJc3A0VlJmcjB6RllGU210NFdlZExheVc1MERDSXNZNkpmQ1JQUjFhRC1hY0hMUndJWDhoLW1qdjBKU2lJbjk3a0YxY0VTMkotWTI1Vy0zbjlTc2h3?oc=5
+- **Source:** South China Morning Post
+- **Published:** 2026-12-18T09:02:31+00:00
+
+## Nature's 2027 Science Landscape: AI Takes On Theoretical Physics, First mRNA Cancer Vaccine Up for Approval - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9lNU9IUjQzWDRuUm0tejdpSDFFcVVUOWNaVzlFNGVpNHY4bWVpV2pJbWRCSHVqV3B2cXFxamY5RnRvS1BfSVprMEJYNXJmbTVHWkVpU0owMG5CdkpQNHNHYTBIRFZ6TmlSQUk2YUVHY1Qwbjg3eXc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-18T07:40:12+00:00
+
+## Engineers: Could fusion be the world’s next power source? - upstatetoday.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUUhKbmo4VlhlSjB5aGhJenBuNE9rZVpCVXMtb3lDcFpVZ3R5OFUxTjZmN2lLZWZlbVdxMXRiXzF1RDh3cmZ3bGVKNVJXUTU4MkJ5Wm02eTBYS0JNWVRRX1pGZlBnVXI4dWZLQkctRmxVZndqU1ZtVjZmcVc1ckxYa0NLeTFTWmZSWmxhM2d5WVdZSlJtZ0hBODVPNDU1TThMLXdBTWd0QlJfWmotRU5PazIwUEsyR1R0ejNwU2gycnZDMDBOZkZycHdSOHVuXzlY?oc=5
+- **Source:** upstatetoday.com
+- **Published:** 2026-12-18T07:00:00+00:00
+
+## Nature highlights AI, medicine and space among science to watch in 2027 - Chosunbiz
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxPOElTVG5CamZpTWVzdXhybUVSV19wUFhTUkpKNTB3QzdvOUdvNVIxYU1uZFJFMWpIR2FMMENhbTJXTHNBN2hYTU1OUVdwQ3FCUEpJdl92UUdiaDlwRVZQMFE3TFZQRjRIMUhxRTBHV2dpNXlEVGFPQlcya0UxeG54c9IBlAFBVV95cUxNWllDbWMzb1JPLWNYNkJ1WEFoVFc3MmFOTDJpNnRoYlc3dEhDY0FRQUZvazN2UDlRMFBjdG5pbDRGUmNSeUhJb0prNXdhd0pDc2lEVTNsdlNwYTJkcEZmRWtJUTZOQmpiYlpaRWtRdUNIRUxidFZCR3VMTjFHOEpwMkZwRWJuMUU4Q0ZNcG9ZaXpBay1M?oc=5
+- **Source:** Chosunbiz
+- **Published:** 2026-12-18T06:02:00+00:00
+
+## India's nuclear tech startups attract venture capital after SHANTI Act - NewsBytes
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlFlS0ZNN3NhR3hiNmZvMXdmT2J0b1c1Ri1ZbTRKdTVHcW1KaVRDdUdlcVJadlJ6RjdkbzZRZUZteS03T0hTMUJmTnYyYW9jSXl5RW90T2kwcnItNlJ3a2lpZkl5V2t1SFJwcm1kclNSRGFpVEZQUjNMY2dfZVRxWkNIb3I1d3FnV05PemJUYlI2c2x0NE04UkhsM2ZGOTdvb0wwY0F2aDBYeW14TmV5RnFQYWJ3aVct?oc=5
+- **Source:** NewsBytes
+- **Published:** 2026-12-18T05:50:57+00:00
+
+## [B]Energy Marker * [E-157](Booster Pack "STORY BOOSTER 01") - SNKRDUNK
+
+- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWUFsa2ZXSlc5WUlLXzVTMlFBUUpzV1dQclBfaDl0SnNsYXoza1VwQjlqQ1JpN3A3WHJpeFc0ZmdsZnE3ejJEVzJNNU1WNDY0SzFJMmpCeUY3bTNIVEFIbDNHYUhFX3A0MlkxanhWcFh2VFQyVnJVNGdKN3UwWGZhTVZ5SjBLTGZOQjdaSEZBekVRYlMzZGt3N01IdldxelpGRlJYWEt6SnQ5QzJRdHlnM29MVkQ0RjZUdVVlRXhyc1JnSHg4ZXd1TE10WndiMzV1Mmc?oc=5
+- **Source:** SNKRDUNK
+- **Published:** 2026-12-18T05:26:01+00:00
+
+## UNIVERSITY OF TORONTO U of T to host new research chair in nuclear fusion energy - Education News Canada
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWlXaTVlNW1Wa3kzaTEzUG1KRl9OdU9pM1RjTXpoWUt4QmEybWhGRllqSDc2cFhrOWIwNF96c08xSGw2LW1NS3l2UFAydGpDZmp1MmU2SEQ3aC1iYVRiUEVJMXB2TFI1SnJJZWxIYnJPS0F1ZHhhV3A0bmNfbUNZcTRMTm9LanlGSjlLT2lxSl9vRHl3ekVDZW1vV2JKRDZpR09qN0FqN1N2NGpKRG1ydUtvaFR0cmtvZjROTXdNUVN0WTV4LU40TVZydFp3NDd1el9aUW5JZw?oc=5
+- **Source:** Education News Canada
+- **Published:** 2026-12-18T05:05:43+00:00
+
+## The Road Ahead - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTFBkMGM5ekQ5cFJVWmtNNU9vbVZpOE5nakJwUzRrbkJUSnFXbEd5NDdNYjR5T2ROM1lEcmhMRG1seEJnZ3NVQ2dpTEhlN1hnMktxU2ZsQko5Zzc3S2VmbFR3OXZVT2Jvc1luUWlB?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-18T05:00:00+00:00
+
+## Powering Tomorrow - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE82RTdGY0hjc3otbXRmQnFERjYwTWo1T2xWN2w1SV9ZTU94V0p1V1JfV2VHeXNmMEVGdV9rd2N2N0ZOTTU1MF9lQVZVXzFRbW1UczNlVE5XWF8tOVVVSjJpUDVIZzJMUmQ1Q2tDRUpONDZrdkw3VVdWT3l1Yw?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-18T02:50:36+00:00
 
 ## GitHub unveils Copilot Fusion model router, cuts costs 58% and energy 41% - BigGo Finance
 
@@ -237,69 +303,3 @@ _Last updated: 2026-12-18T01:15:16.241979+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinAJBVV95cUxOS2x3WjNpRksxMjkxbFdhMzNJVjVaSVhTMmpxYW95azNSN1FxS2RpWGJzU2djWVJyak03QzRpVXM4bEdyak5vNjAxbHp4bU1qbFFjbVo2di0xb0k0SzhoLS1CVk9zcnVxRWc0bEFFSVYwNTJYbEZ0MndXM1hIU1pzYTFWenIwSkpWdllYbmFIRHd1RzQ5OFhBLXR1Q1lpOGlzQ29PZHVwLTJKUkNjZnJ3WFhiNXZhRnMxQlhTOVcwSFkyOTFXRkdlYXliUVlkN3BoZmMxNnhpR1h3MHJZdEJpUHhlUldRTXp5NTlSYk5MY2dZcWQ5N1cyTzRxSDJ2a3hjTEJhV0VWQUFDalRXYk5ka0NRXzUyb1d6b2Myc9IBrAJBVV95cUxNTDhmdldNM1JMVFUyVHJuR0xxVFh6ZEl4Q0VOSTY0NXI0eFFhbWVMQVpjTTFtdU1zUkFfLVNXTHhjc0JWemtid1VHZ1JONVloZUhtZWhYdVJFOXRKZENHUUVvUFNxV3BydmlpOS1OcWwwMnFDdUMyTG1PdE9pdklRU1R4aWxsNlctTUhGUjA3NU5sb1BFaGtJMWs2dmVhd29ZTm91d2xxMmp1U2xIbnlQRUxWMndidEs5aEM4dXpiRGx2ZDhRRXV2QXVkTDlveVB3dzBOX1A5SzhNbHVvVVdSR184azlOQURuQTdwb3YtWDJuZXF5eG55UGpKcFR2eS1kclZHTWVkaTNvemVNcjVoRmZYWFR1ZXFOZ2o4VVBxSlpBX2NkUllwejZEdzg?oc=5
 - **Source:** Swarajya
 - **Published:** 2026-12-17T06:09:05+00:00
-
-## Former Oscar Mayer plant to become fusion energy research facility in Madison - WMTV 15 NEWS
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2FSYjd0a29lWVJxSWlUdTZSQzNwa20yaTBpRHV5SllPVldGSFBELUVNcUFNdVM2TWgtS0U4TjZRREZSRVlYc3IwSzI2NTh2RkE0SnF0b1p4SHJqSUp5M1NQTnJmVmo5ZFpwV3JURzk2d0I1SHVhdms5MlJXZlFBbzRubDZRWnNfdjZqVXZnWEwyYnV0SEU3ckJKU1R2LVZDVG1IRlNPUHJfLVJtZ3dz0gHDAUFVX3lxTFAzaUdjRzhKV2FqelBIU0Vqb3VpT3FXZk5XTElka0p6bVJmS3ZCcE1HQThOSmRidHktYWVtUVh4OGNNQjFNWVU4dkI0Wjd5U3NOZ1lWR05sZHFUU1ItQzd6MjBVMlBxUU9KSWdDU0Y3RV9RR3QwWkNYUGx5MVdSd0hzbzFUVGhvcW1QSDhrc0RwZUk3cmtsVzZFdUdvVElTa3NaUHc1dHhkcVJVN2FmZGZISmhCczctMWFiWl9GSVNpUFpCQQ?oc=5
-- **Source:** WMTV 15 NEWS
-- **Published:** 2026-12-17T03:42:00+00:00
-
-## Former Oscar Mayer plant to become fusion energy research facility in Madison - WMTV 15 NEWS
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDhyRXhPTnB5SUVmY3liRmtZb2ZkTFpNRHNsYmF5aGNlM0dzUFNVdWNsWlFRU29WWThOLUFCUFRqVk9TelpmQXM0Nnl2a1pJdTNlNFd3b3liMG16Y1JLZWVoTzZRaFBhTUtGd3QyZTJlVC1yM3Y1aWV6WWtrTkwxZDVqOWs2NVRXMWEtbzB0cG9LcVFsOFpiQUxTT1JIMl80TTlrY212MHdZY3FFODBRSy1SLWFwNW8?oc=5
-- **Source:** WMTV 15 NEWS
-- **Published:** 2026-12-17T03:38:00+00:00
-
-## Realta Fusion begins overhaul of former Oscar Mayer factory in Madison - The Capital Times
-
-- **URL:** https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdW9CX0I2YzdTMjM4QXdwYjdRSlVRZ2V6U19aQnBsV09ndFh5ZXhHQzhuY2wwZjlIaHA4VF9ycXlWdjVUTU9SU205eUFadVVpT0JCSV80ZGxaVzM0R2NDS1FKVDhWNXhpU3RQVHBUWTFLUlllWkFLRGVPU0VfM3QtUzVfSDRmZ1NsNU5uMy1DVlM3Wm1aUWlTRjdiWVNJYWQyR29RTXltYW9qYmkyaXM4cWp1Q0Fxc3lLd0pOVkk2b29nR3hHbHdTT2c2X3A5V2NzZGJJWGdtU3JiT3RrNWxJRW1MS1dNRnBIVEQ0?oc=5
-- **Source:** The Capital Times
-- **Published:** 2026-12-17T02:45:00+00:00
-
-## Three U.S.-U.K. partnerships accelerating fusion commercialization - American Nuclear Society
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnJZUjBuSnR4Q29mQ3lxSDU4OXd1bXExdV9BRmxmTkU3NHVjLU82RHhlcXVacGtyTGUxOXpKbzlFcGtseFVwRFB5NHJDQS1qWXl0SDJsVEJFRGk5NTh4cWhab2R4eTk2Q0VTV0ZUaVYwSzZFNUxVUjl5RnE2MjJxSnNNZWp6bktMSWZUNHFGbjVyaVV4NTBiN0p2M1h1N1ZiTGc?oc=5
-- **Source:** American Nuclear Society
-- **Published:** 2026-12-17T02:26:09+00:00
-
-## China's Xeonova raises $149M Series A for fusion push - Dealroom
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNTjZKaHQ1dzRNY00taU80bHR0VFFCLWxySGVGWnRfMEJ4SndudklFbDBJQ3V4Qk9taGFmaTJLZjIyTFlwRWM1Y09XbEotRWExMVNZVWFEWW0wNkpaZHAwRVVBVjRWWEc1NW9WMXN3UFJNZjFqNjB4YnZyZlVPMTlMS0hPMzBJWUk2ODh3Zzdtaw?oc=5
-- **Source:** Dealroom
-- **Published:** 2026-12-17T01:45:31+00:00
-
-## India’s National Fusion Programme Targets 150 MW by 2035 - Urban Acres
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTFBIZ0tLbW9FcXVKUG5tQi04azFsVE9zcWhrQUpGbGJ6Q3FBZXp1aElzeUI3aUVfYi13MFJFRllhUGUtTjF3dlB4cVJRUzljVXU2YUM3MDJTdjB1RnZ2T0ZldjNaWFJFZUFmUkVOY25QMFdoTWtQTXRzSS1n?oc=5
-- **Source:** Urban Acres
-- **Published:** 2026-12-17T00:23:37+00:00
-
-## What happens to DJT shares after the Trump Media-TAE fusion merger? Holders keep them, diluted - شبكة تواصل الإخبارية
-
-- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Xd0otRXh0Smt1XzB4Y3c0V2luUjB5V1FzdV9xMlF5eWR2RS1QZ0xrN0EySWFjZ2JVdkFPdjNvM0lwazdDSlgzUDNnV2VnQXdUalpF?oc=5
-- **Source:** شبكة تواصل الإخبارية
-- **Published:** 2026-12-17T00:03:09+00:00
-
-## Niti Aayog pitches 150 MW nuclear fusion plant for India by 2035 - Industry Odisha
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxPd29PaWlfa3d4d183Tk5JcE1sdE1jNE5JN0cySU5DRDB4Tk1YQ2tETW5ZSzBPUGVpNG5POW94azBDZkJGRHUycEdoX25FWGZVeWtvNXFyX1lQV1V0dGlKS0pLVW1GYWxpaFhkTm12cGgzSXNHbjhnTDNLYXVYU19XOG9wQmVpeTZRQ0hWRGJtMk5xN2tIUGU3TUdZaEJ2QkJWU3hV?oc=5
-- **Source:** Industry Odisha
-- **Published:** 2026-12-17T00:00:05+00:00
-
-## YG Marley – Praise Jah In The Moonlight (Remix) Ft. Burna Boy - Voxtrendy
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOTXpTWHZzd3dUR3doeHVrNnJ6dGpyY0xuREhWcWhjTk5TTENrcW9QaEhuc2FrOU5YeFFlZW9BQVRqYnJsbllqTTIzUjhpaVpUWmhHd1pKQUNpWE9ySzFUWU82TVhFYkx0dEdmaEE2ZTNSODM0ZG5fbElsaHdfV3hmTDBJS3ltSGRIVGFPZWh4Tm94LU0?oc=5
-- **Source:** Voxtrendy
-- **Published:** 2026-12-17T00:00:00+00:00
-
-## Niti Aayog proposes fusion mission, seeks to build 150MW demonstration unit with blended funding - The Economic Times
-
-- **URL:** https://news.google.com/rss/articles/CBMigAJBVV95cUxQemZZOFVhTWJEX1RPOGFvZTJ6Yi1KR1c0dTQ3RktWbE9wQ3lLQWhEY3gtUzBrcDQ4dVdRTFhQSVE2a0xHM1NYdkJIY0ozanItZVBWTHBzVFdfREk3eF9WcHBaNkR2THRqclUtMnc0UDAxRlllRjB1dGx0QURaRmxrZ0I5aFJUay1ON2JjV3prUVVLV3RYVW9sQkxrejVtWTRScHRiaTI0TlgwQWd0VkR2eGlBeDF2VkZNNFZlaG1JSDY0YTVkSzNhbEttcUY4cHVaZktKYjJoSDdiU2JsaEVRWkFFUnhYOUlXRWdBdDVHekVMekNTVVJzNWRrd2VJVWNC0gGGAkFVX3lxTE43N3JJaXA4QkV5TlZTWFJnLTlKLTdPMmZjSVJSZzFJMFFCQlFnYzRPbDlUeUVQY2xod3E2WVhOSXhTQlMyUkpzRTd4ZE80U0dldWNfVDFPZHBBcXdUeVdZaTUzSkxoUmtlZ1BHbkc0ejUzdXZWMnZuZjVYNVlySVdWZzh3ZlNqZHdaQ1gwdnltc2ZBXzZ0TGU0TnYxYlFGcVpENUVDb2c3eFVDdzUyai11UVE4MXpKYW4tb2g0N2VLUXZTczBxZ1NNTno0Nnd0UkdrZjJJNklIWk5LTG1pWWh2SXBNcmc4Z0Z1ZVY0T1FvbmRQRjkxLVc4dVJZZzVQek1qMWh4d2c?oc=5
-- **Source:** The Economic Times
-- **Published:** 2026-12-17T00:00:00+00:00
-
-## Former Singapore Deputy PM Heng Swee Keat visits Kyoto Fusioneering's UNITY-1 fusion test facility to explore bilateral energy cooperation - Energies Media
-
-- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTE1hblBBR2htSHI4dDlUSGNvaUNFdXdyZ2VadWpjOHJCREVYbVY0MkQzSEt1bF9uYjRSQjNWOUoxQVNyY1ZXemczYzl6ZUdNMWNTcEVQU3dNTXZlS1dQbkZtMHg2b3RBZVVxdkNJ?oc=5
-- **Source:** Energies Media
-- **Published:** 2026-12-16T23:15:55+00:00

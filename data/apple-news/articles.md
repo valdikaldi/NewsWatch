@@ -1,8 +1,38 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-18T01:15:14.545653+00:00 · 50 articles_
+_Last updated: 2026-12-18T10:21:37.433153+00:00 · 50 articles_
 
 ---
+
+## Form 4 Apple Inc: Ben Borders (Principal Accounting Officer) For: 15 December - Investing.com India
+
+- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxNaUxjcTlUWUlVNkxNWnlWQnV2U0FMbjRmQ1pERFljcjZ6MHJNa0poZk9kUHhROE1haWktcjZXSUJZd0pMSGVJbkd0NnVPOFpzU2YxZXlXYWoyQkJaQU1nT21NeFl0d3dBZVdoY1BmaE1JM1lZUkhWaDI0bzlrQWJ0UnRiMklGMi1XS1JFVG9JT0IzOS1GVVB5Y1B4SWJYdWI4VnpqRzRObTIzSWhmaXBkd0FvTEl4UVRydVNFclMxS2NPUVJHZTB4S0kyZHpzNXM?oc=5
+- **Source:** Investing.com India
+- **Published:** 2026-12-18T06:26:48+00:00
+
+## Form 4 Apple Inc: Jennifer Newstead (SVP, GC and Government Affairs) For: 15 December - Investing.com Canada
+
+- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX2s5TmY5OW92S1lFTGFPUWlrVkk5V3hCY2FlQUpQMFlpOEhJYVFJbWRoLURiWkt5QmNiaWtlV2tlSGdCTU5Vay1FQXY2Q1QtTW1Ka0xRd3VMZlNobWdmSnRGQ1lLOU5JSjUzSTdzb1dNRHF4UDk2LXNvalU3bnhhaVN2QVdsbWdQUEQ5VFd5MmFXTk5xYWUxRHhtUmduUnV2aDMwVC1wakktM1dVT1NreHBGd2hZTk1qSFNBVWNNcXl4TVVqUnM3bzRwQ0xrTVVwX1RITkJsRkE?oc=5
+- **Source:** Investing.com Canada
+- **Published:** 2026-12-18T06:08:44+00:00
+
+## Apple iPhone Settlement Deadline Dec. 21: Last Day to Claim - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmtkcUd0b19PM3dRRmYzNzh5ZHBSb3VHXzFLM0ZVdUl4SURwN3RkakdjYUljdmgwc0V0ei1xU0hQYTE0elJsR2U3dHQ4a0tEWjVKV3JENHI4Rk9CVmJpVk5OM3pLMVR2amxlblJ1cndMcWNucFhKMjNMLTZROWFXRDNKZ0JqWllENi1XX2NHV05SNlhFUXFvM1BvckpFS2taYWc?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-18T05:47:57+00:00
+
+## Apple: The Reasons Why It Is Worth Holding For 2027 (NASDAQ:AAPL) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0JqejgweldQU2VQNGlPZUh4QW5fUjZmLVRPbjQwbFhYeWJOQzA5SzVaelROVkJOc2RhX1hqdmdBNGZVN1lqNUVKem5xYklaTWVUaFF5bGhVZU1MY0dLTUxwbW41MDJONGF1MlhhN2hQUUc3TWx6THJab2ctai1nNUw5RWhJRjJablhIa3pzek5GeGhHV202LQ?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-18T04:12:25+00:00
+
+## Tim Cook and Apple’s expansion (2011–2019) - Britannica
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY2Nlc0VUNk9OMk5yOXdicVZXSDROWDljd2p6VW53WVh2VkdkbnBJZ1N5Uk9QZUZzMHdIOTZGOWRjamJYcENFWld0cjZIbXhEbzRqaDNPdTdXT2p6TGpjbFFLRng3WHJNOHFEeUlFUFdYWEJSaDdPYVNIOVl6QkF6STFIeXdRRTVp?oc=5
+- **Source:** Britannica
+- **Published:** 2026-12-18T01:40:17+00:00
 
 ## Apple (AAPL) executive Borders sold 114 shares for $37.2K at $326.64 under a 10b5-1 plan - Quantisnow
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-18T01:15:14.545653+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOa25rdy1vRjhkNXZzRkZrY04yMFZTbm5HdjJMUHFUd0tEWXV3OHpnRkVqNFhtRUpPWThwQUY1cUw3WWZUbmoyaHFBaEI1WnJaYUJQRUd2dHJRb2h1QjVTOEl5YnBxSnlVNGtmRmRlUjNqdFJwZTI4ZGxuZ2ptTHo3dG1wU19XYnVkS3d1X1BRbnJyVDlfZUdoY25lWVktckk2TGVOV2wxQQ?oc=5
 - **Source:** TipRanks
 - **Published:** 2026-12-16T16:31:37+00:00
-
-## Micron Technology, Inc. and Apple Inc. Expand Partnership with American-Made Memory - marketscreener.com
-
-- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxPeGNIVV9VMmx0TDNXeEJ5Rk9qeXE5NTBnRTRvVWhVMHRzWHRLemQ5SWtVZ2U2bkV5R25HcjB5djFsWnd6cE82U0x4WkdUNm83bHFPTWFiY1AzcE1XVFdqbVlzM0NXUXMtYzUtVEEtbnlwVUFpaU5kYVk3N0l0cV9GT0I3dl9vX0JYaFY2RlptWXhFOW9XWXNueF9PVWhkV2dFV2N3cm13T0t0TWhHQ0REWHNFX3M2V011S3RmQ0RiZ3QxUkxUZ2lqcTA5N2VYdw?oc=5
-- **Source:** marketscreener.com
-- **Published:** 2026-12-16T16:05:53+00:00
-
-## Apple Stock Falls Despite Micron Memory Deal - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlFldUp3MTl3OU1UVTktTG9yUTZMMm5iZWJCWWYycEg3RUw1UHphdEhHMGc3MTg0TldoeWJGeU5rSWFLQXRhUlV5eXkzaDcyb3JIOThGaEYzMFVUMUZ1dWpWN1h4RDgyNGNDTzdwWjdSTFpCZE5OeFhqb3phRGh5bFowYVZSY3ZIai1hUDcwd3VzY3NvalVlUFlnYUN4R2ZzNTBKNUN1VGo?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-16T15:48:56+00:00
-
-## Apple enters US$8.5 bil partnership with Micron for memory product - The Edge Malaysia
-
-- **URL:** https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ubUJYaXBjV2ZhamdVcTBHbEQ3SzlNczJLLUxtOVNkY3ZLdmNlbkk2UlVGVVpOMUlobGpBVElHMlRaUnl4Z0IzcDlTOVR0MWVZ?oc=5
-- **Source:** The Edge Malaysia
-- **Published:** 2026-12-16T15:41:43+00:00
-
-## Here's How Much $1,000 Invested In Apple 15 Years Ago Would Be Worth Today - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPQWJDallHbTE1cXJEYkJXeG1RZ0ZBX2tHNG8ycjNia1FqSG5ESHB3aEZvYndQaVpodlFlTUVEbkRqcDdqNDRwWV9sZW4wX2JXVkJNMFh2eWdmVFgtXzVhUUZlcUJJREkzblJobmhfWE9zdUt3RGNUMW5EQWZBbUNHMzFyNTRvVF9UVmkwS19kWW91WlRCbVNSR08wSDBvNENMLUtXNFJsNXU5eWtHNWtqTGtPZGw3U2s?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-16T15:40:13+00:00
-
-## Apple Conversational Search Could Bring New AI Tools to Music and the App Store - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5sdG9ic0VNSzRvbHdGN0p1OTZta3hCMG8wZkVJbjJqR0NnclAxcnhYOWwwd1g5eWxlWlg4MDJLUkZvOUFKMEZsQVFfWDA3QXpCNG81Z1NjMVpPaEZIZmZQTmsxTEVHeW55eUpOWS1lNG9ra1Zkekt2bG9B0gF_QVVfeXFMT0hpVm90ZHVraEE0UEphb0VGc0M2dkh4N3JaWTdyUFczZUJmM19qOGhqV3ZyQklTcVJPWlFSQkloWnFIMUw1czJLbjJ5Wk9wWkhOdUN0czBaNmJCNlZEUFYxajlybC1rWHVrUURTOHBMY29GU1BuNlZYOXo1cThZSQ?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-16T15:34:30+00:00
