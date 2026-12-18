@@ -1,8 +1,32 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-17T21:50:42.380112+00:00 · 50 articles_
+_Last updated: 2026-12-18T01:15:14.545653+00:00 · 50 articles_
 
 ---
+
+## Apple (AAPL) executive Borders sold 114 shares for $37.2K at $326.64 under a 10b5-1 plan - Quantisnow
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUDZNSUdvWDAxeFlpQWxHX0lwYnIyZ2VHbEtvRmhBeDBnYXUwenBtWDNGb3Nad0hWMUtKU0VKalFCaW9kaW0teTM4WHloVXowNzdDb2FRRlBwY2h0VzhPRERBV2JuWHlVMWxCOXJ5YnF2UERUNk4yZjR0X2plWFk4a3g1SmlUcHd3SjZjZWJWSGVRNjlWUVVwTUVNd1RGLVk0WkJZZ09jZmsxNXpkdlNCWDFQUFk5UXBq?oc=5
+- **Source:** Quantisnow
+- **Published:** 2026-12-17T23:56:46+00:00
+
+## Form 4 Apple Inc. For: Dec 15 Filed by: Borders Ben - StreetInsider
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnR6ZjBVczEzeTUzaWtPa0ZJYnJTSF9TWjJScHdmdzZfeTU3WFcybDdEcjh5dHNvQUg1aGRmcGgzNEgyaFNqdzN4ZmRFU3RINjFONWVYWDd4UFlzTVRpd1FDeEgtU21UQ0ltWFlRM3dHYTcxNWRRU3k4eGZkQXFKb3M2azRhUEtKcDVKbmJ3X0I2cGhnelVXU1QxS211eHNlNk05SHZRTzBmMGlDSDBYVw?oc=5
+- **Source:** StreetInsider
+- **Published:** 2026-12-17T23:34:44+00:00
+
+## Apple Principal Accounting Officer Gets Shares and Sells - StockTitan
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPMV9xRV9oOGtNVmR6YXBBaGpwOFo0WDBoMlBaMElVU0NMS2h5UkFzT20zZTRhTGdwV3R2VXM3eUtTdXZnOWhxVGtEXzJBLVRyT1NldU5iTDY2VXZNSEpoRXJlN2tuWERzNlRhaHBvQjdnbDdWUm5QRGNUWFk5NFRETjZ3WTlmQ3hNdFRBM3NaSTMyc290alNSTkIwTExNakRxcms0MTVR?oc=5
+- **Source:** StockTitan
+- **Published:** 2026-12-17T23:34:20+00:00
+
+## Apple SVP Newstead Receives Shares at Vesting and Sells 2,398 - StockTitan
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOTERjZ01LcFJZaVV6Zm43QTZLS0tOTzVHZXlKQXVwVkc5U3BzVnBJYmRZUmJ5TVRnTENQN2ttNUxlVFRLVjZqdm1EQ2p6RkxKNnFmSUhhQnZVcFI3aG1zSkk0VWJDRlJadWVxVUdfdWVxcjdpanJZOTUwa3NURkNMZXhKU1FlSklHZDVKQVR4dFBpNUJXTUhmZURRcWh4STRJOHVIOUN3?oc=5
+- **Source:** StockTitan
+- **Published:** 2026-12-17T23:31:19+00:00
 
 ## Meta Holds 94% AI Glasses Market Share as Apple, Google, OpenAI Chase - Benzinga
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-17T21:50:42.380112+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5sdG9ic0VNSzRvbHdGN0p1OTZta3hCMG8wZkVJbjJqR0NnclAxcnhYOWwwd1g5eWxlWlg4MDJLUkZvOUFKMEZsQVFfWDA3QXpCNG81Z1NjMVpPaEZIZmZQTmsxTEVHeW55eUpOWS1lNG9ra1Zkekt2bG9B0gF_QVVfeXFMT0hpVm90ZHVraEE0UEphb0VGc0M2dkh4N3JaWTdyUFczZUJmM19qOGhqV3ZyQklTcVJPWlFSQkloWnFIMUw1czJLbjJ5Wk9wWkhOdUN0czBaNmJCNlZEUFYxajlybC1rWHVrUURTOHBMY29GU1BuNlZYOXo1cThZSQ?oc=5
 - **Source:** AppleMagazine
 - **Published:** 2026-12-16T15:34:30+00:00
-
-## Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure - NewsBreak: Local News & Alerts
-
-- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxON3drMWtuQ1piLVZpeVhoUmJIT2N6Tl9TcUQ5Mk9uSDlxSFBPS2pDNkRZNXJ0ZXRyNTFkbXBWOVZXdnV4SGhNdlFneXhWY01PY013MFI2SUNVaF9CeDlDY0FEek5Lbzd3RjM4d3Axa2pwVXcxY0ZTWHVJR012WWVPcHBmV2U4aXZlTGx2SThtOFpPanEzenpuXzNCMEV1WnFnVHl0dkZiaUNGeDBzSWp2QTFwbHZFNjlveW5SWllNMWIwdE11WjJQTzJndVBGdEJSWlN3TlYtcjNmamhWQ3NBQg?oc=5
-- **Source:** NewsBreak: Local News & Alerts
-- **Published:** 2026-12-16T15:28:15+00:00
-
-## US OPEN: Semiconductors drive Nasdaq rebound as Micron and Apple strike billion-dollar deal - XTB.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOS1YSEsyalFsbXVRenJ2eDVjSHU0TVZXNHNOUXFZMEM0SFdLRTFPejU2UTNIMzBhemtUUnVEelNZSjd1T1czN1FfRlRDWUJPUndaS3pLN3BoOW4wS2pEWDlTVTg2azg5aFR0bkhkX3d0N2tqNnNJcjhtRWsxcTFZdXgwb2J3QXZjUkM1bWhPT0lWZE9CWFEyb09TQjAta2h0YlVyRW1sZHVYdk5VdFE5T3lfM1hlMlVITTVzZzNxQXhwX0Q2YUpocw?oc=5
-- **Source:** XTB.com
-- **Published:** 2026-12-16T15:21:47+00:00
-
-## Apple iPhone Settlement Claim: How to File by Dec. 21 for Up to $95 - Around Prague
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmdfTXBjVWVtdjU5UVIwYlhYdFJpR0ItQmJ1eFJTVFZsUzJXZ3R2VkNNVE5TVk1rTzBRVlVDTzdkNWx6Z1BrWGtQR1FWbnprOTdqUGNKZENabTFKVnVXZ1B4VGxKQWl6M3JYQWo3MlY1Z2o4OUZwWXpBRlM1YUJqTzBEelpteEk0Vld4RXQwT2V0akVrdkdRNldWU1JaT2t5RkczUUNsMA?oc=5
-- **Source:** Around Prague
-- **Published:** 2026-12-16T15:11:01+00:00
-
-## Apple Shares Hold Gains as Citi Raises 2027 Price Target - cwibc.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE80bkVJdXJ0QTNLMGxvZm80ZjhwZ04xNW5UMGNYREJpOURRc2VZNXhuTmpwN2hqRV8wcU1udzkzN0pDeHJKenJ4ZXJCcEYtdXZhV1E1LUROZ25VemdYbktSSHdoSQ?oc=5
-- **Source:** cwibc.co.id
-- **Published:** 2026-12-16T15:08:22+00:00

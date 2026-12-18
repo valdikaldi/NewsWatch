@@ -1,8 +1,50 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-17T21:50:43.961599+00:00 · 50 articles_
+_Last updated: 2026-12-18T01:15:16.241979+00:00 · 50 articles_
 
 ---
+
+## GitHub unveils Copilot Fusion model router, cuts costs 58% and energy 41% - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9SRG1IeU93cEZTSXZaTm1RNE5zaVFlcjRqbW5HTkRZODk0cDFnUHhvTjQtWldNclJZajEtSTk1NnJyOUJqd1Baa3F6R09LeUt1RElVUXhybTRvcHFpdkhldTh4SVI2cks0bGFyenRGTEhoNGhKTUE?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-18T00:55:00+00:00
+
+## GitHub Copilot Fusion: Model Selection and Key Updates from Copilot Day - Blockchain News
+
+- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE9xS2poZHN2V1RGNXUyNmFWV0ViREZSSDdkT2lWSVpGVW5wRmU2OTJNcVdLZWFValhKbHJBUVVfeGI0UWxQajU5RzhuVkNMV2dJNHdSTS1iVjBaU09lN3VFcmNTUXFvNHFLT2dTZkJsVTQ5aE15cHZRVjlYNnpvWHM?oc=5
+- **Source:** Blockchain News
+- **Published:** 2026-12-18T00:27:00+00:00
+
+## Lisa Calderon is Leaning In on Advanced Nuclear Energy - Independent Voter News
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5JekJQMUxrMzJtbzFHZWVKOWhnMW9XeFBTei1mM3UycW5yVEZ6eVhhdWFaWTZzTEFYUE04aXFTNzh4c1NDWXB1cE1VTlV3YWV5RGRFbklNem4xQnRYaWlWOUFMWVVXNnVEVzN1ZE9lQzJ1VlZ4V1A3S1p3?oc=5
+- **Source:** Independent Voter News
+- **Published:** 2026-12-18T00:23:54+00:00
+
+## GitHub Copilot Fusion cuts cost 58% and energy 41% versus Opus 5.5 Max - news.lavx.hu
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxPeGRmQVdBb1A4ZjRnOXVDY3BLcFZVR0E0cmZ5ZFJ0YlRDX3VtTjFJTzNxeGJXeFZLQmdPek4wZTZoNm5ZcTU3YVlKTXZfWkxycmt3NU96TlZpOE9TYkVOYzlKM1VNSGpqbWx1V0psYVh5eDJUUHYwZ05PUFNFQlMtWVV4eUt2TWR6TTdLNjBJOThYUGhqd0JPY19zTGZJUQ?oc=5
+- **Source:** news.lavx.hu
+- **Published:** 2026-12-18T00:17:04+00:00
+
+## Powering Tomorrow: Could Northern Colorado Lead the World in Fusion? - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOczBOLVVmc21SejYtNnBjbHZSWHhWVmQyU1QzQktiYUx4b3k3OVMxc3VGQnJveDg0R3JtX2tycEFYUmE2XzBzOW5aSlVfRmp4SjA3SEhYNTVlLXo1MDRtVVE3WDYtYmFYdGtEeC1fSTJEQjZLNlhLM1phZ2N2anFxSHFaTzZZYTFTd1UxMmhZMlFUcFJyTDQw?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-18T00:00:10+00:00
+
+## MQ-9B Completes First Flight With Block 30 Ground Control Station - General Atomics
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQSndJWm1PVU5yaXVoSnpWbl9wOGlfWUo3RHhtVS1JU0Q0bE5zanNSTmN4anRZa0RCUDlEdWUyR1JtSVU2ZWV2UjJYZzJUUFRJalJuaG1qS1JhUTFJV2lCX2EwR20zTl93VUhfc0hSb0dUT0pOaFVNeFN6d0tkRU9Qek1hZHpQOERjaEFLUw?oc=5
+- **Source:** General Atomics
+- **Published:** 2026-12-17T23:34:26+00:00
+
+## AI Cuts Fusion Plasma Analysis From Hours to Seconds - Crude Oil Prices Today | OilPrice.com
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxONUpSOGptWjRkQkxMc1Y2ajN6NjAwYnZsSHY3WW8xaXRKSzcyWmM2UFpGVU5vV0JKVVM4azdScVJtVTVRTEZQLWlreHB2MGQ3YmlYc3lkenlZU1dVNjBZQlpXd3JYQWptZlJPLXhOWFV3am15NFRjNlRHV2FMMlA5Zi15a18xcE5wX1hZSUNrdUxfUkpMY3RvUkhIZXhBRm90WEZZTWljRFdDNjU4Z3BIQdIBtgFBVV95cUxNTElQZy1mV0dVMk1la3BxNVNuNDE5WDQ1Vjh5am5maXZ4dUZ3NmdndEFsT2ktY3psVnVMTU1Ib3ljd1lHWXFwMzlyd2FQSTJWQzBnMm5JUUxfbU5Rajgyanc5NDVsSDdwQVpCVHlERXFtM0RsMFdnSlp1S25rOFZXSlhmUzJGY05vWkJ6YzhEdjJZX1V1MnhDQXlvX240cVc3ZFpxY3I3YWlTREVCMmMybk41Z05kdw?oc=5
+- **Source:** Crude Oil Prices Today | OilPrice.com
+- **Published:** 2026-12-17T22:00:00+00:00
 
 ## Realta Fusion breaks ground on new HQ at former Oscar Mayer plant in Madison, announces project partners - BizTimes - Milwaukee Business News
 
@@ -261,45 +303,3 @@ _Last updated: 2026-12-17T21:50:43.961599+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTE1hblBBR2htSHI4dDlUSGNvaUNFdXdyZ2VadWpjOHJCREVYbVY0MkQzSEt1bF9uYjRSQjNWOUoxQVNyY1ZXemczYzl6ZUdNMWNTcEVQU3dNTXZlS1dQbkZtMHg2b3RBZVVxdkNJ?oc=5
 - **Source:** Energies Media
 - **Published:** 2026-12-16T23:15:55+00:00
-
-## Xcimer, Platte River Eye Fusion Plant Near Fort Collins - Hoodline
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZk5WYS1ick9RZ3NxZDlvSzhPOTF1bExabmtqUC1kSDNYclJWVjU5UGNidVo2MUdzOUVaLWpna19vX3R6bnRteUJmUjQ2OGh2T3ZzLWNhUU54MGJRaEh0eGF5MTlIcWtlYlVFMnlIZmpIbnpWU3FGR1pqNWtfMTZkRW92VWxGazZ0TVNQbUNaU2RrR3VpdURENi1uTDdrOHBiYlhXVUR4MFFCUQ?oc=5
-- **Source:** Hoodline
-- **Published:** 2026-12-16T23:11:51+00:00
-
-## Nation’s first-ever laser fusion power plant proposed in Colorado - The Wenatchee World
-
-- **URL:** https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ2lJMXhiMDZBdUNHdmpCQ0RZTS05bnBTS01hY3NCdlVDeGZlQVRXaWJwdXJ0LXF4VmE3YUZ6VVRPclpiUmZ0TUZZZ3ZiMG0tdHJabGxaTm5wYVZfMUJmdkNuTnE4Zk9MSXBieklsMTFDNm9PcWZxaUdfaXZmWHlmdUZRUFVSY0xJbWx2TmpmX0ptZ3BhLUczTVEyMzZNSmtWOHhJX1VVX0d0Y2Fpa3VEYWNzOUFXSEhRa2xCMDJlMm9yUHlLWE5qeHItWTN4VlhVOU1tX1FLaTRyTFJfdjdFbmxLYUFTUVVsTWkw?oc=5
-- **Source:** The Wenatchee World
-- **Published:** 2026-12-16T23:04:00+00:00
-
-## Trump Media Closes All-Stock Merger With TAE Technologies - www.tokenpost.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTE1abS02WTBpeERRVTd6TWxoR2RVQnB4UWhVbjZzSjVTYVJ1NUlIaFVlaUNrVGJxSXNwOXhaenRwcjBlRkQ2Y1hWVWx0WkpNTjUxbE9hYy1LYko?oc=5
-- **Source:** www.tokenpost.com
-- **Published:** 2026-12-16T21:46:00+00:00
-
-## Realta Fusion begins research facility construction in Madison - The Daily Reporter
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWRld1VQN2R0WnpWWFRNem1vT1ZGWFVWZ1AyVUEwb3Q4QTFfdURxMzE2ZTNtREhYMUVwTGhNWHZ5bExKbmgzSjh4UkNWNVhsbEU2YkdaWmlsVWxyUW9OdnJBRkotVk03UHZOeVBjZVU0Y2VWdnY4MVZIaXlVSjBKZ2VmOEVic042cmtabm82T3BsdVFFaGVaWkMxUzhsem1lVE5CUm5Qc1pDX1lfOGkxRDVn?oc=5
-- **Source:** The Daily Reporter
-- **Published:** 2026-12-16T21:45:15+00:00
-
-## Shine raises more than $300M - AuntMinnie
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc0F4XzFVR29JWlp4ZE1kaWNHT1pWSmtGQXNKcDloNG1QV3BCWWRqX0RPQ1BmZVNpVTN6X0hpVnc3OU9mODQtSkpCajR3Y0R4bEtZcnBsbVhHZlBnMUhpUWZaU3l5ZkdTVzdhTGRMUll3ZWxaU3J4aDlGZWMwc0NBOEZ3WWNCVi05VzN3RVFWMTFuNnJRbEU4WHZHd3ZKX2tpV0RDamZrOGg4RGhUT1JIYlhnUHJrZHE1?oc=5
-- **Source:** AuntMinnie
-- **Published:** 2026-12-16T21:41:01+00:00
-
-## Trump Media & Technology Group and TAE Technologies Close Merger - The Manila Times
-
-- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbEhMOUVFTkdyRlNBZmZEZ2tFd1lHZEIzazdBRmZDUVdnd2JNT0xNNnVVbmEzQUNpNlFVYVVjbmtIRFhfaUlIUzYzMnlYd1dXZndvU015bnA4X3RlQmlGdFhqQWdVS3Q3X0hac0psQVVfNWtGdDFuS21YUmdTWnNrZUJUazk2Vm1UZS1Tb01BajdKaW9JQlVkMHNCQzJvQm1mZVY4aEdOc2M0TkswdTJxTzFVdmhEaDF4T2FIYnRrYjdDY29xU3V6UXhfaE85OHlFbHfSAdcBQVVfeXFMTXZvNDNBWTZOcENhWXVseGFDOUFCTHRIemRYZVloejRyR202VFhZNFpJVFJ3dWh2ak9aSEFmbGRuZV9uQld4bUllTTFlT2JBNW9hRVNnRjRZalBEaXRrVzZpOWVmTmZxcVBnUk50ZWdCVVhIXzJ3WVpERThFQWdEanVzSmhHbURFOGdsX0lMMURkR1k0d1NiZHB5bVBuTTh5eFhPY05VY3ZDcU5xS2hDV3Y0ZnU5RTJNb01BSlZFYWpLWEtKczJPZWxGUjBZb29ObmlMNFdHRGs?oc=5
-- **Source:** The Manila Times
-- **Published:** 2026-12-16T21:17:08+00:00
-
-## Trump Media and TAE Technologies close all-stock merger - StreetInsider
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOd2l3bFQ3d2E3ZzhlOVBWSGloSmkyNHRGTDdIS2VnWklFMDZScmhzX09BQ1lNcE9LeWRFZW9GZ0FkUmdmZVlOVUtiT2VVZE1HNG5QZ1lCeDI5dVNETWRTRXRlclFtWmpRV2R2eEl5S1BHOFFCT2Q4QTZXYkJyZ1R5b0M3Wm1jVFRoMHlUOU9PN3Z5WDlqQ2dTV2t6RHZlMmV5V0h6S2lpSjlWemlDT2FnUFVZVUk?oc=5
-- **Source:** StreetInsider
-- **Published:** 2026-12-16T21:08:31+00:00

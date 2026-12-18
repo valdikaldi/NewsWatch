@@ -1,8 +1,38 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-12-17T21:50:42.979681+00:00 · 50 articles_
+_Last updated: 2026-12-18T01:15:15.200064+00:00 · 50 articles_
 
 ---
+
+## Bing Wallpaper caught interfering with Chrome default search dialog - The Register
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxOS1NOVGh0cFlnVnR6SWFIVndiVm5wVHVCcDNVU0FnUDFJN1ZqN1pEbnNiYVpVRUNicDlLYUpuRjZZc0lBOG5ucGFGRDdYR3hpUUZERE1uM3dOT2VNTEpXQnYtRTRQWHRCRFdGTnAwSnRZRWRVX3ZjMlNIQWJfSFlucFJIbWdQejBUU2R2bS1aRm02dlNLckdsUjdxc1MtNjJJa29rMjRULUpRMGdYM3NLNG94Y0ZPV0s1dG4zb2dmbV9rOHdXRTE4?oc=5
+- **Source:** The Register
+- **Published:** 2026-12-18T00:30:30+00:00
+
+## You Can Get Microsoft Visual Studio Professional 2026 on Sale for A$35 Right Now - Lifehacker
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYTdiUzdOS3hadWtuQW1UV0xKdnRJY3BFeGJWSk1ySmdjSjI4ZFhIUG1KV3RZMWJkalFQRmgxSy13ZGZqTHM2bFpuNlhTTHZxM1lmQ09VLUhNaF9fNnlqbmxqWmhQd3lIdmdhYjVZX2pmcC1fMjBoWV9JWlFxMGR2S3RyS21iSEhDNTl2aExEWWhMcms2bGdiN2RDSFg3N3k5dk1wcDAtNk1ZdnNGY0hYbGVrTDhtaElo?oc=5
+- **Source:** Lifehacker
+- **Published:** 2026-12-18T00:02:37+00:00
+
+## Microsoft is Morgan Stanley's top software pick for 2027. It was for 2026 too - investingLive
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjRPTUdwRjVWM2hZM185M1ZFcGJocHA0aWhZWldIOE1Va2N1MkNQX3lZdWVwTHNWS3ZfZ3kwTzNIMEtBTnlyVFpYV2pRWV90M0ZvWFNrSjB0enRnV2NSLUFDUUxacGwzWTc2aTlVUWJZTTA3TUFVaFFodHJqdHpMRW54VFdvTlN3ei1GRlJIamVicEs5Nk9aMjd5a0VfODlwUURmNHpSeWRQM0pjamgw?oc=5
+- **Source:** investingLive
+- **Published:** 2026-12-17T23:48:40+00:00
+
+## If Your Windows 11 Update Fails at 99%, Microsoft Suggests a Reinstall - TechPowerUp
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOMFA3OTI2YjFfajJ0VUIxUW51aWFzVE1PLTNkcUthRzlJaC1oejZxQWNnX1IxOC05eElPRmdwdTEyMWhxSk9TZzNuWkZROTVQTGNFUDB4WGZqeWhkVnJXcmhrM0ZvRGlQWktXaVg1RXNZcGtEcVdzQ2dSNnBMUG5jOVJfR3JYb2lPV0FLck01RnByNHVzTFhPbkUzTnFTMFlfbktCNTdn0gGrAUFVX3lxTE1zZXUxSnRpZHJNMC1nU3lndjYwc0RNNHNPQVZtMGpKQ0NrbXJzQWFaeldEMl8xX2pEN243dW1NQUVOWWxaM2dmVXJra0tPMnNqOUxuaGNuY0RJb2tsYUp5NDV1eExlYlUzcW05OW1xX01xelhpYlB6NzVBcV9OMFpRdU0tMjl6ME12aVp1STZRMUZFMjRQY2ZkWktzdlN4RTNIVFRTVXM3RE5nYw?oc=5
+- **Source:** TechPowerUp
+- **Published:** 2026-12-17T23:29:51+00:00
+
+## Likely unpatched Microsoft flaw blamed for hack hobbling Omaha, Douglas County - Omaha World-Herald
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEwwOXNmWnB6aUpOM0Z4ajNCWmp6R0F1V0xDbl9iY3c5dWp0VXpNZ2IyZGpETW1BMnhscUdPbGp3bnB3OUdwTmtFUGdQRDdLdTFTRFk4UHVJTUtNQXctYlVTdmpyZURwdEZVSUZ1c3VUNTc3bVBfdVVwcHBpaGd6dEptOFRfbGFuUmVKenNublpqQWRVTHI0aUZoYVoyaE0?oc=5
+- **Source:** Omaha World-Herald
+- **Published:** 2026-12-17T22:42:00+00:00
 
 ## Microsoft Quantum Gives Nordic Researchers First Quantum Hardware Access - Quantum Zeitgeist
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-17T21:50:42.979681+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxPYVlGU2stSmhaX2pwTzFrdmZOUWt4TkZxelFzYmFsX3hXMnRIUFNoal9DcFZ5UGdIUTRqa0ZNZ1NWUnBQbUZJdGFmWU4xcGtTVUVnSVNkdmZNVXFrRVJIYW03eF9MNG9EcFdYdURjdGtwS2xCclRkUDV1NjVMS0JtVl9vRQ?oc=5
 - **Source:** TechRepublic
 - **Published:** 2026-12-17T15:58:13+00:00
-
-## Is 2027 the Year Xbox Breaks Away From Microsoft? - PCMag
-
-- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2dtckg4SDRSaXpyX0JadzVUdENjUzUyM0QxakNldjB2WVNrS3lBb3N2dHFmVjltajRPaU05dEltOHNXUzJwSW5kQlVzbmU2WVp4S0RDeWJ6UVpnNjAzbXlFX0NDNWNrOThfTlNvc09iMzZKYVlfR3ZRSzFrbkRwWQ?oc=5
-- **Source:** PCMag
-- **Published:** 2026-12-17T15:43:16+00:00
-
-## Direxion bolsters ETF lineup with Amazon, Apple, and Microsoft offerings - InvestmentNews
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGdaMm9YWkRKRmthSk84MUJ3T0NTWWNfQ0l5WDc2ME9XMEJYbW5iM1UtNXdXWG5ucjFHOWVtRk42eWZLeGExTV8wRFk3QWlUaWotRFl5SGVjX3Z5M1hLdzFtU2prTU9LT19ZZjRKR2ZVbDljRDdZWE1IajVERTdyd1JUZ0dfejN4OVBLXzFWRUlkMjVvazdfdUdJSU4xOXBmaWIwanRwRmQtbVQzWVRueW9OUQ?oc=5
-- **Source:** InvestmentNews
-- **Published:** 2026-12-17T15:40:58+00:00
-
-## Hyperquake Delivers Immersive Experience Design For Microsoft Experience Center One - Live Design Online
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFB0VmliVGNjcGliX2tzMUpPMEp5NUVZWEJvZm9iZ21LMWlNQjJVUWRwam5HS0FVam9fT1R5LTVrMkozNTFTXzR1WTFURDlJbTNEUjVRQWJPbGxzODhQZkhSTVJBLVh4ek1IRkNDRUtxbm9ZaVQzdzhBVnA3d2xSLXFxWUJXXzhoU2Y1NmE1LW5leFg4eWNzbTV2X05yTFVfTmIyVmZEaDB4eFhtdTY0T0RlNkliX0pO?oc=5
-- **Source:** Live Design Online
-- **Published:** 2026-12-17T15:35:33+00:00
-
-## Classic Outlook users can now expect support until "at least 2035" — Is Microsoft's confidence in the new Outlook eroding? - Windows Central
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUpRM0RST3F2dXNSSjhrREkxd1ZHMGNMVDcwODBIOFFINHN4djhidml4eGxTV0txekN2ZHZpckZMX0dKeEFEZlNkMHBkQ1JBaG8xM3paVnFnQUlodTBZNkNBMjFHZGxrcUxCY1IyWlo4MnhSa1Y1NWVyVDlveUNsVUVYVW00VGtrYUtsemt2WmxVN3pqTkduUWQzUldnOURU?oc=5
-- **Source:** Windows Central
-- **Published:** 2026-12-17T15:19:36+00:00
-
-## Microsoft Stock Is Morgan Stanley’s Top Software Pick for 2027 and It’s a Bold Choice - Barron's
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPX29mTTZKREtHbGt1ekFaRnhBeDFNbU1aZWc4SjNpVi1mWWRqNUJSSUU1UkZuemFFdThaSjNHRl9CejYwd3NOcVREWWhRQmk3d1YzbnFLSVVlVi1YbUVNczAtSVJHbVBFVTY1OXVKWjFscW9rSHN3Qkl2bFZPLUR6dE9XOEVfWVA5R0hqWko2TlpXeC1Q?oc=5
-- **Source:** Barron's
-- **Published:** 2026-12-17T15:13:00+00:00

@@ -1,8 +1,20 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-17T21:50:43.457687+00:00 · 50 articles_
+_Last updated: 2026-12-18T01:15:15.706061+00:00 · 50 articles_
 
 ---
+
+## Sneaker Wave Sweeps Tourist Into Oblivion at Iceland's 'Most Dangerous Beach in the World' (Video) - SURFER Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTE9XSlNtbzhna3MxWTRudkgtMkU3R1FaS0xULWUxZDd5WkFiWlBwaHZGamR0QkhlN0pWOU1DN0pmaVJCOERrMzlWRjVLRUZaVG53Nm80WXF4V0I0WUR6Wk5vVk9Rcnotdm9KN3Mtd0UwOE5pdVZ5?oc=5
+- **Source:** SURFER Magazine
+- **Published:** 2026-12-18T00:35:00+00:00
+
+## Northern Lights Stays in Iceland: How to Choose Your Base - https://www.thetraveler.org/
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVc4RlNycWlISnl2TGk5SEtQSHpEUy04YkY2Q0NZakpMcHBEc2lvOFM1QzdXN1hTenhyMXE5UzJmcXJlNVdyenEzM1ZESlZzYnlXRHpDSVdJMFlKTDNVUm9uMWFfcXVzdlpLWklHZnBYaVhWWkQzSTdyeWdQSkwza0hYVzJYQmhVUlNIOVV3?oc=5
+- **Source:** https://www.thetraveler.org/
+- **Published:** 2026-12-17T23:34:18+00:00
 
 ## The vivid blue water of Brúarfoss waterfall rushes beneath a pink summer sunset in South Iceland. - Guide to Iceland
 
@@ -291,15 +303,3 @@ _Last updated: 2026-12-17T21:50:43.457687+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3ZJMjUzajN4Y3BEelNRaUFHZndkazRVVVNJeVh0cTFDYW4xNjRYWDBpX3FxSjVuU2JUZ05FSF9mWHgyVXpVa1B3bEpHMDdiMmVmOUlWMUFQRXplb1AybW9BdFI1YUVfZzR5UlM0SDExVDFraWdVYWNGN3pQUzc1b2hTaEUtSHl2RkFYS3FNMUxZTTVkQ0ppd3VkZjE?oc=5
 - **Source:** RÚV.is
 - **Published:** 2026-12-16T17:50:00+00:00
-
-## Genre Keyword: Cyber Thriller (Iceland) - Box Office Mojo
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3lPSTFjN3F5X1pDcEVoN190WTBTbkRydlFPM3Y3OFMwaGpYaVQtVVI2U3RtbW9qS1h4S2xyRG8zUGNDWXNCMjdNR1dDSWE2cWk1bTA5c3ljVW1OWDlMVDRIYVBZcXdiWFdNWFJzUXFhNG56NlFMM1pmNll1cHFaRjZzSXo?oc=5
-- **Source:** Box Office Mojo
-- **Published:** 2026-12-16T17:31:49+00:00
-
-## Diversity of Iceland - Guide to Iceland
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlRfb3lzbFJnVGxvVVJDcmlTQW5HOXRTX3JFS3ZISk9YMUlxRXB6Q2haU0k0R2NJckttZW5Kd01sMW8yM0tMc2xfSGxuVkJzU2xCdHlVWWhTOW9VbHNuR09laGZVaEY4Tld1QkF3SWxJbHFSRnlNM1Z2YlVrQ2VEMjh3ampkcXplVHRUQk5yQlpzOFJBUUZFNk5Kd3R4dTcyT1ZLZUphejZMSV9LS1dxcHhoTHZ0dw?oc=5
-- **Source:** Guide to Iceland
-- **Published:** 2026-12-16T17:14:47+00:00
