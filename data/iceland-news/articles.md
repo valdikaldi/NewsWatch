@@ -1,8 +1,14 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-19T19:34:00.103586+00:00 · 50 articles_
+_Last updated: 2026-12-19T22:49:37.955984+00:00 · 50 articles_
 
 ---
+
+## 66°North x HOKA Tor Ultra Lo: How to Buy the Icelandic Hiker and Pick Between Its Three Gradients - stupidDOPE
+
+- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTFBaalJQS1Zmb2xueUowU3g5dnBiazVFbVFwMzdQQkF4bVN5ZnFCTkx0UWlYX09zSFB3MF9FY3V2R2xSWWp2SXp0cmN1bXVuTE10R0RGdWMwdHlWdThPY0UzOFY0eFJPRVkwaS12bjJtbWRFbFdIMm9LS1NkR2o?oc=5
+- **Source:** stupidDOPE
+- **Published:** 2026-12-19T22:23:49+00:00
 
 ## Iceland Healthcare Waiting Lists: 48.5% Report Delays - Iceland Review
 
@@ -297,9 +303,3 @@ _Last updated: 2026-12-19T19:34:00.103586+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkQ4T0NqRkY4UzRwcXFqenN3UnJRZGE4bzlKNE5YUC1WQ3NLNnhnWEl1Ty1mUTVIT3ZIbDRQRHlidHcxVWNHSzVOSWtfYklXcUxReEQyaGQ4bG5TZUVpekg1SmVJTDJfWC1vdHphbjA2SkpGN2QwT2R3b0lIb1p5anBQSnZlS0w1aW00NWJR?oc=5
 - **Source:** The Mirror
 - **Published:** 2026-12-18T13:30:24+00:00
-
-## 16-year-old boy killed in road accident - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNM1h0SHlKdUNlQ0JJRi1WY0pSbFNUNWF1Q2YyLXRvcUY1VGFsTU9QT0p1UG9RNlF2UlUyS3oyNGgxZFNXa0tlSnFUQ0JGSTBXd3RRRGhNV1dfelMxWlpTdWxSVVAwWHU2MFFrd0RZSlFvYkNkR09UUTlwOU1tcDM3RDd6VEFUNzRwZWJVSTJkNjdfVEpiNUE?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-18T13:11:00+00:00

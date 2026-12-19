@@ -1,8 +1,20 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-19T19:33:59.268630+00:00 · 50 articles_
+_Last updated: 2026-12-19T22:49:35.433669+00:00 · 50 articles_
 
 ---
+
+## Micron to Supply $8.5 Billion in US-Made Memory for Apple; Production to Begin in 2028 for 5G Modem - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9XLUFWaEdMenoyLXY2eV9PWG9sYjVTYmwzRlllUjNpd1RNbEFZZDlzeXdCVC1ucW9lMm5uNWREanl3aXVWOEdDcTN1Y1dSeWxvNEZ4SkNQOGxSMy0tQU4zNTBiSlY2VGJhQW4tZjh3eGdWSnNrR0E?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-19T21:25:00+00:00
+
+## Justin Timberlake alleges he was abused as a toddler - PressReader
+
+- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE4zTzUyaXQyaGZEQmVyRDJDNFY5VUU0dGVONVUtek9GVnozMVphYWNVMkFoV1lXU0VCcEdpQXYwa1pFRWhBYkhUaXZwMG53RVVWWEdCbTNQQ2dzTGpkdU5fNXNCNG0yV056Y1R2NXVDNUpuRDlQeWQtUFdvSQ?oc=5
+- **Source:** PressReader
+- **Published:** 2026-12-19T20:24:16+00:00
 
 ## Apple TV Leads TCA Best Shows of 2026 List With Five Series - AppleMagazine - AppleMagazine
 
@@ -291,15 +303,3 @@ _Last updated: 2026-12-19T19:33:59.268630+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNbFBxVWRoeTZsZnk2YUZoZHNJSkh0cFVVZ0hBNlVJTXJxMkVPMTNGSzV2cWtjUHB5aEcxNWl3VnBJYjNEYmFxU2hDai1ZMWwxQnV0bVJCdjlxQ0lLXzF3bTNhdVBNUDVaZmpCbnluZmNsSm11UGE4NWxtMHBGdlBHaFBFcGhVOE9RUDV3aGRwYk11LUctME9JcXlwbUV5elV3TmgyU25aMA?oc=5
 - **Source:** Quantisnow
 - **Published:** 2026-12-17T01:24:38+00:00
-
-## Apple Inc. (AAPL19.BK) income statement - Yahoo Finance UK
-
-- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56cTBScnZla0txaW5rQUo3Y2pNbVpYYzFSYU9LU2lxbTVLcG04WG5TNm1zQUZ1NW8xd0JZNEh3UDJ3NE16cEhlNGFrSEVIT2RHSmtOaVZZQVZPSEw5T1FvY0dPOXNoUHc?oc=5
-- **Source:** Yahoo Finance UK
-- **Published:** 2026-12-17T01:08:33+00:00
-
-## Wall Street rebounds as Apple’s US$8.5 billion deal lifts chip stocks - Proactive Investors Australia
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUVRdDZkQThxZjhJbWtobjZlY3F0dWpIb0tscVVJN0YwV0cxd3RxOW16M0l6X0g4ZmJBaDNkUkt3Q0ktOTNDVmwtTUl6R2dYNVNRamw3TnN4QlN1V0x4bHNzQnpxaExMY1VHUkxId0taczdSMFRCUXExcnhUQ2VEMU5yaEVPTXduaDV3c0ZmSTNJV1RZdTd1YThUSHptWWVYbmFlX0ZHRHJvSTFkUEcydHpWNlplcWVo?oc=5
-- **Source:** Proactive Investors Australia
-- **Published:** 2026-12-17T00:30:56+00:00

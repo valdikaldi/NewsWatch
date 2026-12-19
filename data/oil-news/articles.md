@@ -1,8 +1,110 @@
 # NewsWatch — Oil News
 
-_Last updated: 2026-12-19T19:34:00.958482+00:00 · 50 articles_
+_Last updated: 2026-12-19T22:49:40.100590+00:00 · 50 articles_
 
 ---
+
+## The oil drama "Landman" is returning for a third season: what we know about the renewal - www.unian.info
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOalFSSm16Uy1oLWlvd0RLeGFCeXBBU2N6dkZjRklDTEtudi03SXRpT1RYYVB3M3YyWk5qUzlkTzB6dE9jblJ1elU2Rm1TSTZaaUkteE5NSWlsY1ctZjM1aDJHeHZSY0MzNzB4cERWQmplZllxS3dFRkt2cVVTYUkwVVlSX3gwUnRCNndBZ3hLSGpuT0pLTDNmM2kySzVkZw?oc=5
+- **Source:** www.unian.info
+- **Published:** 2026-12-19T21:54:00+00:00
+
+## Obobaifo’s Late Goal Lifts Oil Kings Over Rebels Ahead of Christmas Break - Canadian Hockey League
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNMW9zblVrNzVWUDhEQzBtSHhNT2lScjgwcDB2WG9WTTBoQWlaTTBNbmlPZ1JlV1NfeHpabXB0TzAwWGdoQjR4SHZIcUdnQlR2RUx2dnhyNm11OEV6cUNMOXdXTEtwUmUyRVQwQWxKUk1ONklVQnFMNnpqQ0QzTEFYQ2t3YVBnQ2E1QzhjMXp4U1VJMVgzT0RyQTBFTW43VDhlWGNaYVpaUnFaUEs4?oc=5
+- **Source:** Canadian Hockey League
+- **Published:** 2026-12-19T21:45:53+00:00
+
+## Ukraine insists on total ban on maritime services for Russian oil transport, Vlasiuk says - Ukrinform
+
+- **URL:** https://news.google.com/rss/articles/CBMi2gFBVV95cUxObkdpR2xRNFpiUVgxamdPazZhaG1OLW1PWFZxV0NWWnJsaHBFbXNLcVk4aVpKcDB5b1oxYk9mUkczbmluRUJPejJaWEZpb0dOVnBlV0Zzc2lDTmIyUmZxNXNJdnJZR21HVXVJUGtpa3l0RUxfSlZJQ3RTMElPWEVKWDBZdngzZFhiRnFJbnA2WndITlJkQTI3YVV0em94TkhtTkRHWmZnTnBxZkQ1cklHeVNsOWJBaDRhZTc3cXBXYW1xUjdIUlNTWjlQV0RzRTktcWNtdUdfSzhGUdIB3wFBVV95cUxPZktYc0U3SUVZV09QM3ZmR2xtemRrd1dPOV9MMTlTamxqWEFnSVVCcDctNEtlQy1ic29pYTlmWGRjYTVtSTVkejJiaEZGNlkwQS1qTHh6eXNVLWZLbV95Mno2dHNkSV9WZWYwRndhZExYZnh0M1JPN01sRDlmN2VaVUpCY09qdllqVmpUcXNQYUdONDRXRDhDM01sYlBwOG4xSVdnM3Q4cW1EUW04SkNzZ0FsQmN4bkhMYjZlWXBfdVFFejBvTHBtcjJfNkZ1czcxTWxWR2QtbEd0LVNBSVpF?oc=5
+- **Source:** Ukrinform
+- **Published:** 2026-12-19T21:36:00+00:00
+
+## China discovers nearly 270 mln tonnes of shale oil reserves in Sichuan Basin - 巴士的報
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxQWUZOQVB5cklNVjV5QTJIb3FIVlhPbzBpc2NaNUhTaEFkanNqdjd3SUdZbl9YaExaRDlUMEd5SjNqNnNHMnRpM0NzNkJxYUthSlVrQ3lLMDJZbXdRR1UwNFpNZDdaNUFBSE1hMUhYbUJhaGZCT1FlajI5ZnJnMUZfSzFvYWc2dGw1eTZHUjM4VkNBLTBuVm90RHhDUkhMWHQ4cnNEeklVdFVUMmJUbFJXOGJkUHd4NGRJSHJjYzVYaDVHSFZoWTgw?oc=5
+- **Source:** 巴士的報
+- **Published:** 2026-12-19T21:27:18+00:00
+
+## Geopolitics could cause pace of growth to be uneven - Midland Reporter-Telegram
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ3lrbkRQRHlVejRzanN1SFpJdllkWW1odWtwYW52X1FYcDc0OE9RdHplSlNEQUsxbGMtNllqZmZnVTdsRHR5M0pLU0dvY1V2eDJycVNXNEpmMDVFRm5XcGxaUlhGbks1WnBjNDM1MGlJZFEtbVQxcG8tS0Y0Wkd1YXM3V0JLcFlvbFM5Y09ab1RQdGlQWGFLM2J3?oc=5
+- **Source:** Midland Reporter-Telegram
+- **Published:** 2026-12-19T21:23:20+00:00
+
+## What the Oil Field Taught Me That Yale Couldn’t - The Free Press
+
+- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5X2tQQ2treXhaM0MzeWwxd0dZcUxJN0wxQjh3bXh6blAzVTFpVk5ZOEt3NHBtaXc3aHlqX3NvclZrWWd4MUtiUERDaVU4ZDByR0EtT0pZay1EOU5CN0hvMlRB?oc=5
+- **Source:** The Free Press
+- **Published:** 2026-12-19T21:03:41+00:00
+
+## George Russell: As oil from old shipwreck kills, WildCare steps in - Marin Independent Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzdKSU13UGYyWVpCb01wNnhuZWVXZ2JUNVROeHlGS0swR09rQ0V4c2dYQTYxVHVEZmp0WlRKSW52YVIxUE85VFJJZG1qOXlVemdfU3lEM2FoTjlqMjF3R0pIQUVXTWZtclhVVXhxcEJmN1dXcmtGZHpKWmdZc3hlVzdRSnozYXZEbGxaSWxHcEVlSmVLR1gyUHNCSXVGbkpnN3c?oc=5
+- **Source:** Marin Independent Journal
+- **Published:** 2026-12-19T21:01:16+00:00
+
+## Chile Oil Spill - Springfield News-Sun
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWFIRm5VV2RmQWgxanI0d1VDaGJGYk9Gc2RxQVdtaDJWUUZvQkZ1RXhHU3BtZXhfOVlYUmhlcGtxSW9kRkEwSjU4U1JJcE04eW5Td3U5OE44VjIwWktDeGhJdTVnWWNxWmhfMWhsWUpNOFlRZm5aRHVlZk83X3RPaGNhdDVKbG9TWmhmSUN3TnRVT2NqSkFzNUU5S2tSWEJEcDN2Uk91SHlFLVJ5Tjl6Mg?oc=5
+- **Source:** Springfield News-Sun
+- **Published:** 2026-12-19T20:58:21+00:00
+
+## Semis catch fire, spill oil on I-80 near Lambs Canyon - KSL News
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxNTmZjR2c4ZDNSWHFmaUNDTlh6eXU0OGZ5RXdrUUNNS01NZGxDb1RHTVBIQXpwUkduTjdsM3B4WURya1VwaTJRRWQ0WmZYTzViQXJSSEVPX3ZHcXZkTTlXM3RTZnJGajM0ejl6LVVYOWIzWHVBbWRWQXl4M0dTQ3hvbi1xeVhCRTZWUkpiM3Q2QzE4MUU?oc=5
+- **Source:** KSL News
+- **Published:** 2026-12-19T20:57:50+00:00
+
+## Iran War Could Usher in a New Energy World Order - The New York Times
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5
+- **Source:** The New York Times
+- **Published:** 2026-12-19T20:26:52+00:00
+
+## Chile Oil Spill - Goshen News
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2VRQzRNLU9JZjJkR1o1M0NhR29tb0pwU1VvUllwSEt4Qk9fZlJMYTRHMGNrZ3AwOU9vN3hYQjU4OXVWZ1g0Y05QX0RJc3VxbTB2R054TGtIbmYwNDAyMkFNWlVKNThVWEJkUWx4dENnc25iWkkwWHYwMWcyV0s4dkdoQmdReC1SWTU2dzhZbHZKbV94ZjR0MFVFSEloN2o1dk5jdFVtODNnaVlGR1E?oc=5
+- **Source:** Goshen News
+- **Published:** 2026-12-19T20:20:05+00:00
+
+## Two more oil tankers rocked by explosions in Hormuz | Middle East News - Yeni Safak English
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPMm5kcGVCam1KT3g4RXZYaFctX0VSMm4yXzFzd05MX1N0M01WTWFmNzhWMEtjUmdma05hWkxLLTRfenUzbHhaYjIyZmFxWW1qMk1kOFprME96dC1UaWxwaUpiN3hwUGxYbDhUd2x3VFNhMjdhSUdOOFcyN0xsdE9Td1Nfc2I5YVFfblZDd3R1LW96ZFRQ?oc=5
+- **Source:** Yeni Safak English
+- **Published:** 2026-12-19T20:12:04+00:00
+
+## Where Exactly Does Costco Get Its Kirkland Signature Olive Oil? - The Takeout
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDN6bGpydkhoQUtxcU9iRlRSZEdMVFdiNXp4enZNdzQtV2VoS3NTdldVOU9hbkZEQlUtdzJhNW84X2FseFF5VmF0aUV1eGotUjNXMzBWSGpfQXNLaXBrd0hKRk52WDN4a3FyV2VLVFh0OGd5eTA5U2E4Z3p6endLeElpaVpBdw?oc=5
+- **Source:** The Takeout
+- **Published:** 2026-12-19T20:00:00+00:00
+
+## Chile Oil Spill - Dayton Daily News
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmxNLTZDNHNCREpHNjRIZlJTLXJxTEhlZTZ2VUlGVm1QR0FlM1ctX0N5YjJEWGZZTS1idHd4VFRlR3E3cWV0VjBMSDVGNE9FNG1CY0FLTWtMbW1peEhOMFZmcTA3dWFuajZPd05sbDdET2wwSklaM1JrdjNucTNDWUd5c0N6QzRCSEM0ZHFfUTZQMU1rUUEtVzdBUnJfcmx2TG54Y2NjQTZsbDNv?oc=5
+- **Source:** Dayton Daily News
+- **Published:** 2026-12-19T19:50:27+00:00
+
+## Iran's IRGC warns of "greater seriousness" against vessels involved in STS oil transfer in Hormuz Strait - Macau Business
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxOSGM1dXp6ODlIMzQ2NDhFaWhxeWpCZEJpODlpR1dVajdsN3k1Zm5JTXdfT3UwRUlZVmx2ajgwR3RxekNBR3F6SDZVamtWa0RBRUpmVllSU1FqRV9uZUg5WkVyNi1LZV9QU1RhVlRCYWhkUHlaa0tDSHV2YnZ6NFpWbmQtR1ZyRkJJNnBETUx1azFQTW0xOEVTa3ZIaDNieDcxQUF6dE41OUVHUlJYWkZMNFBaOW5venBMRTVkZ3hqbTJ3N0JJa0dB?oc=5
+- **Source:** Macau Business
+- **Published:** 2026-12-19T19:42:54+00:00
+
+## US Lifts Sanctions on 6 Companies, 9 Oil Tankers Accused of Smuggling Iranian Crude - Sada Elbalad English
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQUTIxbnluLVJJTFpIdVRrWmhPTGhqXzRqU2VvUUkxRXJ2TVZTYXE5bHItR0JjX09HbXBBdktEd0xuX3owYTZnMHQ3ZWJFZnZRU2NEVGtpZ0NRMjJUWG02WFgxTnB0ZVRkbWdWdk9iOG1QMFE1TGJCeFdieVY3YXpMdktCMkxncHVGRGlITTJXTEJ0T3pYd3c2bXpQWXNrM1Bq?oc=5
+- **Source:** Sada Elbalad English
+- **Published:** 2026-12-19T19:38:31+00:00
+
+## Energy Secretary accused of delaying another major oil decision - The Telegraph
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxPQS1Wb0VoTDdYYkVBdVo5TGluQjNELUEwMzFyMjlrVGhXT3NhZzlNSVRxOTFuSG9EOWxObk1Ick02VFdGQVJ4WjVZWnhBWWZCMlFXZTNFSHFuWnBXQTVpRjBFb05ZR1Q4cEJnVFNVUG0xRW9sUnJGWTlpRlpOUFlNXy0wOTI4OHNOOWhKR1c5cw?oc=5
+- **Source:** The Telegraph
+- **Published:** 2026-12-19T19:37:00+00:00
 
 ## Chile Oil Spill - The Herald Journal
 
@@ -201,105 +303,3 @@ _Last updated: 2026-12-19T19:34:00.958482+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdERrLXpUcHBfeERoN3BHTGJOME1PZVZHRmxINzNoUG5rWWdEOEJ1dkY5NG5XMEtFaVRwVmdjQkxodEktRm1mY0tFZHVlOURwWUQzZjlSM3BudDdtQ1pUbTdtLUozMV9WN2VFM05jRlFvLTVZcV9SY0FUMjNZM3lKaUppaWJKMnpuX2EtSG1sQVVtc3BFVzVwTXJ5ZmxMeUxHa2RvZHU0Q2VhRnFrbEptQzRsR3BoNjI4TmJXVmswMmp0M2kwd1lpLXNNdm82NVg1ZjUybzY0cVp0RGJERy14Z3BkZVZnaUE4OG9aVVNvSGJzdw?oc=5
 - **Source:** Benzinga
 - **Published:** 2026-12-19T14:30:05+00:00
-
-## I’m a Dietitian, and I Recommend Replacing Butter with Frozen Olive Oil for Heart Health - Verywell Health
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkFkUHkxUm1NbjhNNzgwSDVHRHFmcnhuZXUtdTF6ZTV6U3RKNjc4VkFJU05QNnB3QkhXSWxHbFl1dXNSSExENVZxT2lmQWpvTVJRTWNkVElRTThFQXY5Q0hMdmktcUdEbUFlNklKemtDTXI1cU4tYWlUcEh2bjVnZXJn?oc=5
-- **Source:** Verywell Health
-- **Published:** 2026-12-19T14:26:15+00:00
-
-## Iran Expands Shipping Attacks Off Oman, Threatening Gulf Oil Transfers: 8 outlets compared - NewsCord
-
-- **URL:** https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS2s3dmdRODJzN0laNUpKcHU3N2RwQkNKN2tkRWs1LVowWHpuMGR6dWl4N215NmFJaGV2Y2h5c3l1SE9EUm5mbkh5WXpfajdsRWRJbUxFbDVmUmtZXzdZMnJOUnltemZwV2xKTHZickpaWDE2bXY4bVE4M2V6engtMDJKVGNqN3pCSFQzeFczSFh2c1E0dzk2YkpWYVRLb3FON0EzeDhINkIzX1QwaDlsb00zQ3BYMzFlaTkzMWhMenZhbFR1ZTc2M3lmenM5cGhpaEl2WmhqdTIyQXc?oc=5
-- **Source:** NewsCord
-- **Published:** 2026-12-19T14:20:27+00:00
-
-## The US got oil flowing through Hormuz again. Then Iran changed tactics - Ynetnews
-
-- **URL:** https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yM0JROXRkYWFBcG1ibUJpYjR3WHA2RURFVkZoN2dwM1BpTHRranZzS2ptYjQ4VkR0aGlJdnQ4ZXNiODFwVVUtMVMtcEFQVlczSl9MOXFR?oc=5
-- **Source:** Ynetnews
-- **Published:** 2026-12-19T14:15:59+00:00
-
-## Which Andalusian provinces produce much of Spain's olive oil? - Britannica
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPcllVZGRZVGZOUHhFTEhxYk5OVUszc2cwU1gxQUxRWHVsNk9aTVh1Ykw1ZzF1cUI4bm96NUJua05kaEpHeWRjT1I3cUpyTGpoYW5wTm9FdUI4REczZklqS3pYZnF3NEZIZlBiUzFJYUIyZXhyc2ZiR2otUGFBZFNab3NRdHQ0c1hjQ3g4UkV0MFphVkZMWXRz?oc=5
-- **Source:** Britannica
-- **Published:** 2026-12-19T14:05:30+00:00
-
-## Ukraine's General Staff confirms strike on one of southern Russia's largest oil refineries - Українська правда
-
-- **URL:** https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSXZVNExsbEl2ZG9GOGRuS1dXSXhfQ3pjQTRIX2NfbE5WeUMwMkk3b1M0bi1aVU4yLWdhZDdPZmZGdFNoQkI4MWRnM2NOajZYQllZYlZWcW9TY0p6WU42Tk5LLUrSAXBBVV95cUxNQjdPYWFMTEpsMW9UZ19jUW1BVkpHMmxDN3owNDJLVGN2dWMyUy1Fb1ZRaXJjclNkRjdfVU9uU3hRRDY1WmVlcnBNVDdJZkVPVHhIcVJ2QnBvd0RBQjhpR1FMSmRiVkdWNnluZXY4QTVK?oc=5
-- **Source:** Українська правда
-- **Published:** 2026-12-19T13:53:00+00:00
-
-## Is Venezuela still shipping oil to China? Not yet: two China-bound tankers just turned away - Nacionale
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPRVprTzdwV1FMNHVYVkJGclR5aFAwM3cxSVBnLWZxS05pX0dhQjZvQmpHNGpoLWRpWWh6amhRQ1c0QTVFR1JJSEloZTF0TktncHJnYl9tdlpaSksyWG5FdWFFZVdXeTZWX3F1NzR6UWp6eEIxZldPX0dPVE5QV3I5dDZxMHFxUlAxRDZlX2ZZdW5UZ2lCY25rNlZpR3VjR2lDMGJRN0h6RXpWQVVTRjdJ?oc=5
-- **Source:** Nacionale
-- **Published:** 2026-12-19T13:51:07+00:00
-
-## General Staff Confirms Strike on Russia’s Ilsky Oil Refinery in Krasnodar Krai - Kyiv Post
-
-- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pSnpIZGk5T0FPUE9kLUk1dmJsT0hTdWxDVzRsWUY0SlI1Sm1Zdk9GM1ZrMC0yQ0RHeHkyZDB5UEd6dnNmN2xzZU40dw?oc=5
-- **Source:** Kyiv Post
-- **Published:** 2026-12-19T13:42:00+00:00
-
-## China fails to resume Venezuelan oil shipments after Maduro's capture - Türkiye Today
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOTlBNdW81MWtsYUp4ZWUzM2ZpR2JaT3lBbnBIai0yQmYtTDRTbjlKNHBRTjBva3IyNVpPMlo5OTNabzVrTnpzbFd5d0pOQl85clQzY1psZTIzUnB5R2FHeTBKdTBmNXhiSUNhV1VxdzNWRFR5VFFLalBuN3FrQS1hM2RPM3BVcExMUUxhLTM3VWFCTHhXbDhDMGFna3FMbVdMLXVVckVEY1hjbmFzLTRlbzVBOEQ?oc=5
-- **Source:** Türkiye Today
-- **Published:** 2026-12-19T13:00:54+00:00
-
-## Don Rittner’s column: Oil and Water (Preservation and BAAJA) - Troy Record
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3FWbWpnVHRnWDRsY2ViMHkyMVdOWWpjc2ZHODJUU3p0RG5uRlhZd1luNFVQcnRpNTVrb2NpbDJrNWtvdzZxVmo5UzVQUE1PVVh2ZkI5ZzNjcElqb0dHellSM1lpaGVkb1pKY1NybzJkNUJJTGxPMTg5elBXWGlIeG83cjRlbmVqeWhXQkp0eWtjY3hEd1RNYVhZQQ?oc=5
-- **Source:** Troy Record
-- **Published:** 2026-12-19T12:33:58+00:00
-
-## Don Rittner’s column: Oil and Water (Preservation and BAAJA) - Saratogian
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0wtSFdXVVJpN0hUOXdRUk1vMHhvb0d3cm5KcmQzQnYzanhtSnlLblBHaW42V0ctZmJXSHZTSUt3QmhWY1RlSDNMa2FxSHBYTkFWX3EyLVpYbThPSXh4RUtDUVZLVUU3azdLcTZpYjF4QkU3TXVkLTUwX19KRElfa0ZiTVl4ZVFkanZFeWk3SE45WFdSLWZXWDNhYw?oc=5
-- **Source:** Saratogian
-- **Published:** 2026-12-19T12:32:45+00:00
-
-## Dalston Fuel Terminal operational again after two years - BBC
-
-- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vZl9MMC1BS2hLb0hTRFUwZXBZZnBFMWgxQnVrNDhrVjVHT0lDWDVNeW5fMEhwYWlEM2xEcTA2SjBWTjZORUxGLVpweUpWd0tFM0dkZDQteWhjRkE?oc=5
-- **Source:** BBC
-- **Published:** 2026-12-19T12:25:38+00:00
-
-## Oil Pipeline Breach Discovered in Baghdad... - Jordan News
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ2ZYNTBNQXowTHpYQVF3UkpEeC1OTkp5Z3h2ZXRscklPUWdCbHVGSVota2Q1X0YxVEF6RXZ4dzJzanFIeExfVUQyLWNQLXFGWEdqTWNyOUd2ZkROMGZvVGtKYWYzZjUybi16SnpIRHdMMUYtQUs4QVJyMlZ5dkNMVmJsbmRPZl9ZclRvT05fajl0RzdzUTVqSE9aMjY?oc=5
-- **Source:** Jordan News
-- **Published:** 2026-12-19T12:23:53+00:00
-
-## Is Venezuela still shipping oil to China? Tankers divert 1.3M barrels after US takeover - Clarin.com
-
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxOeDFXNFRjeXA3ekNScXg3WUlnYkZiaHNWOEFuVk4yR0F5UzQyUDhGZHdJSkhtbTk5N0ktREt2TzhxSHcxbTR0X0dhekFRMzAyRGNnRFBCdk9YNE5tampWUUFFeXBwM1lzM1M3THQwTzVDc2tRVzBiemNqRVN3UzQ5QWtteDd6NHV4Nzgtdl90ODV6eEE0Tlo3Z2ZzaHNHVEFlQmQ4SlZOZlo5NlFqTzFxR29xVXozVlpfYlU1YzdKQS1aY3I3RlNBYjc1YnZERXPSAdQBQVVfeXFMTjUwRGJ4MDl0VDdpMVVRTlhGSmNNUEdBSktXYVJuWGUyal9EcmNySWVBZnQ1SW5EWFczNV84QzR0WWE2bWEzdjA0UC1XNzRhREl4NTVMR2JXVzBDVnlWaXJtTmlsLXRSY245Znk4WWlYYmVsU0VkOUtJOUo5OVZWcE9qWjM0cEZMaFhJUUxQYzlycEZUWE1hRUxucVMxWGpTYkczZmxka2FRdDJtTFBwZURGTjZZLUs4ckNZbEdVM1FpNFgydDZ6blAwWDN0b1JPcndMZG4?oc=5
-- **Source:** Clarin.com
-- **Published:** 2026-12-19T12:20:18+00:00
-
-## Trump aims to cement lax methane rules for oil and gas - Ars Technica
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUN6VzA2YTFDcWtHOUF0cGt1QTZoem1IZHRvb3lFdER4LUYzdkJiX1BFcDM2eVlPMzV4YmxJcUFmNjMtenpEM2J2TUprQ2l2OG5hMzF3TjhfUDlpLUhPMlZUN2wxTS00dGsxZUg4S1NzWTF2am9xd2hPOGQ1cjhRVTBHaTBYbHdjb0RQSDUzN25YWFJGSzY0OXM4UnBqQ1pi?oc=5
-- **Source:** Ars Technica
-- **Published:** 2026-12-19T12:15:32+00:00
-
-## Big Oil, make way for the Mac mini. Welcome to Silicon Bayou. | Thumbs - Houston Chronicle
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0RqbzF5OFpjemNBU2xzV2xLY19Ea1hyS3QxTmdSbHFxSkZrRXREVXlxUTZXd01EWUVfYndGcEhGbnpZaUJ1OThJM1hGckJHQ3lmMTlWVnVRQmRkNVcxY2YtM2tobzhYVkJYcm13S1BMcGlvcjduN1liZHZnZGl4RDkwQkJBUHM4d0RZV1F5RXFsQjA?oc=5
-- **Source:** Houston Chronicle
-- **Published:** 2026-12-19T11:58:09+00:00
-
-## US Lifts Sanctions on Network Accused of Smuggling Iranian Oil - - WANA News Agency
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWM0eDlDSnNCVnBKWnhNYTJOU2FMMVIweFZkZzE5Wmd5eEZUZUhCYkhlRWp1S01HWGU3cW9ZYVdSZUhNQ2FCemZvNGl4ZjRqUkc2MnR2N3FsX1ByM0FzVVhVVG1TUUV6M3pPVUl3dGxOQjk1STlOeHFzcHppRWFHNk5FOGdfb3NUOEE?oc=5
-- **Source:** WANA News Agency
-- **Published:** 2026-12-19T11:53:24+00:00
-
-## In Cuba, solar power drive accelerates in face of US oil blockade - France 24
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOMy1UdUdaT1pjQjRTQm45TFlpeFV2QzZKbjR6WlNPVW90WFBDc2xpYmZKZVFMS19PVGYwdS1RVk1vajRkNFQ1X0xoM09CN00tUGw3cEVfU2pRZU9NM3FpRGtOTTRkeTE4X3dpZTFsM1JyUmxFdlptVkN5UjlmNV96ZUZ5NDdleGRpSkdZdUFRc3JpNkpoa2Z3?oc=5
-- **Source:** France 24
-- **Published:** 2026-12-19T11:51:10+00:00

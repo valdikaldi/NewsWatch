@@ -1,8 +1,14 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-19T19:34:00.443554+00:00 · 50 articles_
+_Last updated: 2026-12-19T22:49:38.904792+00:00 · 50 articles_
 
 ---
+
+## Loveland Welcomes Winter with Sunrise Solstice Celebration - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUVraEo4UElzalNnazVYaWRVMjVkUXhIR1MybWJqUGRQQ0VWSkxDTzczSm5ZdjA2R1UzZHJYbE5HN1VEVTh1WG1oTzVpeEx0NmRvcGVWdF9IdE9feDNtQXgydkNkelZJVWs4elVKbFUtY2E3bko1eU1qR3FyMDJDSFdWNURYLTE5YkxjemttOEsyRHBFUDlNblVzeHRJbGdrdjVULUNOb0FHMzFId0E?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-19T21:00:00+00:00
 
 ## Lux Supercomputer Debuts at Oak Ridge for Genesis Mission - Hoodline
 
@@ -297,9 +303,3 @@ _Last updated: 2026-12-19T19:34:00.443554+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlFlS0ZNN3NhR3hiNmZvMXdmT2J0b1c1Ri1ZbTRKdTVHcW1KaVRDdUdlcVJadlJ6RjdkbzZRZUZteS03T0hTMUJmTnYyYW9jSXl5RW90T2kwcnItNlJ3a2lpZkl5V2t1SFJwcm1kclNSRGFpVEZQUjNMY2dfZVRxWkNIb3I1d3FnV05PemJUYlI2c2x0NE04UkhsM2ZGOTdvb0wwY0F2aDBYeW14TmV5RnFQYWJ3aVct?oc=5
 - **Source:** NewsBytes
 - **Published:** 2026-12-18T05:50:57+00:00
-
-## [B]Energy Marker * [E-157](Booster Pack "STORY BOOSTER 01") - SNKRDUNK
-
-- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWUFsa2ZXSlc5WUlLXzVTMlFBUUpzV1dQclBfaDl0SnNsYXoza1VwQjlqQ1JpN3A3WHJpeFc0ZmdsZnE3ejJEVzJNNU1WNDY0SzFJMmpCeUY3bTNIVEFIbDNHYUhFX3A0MlkxanhWcFh2VFQyVnJVNGdKN3UwWGZhTVZ5SjBLTGZOQjdaSEZBekVRYlMzZGt3N01IdldxelpGRlJYWEt6SnQ5QzJRdHlnM29MVkQ0RjZUdVVlRXhyc1JnSHg4ZXd1TE10WndiMzV1Mmc?oc=5
-- **Source:** SNKRDUNK
-- **Published:** 2026-12-18T05:26:01+00:00
