@@ -1,8 +1,74 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-19T01:02:41.122639+00:00 · 50 articles_
+_Last updated: 2026-12-19T09:53:28.540172+00:00 · 50 articles_
 
 ---
+
+## Air France Boeing 777 Bound for Miami Diverts to Iceland After Emergency Over Possible Fire - AeroXplorer
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnVRMEd4b296bldxLWduWFpYZGtqVEJHVUY3dzZrLWprekNSNGtmUDFJd3VGdV9hM3VCVHhneHpSMXdlb2xpaTh0VVFfX3NWMmJrWWRaSFh5RU1pWDc1NjdIdGJzM0cyQ0dndWNnQnJyZ1B6NWJ0N25MY09MQzZBRHJYUkQ3SzNxQk1ROWxGUzF5eVFUQzFUMGxHaUlXVV9FY1FhVlMwX18xSHhPUzlkSnV2emtOQUtSdXUwRTdrcTRHeHFfX3Zr?oc=5
+- **Source:** AeroXplorer
+- **Published:** 2026-12-19T09:37:01+00:00
+
+## CHRISTMAS SHOP: Iceland worker says avoid the earliest delivery slot - Swansea Bay News
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOczRUQWRMX3NuOEFNTFp0V094UVhrSU45bWFWaFZMZGJ1Qzl2NjlZelBqcjlLS2ducHRjT3FqQnpXSDVWUE5yajk4VmVDMjQ4T2EwcFNVSWJMZzRHSktkRjlUbUs1THNWeF9NRTR5Nmx2d25CZ3AwM21xUXZ1MzdpZkRyR2QzcUEzRUNYYUJBWmlRSENveVlzQzNRRQ?oc=5
+- **Source:** Swansea Bay News
+- **Published:** 2026-12-19T08:00:00+00:00
+
+## Air France jet with 309 passengers lands safely in Iceland - Report.az
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHczNkJkNnhFNFpRU05fM0REb0hrc19EV3RrWjFUaWdyWnVvNVRVdEZhanNrbG9RRGhBR1V5Y0dpaFhMSkZad3N4X000d1FPOFN5akQ1ekF0MkR2alpvUzRsbXdKVjNEU291QmJTQzdEYl9Va2dBSDR3cmlIdm9wMm1oYnhKV2p5aTdHcEJkM3MxMFBqYWlrWkF0OA?oc=5
+- **Source:** Report.az
+- **Published:** 2026-12-19T07:41:06+00:00
+
+## Air France Jet With 309 Passengers Lands Safely in Keflavík - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQVDhpZ0QzbkYtQ0hrWEJvTW13Nmsta0RyaVRTa3RHb3VQdEZKYldhdjZqYmN4U2JwcWJ2SlZjVDJRUWYtUG9ETEROb2drUUFMbC1wTUk3V1dSY2ItXy1icFRGOUJqUDN6VmM3X1g1NFNSMm1Fd2hrNUR3ZFJJYl9QRzhzck0wSFgyc2VrX2NHX1p2eDBlZjEyT01jTQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-19T07:00:00+00:00
+
+## Forecasts | Icelandic Meteorological Office - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzUG5pVVFwTlZQN2p4RkUxSDBxUE85VWRXLUdHNVg2Uld2eUxBNUkwRGcxNmxpY1gySDhrS3JYZU1mQWF0LW55a0lmSQ?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-12-19T06:18:10+00:00
+
+## Miami-Bound Air France 777 Declares Emergency Over Possible Fire, Diverts To Iceland - Simple Flying
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEF3b0dsTHREQkxNVTgtcHZoVF90a2d6cjhRVTFhZmpJVUllVElFY09wdi13aXVqTDk1dVlmdzczem9mdWdpT3o2YXM5WjBUNmQ0N1hEWGhIU3lWQjZCdWY3dzBrY1pFQ1pJYjZjRXVQVnlJMzQ0S3VCNE5nMlNHZVR2TkQwMUEyYUdFa1Z6WQ?oc=5
+- **Source:** Simple Flying
+- **Published:** 2026-12-19T05:03:32+00:00
+
+## The new five-star hotel that unlocks authentic Iceland - The Times
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlUyRjV0bWx6QXY4RG9xSWdrVl8zRklUOGVXUXRsNUV5OFVvczB0M2VvcW5wbWc5dEhsUTN3NktlWDcyQ0FJc18yS2hiS2hvYnAwd0MzSHp6N3p4bFJxMVJGYjFvU0RxcjVsbmY3WGowa2ZaUU81YVNQdnZUamF1SXdGY2ZOYjRlWnhud0dlby1xTjI1N0g1S0ZR?oc=5
+- **Source:** The Times
+- **Published:** 2026-12-19T05:00:00+00:00
+
+## Iceland vs. Cameroon - Live Score - July 07, 2027 - FOX Sports
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1B4NHNtdEZ5bjh5M21sMlVTVndfWXFjeExaTURkM1p0UVV4b0hwbklROWg2RjdfY0RZUDQteXlmeW9hNnNvRHBKVmNkcTdMdnNhWDZGQWRFTnJvc3Q5cXhmLXJVR0k1SXJWalBJVmFYa1pCVEhCSmpLWWRBcWZGZHdVYVJtbkkyai12RmZQSW5tQ1VyeVhjRjlxXzI1YWlMRzRVMGJ3UnFkQm8?oc=5
+- **Source:** FOX Sports
+- **Published:** 2026-12-19T03:28:42+00:00
+
+## PV Sindhu’s New Coaching Chapter: Danish-Icelandic Duo Jeppe and Tinna Ludvigsen Take Charge Ahead of LA 2028 - IndiaSportsHub
+
+- **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLTRSbzFZbXY4OHY5a05GZDBEU0hpb2ZuclJDbHFrZktXX3ZQLUNMWEYtdlpTRy1UN3lmVlpFVHNUNndDSjQ3Qmcwa1VHbFhTSG9yZVNMbHdGcVM2dmNvZ1BIZmRGM1pJaWpmbXJod0dHMzdaMDlBaEw3eVZMY2FoNzJuRXVfUTFSeEtQb2p2ZEQ5UDR3dUIxd2RPcWdkbmJhR0d2TS1wTXpJQmEtTnV2Z1NyUUxfUlUxZFdTbUZ6VEVSX1NOMEFkV09hdzNydC1jbXJxNVlKaWJjRGZpLW5QclVn?oc=5
+- **Source:** IndiaSportsHub
+- **Published:** 2026-12-19T03:20:43+00:00
+
+## This time it’s different, just like the last time: What history tells us about the AI boom - T. Rowe Price
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmI1Z3FrN0t6VVViZUV2THpUU2dDcG5CUUwxeGpNaVJPYTZvNHlZNnpucDFLdml1bDBjSURqUkxEbk9sZnFlb2ZpUHgzRzhxYWdHcUdDaWZGMHY5M0tIbW5EQjJjZGMyRllLSEtKU1VjSEtyRjRKRjhGYkpVV0RheE84ZU9yaUZUa3M4RWowcXJBbnp3bmE3dGpSWFI3SW1uRjdtMw?oc=5
+- **Source:** T. Rowe Price
+- **Published:** 2026-12-19T02:16:26+00:00
+
+## Air France Diverts Boeing 777 to Iceland After Emergency Alert - cwibc.co.id
+
+- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTE5xbFVWa0FIUEs0OU5XQWtabVdDUkpNR1VjS2hBaS0wMmpyc25xZXVGMGwwVE81YjA1WVVtTXlWRFZYbnptWDJ4RDVMX1lmaUJ4ckpiVGR1UEJFYi1rc0NrWHEwdnpSblg4RHptNE4wTQ?oc=5
+- **Source:** cwibc.co.id
+- **Published:** 2026-12-19T01:28:11+00:00
 
 ## Air France Boeing 777 Diverted to Iceland After Emergency Alert During Transatlantic Flight Route - KarloBag.eu
 
@@ -237,69 +303,3 @@ _Last updated: 2026-12-19T01:02:41.122639+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3I4MWtEZjV2LXd6Slpld1cyaURFY3VUdFpJVkVzVnhhSUNOZU1YSXBpQVRlZHBuaVZWRF9jeXZOV3A1dXlLOGZ1X0RKaGsxRHE2eTJuTzkxYTgtMzlzQ0lBbmUySDdKTHZqdVUxN1FjR0RXa1V3MUVZNE9XeFBpWXFQcVJhdVNYd3hid1RQU3ExTE9CZkdPdllrMkNBZ1lYU21iMjlaQmYxVW10X3RKQm93?oc=5
 - **Source:** Transfermarkt
 - **Published:** 2026-12-18T02:29:24+00:00
-
-## Jordan To Iceland: Destinations That Bring Timothée Chalamet's 'Dune: Part Three' To Life - Travel and Leisure Asia
-
-- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVFRnaTZPUFQ5WHJHaEhValo4Nl9EYWsxdlNWZ3VEZWpYNXRmcHAwTjItbWV6X1FjREQ1ZFJISUdESmxIZUFITG5qQnNBUzV0SmNQdXRkRklnVkVRSHpSQU1yTldDM3BaS1JMX01tQmhrQ2VnWGtjM3VMbzcwRjVGczNqUWJQZU93VFl2cmJlTmpKQklyWGVDX2I5Rm5pXzB6SWZqZnZ3NkxxVlFfdGxhYUZOdXp3bjU4ZFFTRUpERDJGYUR5Z3ZXeHZIU0drQ21aVUFzT3Qycm1nQS1VZlHSAeMBQVVfeXFMTm0tcDNheTM2eUhNZVplTnlkazF0QXVDV1IwT0czU05lMjV6S0RadGVuRHJvVWdpeDU3S2JkbV9pTUFKTnY5YjJFQ0d5TnNkVjhpNkFlTTg3cGhxa0ZSS1k5ZnByelBpM0EtdF93b0NuTGJOT3dVZTFfcHZmWEw2bmtKYXVuWEk5Q3hLajRVekpRU28xREVKREhhcGJ5N2owQzNlbk9UWHdWRm0xbl9pamtTZ1liVmRES0Q4ZFNCMFVLZTJFLVZYTTZxZVBTbzYyWmtUUUw0VmVoOTNuS3dxMEthc0U?oc=5
-- **Source:** Travel and Leisure Asia
-- **Published:** 2026-12-18T02:00:00+00:00
-
-## Sneaker Wave Sweeps Tourist Into Oblivion at Iceland's 'Most Dangerous Beach in the World' (Video) - SURFER Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTE9XSlNtbzhna3MxWTRudkgtMkU3R1FaS0xULWUxZDd5WkFiWlBwaHZGamR0QkhlN0pWOU1DN0pmaVJCOERrMzlWRjVLRUZaVG53Nm80WXF4V0I0WUR6Wk5vVk9Rcnotdm9KN3Mtd0UwOE5pdVZ5?oc=5
-- **Source:** SURFER Magazine
-- **Published:** 2026-12-18T00:35:00+00:00
-
-## Northern Lights Stays in Iceland: How to Choose Your Base - https://www.thetraveler.org/
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVc4RlNycWlISnl2TGk5SEtQSHpEUy04YkY2Q0NZakpMcHBEc2lvOFM1QzdXN1hTenhyMXE5UzJmcXJlNVdyenEzM1ZESlZzYnlXRHpDSVdJMFlKTDNVUm9uMWFfcXVzdlpLWklHZnBYaVhWWkQzSTdyeWdQSkwza0hYVzJYQmhVUlNIOVV3?oc=5
-- **Source:** https://www.thetraveler.org/
-- **Published:** 2026-12-17T23:34:18+00:00
-
-## The vivid blue water of Brúarfoss waterfall rushes beneath a pink summer sunset in South Iceland. - Guide to Iceland
-
-- **URL:** https://news.google.com/rss/articles/CBMigAJBVV95cUxOZmR5bFZkeGE5b0R5YlJfY3dGcUk3aG5Gd014eFRzVE9WR296eFFGd0JtNE00UTRodVlhYWIyX3dmTUYyNXluZ1RrVHY0MmNEM3FZTm9vQ08xSGZLMzRwWnpzaEowTGdGNldCYUV4T0NzTTF6R0h0Y2tPR3ptRWJIWjQ2ZkZDTmRJYWxzNmN0VDZYbzdGTnRUZEtMWGRBRnNWVWpjdzU4MFYyRElFZkM4TWJIUzJNaGx6Zmd0MkxwaGNNSmNTUDhFdWlmUW5FZEJQRGRidmFJcU1ESVFURnBIT1FjVlNJdG5CRUNyc0FRU3JBWm5kbFJKbE9pQzlwMWZk?oc=5
-- **Source:** Guide to Iceland
-- **Published:** 2026-12-17T20:49:09+00:00
-
-## Iceland Invests 375 Million ISK in AI That Speaks Icelandic - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUU2YTc1VmRhVDdfcnRWaEhvM3YzLVV3cldnSUdYeTBYLWdDbUR2WndsWXVkT3F0QVJkbERCRHFlS0JGZnlSdXhmbTlZTmZOOTNOTE43X3R0MDlEbkFNQTcyQWM2Tmlvbzh1RmtQYVpQTU0zdGNPMEszRUl6UVZab29JZ0FCMnc?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-17T19:00:23+00:00
-
-## Iceland Foods opens first full-capability store in China - Retail Times
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUdOQUlnNEhNR05kN21UNGtFXzEzUVNWNXFTa1FLWXNTZkVvYjFTQlhnOEQ0RU9hVkpUWmJ2UUtTdWV4TC02bjhFaTVYU1dWREV4UDkxV1dXWlRlZjF6cG10cU9Ic0UtdlhrTDR1a2RValpkZVBYeUtCUDM5TUpJUnNPaWtzWDhobmVZ?oc=5
-- **Source:** Retail Times
-- **Published:** 2026-12-17T17:44:46+00:00
-
-## “Returning home must be a realistic option” - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxPYXBCck9HNUk3cG1DYXRRaWJXblVIVHNqNGhkdHdnUTRwSHFNZW4tMUMxY0NibFhlMHlkM0xvYldzTEczNUdMd1pkdjZKRVljYWRTZ3hOMXlSdFhoUDgyNlhGdHpvZkJSV3RENnk2QkF2ZzJzNEh1ODVJUU5vZkNtU3J0TVprc2JGanNMaGo5ZTc4Y3hueS1xRA?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-17T17:36:00+00:00
-
-## Iceland Eyes Greenland’s Critical Metals - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxObGp3aFhJSllHRFZuZUlHdDhRMkVWZEVWWFkyT2FJdDF6OGJLTU9kTTJGeUpMbkdvRGlpT3gzVzE5NGZkQUlHT3I3enZoVFVwX1g5VzM5ampDSWpnazhaOTVYVTBkSS1JV09hdTVWR00wclB4aXY4SVc5RlJCeFJfSGxwYVE4MGlQNE9LSk9ndw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-17T17:00:59+00:00
-
-## The ultimate Reykjavik travel guide: Where to stay, eat and what to do in Iceland's cool capital - Cosmopolitan
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPTTUwcml0LV84VkMxMF80STFkUThuR0p4RE92TWduZVNFUlJKM1RfZnd2M25CUGZNZlUzd1dzOXJsX2FIWVFpYVlxeS1EZW14N01BOTNxdHlVU0FaZnNZZGt6WlY4d1BhbU81a3pFWDVReWlibzJEc0NfOG9xTmtlUFBobGVUZWdValFTeHg0QTdzR3FweFQ0THJIU1RhME5aZk5BZDZRb2thYjNK?oc=5
-- **Source:** Cosmopolitan
-- **Published:** 2026-12-17T16:56:47+00:00
-
-## Supermarket shoppers can get 230 party food bites for £10 – here's how - Howl.Link
-
-- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTE9SUHBaTk1CaGYzNHpSLXF1WnVtLU43cHhsQUNEeFB1dDNWUmlLMDR4TTQxTVNsRkRyMHZF?oc=5
-- **Source:** Howl.Link
-- **Published:** 2026-12-17T16:38:19+00:00
-
-## Greenland Mines (GRML) Signs Letter of Intent With HS Orka to Evaluate Renewable Energy for Mineral Processing in Iceland - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPNmxHSUZqc1lHakJ1TEh6aDhocThQSlRQbkhZMU9RU05PaEtIbm1KaVZMWm1DTGxnQThSdk04MEw3dV9vX2dfbjRHRVJGZmdlQWZ0SHBfY3dFbjZlSTBiYVFUWDJpQ1dhejZEYVBGUG1aWjBPa3dITGszemJOaDN5cVpmSTdiS1NyTGdfYnlzLW1NSUJM?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-17T16:02:00+00:00

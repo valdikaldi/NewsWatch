@@ -1,8 +1,38 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-19T01:02:41.515108+00:00 · 50 articles_
+_Last updated: 2026-12-19T09:53:28.961875+00:00 · 50 articles_
 
 ---
+
+## DOE Proposes Graded Radiation Rules for Its Nuclear Activities - Securities.io
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlFjaWpmem4zRVpRV2VrWHVQNGZWSEZ3aXZ0eDlDbExDUzN1bWwyZ2k4VFhpNzB4R0VGVlZuSzc3cTFMblM3Y0g4OXpKUDYtdkZPSTcxaEc0OFRYVkZlU0ZuNm9fajlQNnFxVS0tR2ttMFpsdGV1SHZzMk1Qam1KWUlNRTVYZm9lVWJYb0E1Wm5Dajg?oc=5
+- **Source:** Securities.io
+- **Published:** 2026-12-19T09:17:06+00:00
+
+## Nuclear energy agencies among targets in cybersecurity incidents -- ANS / Nuclear Newswire - American Nuclear Society
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXBpbUcxWDVoLVBUTnNjY2d0aHZENDEycHFEN0p0TjlITUVfdHFVM0R1U1BQLWxoTUlsdFRfQzRRcWlfRllpc2lQT1pxSmszb2U1SUIwWXpTcmFoS2YycTI2ZlFVSUdmaVdXOWFOaHVGTkZEN25TUjJ6ZjRHUVlNd1d2cWl0Z3F0cUpGejl6Vmx6a1A4WjAzREg4d0lENWwwclQybk5B?oc=5
+- **Source:** American Nuclear Society
+- **Published:** 2026-12-19T05:07:51+00:00
+
+## Trump Media’s fusion merger brings cash relief—and tougher questions - dukagjini.com
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQUERlbjZHSUN0SDBhTU5xSGFEeU5hS0ctbVAxd1FkTmRhOTJ2UVBKa2tOaXhmQlMtUi1tZTBfM1NTV0JQR3B4VGtJTHQ4NEJCRG5sOVQ0ODNCY1o3eHFLWmNHS2JhWEY2MkhTLS1VQXVOZW1NR2R2VmN4WW5EQ3lXNno4S0RNakE0aEFsa1Y5SHFLbE5zb2JOX3FiT1hjZ0MtemUyNXN1TVYwN1Fr?oc=5
+- **Source:** dukagjini.com
+- **Published:** 2026-12-19T01:15:36+00:00
+
+## Trump Media is merging with a cash-strapped nuclear fusion company — a savvy move from the President, or just chasing the latest fad? - TechRadar
+
+- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxObUVzUGJzeUUtWFpEWUdIUmNVcVNyQTdQZHMyaGZqMV9xcFh2eHUyNkFJSmhwZzMtc2ZXbTdMQUFVMmhtaUVUeDdpNFdIUHh3ekEtYlVsb2RvcjFRUXRtNW80S0RTYzE5RmpzcGg0eldJeTcwZW9VMGpadmo5cnJjQ2JCQVFWb1hhS1ZXLXpadFBETWJORGdfUmJGSHNWazh0QTZvQmJRVHJxakdYWGtCTVh6UVVRdHpnTl9hYlVQVHJBV2hBeW9tQzR4bHFkb1lNR2xOSFVxZjRzakVsbzlhWlc4aXl6RTdyNUluUWo0dFQ?oc=5
+- **Source:** TechRadar
+- **Published:** 2026-12-19T01:08:04+00:00
+
+## General Fusion's Megan Wilson: A 12 Million Degree Plasma and a $64–$73/MWh Bet on 2035 - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vdFZFdHZXbXVxMjJqTE40WnJiQkhfTkVvdF9idUwzc3R0dnduTTJ1US1DdlVvMlFyOUpMU0l4cERVUVpHSjF3enk3dGVRb2hDcjlaeklLTUtBeW8?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-19T01:08:00+00:00
 
 ## US Energy Secretary Chris Wright visits ORNL for supercomputer celebration - WBIR
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-19T01:02:41.515108+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxONUpSOGptWjRkQkxMc1Y2ajN6NjAwYnZsSHY3WW8xaXRKSzcyWmM2UFpGVU5vV0JKVVM4azdScVJtVTVRTEZQLWlreHB2MGQ3YmlYc3lkenlZU1dVNjBZQlpXd3JYQWptZlJPLXhOWFV3am15NFRjNlRHV2FMMlA5Zi15a18xcE5wX1hZSUNrdUxfUkpMY3RvUkhIZXhBRm90WEZZTWljRFdDNjU4Z3BIQdIBtgFBVV95cUxNTElQZy1mV0dVMk1la3BxNVNuNDE5WDQ1Vjh5am5maXZ4dUZ3NmdndEFsT2ktY3psVnVMTU1Ib3ljd1lHWXFwMzlyd2FQSTJWQzBnMm5JUUxfbU5Rajgyanc5NDVsSDdwQVpCVHlERXFtM0RsMFdnSlp1S25rOFZXSlhmUzJGY05vWkJ6YzhEdjJZX1V1MnhDQXlvX240cVc3ZFpxY3I3YWlTREVCMmMybk41Z05kdw?oc=5
 - **Source:** Crude Oil Prices Today | OilPrice.com
 - **Published:** 2026-12-17T22:00:00+00:00
-
-## Realta Fusion breaks ground on new HQ at former Oscar Mayer plant in Madison, announces project partners - BizTimes - Milwaukee Business News
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQnQtUTh1dWlud0NDOGNQbUZiaW1ib1NrLWI3T2xFTmhtODlDajJUakw1RkxhazAtczZJTmluaERtT0twUm8zaU80aG5QM3pqYnpwenlhRlJDRF92NzIzN2l4ZnNOVFVUcXJWMVdwUm84NklIOWFOWmEwUUVCNEJCQTBtUmtzOGpWYzQzWDZENUdpVVdLc3VRaXBWcEVFLWd4bktVNGVmdmYwMnotdmpSNG15YnFuRk9rNkY4bkVESWdIRTA?oc=5
-- **Source:** BizTimes - Milwaukee Business News
-- **Published:** 2026-12-17T19:33:11+00:00
-
-## Evers, company leaders break ground on Realta Fusion headquarters in Madison - Spectrum News
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDZld1lkY205MUdnRWdHZXY3dTdwbEVhTDRCRDdfeVlrUngydm1PclltSlFXeG16SzZGalpHb0VMUlVKWTNPNkJOOTA2WlFCYldNaXQzcXRjYjVjVkNIUk5ZUUU0emNHNEVsWUlfVW54Ql9oNDdGTERmNlg5M19SbFBid29XT3NqVWdma3RQY0dmZHVhQzFQakxoNWlJeHp4NlhtRzFaWm91ZExYZjJHcA?oc=5
-- **Source:** Spectrum News
-- **Published:** 2026-12-17T19:26:00+00:00
-
-## Why the most transformative tech of this decade may prove to be for clean energy, not AI - EWN
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHFTdlB3RFhKNmh2YVIyaXFfWGxEb3V4Z1gzTzBjUGxRV2UzMEdPRXlIVlM1YVY4T213aDRLUXlsaU8tdnhOV1Q3ZGw2b0lNUmRsUXJZM2RoTFhtWGtQOEdKbTVFRGROTzJOMkpSWm51aGhXZG1zRFNWcFk1SEk1Wlp4VzRETDRkbkpRa2FSVXJjV1hNQ3IxemlHVTY4RXBOUV80ZlQ4dW82N2p4dkxza2c2d3B2ZTV4NVVCVw?oc=5
-- **Source:** EWN
-- **Published:** 2026-12-17T17:48:27+00:00
-
-## HH70 Reactor Sets a New Nuclear Fusion Record - KarloBag.eu
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXU5SDNOWTg3UkM1VUxKSnY1VjFrVnJEYnBLcmRnRkc3NmlmYW40UXJ1bWVnQXNJT0xQZEJDZUZUX1V5OXoybkZTdVJrVDdlNnd2RWFUUEdxMmhqUmNoRjg2cWV3LUtJYWg0M3lPR1gzOFFRRGdIN0F6aDdvZ2VnSl9QWmlFcktZdzBOTW1ZXzZhWFd5ek41cm9pRk5PYXZkcVRDZXN5NjctT3E1OFg2QkowYzQyUkhVWGlEMXdR?oc=5
-- **Source:** KarloBag.eu
-- **Published:** 2026-12-17T17:18:58+00:00
-
-## Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours - Live Science
-
-- **URL:** https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5
-- **Source:** Live Science
-- **Published:** 2026-12-17T17:07:04+00:00

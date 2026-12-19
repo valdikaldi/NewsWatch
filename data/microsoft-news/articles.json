@@ -1,5 +1,229 @@
 [
   {
+    "id": "99f48b5055ec",
+    "title": "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How - TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEQ3czAwTklZWTJrM1NvaUQ2cXBRRm9XZldwNnVqN0FhZjBVZXdCREZZbEZkaDZqaFRmREZQUk9YVXZJNTQ4bXZGSXRFVDZOZ0wyT3lUM3RHa0E4WmNRQ2RkNnZ4UWFQLUFqX3JsUEpEY1lpZ0RBanJBVzd5VDZFdjlMRnlfSE1paUd3TWM1X09yWGg0eGc?oc=5",
+    "source": "TIKR.com",
+    "published": "2026-12-19T09:31:43+00:00"
+  },
+  {
+    "id": "2f8f8be3b4ce",
+    "title": "Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks - AI Weekly",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3pZak1EWHRzM3RRT0Z5ZkFxZWluME41djZKRnJuVWVGQmtzV0s5aVJzdUo4b1VJV3RxQ3UyUW02UmJoYTAtWE5qVGpyQUgwRVRBNGx0ZTRJcXg2dm1iLXlxcWs5Ti1VNzlUWTBVUzdlbWR2LTlHRXhubjdVdFFvWDQ1U25fa2ViUVpHNDI3QUZfWGtlYUNON1BjV045UzdsenpISg?oc=5",
+    "source": "AI Weekly",
+    "published": "2026-12-19T09:28:23+00:00"
+  },
+  {
+    "id": "41c77a4f62f4",
+    "title": "Microsoft Advances Quantum Security Deadline to 2027 - varindia",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX25LOUhJY3dXTWg0ZE5mVUI0YXowYjdTZ2ozdHdPRG83UDNjUm5XV0k2RUNZOHluMkRnN2hsOV9xcktweGlxYjdxYk5Yd1NUbklOSEtoLUQ3eFM4NWhpNEJmc3p3OHl2cUprbEJxcURTb0lKVmVuODZiTUxSZTRUUHBTNUtENm1qa3c?oc=5",
+    "source": "varindia",
+    "published": "2026-12-19T09:19:34+00:00"
+  },
+  {
+    "id": "1ede3c26b9c2",
+    "title": "Microsoft Moves Quantum-Safe Target to 2027 - remio",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43SmdZYl94OUIzcURQQ2tRQzAzdFE1MUZOSFBid0tVa25YaWFMQVZZbmM4UWR4MlpOQzRLV3lXWVVSQWxkczNYX0dQbW1jbDJsZXY2LVhDVzBpOEJITEVSOTcwMnJzUFl6X2M4OXVoWnlybUE0dlppZXhtc0xDdw?oc=5",
+    "source": "remio",
+    "published": "2026-12-19T08:50:49+00:00"
+  },
+  {
+    "id": "72e9f94e7c8e",
+    "title": "Why is Microsoft speeding up its encryption upgrade? It now fears AI could find a weakness first - Nacionale",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVFHa21hdW1Ub1dRWFlwVjAzSUtsRGNuMGNxaG5pUW9fa0stVE8wQU5KdGEteG9HQUo4dVFUZ3N6ZUgtMHhMeWNLdy0xYjY2cTNmV2tLbXBPQ3JKUFhpbnVPZjZTWTFnQXhLeGI3eFlOMjN5RjRZa0VuTm96Zy1mWTgzVjk2bi0yYmVKdVI5R2dDZEhyVWZDdmIyNG5GZ3EyVWhwTDNNWUpOcnVLVkE2TzhCckhJdw?oc=5",
+    "source": "Nacionale",
+    "published": "2026-12-19T08:50:41+00:00"
+  },
+  {
+    "id": "09e3dd471c19",
+    "title": "Microsoft confirms Windows 11 27H2 could bring a much needed improvement to drivers - Neowin",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2FlbHc5MElPeXlOeExXZ1NqdTQzcUFFYWxjdTZVZHhfQURwZ09YbFVDSTVISjdqWGlMOEFMRktWN3pERVc3UnFKeXNvUkRyN215em9WdTNaYVpaSmQ5SUthbjd5LWJ3ZGV5T3dEYjZFd3FzaGlYWEoxX3dGZ2xjVWNGZ3NXX2hSRTVwUHRMLWR2cVlmbWRIeTVxR0RadzBMeUdzRS1COHhyOU9pX3ppUy1n?oc=5",
+    "source": "Neowin",
+    "published": "2026-12-19T08:40:01+00:00"
+  },
+  {
+    "id": "7ff30cf394d2",
+    "title": "Microsoft 365 Encounters New Access Problems Following Recent Outages - Mena FN",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkx0SERSN3YxYnFLQXNab2NCUnNDTjRELXYtdktSbWp0UVlTaTdUNGFTQmQ2LTlDcERlUUdxQWdtUXhPZ0V6cjByby1QeDFsUDJfb0JIbU85UWZic1lGcmhfSzBkenFpLWdNTTlIY2s2Nk4ySmV6RHNkRzd3WFpYQnZyUmlzSmtyVU5OUjhPY09zUkFicENfeVluUWplU0hV?oc=5",
+    "source": "Mena FN",
+    "published": "2026-12-19T07:48:43+00:00"
+  },
+  {
+    "id": "e12638695b3b",
+    "title": "Microsoft accelerates its post-quantum cryptography transition by two years - Neowin",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDE2RHVPTEZ3YnE3S2tuTEJSbkl2dnZmMVRsWTI3WlQ2SkVMeS1FRWNWSU1tcl9feVRmWGRYNTJXd3pMQ3dRY2ctVWdNNTZVOWpPQWt5UmhwelB4RWhIYU9XeFZwQ212OUtrM3YyaHNsbjV0X2RxaWJFbHNBVF9zczRLWkJhUldPVlVwZDJwMWdIWnRWMG1QblNtZHRReDZVc2xZQkpLSQ?oc=5",
+    "source": "Neowin",
+    "published": "2026-12-19T07:28:02+00:00"
+  },
+  {
+    "id": "fba8b5f1c75d",
+    "title": "Microsoft sued over technology used in AI processing chips - The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzA1cWRRLUE3bnBCc1lhUW1kOTVZc0xSenlVM1F4RUVQbWhRNVpjdXFkd2xqb1hDNjVCLUx5YkdkZVBiOGNya3lHdk43ZklQMnp2VkgwNndabVFzbVJ5UFN2Si1lS090WE9OdHhLcVgxS29WN3lhdVpNUUt3aklWZ01GOURmZFZ3N1EtZXpiU09KQ2YyckZVbGVnMnVpajJyODI5VnpuMEJKcmQ4RnFxLVBqMms1VnNYTml0Tjk0MDhXdktocl9B0gHMAUFVX3lxTE9iM0RHNjRWQlBUeGhzRFhBNkU4NWk5YTFZNHh6a3NwYndfaDl5c3phM19hRWZZVS1JR1REamEtU1hBdl81ODFUZzhONVc4cGhxcjdPU0N2RFpLLUxSOWhjVzEwTHZmNTg4bDZDY040Ri1NY3ZZRGhoNENUcjVFVWZpOC11X2d4TEREaVhPTUpWa3lmd2pBUHU1R0lXOWNiZlQtQWZGNmdtb0dJRXloS3hSN2M1d0h1TEZKc2s1WS1JOWZSTFdPcVBDTEc1Nw?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-19T07:01:02+00:00"
+  },
+  {
+    "id": "0bde9d55972f",
+    "title": "Microsoft Azure Outage Traced to Internal Security Scan That Triggered Server Failures - GBHackers News",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uWUF5VU11X21mQmFTSTJuX1lzZXNwYjE4QXVlRGlCN0ctbC0wbm1jWnN4SkF3Qi02SURmTzJCd0pGTUVSX1hwYkpRREFkUFVVYmY5eGJpNzLSAV5BVV95cUxNUlhNZTVkUUhJMUYwTXhoWktqcHpsUTdid05vR3RyU2lheF9VUlU5Q2dxMTRzeF85T2V3UVFrY3hJQk1GNG9RbUJHSjM2R1BTd1VZdEhXNmczR1dZdkln?oc=5",
+    "source": "GBHackers News",
+    "published": "2026-12-19T06:41:50+00:00"
+  },
+  {
+    "id": "8f349f155fb4",
+    "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats - BusinessLine",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3ZZWWVqQkUyMmQwMDVjaHFGYkhuNTB0NGRMYnVIVlQ0Wlh5Tm1mb0Z0cjRubGNtMVY5Q1E2Sm16UlA2anROX1U1UWN4U0dPcUxqUFJoNGZSeWVoTFNsdmVQU2ZXcExldjF5aDdTdnJrd2dVaE1taEs1OGQ5YjRBbTRyTXRPS29ocHNBTVNza0ZZeDVoLW9EZUJUaU5RQmJ4UEVIc3ZUU1B4VEw1QW5tdEJkRDNSazJ4bktnQjhJdjAxRUQ5TG9mbjM5czQ1M3hzRGNvR08xTnNZZ0JobTlVTkxxRWxpd9IB7AFBVV95cUxOZkRWbzJsdWtDbnc1N0piVGZGSEVPYjcxQ1pEUmg0REstdWJRemE2VTJZYWNab3FRVFYzLW41X1E4bU5IQkJDTVVHY2w2X01BbjB3NlhobnNMT2hXSFNPSzJFZjNMNExuYmZBRzFRVU01ZkNhMkVHMkZwdS1oa3A4eXhVcEpzWXhHRm41ZDcyZ2M4X3lNU09WU2JNNGNYejFQclVQS1gyYmlQNU83YkM2WmthV1NxWjV0Zk02OEdRLTZaRVp4cVVLV2VWVmxLaGxxalhSdzJ5dXNteWJnNlU5VkxtV1RJRW9mbDA2Ug?oc=5",
+    "source": "BusinessLine",
+    "published": "2026-12-19T06:14:18+00:00"
+  },
+  {
+    "id": "e29e18d97885",
+    "title": "데이노트 - Daynote : téléchargement et installation gratuits sous Windows - Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa2QxU0I5NUhkVjBBMjJhMndyR05uSWhmRm1RRENKaGlMSEZBY3pxdmRhcmxVckY0OU5fbkZNR19DaHRJQ2xubHd4WFY4eWtmcGVDc2dHTWZQQ0lKWmw3Y2FhdDJYbDBkMUdVek1nZmhyUGJySDlISnczOHoxb2c3OGpYQU9aOHBRaFdjbXNUcnVLN0dHdkE?oc=5",
+    "source": "Microsoft",
+    "published": "2026-12-19T05:59:59+00:00"
+  },
+  {
+    "id": "bf159dd55093",
+    "title": "Microsoft, Amazon reaffirm $68.5 billion India investment plans - Madhyamam",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPREF1ZXk4V1FZTmdDVGIxeG9FN3JpWUg0RTVyYmc1OEk5UEJMcnpac18yUV9ncUxWckFCYUNuelp1a1M2SmN4bzByTVJwQ01pRzU0SUtsLU1iV012RVVfQVdiMmNidWxKVUNkVDlIQTdTa2cxN2NUNVZqRXBaUFlPU3VYdU1RVTBQeVdmbmxIRXY1WEU4M01maTdwNGczbzFsWXh5MNIBqgFBVV95cUxNXzh2X3V5d3NrTERZQ3VJRV9fSmNnV3RXTGxZdXRQWXl4UGRDbWJkUFNLbkxSUFJkN2NrMXNTWmhpMkxJaDhLdDFZN1JvTEtKdkIwZ00zQ2FYb18zLUJPSjJCN2gtbUpiY1RvallpUFM5bE5OSF9fZXpscDEtcWlQaWRmcmNCUlllZHlTcUJEMUx2MGhNOUtBZmtGdjUwZDBlVmgyN09TNDNkQQ?oc=5",
+    "source": "Madhyamam",
+    "published": "2026-12-19T05:21:30+00:00"
+  },
+  {
+    "id": "9e979f2382f4",
+    "title": "Widespread exploitation of Microsoft IIS flaw continues. - N2K CyberWire",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZS1VJMUZtVE1jb3hLejdaWlBKanpCa0FfNjh5MTk1SlVzaGI2anFJczJPWjZoWTJMbUR1V0FWdEZId2hxQ2c5X21FN0RaTEhNQmY3dXpHRjctVFBWM29iWlpIZUliUDA?oc=5",
+    "source": "N2K CyberWire",
+    "published": "2026-12-19T05:19:50+00:00"
+  },
+  {
+    "id": "93e55efc1268",
+    "title": "Microsoft, Amazon Leaders Map India’s Path From DPI To AI In Seattle - South Asian Herald",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTFdFWHZwaVZkLVppY2s2cGxLVlREWVd0RFowbXZpT1ZqczVPWUdmb2RrWW5CMmx0TWJFZzdQSGJoa2oyOWJJZGxqSFBUdDQ2V1V5ZDJoRjJ1SDdUTE5ENVZKajY0UWREVDc2QVo4U3dwM3YwZXR1VFpKMnlnOUVQX0FsRXJTa0x1N0owa0Vkek9iY1JuWFlIdXVzaHE?oc=5",
+    "source": "South Asian Herald",
+    "published": "2026-12-19T05:15:00+00:00"
+  },
+  {
+    "id": "ae57221df9b4",
+    "title": "'No Single Company Can...': Microsoft Advances Encryption Deadline By Two Years - NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUlRxS2VhT2dlN1Izcm9OTGFVaW5za2FtSDVGRE1ndGdUdFF1SmhKbGQtMjZHVHRHeU1nS2JoVlgzZ1VPWWZSMGs2b1FCOW1RUjRwSUxQOHpLV0d6QVhubm9GVHNneVFzMXRQN2N3U3JiS2RtUkhCRVA3UDNJcWZ2SkZEdjA5ajJ6Y0pvLVo4NHd3U1FQbHd5c0NjTlRGSGpNRlprbVAtcjBqeWt4ck9UMEtwQ2VYelVlVEtjLQ?oc=5",
+    "source": "NDTV Profit",
+    "published": "2026-12-19T05:02:01+00:00"
+  },
+  {
+    "id": "3a48d03af07a",
+    "title": "The Battle for Paris Charles de Gaulle Airport for Microsoft Flight Simulator 2024 Continues - Simulation Daily",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNmNIM0ViZkNMdXdiR0ZBVTk5OENLc21sbU1VcGlITkVoVDB5ZmNVNkdiSzRmeVJ6eWpTNG5aUTNlZHVMelU0M1ZDNGN3aW5CcEhScnhKRVdudkdGZXJYd3BFczRMRDBIZ3BfaHdJN0RFQ0djTXpNWEJTTncwWkpGMDB3cHowdVVWX3p0RkJHaw?oc=5",
+    "source": "Simulation Daily",
+    "published": "2026-12-19T04:52:00+00:00"
+  },
+  {
+    "id": "76bc90e5f2ba",
+    "title": "Skydance & Microsoft Enter Partnership To Develop ‘Warcraft’ & ‘Halo’ Live-Action Reboots - Knight Edge Media",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWlE0QjF6aVowWXNFamtaQkNlUnhpODk2ZEtZQjNQdXhPY1JmX3hueUUtTTd2bjVJTVdadnJtUmdqUlVMRDFxdFloY1drT0xhbkNQajJmRVkzQjI0dkVlalFuUzlwSUVlSHd1Um9pbzZvVElGSmFjQ2tlUUE4dzJBN0ZDdFpuWWc1WmtZT29RaHJrd1RieWZYeGt2U0Rra3JHa1VBOEd6akhWM0ZZQURCamEzT09TTDZkOXZsWFpxel9qZXNwWi13X0U0SUnSAdIBQVVfeXFMTTBzQ2pmM3BXeTFBNmR0VTBNeEFUSEJBWTYtbnRzR3BCbnpTcE5oMGxmZ0UzaHYwMThGTHltNFdYZDVZdGo4c2hMWnc5d0F1UTFZMnhfeWRzTzVUM3VQMUVkdTdTdnVVcXpfRmxYVnNnWmNVeXBTU2Y0QmlnQUMzejNFWG1qUEx4UmpiVm5FMzA0S3ZIdTl2X2tCT2lhVEhWcmh3S0NhMXZNX1MyYi1mczY3Z18ta19XaTBhQ2dIbHJ0QjNRR0VsZkI4NjVleEtxSkVB?oc=5",
+    "source": "Knight Edge Media",
+    "published": "2026-12-19T04:33:58+00:00"
+  },
+  {
+    "id": "a074adaa044b",
+    "title": "AI encryption threat: Microsoft wants to make Windows and Office quantum-safe by 2027 - Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTzVNMUF1WWpJbUc1UUtWWU5OUklNcUxEVTJCd0s0eGhOdklVMnFfSFBSXzB6WGZOVU5KVFBnUnhSNlBHWXJOQVdIbnJ5aWNLNWxQc0ZQOVRBa3RCS1NPNVJjYnNqUTVSZDFIQlVIcDlHNjNHOXJGX2F6QVRRQjAtSTVRWWFsVUF2Y1pKRzAtRTNyRHdINVNTVGVsTkxmVEh3WnJvU1Vtek5DNkN6NDZJWjdWcVVNNVFrVjlmRUtCV0w4WUJwUjU2Rm0wYXh1b1pEeEZqMklEcGlDdFcx0gHiAUFVX3lxTFBvNkR0ZERXcUxxZXozajY4YVg5Sk9ZTFZLeTdZVnI0Z2lPRlZ1cEdJWmZKWWRId0Fsbm9yNHBUZWJKZ3lUQ21KeVBEZ1N6eFpRU2c4S0JyNllVVUJIMWE3TDBUcWxfSkx3RW9OSjJNYkdRYnItUlpObXNuU0lmZTdCZHZ5azJrVEtUZWlOdW1oWUNjSFJReGc1Mnd4ajV2N1ByUXdXVzBmbnpUWV9BTy11SWFLcUp1UDI3SHI5ZFlrTExuWGl2Y1FqZlU5VDVWYlBvWkE5b0l2SExkUHA2UEVqQmc?oc=5",
+    "source": "Livemint",
+    "published": "2026-12-19T04:33:56+00:00"
+  },
+  {
+    "id": "8a2de736d348",
+    "title": "Fixing This Windows 11 Bug Can Require a Recovery Reinstall, Microsoft Says - PCMag Middle East",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU2wzRC1DTk4ySXVBaEplNl9hLUJaaUpLSnc3X0U2bTU3d21heTFLSFNkSVpBNUxKaXl2TUVCb3RCZENuNWU4dEdoblVqUng3UXllOEh5YUdmbmdXanV3OTdQRWUxNUZBWWpuNjFudk5NNE52SFYwYTZqb1NUVWxqc0NBM21LQXBYQnF0SHE3el9JbHhWLXZQQS0tQVd2dUNZcGdSRmlRb3IxUTBTdDZVUU1KdEViTlhGZTFRZEZhcjNPYXVEMWV3T05n?oc=5",
+    "source": "PCMag Middle East",
+    "published": "2026-12-19T04:25:49+00:00"
+  },
+  {
+    "id": "26f909c7745d",
+    "title": "Microsoft Says Some Users May Need to Reinstall Windows 11. Lovely. | by Michael Swengel | Dec, 2026 - Medium",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNXVycTRnN0xmaUJNS19EY2hRM3RnUmV6Q2xMYTVnTjE5dVgtR1JuRVRVNWl1VXV4Vk9lT2E2dEhiZmhXNGlCR3lVOXBuRWNIZE5vY3Rjd1kzcUpJOWNPckJwa3JOSE9jdlpuM1FCYWNvRE53UG5xWTFJVHBqTHVmano5bXFTN1VveFRPV0hGenFpYnE3SFdwcVd2YWk3enJ5MW00Y3h4SEgxNXZuVGFXQmVBNA?oc=5",
+    "source": "Medium",
+    "published": "2026-12-19T04:13:58+00:00"
+  },
+  {
+    "id": "bca1cb965cb0",
+    "title": "Microsoft AI Work Report Weighs Five Concerns - remio",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZWU2UXNTN3dzVHgzSHJ0a0dIUVhtMTI5UUpQMF8xakJSVEdrZ01VanBteWhiZWdvMDFUN3ZwOU5TVnE3RjRDdktfbk10UDVKZUh0QzgwUnk5VVVMY0pKU3NqZVdmSzFoeE1KTG11QWRSc2hCMDdQX2xxVGVhU0ZEaw?oc=5",
+    "source": "remio",
+    "published": "2026-12-19T03:59:03+00:00"
+  },
+  {
+    "id": "680787e02b55",
+    "title": "Microsoft speeds post-quantum push to 2027 after NSA alert - Tech in Asia",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUd5dUVBMmRaanRQVW1UdFFGUUxUTHFqdW9NT0gyZlZ0NGIwc2xUUi14QmlPYk1tc3BCS0JGcHg2bjZMblRQMTZRZ29tQktUWVAyLVRwTlBwOTM1eVlHZWVnRC03ZmNReGtWSlM1MVZzUlZfbDJSN3NRanFjYVhDU2hWWTN2SWs?oc=5",
+    "source": "Tech in Asia",
+    "published": "2026-12-19T03:55:00+00:00"
+  },
+  {
+    "id": "55bd8ff6a703",
+    "title": "Microsoft Azure outage took out software used by Taney County ambulance dispatchers - KY3",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0o3UVZMbVZ6UGtpNnFjZ3JYVnpKRWt0OWw4MGYwdUFYZ3Yzb0YtSVF0dnE3dUUyQUZxYVR5Q3NHN3BQcXNheDJkSlhialF0aGlIanFxRi03YVVBNnVxVHZsTmxGZklEMlp6M2tQMzZuSzZISEVyeGM4LVJoY0htVHAyZXRVLTV2MDhXNU1aSUhFY3hSbTMteUNTR29wbGFveVdwZnhwNVJEOTNfSzBybkdnV3I5UdIBygFBVV95cUxPNHU1S0x4SVlCS08yRFl3TEtpZnh6RzZLUzBacDk5QndqNGlaNUlQZ0hnbmJ0aG05WTM4VC1ialBtUjlKZ21CSVEtNzdnbnhiZUZEblBYQkg0c0ZVeGVxN082bDVHM2doUUNBQjJ2Z0t4Y0c0Z09uWktFU3g1X2JSdEVTM2UtVDlhZ2FfVHhFNENicXhGTVNOMC1jYWd4c0FwUGkwR1pOR2NUbUJfRjBnSUJWME1lNlZ1VjVJX3Etb0ttQWI0TC11aGNn?oc=5",
+    "source": "KY3",
+    "published": "2026-12-19T03:41:00+00:00"
+  },
+  {
+    "id": "b19eb3e76ce8",
+    "title": "Microsoft Azure outage took out software used by Taney County ambulance dispatchers - KY3",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQk15MVc5UVVfYTFVdGc2VU9nRU5kVzlxR3VzalFvVDdUdU1FYkhhUV81a1hLd24wMzQ2MzlHdllGMk4yY1dyWUxwT3NicUVuU09rcVUxMHZ2TWVlX0twMHJyYmVKYWpKVmRRUW5Wd0RlMDZHTldiN0NtT2h5cVdjVjJmZFNzYzhGWFoxeXk0M3V1b191Vko1Rkw1X0JxdUF6UXROVFBCa3g2ckp6a3ZXVEhiZ3QycVBRN3k2QTNR?oc=5",
+    "source": "KY3",
+    "published": "2026-12-19T03:41:00+00:00"
+  },
+  {
+    "id": "b3c1a8240721",
+    "title": "Tech Giants Unite in Response to Post-Quantum Migration as Microsoft Tightens Security Upgrade Timeline Twice - NAI500",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa1Jra2dNbFYzbXBWNFY3WEoxaDBxQ3czaDNrRkN4MkR0djNiQ21ienZOcVp2aWE2QkJua1FUNUhTTzNvcVlGYzlPZVYtZ21FakpucE0zY0NLazRicEdKRFBsWkc4ZUZsUGVsUUo2MjR6YmgzaEtUcElkc1VYbjVybXowRkNfS0JnLXBBcDg2NFZ1SWZuZGktcWh3Z01ualhYRXUxdDFZd0twU1ZkWHo0ZnY1ZTlCTlBmLVRkWWhWUTh5aGNkZjJwa0Z5TjR4am9kN1R3SGprSTlRdw?oc=5",
+    "source": "NAI500",
+    "published": "2026-12-19T03:38:26+00:00"
+  },
+  {
+    "id": "dd8217b471fc",
+    "title": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions - CyberSecurityNews",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIbHluajV5dEpROEZBRWozd1Q0YVB0UDZ6REIyMENMRmpqZkhCSUdCMWdRRGM0WV9aQkFfWVVGZUxZa1N6VUZIdGZTQUxiTERVTlBOQUd2V3ZGVmw5aVVtc2w3NW13c3o4c1RsOWtwZGZabVJMLWdZ0gF8QVVfeXFMTW1LZmtrYXJUQmtfMWNxc2tYLWhtVkhBQ2M5Ni11ZXN6TWxnWDU2RWNOT19INEhCTDBfYVFscy04aklrQnVJNXl3ZkRTWUxzcnZGQVNOdmR1LTJ4M3hJZ3dld0tXMVZMQ3Q0cnNNcWloQlhCMmFiWUh3RXBWSQ?oc=5",
+    "source": "CyberSecurityNews",
+    "published": "2026-12-19T03:02:21+00:00"
+  },
+  {
+    "id": "d8ec5b642537",
+    "title": "Microsoft Speeds Up Efforts to Protect Against AI-Assisted Cyberattacks - Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXBsQ09LcGRoX2dNcTlwNTZsWjZfY29BZGl2cUlJU3dwcHhsWWp6a2pXYnIySWRHLVVnRkl4QlhHX0JCZ3Y2aG1Gd0l6LVJjMzI1aU1DeEEtMGUzUGZxUlBZUW1reng2QU1lMnZRM1d6eXJmYWY4NmZjMnRoamNHZm1LUEFaZ3Z5TjJ0QldjTnVadS1NaVJ6YlVsazJ3TVhadnZqNjZsLTVoTUwwdTVBSUpEMkJyUQ?oc=5",
+    "source": "Moomoo",
+    "published": "2026-12-19T02:26:38+00:00"
+  },
+  {
+    "id": "58234dd2b2f2",
+    "title": "Microsoft Isn't Waiting Until 2029 for Quantum-Safe Encryption, Speeds Up Transition as Satya Nadella Str - Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLWhFWENYSC11WG1rRElCRmFwWnY5bTZmQVNiM0tYMlA1S19QampkWGtCZURSaHREMDNPcjRIQ3pySUdTS2VXUks3V2pWQjVLcXE5UlRXeFpXUldlYW5LN0lBZktaWVlPUENzcG42U1NGZGNBb0JrYXh1M0VOSFNUcmYxbS1hNVBuT1Q4RFBaVFVEODA?oc=5",
+    "source": "Benzinga",
+    "published": "2026-12-19T02:17:48+00:00"
+  },
+  {
+    "id": "a9131d753286",
+    "title": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer - KOB 4",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
+    "source": "KOB 4",
+    "published": "2026-12-19T02:12:30+00:00"
+  },
+  {
+    "id": "7c5854351623",
+    "title": "Microsoft identifies internal security scan as cause of Azure outage - SC Media",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnd2c3hVMVNBcTVLZDNQaGxVX2otcVFtSUNtc1RST0J0VHZocW1xWVhHMEd0eE5xcWExQ3RSRkZVTHNvWk83N3c1a2JERks2dnFvRUJqVVJhTkpjWVVKQVpGeGZPQlo3aUliX2pxdTh1NWR3ZmZmN096NkY0ZS1RRUljX2E4SjdEcTljZk9oY04yUHNNd0xYcHVjNk52aWs?oc=5",
+    "source": "SC Media",
+    "published": "2026-12-19T01:56:24+00:00"
+  },
+  {
+    "id": "b1f9e6f68c4b",
+    "title": "Microsoft confirms active attacks on new IIS flaw as federal patch deadline hits - CEO Economy",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUNNQk1uQmdiQ3g5Nzk3S3ZlWDY2bjFoeDdyU29xLTlnN05HNVo3SE9FTE56aFpqcVJKRUFBc0VOcFhuLUQyRF9DM0JGWkQxdUVYOEZtelFLTHRtT3pRaE5zTXo3eGdCV0xpR25aUzBRbVBSaV9zYk1LN3EtZ3NURVRSc3V6cHY5QkFvZHRfVGdnY0tPRi1JSHR6dkxVTVhNMDVZ?oc=5",
+    "source": "CEO Economy",
+    "published": "2026-12-19T01:07:02+00:00"
+  },
+  {
     "id": "fbe5bae2b7ad",
     "title": "Omaha IT expert explains Microsoft's flaw, nemesIIS, and the restoration process - KETV",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRmJMek4yNlZWenRhU2dGbEtfZkd1d3FqUGF6NG1TNjZSb09JVGZXRVNRX2dIYzFsLXVJbTMtOFQtMFVzZFpkYzQyY3JCczJCR1lSckR2bDN4VG9PbnoyOFVaLWpNT1NyejYtbFBFdlZXeTlmSWZQUm04UGhNNTVWR3ZLVjVMOUdzd0hPRHFVeFNTWmh6dlZIUlZOVjl4UlU?oc=5",
@@ -124,229 +348,5 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY2tzN3N5TElSdGFFM3hMYjVlNldOYjJNVGx0TVBxRm82cXUzUG0xQzhiR19DeEdPTGdLYXJlR3VtMUxvZmlha0dJdGFNTTVXVEh4SHBpVWE3V2pSS3o2YjJ2YWJ6X2NIaWxRQlMtMzI3WjFiN1QzbnZ3bTV6bXVqRnRZbk1VaEdoSGc4Y0RzRQ?oc=5",
     "source": "How-To Geek",
     "published": "2026-12-18T22:00:15+00:00"
-  },
-  {
-    "id": "1003469cc5cb",
-    "title": "Microsoft confirms a Windows 11 update in 2027 will reduce RAM usage again, and testers get it in January - Windows Latest",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWVNVQ0RTVjRsWkdOUVdNbXE3NEF4S0VsZVB2V1dvVE90cWlIUV9pOXZqdE5kcnlWLVdXTWNzTzZlaTNnSkpQYkdhQUdRREk1dVk1bHhNaTVqTkJESlhjbjZrUDdRX0R2cXVNNmJqRzJ1bWRGWGZvbEdMM1U1eHJDblBPekRUUlZmTFFWYVhUOFh4alk5UFNhZzVtWUZLVkJLM3R5b2pWWVJvV3puaVRmUFhiNjJtRkFuOFlTbVlncTh5VlZSbDlQbkVWMjlSQk1qdEZSMkZSZ21qYWtYbDdj?oc=5",
-    "source": "Windows Latest",
-    "published": "2026-12-18T21:36:04+00:00"
-  },
-  {
-    "id": "1857f82c42b7",
-    "title": "Microsoft Infringing Patented Tech Central to AI, Suit Says - Bloomberg Law News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWdScWtFMmlISzcxcnVYLXllU0QtNGFETXJOVTRpZDhYQ1Bra29KaWpDTHJfdEYwZmJKQmkwUWxBQWJaV18zQzFrTW4zOTVjV0ktNzQ0U2stWWZCczRmVGt0bFZMQllCZHRCYjJfVTdVR2ozdXc2dGR3ak5kVERZNkFtSU02WXFvLWpLUWowM2tOZUNFT0JTV1diOA?oc=5",
-    "source": "Bloomberg Law News",
-    "published": "2026-12-18T21:35:00+00:00"
-  },
-  {
-    "id": "2b9c3b68de51",
-    "title": "Microsoft Copilot Paid Seat Growth Hits Record Low - PYMNTS.com",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2IzMWMwRGhDM3FNX2dUd255UHAtQlh3U3pfWmhfLWJucEFEMHVaNnZLbjYxUUU3UU12VVd4RlBXVnp5dDhRY3ZxeG1DNXZhal8weFQ4TTYtY0JhNFVoNllhWHJuYmo5WU84ZW5UMU1TNEVFb252WTZDbGhKZGxiOUVaZlBSUHljOE5BR29sQVRLT3pEY2hBYXZOQ083ZUtiR1JQWmNsWmZRc2hT?oc=5",
-    "source": "PYMNTS.com",
-    "published": "2026-12-18T21:33:48+00:00"
-  },
-  {
-    "id": "8a8db971757d",
-    "title": "Microsoft Stock Named Top Large-Cap Pick For 2027 - Investor's Business Daily",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUzJUaXhsTXZpOFZISk50T2tELWRlZmp0UmhiRklzNUY3SzMzb3BjOW1iSnRvOWtkMUVwbndvNlpsbHlQYzRZY3JMdEw1aTVzQzVGYXdoUElyTlJ6M3lhS3hsUHlkZ01rTDZvQzJ2N2dTVXl6dnJhNjNVblJCV0FPSXAzTXdFajBMajJVd0NMQ21UbTVzOXJB?oc=5",
-    "source": "Investor's Business Daily",
-    "published": "2026-12-18T21:08:00+00:00"
-  },
-  {
-    "id": "59e6c73f093a",
-    "title": "Microsoft Previews Three Meta Muse AI Models on Azure - The Defiant",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQUZnREQ3djExTE1aV0VNdzEweFFJZWVUaklpTlFXay1HUTQ0b05PSUlHdXNxbGtkNjd5UkJ4bGNVSHhKVHJBYlNIc2FtTktJRHZZWFRJLUNUZ1FBZkY5Qll3VWpuVHBuU2EwTmZ0OFp2MGU2aU0xNDRVb3dKNTMtN2FjRHRoNGRxd2t5cU0tZTg?oc=5",
-    "source": "The Defiant",
-    "published": "2026-12-18T20:50:53+00:00"
-  },
-  {
-    "id": "1173356a9ba4",
-    "title": "Microsoft opens public preview of Muse Wonder, Spark 1.3 and Ember 1.1 on Foundry - Crypto Briefing",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGRjMnk3OFRzTURCNm9SOThfZ1NvbG1LdW9LRHg5QzBSUm5uQ3IxemEzQl85TXFPMjd4S21hSlY1dGwwd2JnY0o3S0k1Nm5aUWFVSkNVNmVEdmljZW84RVFSS2JQRXpWS083ay1GOFpBcVhOaUQweF9CbVdXT0FsQzhJbw?oc=5",
-    "source": "Crypto Briefing",
-    "published": "2026-12-18T20:44:35+00:00"
-  },
-  {
-    "id": "a9905e492e03",
-    "title": "AI Threatens Traditional Encryption Systems; Microsoft Executive Warns It Is \"a Matter of Survival\" as Post-Quantum Cryptography Deployment Accelerates Twice This Year - 富途牛牛",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVTZQUGt6VGlwNEhXcWUxcUlBcjRoREtPWGt1aDRORjlCeGhCVzFBdHE0SFRSWVZEVHJfOXJLZVRfeTZoU3BBbXl2QmhxNmhkV096eXZRVnlBU0FwQXY1a1Y1Yl9UZFkwUGd1NEFvbDc1RjNqWTRibUpsMDdxazBVNGxtNEdqb3FHbWRhbzQ4QVBQTU13aGFpLTdaYzA2WVdTSnFkUldNbVZSeHBJZF9FMmdhSmRGQXMwQ0E?oc=5",
-    "source": "富途牛牛",
-    "published": "2026-12-18T20:41:54+00:00"
-  },
-  {
-    "id": "014f30cf2437",
-    "title": "Microsoft speeds up post-quantum cryptography transition to 2027 - Anadolu Ajansı",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWplRGRsYlNhdUtRWW9ZYzRwc2dfYTU4Nll6RjR1a2RULVhMRGc3eXNqQjAySEVidXlKWkpRVFZCU2Fxdm8zNkVTVlBuUGxxMFZlU2ZPb3JYWW5BbFZYLWt0WEhtcDMwRzJneEt0TndldC1QZ3RlWjl6ekQ0NlVJandjWGhrNjZkWTV6Wk83Y0JSWGY4MXJMSjNhNjRwczAyRUpSM2FrNDg?oc=5",
-    "source": "Anadolu Ajansı",
-    "published": "2026-12-18T20:23:47+00:00"
-  },
-  {
-    "id": "9d368ee4e5ea",
-    "title": "Microsoft and Amazon join White House AI safety accord - Buttondown",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRThwNk10RkZXcnVLZXd5RGhHRTdpVE5ZSGFzTG5JU3YwMmk4QUYzbEhHMGVKLTRhVE1FbDdxR1N4WUNqRzlFRGJVV05EazUxRzltYTlRckxhdEtyUGhkYXFscnYzYXR0ekVCNU1WQTNZc00yMXdINFh6bWdPbHhwQ21HZnNsRjB2MHNZVVZZUmVUdw?oc=5",
-    "source": "Buttondown",
-    "published": "2026-12-18T20:14:44+00:00"
-  },
-  {
-    "id": "19fe0314c1f8",
-    "title": "Microsoft, Nike, Disney, Netflix and more analyst calls of the week - Proactive financial news",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWWc5ZUlBZ2VCTzBIV3hCbzVCNTJROE53T3BSRUhuMU13aVI0N3lFNW8yZEhhdUU0NDFjamVYZVAyN0l4TzJpNUxXS0pFNjA0LW5xWGJQYS1kLXhGdkluNkh5MEVfUTBFcVotNHdwelRNb1A0SlRjcnNTZTNWM2E1eDhwVlAtVXJjalJ5dlZUdDVyMDlZbkhsN0lLZzZZSDFNMHFnY1NCM1l3MkZLZ09ld2xPMTIybFJfa0pkV0RYXzZsM3Q4S0dkZUJyUGRKWW9R?oc=5",
-    "source": "Proactive financial news",
-    "published": "2026-12-18T20:00:00+00:00"
-  },
-  {
-    "id": "003db5bdb2f5",
-    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92cW5rc3ZoWVlGZ2xpVWhDM3Nzbng3aTBnVkstYlE4U1RVeWJmMm9TMnRBZ1c3aVpkeXBqZmd2NktFS05LSk1hTDVmOGRhOWVsZmxWZmZ2ckFPcEowNmJuVkdSakVaVDRwelh2dlNuU1N2aDk0bVZpMElYYWjSAYIBQVVfeXFMUDk5Zk5NWHptdllIZ05nbi11eUhkaFhaTWs5T1ZpcVBnZjlVVlBKbzI5N2pDZmVHc1VGWWFwZTdIMEkxU3RucUtGUl9BYWZwMDRuT1pPSlI4UHlSTXMxTXN1dkN2T0NfbWxwcmdiaXQyNzJtZ1Qxa3NYLV80WHBrYU9hZw?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-18T19:58:58+00:00"
-  },
-  {
-    "id": "ff18de44061d",
-    "title": "Microsoft Shares Extend Rebound as Wall Street Names Stock a 2027 Favorite Despite Citi Target Cut - International Business Times",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvNGZKNGdwcTlWWWFmd1kzLXRCeHpCdEttNW1UQWhWdDFGZGdIcTNVeXRxdXUxZTBNdGRfbmNScmtNQVlBOGJyYS1BWnVVM1hySVRIcERvaW5JemN0U240OVY3RVR2WWZUOGc?oc=5",
-    "source": "International Business Times",
-    "published": "2026-12-18T19:57:53+00:00"
-  },
-  {
-    "id": "dae45ebce14c",
-    "title": "Microsoft Accelerates Hybrid Cryptography Migration, Citing AI Risk - Unite.AI",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNclpxYWZiLXlHR2JMZndxbkRyMGdQN2pLUEl5MlN6djBsYTFtWFM3XzhqdG9hUFBQOGNVbmJmWVpoT2hNYmhVbVhvNjdlWDBTbWhQRnBEQ01jb3huaE5jSWJFekRlTmFCYnFTWXFKdTRNNmhGdmpJZ0NZd3NKOGt5Q3FsTHJkNnotMWZFU3dWSDhWQQ?oc=5",
-    "source": "Unite.AI",
-    "published": "2026-12-18T19:41:03+00:00"
-  },
-  {
-    "id": "4dea713f633f",
-    "title": "Why some of Microsoft's AI believers are taking the buyout - LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDB2c1ozeS1qb1ZXNEFWMk5RMjRndjJzaHdvSUhXdDBSQk5uS1dSUGlsVjlFU0RTV2FSLThseU0wQkZFVkdNc3NsMUVOWkR2LWItOGFqY2JWQzRhUUR6NXU5b3RUU0M5eWh4NHBSczFaSEdiN2lvMlhhUXpwdmVpb3M1VFNYWjNlNkZXUHI2NlR5YmlYd0Jv?oc=5",
-    "source": "LinkedIn",
-    "published": "2026-12-18T19:32:37+00:00"
-  },
-  {
-    "id": "b7c82452f177",
-    "title": "Company AI Spend Has “Only Risen by Maybe Single Digits” Lately, per Ramp. Microsoft’s Payback Just Got Harder - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSm5xUWphbFhOTjgwUlVVb2FvRk0tN0lnQ05ZUkFPVXl2Qnk2RzFMWVhYNUZ3SmYtZE1odUdhQ2VxRF9fNXdrNlZZaEV0bW1BejJPRVg2eUJlSXpxdEJKQUpJSGZuU2RhZXcyVHI1MDN6bVh1UHpKazY5SUJ4bEpqb0Y5aE1EX0tZTGU3Z1JSX0d2LTlJNFE?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-18T19:20:53+00:00"
-  },
-  {
-    "id": "61b8e60d65ad",
-    "title": "Microsoft moves its post-quantum encryption deadline forward to 2027 - The Next Web",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU0xPc3Q5TkhjMERFRXc1WjRlWEJZSG56MWhxcTlKSm42eklGd3UzdlV2Yml0cVM0WjZpMjBYRHloWjVsclVSdmpYb3Y0NDRjT254bXpIRmh3aGdnSU13S2x1NlV6X0VnaDBFOEdCaGU5dHVXMzkyZlQtM2ZiVDBmQ3hHRQ?oc=5",
-    "source": "The Next Web",
-    "published": "2026-12-18T19:15:01+00:00"
-  },
-  {
-    "id": "eae797de59af",
-    "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks - The Decoder",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnJoUG1wMUVrSEtBSjJqSVpVVzc5aGI4eHdwMXJ4NFhVQWt2dGxDU0NnTHktMTFyMWdBUU9aQXM1S1U1NDVfbWVNT1FZbjhDLUFnOFVpZ3FobG1DaEtzNHF4Zk9ROE45MkhBUnNJemNSSXFER1lEVTNKOHlqQklSbWJ4b3ZlSnItRnhlS2tJQnY5TEptalIxMWQ3YldCb0tsZjNqMllMbUR6ZGROX2xvTXdjQzNFdw?oc=5",
-    "source": "The Decoder",
-    "published": "2026-12-18T19:14:55+00:00"
-  },
-  {
-    "id": "a23aee3641ff",
-    "title": "Microsoft finally brings this important feature to the Snipping Tool - How-To Geek",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnM0RlJuTlV3bjNXN3F5TmE3VVlVNW5abGdHVkxYYXVZeUw2a0J2cDJwTnlOSVJoTThoUmkySG02bThBOXhjT0p4NmFCRXBETnpqN0tTb20zY21fUE9ZakdRd1JYcUlKRURReXpDYVcwUkZZVmx3SXF4cWd0R19sQ2VlZFlWQUpKbXNuNDBCWXhweHE3RzJkc0ZBVQ?oc=5",
-    "source": "How-To Geek",
-    "published": "2026-12-18T19:07:16+00:00"
-  },
-  {
-    "id": "501bec81249b",
-    "title": "Citigroup maintains Microsoft at Buy, lowers price target to $650 from $680 - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaU5pMmoyMldQbGx1VmJWSjJuN2hESllPOUNQdTEwRXRXWkN5cGNIMHk0eTVTX1NPM1RZa184Wm1RaU1WMkY2d25UbXQtakluMjE2bUxldU5qQ1dMbU51TGpBTGFidTd0cGZ6aWJzeW5rNTlOTHoydVZzTTItSnNwc1N0Y1owLU1XcnY4dHpOOEV3QVVISlBndkJKNEtVc3I5NzJKWjVqY1BROF9UREliNzBjZDl1QUpPSm5JSWQ5YldDVjhVVTJ1SW1HdVFRSEU?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-18T19:03:00+00:00"
-  },
-  {
-    "id": "5487dd9c82b5",
-    "title": "Not just AI holdouts: Why some of Microsoft’s true believers are taking the buyout - GeekWire",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHc4M1I5M1pQb1YxeDRBOTZVcVE5dFYya2hYTFBneUVMZ293LWdxeG1CVWdZVHJkVm5OREV3eGNYVEpfUkprOGhzNS1TMFQ4NGJ2NjJCdUdBMFFud1RJSWEyVU4xcGNkSmdHd0xycmprNlJlY3RfZEJtbjNmU1A2UEpkV2lWdEFKM2s0V0pGVVVtSGgza1JKRmpKM19ZNk54T3hNWDNxSWVRRTBSWEt0NQ?oc=5",
-    "source": "GeekWire",
-    "published": "2026-12-18T18:56:25+00:00"
-  },
-  {
-    "id": "65dc8a829ac8",
-    "title": "This Microsoft Office 2024 lifetime license is on sale for $39.97 - SFGATE",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQUxYVkFUZFFJMEN2UWdLVWZhVnlmZ3VyYjVZMV94aE41U2V0cS16XzA2UUp4dXlfWXBLUDNtWWlJRWZ5cmZJaXpabUt2ZVpiVk5DM2pJVVNFNXpfYVRLV3dPMnY2Rk5xaGFBYmx2eGlyVV9PbXluZG1MbUxrbkp2STU4bEg3ZHNaNXItMjlTMVJKWldjVTVCWEVBZURDMzF5alE?oc=5",
-    "source": "SFGATE",
-    "published": "2026-12-18T18:52:28+00:00"
-  },
-  {
-    "id": "0df937a3df00",
-    "title": "Fixing This Windows 11 Bug Can Require a Recovery Reinstall, Microsoft Says - PCMag",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMHR3ZFZtV3RmZ3FfTkF1ZGZBSUs0eEt5cTFuRzVrNk9RVjZPVTN4SmpOMFRsU28xS1BieHg1ZlBOQW84c2g3S0dkRlVjalBSRWtCOVRjdVI0eGctWmpmeDZraS1JZWVad1l2LWV6UmV2TWU4Tk9HVFJyUjhNOGprR2J1NzJjdDc0OWNEaU45aG5jVXVQV0IyOFBNbmI4b1ZuNXg4?oc=5",
-    "source": "PCMag",
-    "published": "2026-12-18T18:50:35+00:00"
-  },
-  {
-    "id": "544eb753eaca",
-    "title": "Microsoft Moves Quantum-Safe Encryption Target By Two Years – Azure CTO Warns AI Is Accelerating Cyber Threats - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPLW4zVGxaVzRnSnY5dEtBdWtqZ1drZjVaMzlRVlFDQWV2T3NOYlFSUkQ4eDZUSGxZM3JxTWtlNGJjdjZjN0VnbEJVaTFXdVhwM2NtS2VieUZfR2VIZzkwMlI2bEx4ekdVRXFLN2g1TThwMUZwbkZWR1VwWU9QMFZOOW0zRFlESF9vRlBsbndhdDZza0FGLWNZSUR5V3pnWU5PU3lyMHZmcXpxdVhYR3lXTE85WURlalh3MHRoWkJVc3czNEFPdDh6ZUFPNmFmWkVKUFNTWDFDdldXdXBaNXJWVHZxMXRHWHpsQnB6T21rZGZpQWNNcGNqMFJHQWNCdw?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-18T18:46:25+00:00"
-  },
-  {
-    "id": "345bc1c07c12",
-    "title": "Microsoft accelerates post-quantum cryptography rollout to 2027: Here’s why - The News International",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXBkaVRPSExzeW5sd0UyaXRiVHVrY2k0QzBOOHFVcWlvb19MbEdMOXRKT1Z2TW5VWjNqQXB4QlJ0U3RGaTh1bEdjYkxoTWpQbmdBbGxiQlZFUjA5eWl3LTJyam10dGlnX0YwQVFIUktOSkp1RXdpbV83SVU2elQySnVGbERWQzB4NXAxTHdLQVZ4bUwtbnRLQjFmR1hVcTZpZ3RaX19YUzRDbnVrMWlsZ0Z3b2xhd9IBsgFBVV95cUxQR1FDdDNkVDRLdjZvZHU4S044WEg1QU9LVVlYWHJET2dTeVpFblBzZjMyVllwcGFOdEFyTFVQYVNIdHRjVkMtNzREMVBWRHRJS090ZXVuQUtFRTE5dmtGbk90NFlNYlZMakViVF9CTktHZk9DY1luVWFuUnA0Z2E5bU12RE13UXp2RFdLMXdpU050LVVsajA5TkFIbGRTNEI1Q2FyZDl6VFRRVFdPdm5WR2Nn?oc=5",
-    "source": "The News International",
-    "published": "2026-12-18T18:37:00+00:00"
-  },
-  {
-    "id": "b17dd24f25b2",
-    "title": "Microsoft Moves Up Post Quantum Encryption Timeline as AI Threats Grow - Redmondmag.com",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZGR1c1pDNW9KNWtsaDVQWXBCbGE0UVVVZF9BNEZwa2ROU0YxV0U3ejRwV2RpSmRmZmxCXzlJRjZmdnJWc0ZBUHR6ZFJuNzdXYWpfNlpMcmR0bEhrVUFVeUNGN2NtWnBPSUxBWUhkMGlNY0JXazVGQzlGMmZfbkhmcU1WaXp3ZTB4dXVfUHdOOHlrVkU5YlhaVHFHYzA4Yk5haEJXdTBvNlNGWjdRNDdGTEo2Z1k1TVpOa3c?oc=5",
-    "source": "Redmondmag.com",
-    "published": "2026-12-18T18:22:20+00:00"
-  },
-  {
-    "id": "eed4b5c33250",
-    "title": "Microsoft Brings Forward Quantum-Resistant Encryption Target to End-2027 From 2029 - bloomingbit",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qM2tzUHo1NWNXY2wxR3gzRzlYV3NHWmY1Q3hXM0x3R05HMFpyaXJGcXFobFlEZ2QzOXpWWWpqa1Iwdk9NemZfWUxkdkt2R0pCcEYyVQ?oc=5",
-    "source": "bloomingbit",
-    "published": "2026-12-18T18:18:53+00:00"
-  },
-  {
-    "id": "5610f5f398d4",
-    "title": "Microsoft cuts two years off its post-quantum encryption upgrade timeline after America's National Securi - The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPczRiVUkzaldKaVpqNHJWUHN0TU8tSWhfYl9USW43eUJVcmtjMGF3N0IyU1NjYmFTRGtuRUdYYUlLbVJHbG5EMGxka19ncjJRcFI0RHF4NEVRNEk3cTU1WlphX2ZybUlvN0wzOGdCT20tbG1XUTNRUzJYVHc5Y1pPVU8ySXBwTmRRSzVrQ2lfNWZBR3Zkb3lZaWwyUHV5MDNOZTloOWstUU5peFI3YmxmRGV3SmVpeEpleFNoR3dmb2VobTBWSHNnMy0tVl93V0JyeEdsS3RwaUFHS21udkZZY1BxWWJlUTJpUVdQd3g2ZDUxeGpiT3F3dGZrQkJuSGRHUEQwNENTWHZpTFUwV2lZTm9sWEk5LW0yT01OS3p0bk4wdlhpSGdvY0xuc1M5X1JrajU3SDRJR21wZXkxb09laTBjdlZqTXZDa0VCTDVUMjBnZ9IB1wJBVV95cUxNbnJOWEM1RC1pdnZlLTU4TXZVa1k5elNNN19IVEpMajU5eVlHUGwtNG9HQ3gtcFRqa3Y1WXdONWdyR19kc05UUjBvcTFDTkxKZXVPLVJkSGQ2eFZia2syeFIzcDgxNnA3bk9uY3doVi01SEVkeGtyRi00VWFaMU9MOXR1eFZqdUlXaHhyVFJNMnNYSlBmVW1VbVlYSGM5T2ZKX01PanpYTndHT1YxckFWcVRpTnJldERVcXVhbmMxbEVfakJZejZtcVctYWpiZjd4b283QklReFBPd0E0NmJ2ODdkTmxmcWhEUU81MkNUMW5ycHZxQndDM0xaLVRJa0RxS0FjNGZnWGhuQ29oaUpZMlI2eWRtblhMWnMxcFEzVWxPLW1UOE1KMHgySHRWN3dpTTYzWWxzVmZ6YTV0SEVyOU5CSWtEekc1Qnl6ZnpDbll6OUpoT1Rj?oc=5",
-    "source": "The Times of India",
-    "published": "2026-12-18T18:16:00+00:00"
-  },
-  {
-    "id": "268d32609abb",
-    "title": "Microsoft’s $9.7B AI Partner Clears a Texas Power Hurdle, but It Still Needs to Find $6B - Benzinga",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnFuN0UxT2g1bTVNRTFtSjZ1U25LVV9jbHZnNFFwZlk1REhxcEhkTl8xTW1SbnNUc2dzb19zOWZkSGpnR3ByUWZ5S3Q2ZWY2bjBCRlptZTV2YTR2YWltVlR1YkN2STAyUVY1SWp4cjl4aFh2SjNPMUs1SEpfZ29CSkd3M2N2Tl9EZnlPR194M0I2em9lUjJNc1hibm1jaXpW?oc=5",
-    "source": "Benzinga",
-    "published": "2026-12-18T18:13:58+00:00"
-  },
-  {
-    "id": "7b233d14fd3d",
-    "title": "Inventor-run AI NPE sues Microsoft over Azure, Copilot - IAM Patent",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeE52WHh0ZVFKdnFIT3F5SDBhaGE1cVpuUTFzWGFCYUl2S3Q3dVZ4c2l3X0NmNHdOWjFLN0g3NzFVaDFxMWdiem16OVI2X2NibC0tZEZleVJkbEpqVWFBenRjZzFBVXgwYm51Z1poVWg1dUE5RUN5TFhtb2pSbnFFb1JaX04xc3dIb2dYRGtVRnA?oc=5",
-    "source": "IAM Patent",
-    "published": "2026-12-18T18:13:32+00:00"
-  },
-  {
-    "id": "71a334aa8b07",
-    "title": "Final Trades: Microsoft, Alphabet, Comcast and Dick's Sporting Goods - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPanhMZUVxejZWQ2xzNmNhN3lMYl9kVGQ5WndmaVJFV2hjMnNlRFNaazloS0FtMmhyMThUdUhBYW1VaDlva0dCQkZYNjZwLWZfSTM4VjlackVDc3Vabzh0bkV3N041Ty10dlBjdUVJcXN1SE9nejFGdU43RmxwQnR4c3BEQWU0OUg1ZTJfWER3bHVsZWxEbExJQW1MQ3Y3dHNpSXlfM293NEVad1E?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-18T18:11:36+00:00"
-  },
-  {
-    "id": "9efb2c3ca5c6",
-    "title": "Citi Cuts Microsoft Stock Target to $650 but Remains Bullish - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYnR5QmF3dGd4aHBHR20taHlHbUh5Rk5wNG42VGhmVGNndUJfdWVQQTNKYVhJRjZKWjNPcURiOVBOTlVIY3lSMlRJQmZCWWRnaERET1BnNFVGemd1bmM2Zk9ZMVAzTFlJaUttcVdWd2ltUnZrQ1N2bVFWV3U4RmlUQVlmSU5vOUs3Wkh3enhhSmJuVFFNZVJvV3NMU2thZjliM1l4SUlJRTJLSWpXeG1uM05rSnVBR2xlTk1B?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-18T18:09:01+00:00"
-  },
-  {
-    "id": "6fa2bc93404b",
-    "title": "Microsoft Copilot roadmap for MSPs: land small, expand on schedule - Managed Services Journal",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUxmRUhyMWJGNDB1UkJzN1JkMXIzY1RmYldZeWhGZVVsbG1mNzNyRzd3WXhaNTdMajBMT2RCUnl4Um9FV2RteW56TU1JUFdvcE45WGtnVkNHZEVGTmk5SWxJTFhMMkdhTEhzN0hGQm1DR1J3RFR4ZWNvRW5qWlFQRC0tOFk0VnBFQnk1U1phNmJUdTdGTW4zanZ2d29kQWRZbndMaA?oc=5",
-    "source": "Managed Services Journal",
-    "published": "2026-12-18T18:00:24+00:00"
   }
 ]
