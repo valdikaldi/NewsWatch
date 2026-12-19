@@ -1,8 +1,32 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-19T15:23:06.676926+00:00 · 50 articles_
+_Last updated: 2026-12-19T19:33:59.268630+00:00 · 50 articles_
 
 ---
+
+## Apple TV Leads TCA Best Shows of 2026 List With Five Series - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FRl8yWDZnejUzRXlvUWZfOG9TOFI3Mm1tZi10cjFKcmpwTzlKWEctN3AyUktzMWZTdlZuTXZzR3JYMUplcVJqbEVLVl93VmVuZmdIejRfeG81cTZiV2fSAWNBVV95cUxOay1xZ0FtaHFLWkVxa0dSQnpqTnlvWDMzVm15OWtveDdJZmhlV1ZnQWtyN1hSSUZHS0lrVEY3OFR2a2FETElqNDhNUFNHUXBQanlWTWtYVEdiX0lZM2c5ZGNVSkE?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-19T17:33:54+00:00
+
+## Apple xStock (AAPLx) - $342.04 - Bleap
+
+- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zQ3ptQ0t3UzdiTEllaXFySGZSMnQ0UWxGc2VRdURCLVVjTVlRX2I4TDBOSktKdjE0VnlVZDBkenlaX3liUDI2Mmw4WU9mWWFyMjRRYzh2ZGc3V25aa2JB?oc=5
+- **Source:** Bleap
+- **Published:** 2026-12-19T15:59:00+00:00
+
+## Deadline looms for U.S. iPhone owners to claim Apple’s $250 million Siri AI settlement - MacDailyNews
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHUyMlRKX0UtY1dsSkRnSl9GejlPR2dwMWs2QXpjMEtYZG0yMjFoTXdSZEp5OHdtTi1XU2sxRmxkR2E5M2xjT25XV25nM1RhTmdPZ2I1bDZEbER3VHd3aXU3em41MnYxSzVpYnd6QnA3TmU3RkFxNlV0Zy12VmtyUHNzOEV5VERhaXhNZk1VeUhFVUhFZlBDdkZ3RG8xc2tTaHlDeDY1UGpJeTFJVmpDc0kwLXRrVk1xR3REddIBwgFBVV95cUxQLXdvU1ZELVNfTExITmlacWRoNXc3d0tpY2hEWUw0VmdmYkRscGJDb3BMOHV5S281czFlM0pteUZuektpdEYyOGhaWGMzQ0pSejJlbkxnNXhvMm5mRDVkc1RtZXdBUTMxWHU2TkYyOEE1UmtTaWdBa3dLOWVIYnNjanVVd2FiOXRQdVU0QmFvZ1ZoSVlwU1BhWUhjWC1CMVlzZ3FTMHdUSUFqVFNyT3hiZFJ4YkFwcXlIVTl0bEZPakY5Zw?oc=5
+- **Source:** MacDailyNews
+- **Published:** 2026-12-19T15:50:37+00:00
+
+## Soham Chatterjee, REUTERS - Toronto Sun
+
+- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE85elhDTnQ3U21NbF9zUkVZdTFqQklQeTQyUExXOWMwSmNjbW1tTzBjVUt5b0k4VnBnUklEN1hZT0RfR1d6RXJDR0hyNnE0TC1WT01EamQ5Nk9LTHZZYTV0XzZEbVFkUQ?oc=5
+- **Source:** Toronto Sun
+- **Published:** 2026-12-19T15:23:25+00:00
 
 ## Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance UK
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-19T15:23:06.676926+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUVRdDZkQThxZjhJbWtobjZlY3F0dWpIb0tscVVJN0YwV0cxd3RxOW16M0l6X0g4ZmJBaDNkUkt3Q0ktOTNDVmwtTUl6R2dYNVNRamw3TnN4QlN1V0x4bHNzQnpxaExMY1VHUkxId0taczdSMFRCUXExcnhUQ2VEMU5yaEVPTXduaDV3c0ZmSTNJV1RZdTd1YThUSHptWWVYbmFlX0ZHRHJvSTFkUEcydHpWNlplcWVo?oc=5
 - **Source:** Proactive Investors Australia
 - **Published:** 2026-12-17T00:30:56+00:00
-
-## Apple’s Donation to Trump’s Ballroom Under Congressional Scrutiny: ‘American People are Entitled to Know’ - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdHBWSjJ3b2ltaDlaLU82ZGJSS0hLUTdNU0pHYlF3TGxXR05VTnFSbDJZZ0tlX3dBSnlPNW9aLWRnR29OU3ZDeThCdXVpTDBZN056aHNoTmJ4ZThTRnpPUFVMb2w0WmEtaWdxSDl0dmlUVEU1ZXlkMUF3SG91QzZNU0xWNzRPeUJ6SlZ1TXdIWHlPemZkY2VIb1pFSWt6TWl1SEh4S21lRWxaQnkyQkNfV3lDMEoyaDBzSUFOUHpUT2xKNTNTdHoyYk53c242RFI0VDNQWlpqUQ?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-16T22:13:26+00:00
-
-## Chip Stocks Add $530 Billion as Micron Jumps on Apple Deal - Micron Technology (NASDAQ:MU) - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOUTBEQ043OTFkSHF0ZldBNTg3SDd2TWU3Z2IteTR1bjZ3MURPZVYzZ0wxYlJlbEsyTnpkRGJTMVFSTDB1OEM0bVcyTHlUYl80YzhJSmJaT3c1T2p6Zllmd0NxUnRfbk9jUHZXY2xkTWlxaFlGX3BuRkgxT0xXZ0JodnppZEtOSUNxdjF6SEZMdnZZeHc3VkRQWVlfbVpTZ3JzeWs2V25zT2VHeVNNWE40MA?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-16T21:57:52+00:00
-
-## Micron Shares Surge 7.9% Following $8.5 Billion Apple Supply Agreement - 재경일보
-
-- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE94UFB3M3JqWF9GOFhOSHdndW1OWG9majVGWW1WdENHY2NDR0RNVXlCc1dCUlI4R0lIRUw4M0tTNmROdVVfNkVXXzNSWVBmU2pId01UeXpUaF81cGpfclRZeTJB?oc=5
-- **Source:** 재경일보
-- **Published:** 2026-12-16T21:47:00+00:00
-
-## Apple's $8.5 Billion Bet on Micron Could Help Rewrite the Memory Chip Cycle - Nasdaq
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxNZEwxd1hSVlh4M0ZoTkRXZExJWnlPS19scHk2YndGaklGeU9yTFNFRmlpYTNoUy1BbVRwVXRUT1c4bXBLcnhmRk1JcUVZV3Y4UldKSl9vVXBfdkV2eDRGaVJ0bFplUVNiV0VXMFRieVQtcXdTbV9ZaEJDUS15alhLRzB5Uk9KdTdUaE8yVUw5b2ZjZ0Y3YjNpR05zbEZOdw?oc=5
-- **Source:** Nasdaq
-- **Published:** 2026-12-16T21:45:00+00:00

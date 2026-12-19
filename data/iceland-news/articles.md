@@ -1,8 +1,44 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-19T15:23:07.614869+00:00 · 50 articles_
+_Last updated: 2026-12-19T19:34:00.103586+00:00 · 50 articles_
 
 ---
+
+## Iceland Healthcare Waiting Lists: 48.5% Report Delays - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxOWExGN1FNbDc0dEJiQXFfZEdCLWZZN1RtckZxb0h1ME9Jam8wVEtmZkVfZnFpdnR5VTZSTjNzclBKSGtfWUZ2Vmk4V3dudmZ0VzBsRGNQUkNSYlZxSGo1b1M4cEw4N1J4V2pJc1NlZUZtZi1WcExGSUZDSDVCUTRmSTcyTHR1WkE?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-19T19:00:21+00:00
+
+## An Air France flight, with 293 passengers on board, was diverted to Iceland after an alert on board - Informat.ro
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLVVtb09WajNjTkJUa0VJTjRkaDk0ZWZhcy1tR1Vuc0VFWms4RXc5cTQ2QU5XcWxRRjFTekUzOFJ3UHhqVHU1ajFyQTdYbDVzcnFacjF1b091S294ZlFycTFrU2VJSDc5b19jX2UtTzViU25vSkFBSzRReDJ6VkF3amgxSHBlVExobHQ4d215NFdfcEgzbzVFWE9lbGh5RXdWWFprejVBM0o?oc=5
+- **Source:** Informat.ro
+- **Published:** 2026-12-19T17:52:00+00:00
+
+## Air France Paris-Miami 777 diverts to Iceland on a cargo-hold fire alarm - MLQ.ai
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmN5QUhQbkxJVlNhTWM1cGQ2TUluQVQydXlGMmZFbzBuSkJtdHlHc0s3UkRjcU5VcDIzZ0czOWJvTkJfVldLUXhfdWZFcTUtSDRtdFVraG90VzJlSVlGVnBfbF9qU3RGcmZ2RmF0b2k0V0h3aFVnRWVmLWR4NWV3bkpPQTgwbUZfYU5Xd0dXeE9EcmJXLWo0bQ?oc=5
+- **Source:** MLQ.ai
+- **Published:** 2026-12-19T17:18:46+00:00
+
+## Experts Have Named the 14 Best Things to Do in Iceland: What Every Tourist Should See - www.unian.info
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOV1RJN3doSmlsczVtalFlNkZrd3o0S0taMVNjNUNRTmxHVmtGbl9EWFpLbGRscVF3SkZVNGNrYWlWakxWdDNhMzM2ZE5wcFFoRlV1Rjdua2pZUWVSVjBmTEJzcm1nQXI3TVFUSTJYVE1jWmhfZWJSUDhReExhZlhSMGo4cTl3LW5Ba3ZFOWFIaGhjQlZ4eWwtMW5kamVrQQ?oc=5
+- **Source:** www.unian.info
+- **Published:** 2026-12-19T17:17:00+00:00
+
+## Iceland Media Action Plan: Funding and Reforms - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmxGdFVYbkEwTmpoNmk5QXVSYkZYQ3QtRkdqNERlMGQtSmVHcEdJTlZ0dDN6VnBMWW5SemktUDl0MzVnbFBrMmN0S24wUUJNLW5KRkJzN1lqaTZ0ZU9mbWs5enNNY2Z0cVlDcnNCUzJjdmZXWkprdndISjczUmFIZzhITW4zcWtQSmJsZA?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-19T17:00:38+00:00
+
+## Miami-bound Air France Boeing 777 diverts to Iceland after cargo hold fire warning - Aviation24.be
+
+- **URL:** https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdW5jWThlNUx2bW5GTmpCUGxlOGtwTW5zQmdBYWJYSjJGT05QSGJXRnpKaFJnWjlza1BQZXkyUDFrNlpQZ29ERkRjODNXUzVvT1RuSlBYb3gtWmV2X3prLUxfenQ0cGthNkZITXlwcUVGM1BQVjl2Zmp2Uk9od2ZGQ3dGNEF3Z0VDcDd3QnlHVUIwelhVcDFmdWRIaEl6MEVmQnRrQlNqNGI0a3RpTTVHdjU5ZGhQb0Q5OWRwOVI4VGdmd2FJRTJBcDRBc3pCZGp5a3E1RWpVeXJjY3Z2aGtwLTZGaUM?oc=5
+- **Source:** Aviation24.be
+- **Published:** 2026-12-19T16:28:35+00:00
 
 ## Icelandic Sculptor Sindri Leifsson Receives Richard Serra Grant - Iceland Review
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-19T15:23:07.614869+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNM1h0SHlKdUNlQ0JJRi1WY0pSbFNUNWF1Q2YyLXRvcUY1VGFsTU9QT0p1UG9RNlF2UlUyS3oyNGgxZFNXa0tlSnFUQ0JGSTBXd3RRRGhNV1dfelMxWlpTdWxSVVAwWHU2MFFrd0RZSlFvYkNkR09UUTlwOU1tcDM3RDd6VEFUNzRwZWJVSTJkNjdfVEpiNUE?oc=5
 - **Source:** Iceland Monitor
 - **Published:** 2026-12-18T13:11:00+00:00
-
-## More Than 1,000 Icelandic Homes Hit by Building Delays - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ09Kb1JTSko3NFJRY044amR6My1CSUlabWNsa1plcC12bTFEWDVxakpsaVN1RlJCVGhGR2Q1LTQ4ZjIxWFo3RHRueU15Rnl6NjB0UE85NXBDSWJ3czM3RUVWaWFubS1TbVJkRHdYMS1qOEhHOTdRel8wUUxzRFRfWXg4OHZZamFZQnhnbVB2cjg?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-18T13:00:00+00:00
-
-## Supermarket shoppers can get 230 Christmas party food bites for just £10 this weekend - Dumbarton Reporter
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOcFpMRWE2NmpmWkRLMUFTVm5kQmF1b3VvV0szeExWWlNkVGlFOGtpRU1nQWptZm1RWS10QjY4Q2NfbUNYeFJpenN4OW5KZFVfVk5wM1RWdjFDMndUS0RWR21YakJtd0RkT2ZoSllBV3pmN0t4bUJGTm1wd3ZVc3REUXh0UFdQVHdPZ3FPb0lxaDl6My1JRHZlT2hFNG5pZ3l1?oc=5
-- **Source:** Dumbarton Reporter
-- **Published:** 2026-12-18T11:47:17+00:00
-
-## Iceland Expands Presence In China With First Full-Scale Store - KamCity
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGlWR1ZNS2FIS3BKa1YxX2xhMEpreDFyQkY4TThZd0xGM2lCNE5QSzFFYklWYWlrcHZCUTBMMlNMMEk5UE42QWpVdlRLQWdDeDlBNXpMU1FNdDUzbXFCYl9wRHhjc1dvZWdVeEJsdXlsQ0gtaDhFWnFKMUEwQ1pZUy1HZWRpTHJkMEtkTXBKQUtVMmNFcDZBU1FpcnRjd0syVENJa1hFZnNLR19URFVCLUNSOEFrQmJWYjJDcGdpVQ?oc=5
-- **Source:** KamCity
-- **Published:** 2026-12-18T11:35:39+00:00
-
-## Mila wholesale fibre line cost analysis receives approval - Telecompaper
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFhnWU1nb2ZRYjZoMFNwMklncnczMl9PRkNOclZDV3FueGR3NGZJcm1ZLXVwckNoa2RJS0pkSXdrZHREVlFrSmtUbnNPYXJ5M29lQlZPTFdBVnRHMkJieDNlOHJTS3BfUzdnbnNIX3NCZG9JQm84YzRPb1B6bGtORTQ1bjF2UHZlYmxrcTRSQ0F1UHVZX3k1UnJWV3Q0N3JEN3c?oc=5
-- **Source:** Telecompaper
-- **Published:** 2026-12-18T11:32:07+00:00
-
-## Petition launched opposing planned Iceland store on Isle of Man - Isle of Man Today
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDRVT3IySHM5RjRPbVlzeVVncHpkeElLZWpFWEJ6SVp2QkxXeW5uNmgxaFlZQ0gwRTNFNVFoVG1XUU04a0dEb2JNaUxJUEFJQXJ4LUFXcG1nR3l4eXJac3VXZ2xiM3N0ZHZFdi1uSFExR3BlcjJGT2lnTDJjeFJ3YzBmNVBfTlg1OGRxTjlVZGJNdG5jUzY5dFIzcjRNUURsNDI0Ng?oc=5
-- **Source:** Isle of Man Today
-- **Published:** 2026-12-18T11:14:59+00:00
-
-## NIB supports SMEs in Iceland with Arion Banki hf. - Cision News
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxObjBraWhhQXA2U1Fhd1JlV3lFZjFBN0hrUzFFNFZTZ2hOWkZiZksxVUJNLXBwbkNnUm1tWXQ5dnVxM0VwTE5oMUVpMHdYN0ltaF9rdEdIQVF1LXlNb0Y5RFktaHNMeGMxOFhMSUx4QTJCdHZSYVBxR25sRldlelUtYUlfZ0dPZ0l4eHZFVlRPQUJ0dlNudjFoREs1UE5XMW13VExFdDZydGtPbU0?oc=5
-- **Source:** Cision News
-- **Published:** 2026-12-18T11:02:54+00:00

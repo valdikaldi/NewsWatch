@@ -1,8 +1,32 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-19T15:23:07.997926+00:00 · 50 articles_
+_Last updated: 2026-12-19T19:34:00.443554+00:00 · 50 articles_
 
 ---
+
+## Lux Supercomputer Debuts at Oak Ridge for Genesis Mission - Hoodline
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDdwX2FjTlExdUwtem41Q3JEWUZubDgxMDRKYk5WQ1ZxX05qMUZGSkpaenFrMGQ5Ym8wLWNiaTRzZ2Z4LXpRT04zaTZaS1RKeC0zLTZSellnbHV2NENGMVlycHFUclNrQkQ2ajNXeVlZSVlPdGZ4d25Pb09XNFA4eXNqbmZNRHRpRnVnaUJlYU44aTdjRWVoRF9vamd4VXJrV25fRU41aWcxZHc?oc=5
+- **Source:** Hoodline
+- **Published:** 2026-12-19T18:56:54+00:00
+
+## Advanced Nuclear 2026: Microreactors, SMRs, Fuel and Fusion - Neutron Bytes
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmVTbnVCV0lRbTgwTUR0RkkyZE9ZbFRsTy1TazlBa3RndGxOcEE2eld5OTBwZ0h0RzM5YllUZ0hXbDFCMW9UeHJTd3daYVhPSjVOS1VFaVFWTnNSRHlsekFXZ2hCTm5UWElJVnVkLXZuak50ZHE1dXlma2NkMk5WSzYtc00wTGo0Mm5iOQ?oc=5
+- **Source:** Neutron Bytes
+- **Published:** 2026-12-19T17:44:44+00:00
+
+## Scientists confirm superconductivity near 0°C using a more reliable method - Tech Explorist
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxON3l6N2lldUUtMFd3SDJodlB2eFFmUEJtV0Vpd3A5RThhVFBXenlkSTNGVUdyd0lLQ3FXUGs5N25jQjhOVU42bktianNfUTBueWlybE56RGJscVdsc1Y1alItdEd5anZycGlXNnZlNmtLSmNGQWJzWmtZd1BVTlRkRTV1bUFkUQ?oc=5
+- **Source:** Tech Explorist
+- **Published:** 2026-12-19T17:26:50+00:00
+
+## Poudre High School’s New Manufacturing Lab Prepares Students for Future Careers - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxOS2JvYUFUWGJwR1loazNpbHIxNTNmT0EzT0NBMV92NS0tZlg4UGE3UFV3WWltUzhfNlItMXBQMGp0aG5aWWpHOHR3eHREQy1TeXhWOFlTSWx1YktqdXphcGlaQUVXR0swYk1qWk1wMDFCalFXaXRtUnhCYXppcnNUdXBSQ3FwangyS1pzb0hCNW5GdThxRDJQSlNoX19OOTdqRTI3UkY3UlZxVU13cGR6bXdYLWZpdGtSVFpHSnN6N0FXWG0tZGFlbkwwOG5VRUU?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-19T17:00:00+00:00
 
 ## An Ancient Star With Puzzling Chemical Fingerprints - Universe Today
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-19T15:23:07.997926+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWUFsa2ZXSlc5WUlLXzVTMlFBUUpzV1dQclBfaDl0SnNsYXoza1VwQjlqQ1JpN3A3WHJpeFc0ZmdsZnE3ejJEVzJNNU1WNDY0SzFJMmpCeUY3bTNIVEFIbDNHYUhFX3A0MlkxanhWcFh2VFQyVnJVNGdKN3UwWGZhTVZ5SjBLTGZOQjdaSEZBekVRYlMzZGt3N01IdldxelpGRlJYWEt6SnQ5QzJRdHlnM29MVkQ0RjZUdVVlRXhyc1JnSHg4ZXd1TE10WndiMzV1Mmc?oc=5
 - **Source:** SNKRDUNK
 - **Published:** 2026-12-18T05:26:01+00:00
-
-## UNIVERSITY OF TORONTO U of T to host new research chair in nuclear fusion energy - Education News Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWlXaTVlNW1Wa3kzaTEzUG1KRl9OdU9pM1RjTXpoWUt4QmEybWhGRllqSDc2cFhrOWIwNF96c08xSGw2LW1NS3l2UFAydGpDZmp1MmU2SEQ3aC1iYVRiUEVJMXB2TFI1SnJJZWxIYnJPS0F1ZHhhV3A0bmNfbUNZcTRMTm9LanlGSjlLT2lxSl9vRHl3ekVDZW1vV2JKRDZpR09qN0FqN1N2NGpKRG1ydUtvaFR0cmtvZjROTXdNUVN0WTV4LU40TVZydFp3NDd1el9aUW5JZw?oc=5
-- **Source:** Education News Canada
-- **Published:** 2026-12-18T05:05:43+00:00
-
-## The Road Ahead - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTFBkMGM5ekQ5cFJVWmtNNU9vbVZpOE5nakJwUzRrbkJUSnFXbEd5NDdNYjR5T2ROM1lEcmhMRG1seEJnZ3NVQ2dpTEhlN1hnMktxU2ZsQko5Zzc3S2VmbFR3OXZVT2Jvc1luUWlB?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-18T05:00:00+00:00
-
-## Powering Tomorrow - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE82RTdGY0hjc3otbXRmQnFERjYwTWo1T2xWN2w1SV9ZTU94V0p1V1JfV2VHeXNmMEVGdV9rd2N2N0ZOTTU1MF9lQVZVXzFRbW1UczNlVE5XWF8tOVVVSjJpUDVIZzJMUmQ1Q2tDRUpONDZrdkw3VVdWT3l1Yw?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-18T02:50:36+00:00
-
-## GitHub unveils Copilot Fusion model router, cuts costs 58% and energy 41% - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9SRG1IeU93cEZTSXZaTm1RNE5zaVFlcjRqbW5HTkRZODk0cDFnUHhvTjQtWldNclJZajEtSTk1NnJyOUJqd1Baa3F6R09LeUt1RElVUXhybTRvcHFpdkhldTh4SVI2cks0bGFyenRGTEhoNGhKTUE?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-18T00:55:00+00:00
