@@ -1,8 +1,86 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-19T09:53:28.540172+00:00 · 50 articles_
+_Last updated: 2026-12-19T15:23:07.614869+00:00 · 50 articles_
 
 ---
+
+## Icelandic Sculptor Sindri Leifsson Receives Richard Serra Grant - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQUE1nV3BRX3pmQlVxZjFhbkdJOVhZQjlnckdmamlUdnRndGxIQzA2Ml9XVzIta3l3TVozWE9Lb2x6dVZlaG1xRE5pSFljcDZpanJnb0d6aU00ZGtHLUQ0cXpfd2h2UjVsYjJVZThEQkFocjFMUWpuZk5UcXRkQ0pGMA?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-19T15:00:51+00:00
+
+## Don’t do this in Iceland: 10 mistakes first-time visitors make - AOL.com
+
+- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTFBRc0lLZU8xeldzUjZnY1ZISy00Z3RsVDdPSFpCTExOakk5QmdFdzBtVWJtbHRLMHVKSUE2d1h6WkdqZzlKVlhPVjlFQlJfVEtTQy15R1BsX3pqSEp4SzkxODJOd3hQLWJLS2JKZGJlZUJvMVlycHJrMg?oc=5
+- **Source:** AOL.com
+- **Published:** 2026-12-19T14:56:54+00:00
+
+## Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm - Newswav
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVVCTlQ3YnlZc0xBUTYyVkktTVg2aGpXcjVXcUNnQk9PamZKUFlIVTctN01YY1pMTjdfY2J5ZlZiWERnei1JNm1NSGFyZWNEVFBvZjVFdmxnUmV3ZDI4NVo0WjR4SU5FbkNjRFh1SE5NdDBsczhfekpqV3psWGpMREVUWlAzbUJkUjk4c19sc2JUdHJUdkhpSkpZVkdhZ0J6anZLMVVxdy1mdkpmcHVDZEtjaGU2QQ?oc=5
+- **Source:** Newswav
+- **Published:** 2026-12-19T14:54:44+00:00
+
+## Air France Boeing 777 Declares Mid-Air Emergency Amid Cargo Fire - Aviation A2Z
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOTkpNNm0tX0Z3UGtFV3JzZGtQOHMzbTlGUHRIV21uc2JxNTdwWTNDX2lrYW03UDZvVkpiUGcyTUpWRVBPS2E3dlhnVGVhZWFHZU43U0poLUNnUkdQX1JNcUlDV2RwSFdBb0loTzVteDY2SHN4MlNOeVJWM0RwMXAwWFR3MTMxaHY1X2g4TUhteUo2OExReVJDZ3JtdEk3ZWlUVzRITTQ5Yw?oc=5
+- **Source:** Aviation A2Z
+- **Published:** 2026-12-19T14:31:00+00:00
+
+## Air France Paris-Miami flight AF92 diverted to Iceland after a cargo hold fire alarm; no fire found - Nacionale
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ3B1Y3EzbU5hWkltRGpIR0tOVDBPWU1CN3pZSnpRbTh6ZVdKQVNvT2hKMW4xeXR1RlpHeVhVZWxPQkN2VDBlNFhUdG9OS3l4M2x1RHRiZDlaWE01N3JnaXJtRzAwNTloSld0eGVnZEN2OE5kNDVjMzRia0RTdHVhZk1lXzBZajdPa3R2SXpFV19PcGgzNzlOWUtJRjNYN3NGRy1FMHEwc2NxM2FKdXA5X2hnZlZwMko3SnVn?oc=5
+- **Source:** Nacionale
+- **Published:** 2026-12-19T14:29:20+00:00
+
+## Exploring the rugged landscapes of Iceland's South Coast - Travel Weekly
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0VzU05hZ3NRczF1Y3JjNW9Sb3dFbVQ1RGZYLUt6S0Jsbm5JSVZTb1RYRGhlZGE4WENEUy1fcFQxSUZQOEVudWlob0NXdmpERTNYalZkanBWeVlwSVRXQlBZQnh2ZkJEemwwcUhGRHBuV3dHN0R1UkczUEd2MVpoWHY5TQ?oc=5
+- **Source:** Travel Weekly
+- **Published:** 2026-12-19T14:18:20+00:00
+
+## Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm - NST Online
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxObS13RUZwRW5GTGMwczFoMjFneTRBM0pBQVJZbFR6NTY3bDZKaXB5SzZwa21hYjVLRUtLb2RrSHVwTlRmdlJFalF1WG5pbnJ5dnk5RllZZzJxVGJlRUEyU0xveGJaZkFZR1haSE5aNFVWSFNfbUt0d2RxQWF4bl9EZmgtWGdSc3IyaV9CSTZBSjdjM2ZrdExuQzV1UXptRnpCZ0YteG5zYXNDYWxZZ3dtb1c0eGZBTmY1Y1djNtIBwgFBVV95cUxPeHVJMDRERjZ3b1JDRFdhVUoxU2xGVW1SSjFhRjQ5WmNjUDlaZnpNYlBkYllabmVQM1pEZEhpMmNTTGJvSW9CeGk0bDFSN242S2xyVi11bzgteTdTV1I0SW41N2NCX3ZFTHI1RXJqdHAxSlBncjRiSTNLTEF1QjItcmZZcE1vSmZ2eWEwRFFTbExpbzBEQjNOSzhKZnpob254NXhoZ2FFSE9td1lBVENtdE1DR0wyVHFJRG5rSUMzajBmZw?oc=5
+- **Source:** NST Online
+- **Published:** 2026-12-19T13:06:54+00:00
+
+## Iceland Ranks Fifth in European Living Standards Study - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNVW11eXNvQ3MxX0t6WUJDQ0JOMEZHN2hWNWlnNDcxdV9TYU5YTHR6dW91R3ZnaUEzUndueUhQRDlCUEpXXzltOVVQZmczZk5ZTXpJTDVMOFM5Zk1qQU1GNTBBMEtwSUpsOUJsVzUxNWdwWUx2U24xWlRDY2NNUEp6T09yQTFlXzlZbFNoWQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-19T13:00:17+00:00
+
+## Air France flight diverted to Iceland after cargo hold alarm - Operativ Məlumat Mərkəzi
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxPalRWTUtfeXNWYTRiVUJxTklYalpNT3pnN3p4cGRiVzhDT3NUMWF2cHhXWVBiczdCRGxKQURBM2tsck9XMDRRcm5TclhqM0FkWjI0MExQYVB0RnY4VTlmNVlyY0ZHbHNtVl9mQ0ZtYXRXNHRFTnFnTnBRenowR3FiUC10MlhTcUpzWlBINFRjYXZmRURseXRYMUZXSHg?oc=5
+- **Source:** Operativ Məlumat Mərkəzi
+- **Published:** 2026-12-19T12:05:15+00:00
+
+## Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm - Anadolu Ajansı
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm1lTmhIcEYwYS1nUFBLbU5pcDhIc3licXp3VW56eDNHS3dJeG5hRUJBU3FHWFVEc3VobVVRQWpPSG5PV3dtS0J1eXltSDhHZEFhREJ2UFhWVHNfSk9kc3ZFcjcxbHhONVlna1gtb0h6VWxNd0Ytc0REOXM2VDdMN1VXZzdjWkN2Wm1PQXlIVDRLR3lfNEZhTHRMNkNxN1pnLUhhWjUtbE1BcldUYV9zSEVITmJEUWs?oc=5
+- **Source:** Anadolu Ajansı
+- **Published:** 2026-12-19T12:02:17+00:00
+
+## Air France Flight Diverts to Iceland: 309 Passengers Safe - Travel Tourister
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ25iZ3J3Mlc5R1RBSkJkaUF5VjVjRmd5ajRNYUFhbHhYUkowSWhNdGxJZDJvck5fWTVWcUJBbVZhMG8xeUc0VURjUE1rUmw5TENsOHZRNXZkMmFZTWtBMHpmelFTRjdQMnB5Wnl1RmFUanFQLVZTLWtZQ2t3cGo3MnlKa1Zha1BPNlpIZXlRNUx6ZW1JZ1JiMHRNSWR4RGh0Z3Y4Y3dmN05pZw?oc=5
+- **Source:** Travel Tourister
+- **Published:** 2026-12-19T11:41:07+00:00
+
+## Danish-Icelandic coaching duo Jeppe and Tinna Ludvigsen to guide Indian shuttlers ahead of LA 2028 - IANS LIVE
+
+- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxQMmZReUpkdXZ5Z0l6SjNycV9sQ0poU2lBR0xoQ1dwbHZXeHpob0EtaUNOaVF0cElDYXNlaUtXMjM1QWhVVkFmOFpKV0Q2d2FHZ2p0SWo4SlZSOW1tdDNoa3lGbWZ3Qzc1NXhMaF9ISkFEM3JLYVZtQTVLN3FINndWS19lTW9nc3Vndmg0ckZTb2xUbEpwenY2NUxKX2JSMFVvWGtyZVNHYUV1NkRjVkw4TUMzZWVsSHVlMG51SVVCMXB4cm84N1RDWTUzeF9iZWM?oc=5
+- **Source:** IANS LIVE
+- **Published:** 2026-12-19T10:38:00+00:00
+
+## Supermarket shoppers can get 230 party food bites for £10 – here's how - The Argus
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2RiRVNsRnRpVEkxQmhxTm5VcEtkbHNkMVBhUWY1RmVIODRuR19FSzlJWDdEQUc1a1NkZWpSazJhOFRaZ29mVkNzYW55czBGM2tJMkxFamdBSXF3WjRVS0lOUjlpWkd6ek9YNXlKWThOR2tZVDlQVVBZQTF6VjIwam9KZDc2bmtyRklscUc4YUdKV3d6?oc=5
+- **Source:** The Argus
+- **Published:** 2026-12-19T09:59:15+00:00
 
 ## Air France Boeing 777 Bound for Miami Diverts to Iceland After Emergency Over Possible Fire - AeroXplorer
 
@@ -225,81 +303,3 @@ _Last updated: 2026-12-19T09:53:28.540172+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxObjBraWhhQXA2U1Fhd1JlV3lFZjFBN0hrUzFFNFZTZ2hOWkZiZksxVUJNLXBwbkNnUm1tWXQ5dnVxM0VwTE5oMUVpMHdYN0ltaF9rdEdIQVF1LXlNb0Y5RFktaHNMeGMxOFhMSUx4QTJCdHZSYVBxR25sRldlelUtYUlfZ0dPZ0l4eHZFVlRPQUJ0dlNudjFoREs1UE5XMW13VExFdDZydGtPbU0?oc=5
 - **Source:** Cision News
 - **Published:** 2026-12-18T11:02:54+00:00
-
-## Agreement on Norway and Iceland joining procurement arrangement for CBAM common central platform - EU Law Live
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWVQxMldGV0xUQnB2OWlCdXpDYllHYVp4WUNEbU9wUkxrcTRxMnVNbklRUnlpdkhvOFlLaHE2eExjLVNPOTM1UWRydzU5b29tYTBGWXhDUWt5RXFyRmNOZW9Qa1hsYl8yVHZSN2JIWlVrNXlfU1VheWRWQzNRUkRBck15WXRlMW9VMlZJRjhFTGVVQTRNekQ3NTEyaUZlZy13WmtkcWRIWjZZUGcyMndKS3hUOFU4d0gwX21r?oc=5
-- **Source:** EU Law Live
-- **Published:** 2026-12-18T10:45:26+00:00
-
-## A big part of the party: the H225 in Iceland - Airbus
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNWmk3cElxUFdmZVBDR3VRanRoeEthYmxZaUQtWDUtTjdvV2UxdDJYYTFlMVN6dHBjald4S0NIWlRUcGdvbkZvTFhEcExwQlpkWHlRekR3dGNxTU1ZM1B5U1hmdlhSdWQ4M1JWOFB5WGVNZnhCRjgtQWpRRjZMVXVRM0hPY3o1WTc3ZXhtM1VmRUY0NVZiMnJHaVVOSzFUY0JOZmdZ?oc=5
-- **Source:** Airbus
-- **Published:** 2026-12-18T10:44:23+00:00
-
-## Race for electricity at Bakki - RÚV.is
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTFBvY096Zmt0a2Q1cEZTenliNG0xUDYzQkVoN1FYbG1CS1JyT1JYeWF1V1p3QWhrYkYtNFJxcWxOZEszUHVzOGtPUnFjU29ZNkMtM0tUV3JQdFZybUpmUkRKLVRJc2RGU25ob2hEYTU4T052eTY1LWp2TVV3R2JJMFk?oc=5
-- **Source:** RÚV.is
-- **Published:** 2026-12-18T08:13:00+00:00
-
-## MP hands Speaker meeting request - RÚV.is
-
-- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxNT3YyUDAteFppSkJxcmJLd2N1Rjk0YjVkbnRQR1ZNelM2dWJjblpjazBvWE5FZzFrRVFNR0hYUWEyRmRBanRrdS0wNVd6R1dOWGpCRjVnTlpjekFCRTZzN21WNlJmcDRQTnlxQ0w3SDZYV1J0R21scFJYM3BQOGN2MlZNdw?oc=5
-- **Source:** RÚV.is
-- **Published:** 2026-12-18T07:52:00+00:00
-
-## Outlook 2027: Arctic Fish puts Iceland investments on hold - IntraFish
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxOai12d1dJVV9aekZ6a2VQM0Z2M3hYcWNZN3VQWjNEVW9TemtDZUpBbVFFUmI3dTFISUp0THFMZXZCcF8ydXRwYXlaMUZmU3R3NlkyN3JnUUFrTnhTNC1SZTFvejNhTzY2VU5fVFlfMmtFMWlXVmNwMlRmaGRNbmFYVFNxbVp5VEhkdzAzN2xRU1RQSVVqTWdRdFc0ZmpIWDVlV1VBNA?oc=5
-- **Source:** IntraFish
-- **Published:** 2026-12-18T07:22:56+00:00
-
-## Icelandic support for land-based salmon farming hits record high - Salmon Business
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHduOWRsbmFiRzlHekYxQUhsbFNlMEgwc2Q4SHloc3FBcmhxQlZZWk9tWmYwUjdZV3Q5dE11ZExlTDU3RUZ4bU9XbnJaUnBCcTFTVTJ5N09wZkRzLUVlblFld0NhSUxMMUFhNTktV1RrQmxiclVhbWhoV0EzSnBfQzVFbW5tTUlRdmZnNWpHblBaNzd0UWxaNGNZU1U?oc=5
-- **Source:** Salmon Business
-- **Published:** 2026-12-18T07:20:00+00:00
-
-## Conviction over Palestine fundraising campaign - RÚV.is
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTFlcE1NQ1NxUTJlZWREN1ZDdHQybG1UalJHaDBFWm8yVGdGSlFOdVNwWEN1Snp5R3NkNWppOThOR09SYVJrVEN4b2FLWGVwb0lmNmE2ek9JVlZJSkVJR1YxenpyZVBFQXR3czFpMmJWQkNwTnViRTlxN1BTSENlX3NXanprM1lzdkZibFlRYUE3UDF4RkE?oc=5
-- **Source:** RÚV.is
-- **Published:** 2026-12-18T07:10:00+00:00
-
-## Iceland Foods Launches Its First Full-Capacity Store In China - ESM Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPYUFoaXBCdWRJUkFNMHJ5N2pYYnpFc2trMU02M19XYjIzbm9Oek5tNzdnUXJfTlltc2VKV1QyTWdBUkNmc1R1bFJTd1ZnZ1Rwa2ZpNFBnYUxuV25BS3NoYlVBYUFwSHVZMjVWbEUwN1NJRjZ4Y1IwUEp1V3RsUm5ISEU1cnBaMFJ5R1VJbW9RSDRpYTY5cVRSazZOZTMzbVRCeXJFUW1B?oc=5
-- **Source:** ESM Magazine
-- **Published:** 2026-12-18T07:06:20+00:00
-
-## Travellers Warned to Keep Clear of Múlakvísl River - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQaTRjcDdsYUJ1T3Z6ZWRzRVVCcGdtWFZLTDZnUXlMclFYNXRYaDhkVE83ejRBRVNuZ3h1bnY2QlRwNW0tWUo5VVowODZYTTNjSXRTcXBrVWNObjNnYUNfeU85TWM1cDcxUzZQbVl2VHAyV0hWd1hYX2w1bDE2QTFCUU5nVGIyQWlyTnNpVWxuRXpqVjZrV1hyQlAzUThLdw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-18T07:00:00+00:00
-
-## Real Grass, Iceland Summers And A Caribbean Winter: Celebrity Silhouette Explained Before You Pick Your Sailing - The Union Star
-
-- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2aFViOW9jendsWTY3dGRLTk5WejVGa3RsVzZ6c1pUUXFNREtZdjdZNHY1Yl9XWDdoY0FiUXJmeVRQcEVJODl6eXVfdUNZYVFfUUFhNjI1SktiOG1ZTWFr?oc=5
-- **Source:** The Union Star
-- **Published:** 2026-12-18T06:47:34+00:00
-
-## Church plans for former town centre Iceland store - Barnsley Chronicle
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxNNTlBVVFKckxUQjhlQzFfTUlaQ2hkMFVuVmstT2tyZ29OcmNuaWZvQlptUTV1dDE0Q0FKZEEyZ21XTk00dUk3elRxaTRfZUNfRUZGOVJmdEJ6aVgzbEItN3hKQjFkMDNlSnNRNGM4R2Nva0RzSzQ1Skw0LTB5S2o0U3M3Mk5oWFhZc2NiWkpUQVNzengxcThxc0NwSTl5Zw?oc=5
-- **Source:** Barnsley Chronicle
-- **Published:** 2026-12-18T06:01:00+00:00
-
-## Jökulsárlón - Veðurstofa Íslands
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUzNENjZ5Nl9oQ3F4S09KaS03dFJ5N2ZQX0JhMGplczdhbzFOb1hNdWE0ZTlmWk9uV0M0Ri0yYmZVbFNmVnpXWmlJLVZHUmNVLVE?oc=5
-- **Source:** Veðurstofa Íslands
-- **Published:** 2026-12-18T04:26:45+00:00
-
-## Iceland - Transfermarkt
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3I4MWtEZjV2LXd6Slpld1cyaURFY3VUdFpJVkVzVnhhSUNOZU1YSXBpQVRlZHBuaVZWRF9jeXZOV3A1dXlLOGZ1X0RKaGsxRHE2eTJuTzkxYTgtMzlzQ0lBbmUySDdKTHZqdVUxN1FjR0RXa1V3MUVZNE9XeFBpWXFQcVJhdVNYd3hid1RQU3ExTE9CZkdPdllrMkNBZ1lYU21iMjlaQmYxVW10X3RKQm93?oc=5
-- **Source:** Transfermarkt
-- **Published:** 2026-12-18T02:29:24+00:00

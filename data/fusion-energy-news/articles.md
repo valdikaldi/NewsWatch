@@ -1,8 +1,44 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-19T09:53:28.961875+00:00 · 50 articles_
+_Last updated: 2026-12-19T15:23:07.997926+00:00 · 50 articles_
 
 ---
+
+## An Ancient Star With Puzzling Chemical Fingerprints - Universe Today
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOT05jY2pTWk5WbXhMc25hZmRyTG5UYzI3MzNMaS1TSmFqMENOZ25JajRuRVJyaDNkVkNTbHh4RV9rNjIzTG1YUEhwSU9kbVhkTlREcFd5QjFlVVEtcVBDUzN1OU5pdGI1c1REejJuaXY5bjVKdXNPbEJlMzZmZFcyVUlpY09ZUXdnTzNoQmFFVEhTRGo3?oc=5
+- **Source:** Universe Today
+- **Published:** 2026-12-19T15:12:00+00:00
+
+## Greeley Police Stop Driver Traveling 102 MPH, Urge Holiday Travel Safety - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkcyd0JJTVFzeThzVEhiS0pNemNCTjRxMUpGQ0RLcTZobjVva2ZZcWVqd2FoOGV0d0ZDb042X0hxQ2VEdk5zV1c1Q2Z4ZjJRaGpCM1NpR0VPbEJhZFItRE9JTjdyQlF1VnNWdC1LRHdSLVhpVDU5b0xvNzlELW9lbHRJSjI1MUZEN1ppaGlhaEZaS3VTbm1IZ2p4cmhtc0oxY3hlaTNCOWN6cUJuNXhWXzA1NA?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-19T14:55:48+00:00
+
+## Countries Expand Small Nuclear Reactor Plans as Funding Models Diverge - Demokratis.co.id
+
+- **URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTE80LU95bVRCaFFDQkItUEYwVE5VOVRZRi1NRzhnRnZUZVJZLXRpa05vdWJ5NHh6RmhxTlhHWkVuWE5vU005V0ZLT0FIamQ4eHBNeFgyUXJtMTRHWHhDVDUyeUdNY2NoSUdO?oc=5
+- **Source:** Demokratis.co.id
+- **Published:** 2026-12-19T13:41:04+00:00
+
+## 3D prints that change color at different angles: CMYKForge develops OpticalShift - VoxelMatters
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNVmRibTMzSHhhTTNFWTI1TzBFdUhJYURPbHg2VFU5dkN4aGZlaXotMWR4cmtIQTJYUF8wN3lxZ3NOdFg3dTRjQ19hTHVGM2l1N1JlcnNlUmZNcHJuVEFkMF9PUzJSSjRpMnVrVy1PN3Mzb29xUWRnS1p3dzVzejVHYjc0UlV4SEhTUDBGeGRFYkZ6R0w3LXJDUkxrZ3BoMkxYSFNvM01oRUI5Tk1tWFHSAbMBQVVfeXFMUHVaMTdIQ2FVR0FoMkJPbGZIeGdvSGdMNW4xdXNuRTE4S3ZKd0dZbzJ5cW9Ubm5RQmVrbXdGUHNBOXVCX2RCY1d4cFZYVXlnTGhGdXhsazgtQkpFZ2hFWHc0Vjgxc3BIU2lOb2JHQ3l3bXktdTFrMlRVLWl2TEJ4NUZQeC1JVE9UalNidW16UndiR0FObW8yX2dmVG9ZdVVSSjI5ekVXelRjdUhVY2MzMk9OSk0?oc=5
+- **Source:** VoxelMatters
+- **Published:** 2026-12-19T13:13:03+00:00
+
+## Investing in Helion Energy | How to Buy Pre-IPO Shares - Securities.io
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxOay1sSlo2ZEw5ZmdMMnV4LXZMdGJwbk82c2FGTk9USUxfV1JFUzlCUHFRYm56dmN3UDNpcHlIWnptWE5qNUwwc0pwS05RLWhyNktJdndNYmlJb21fM29xQUpsaWEzSGxKbDJRX1hwY1ViOHJxYTBwcEJlZHJsMDd1X2RCVVBBQQ?oc=5
+- **Source:** Securities.io
+- **Published:** 2026-12-19T13:00:00+00:00
+
+## $465M for Antares, $220M for 1AU, $180M for Shine Fusion, $100M for Crux - Axios
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxQQkZSNHk5ZDVsUGRGdjF4RlhtYjI5eDJNLTNhdWVaRU5TT0FZM0NoVm9PTlhabDFLV2FRQUFnUV9hU2pSeXc3YnR6R3ExeGdfYWF4aG9nS2JJNmllcHNiY19ZYjVsUW9ybmdBM21ORDFOLUZzRC1VblZ1TmUzQjZGbzJEWS1id0E?oc=5
+- **Source:** Axios
+- **Published:** 2026-12-19T12:45:14+00:00
 
 ## DOE Proposes Graded Radiation Rules for Its Nuclear Activities - Securities.io
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-19T09:53:28.961875+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9SRG1IeU93cEZTSXZaTm1RNE5zaVFlcjRqbW5HTkRZODk0cDFnUHhvTjQtWldNclJZajEtSTk1NnJyOUJqd1Baa3F6R09LeUt1RElVUXhybTRvcHFpdkhldTh4SVI2cks0bGFyenRGTEhoNGhKTUE?oc=5
 - **Source:** BigGo Finance
 - **Published:** 2026-12-18T00:55:00+00:00
-
-## GitHub Copilot Fusion: Model Selection and Key Updates from Copilot Day - Blockchain News
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE9xS2poZHN2V1RGNXUyNmFWV0ViREZSSDdkT2lWSVpGVW5wRmU2OTJNcVdLZWFValhKbHJBUVVfeGI0UWxQajU5RzhuVkNMV2dJNHdSTS1iVjBaU09lN3VFcmNTUXFvNHFLT2dTZkJsVTQ5aE15cHZRVjlYNnpvWHM?oc=5
-- **Source:** Blockchain News
-- **Published:** 2026-12-18T00:27:00+00:00
-
-## Lisa Calderon is Leaning In on Advanced Nuclear Energy - Independent Voter News
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5JekJQMUxrMzJtbzFHZWVKOWhnMW9XeFBTei1mM3UycW5yVEZ6eVhhdWFaWTZzTEFYUE04aXFTNzh4c1NDWXB1cE1VTlV3YWV5RGRFbklNem4xQnRYaWlWOUFMWVVXNnVEVzN1ZE9lQzJ1VlZ4V1A3S1p3?oc=5
-- **Source:** Independent Voter News
-- **Published:** 2026-12-18T00:23:54+00:00
-
-## GitHub Copilot Fusion cuts cost 58% and energy 41% versus Opus 5.5 Max - news.lavx.hu
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxPeGRmQVdBb1A4ZjRnOXVDY3BLcFZVR0E0cmZ5ZFJ0YlRDX3VtTjFJTzNxeGJXeFZLQmdPek4wZTZoNm5ZcTU3YVlKTXZfWkxycmt3NU96TlZpOE9TYkVOYzlKM1VNSGpqbWx1V0psYVh5eDJUUHYwZ05PUFNFQlMtWVV4eUt2TWR6TTdLNjBJOThYUGhqd0JPY19zTGZJUQ?oc=5
-- **Source:** news.lavx.hu
-- **Published:** 2026-12-18T00:17:04+00:00
-
-## Powering Tomorrow: Could Northern Colorado Lead the World in Fusion? - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOczBOLVVmc21SejYtNnBjbHZSWHhWVmQyU1QzQktiYUx4b3k3OVMxc3VGQnJveDg0R3JtX2tycEFYUmE2XzBzOW5aSlVfRmp4SjA3SEhYNTVlLXo1MDRtVVE3WDYtYmFYdGtEeC1fSTJEQjZLNlhLM1phZ2N2anFxSHFaTzZZYTFTd1UxMmhZMlFUcFJyTDQw?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-18T00:00:10+00:00
-
-## MQ-9B Completes First Flight With Block 30 Ground Control Station - General Atomics
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQSndJWm1PVU5yaXVoSnpWbl9wOGlfWUo3RHhtVS1JU0Q0bE5zanNSTmN4anRZa0RCUDlEdWUyR1JtSVU2ZWV2UjJYZzJUUFRJalJuaG1qS1JhUTFJV2lCX2EwR20zTl93VUhfc0hSb0dUT0pOaFVNeFN6d0tkRU9Qek1hZHpQOERjaEFLUw?oc=5
-- **Source:** General Atomics
-- **Published:** 2026-12-17T23:34:26+00:00
-
-## AI Cuts Fusion Plasma Analysis From Hours to Seconds - Crude Oil Prices Today | OilPrice.com
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxONUpSOGptWjRkQkxMc1Y2ajN6NjAwYnZsSHY3WW8xaXRKSzcyWmM2UFpGVU5vV0JKVVM4azdScVJtVTVRTEZQLWlreHB2MGQ3YmlYc3lkenlZU1dVNjBZQlpXd3JYQWptZlJPLXhOWFV3am15NFRjNlRHV2FMMlA5Zi15a18xcE5wX1hZSUNrdUxfUkpMY3RvUkhIZXhBRm90WEZZTWljRFdDNjU4Z3BIQdIBtgFBVV95cUxNTElQZy1mV0dVMk1la3BxNVNuNDE5WDQ1Vjh5am5maXZ4dUZ3NmdndEFsT2ktY3psVnVMTU1Ib3ljd1lHWXFwMzlyd2FQSTJWQzBnMm5JUUxfbU5Rajgyanc5NDVsSDdwQVpCVHlERXFtM0RsMFdnSlp1S25rOFZXSlhmUzJGY05vWkJ6YzhEdjJZX1V1MnhDQXlvX240cVc3ZFpxY3I3YWlTREVCMmMybk41Z05kdw?oc=5
-- **Source:** Crude Oil Prices Today | OilPrice.com
-- **Published:** 2026-12-17T22:00:00+00:00

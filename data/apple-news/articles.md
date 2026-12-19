@@ -1,8 +1,26 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-19T09:53:27.687720+00:00 · 50 articles_
+_Last updated: 2026-12-19T15:23:06.676926+00:00 · 50 articles_
 
 ---
+
+## Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance UK
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RekFrNTdjZWx5T0FxTHdGWE9RWlJEakdYdWtNRkJNOGdka3FSdkdwWEgzYUgtanJUb0llSVdZdW5QTE9Mb3pPUGI0LV9jcXpvRVE?oc=5
+- **Source:** Yahoo Finance UK
+- **Published:** 2026-12-19T11:54:23+00:00
+
+## Apple stock: Micron partnership commits USD 8.5 billion to memory - AD HOC NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxPaHcxUE4xNVRtTnpGUGgzYlpUSzd0Tk4zWFlZTXVKOTh0bExDOXZ3S21NRzBkSzczUUFPaEpfelFzaFRnV0paUUNJSEFLYnlhMFY2ZlRxaHZDTU52eFF1QjIzNzhIYkJMYlFfTHJOeXFZNkZBbnBhUGxfaVJiSndVMHVJMTZVTjFETEctTWFjd0VGYmFxTHdGTlJKdHpTamdSUXlIVWFTdWo3Q1dwa2IyMk1rUEVVb29mV1BNNWhmZ2JGVlIyYUE?oc=5
+- **Source:** AD HOC NEWS
+- **Published:** 2026-12-19T10:13:29+00:00
+
+## Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5
+- **Source:** Yahoo! Finance Canada
+- **Published:** 2026-12-19T10:03:48+00:00
 
 ## Alexei Oreskovic, Reuters - Toronto Sun
 
@@ -285,21 +303,3 @@ _Last updated: 2026-12-19T09:53:27.687720+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxNZEwxd1hSVlh4M0ZoTkRXZExJWnlPS19scHk2YndGaklGeU9yTFNFRmlpYTNoUy1BbVRwVXRUT1c4bXBLcnhmRk1JcUVZV3Y4UldKSl9vVXBfdkV2eDRGaVJ0bFplUVNiV0VXMFRieVQtcXdTbV9ZaEJDUS15alhLRzB5Uk9KdTdUaE8yVUw5b2ZjZ0Y3YjNpR05zbEZOdw?oc=5
 - **Source:** Nasdaq
 - **Published:** 2026-12-16T21:45:00+00:00
-
-## Apple: 20th Anniversary iPhone Lands As Ternus' Device Masterplan Unfolds In 2027 (AAPL) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPZk9uUVl5QWhCR1dzN3pSWWZ6MTY4dFBDbDZyYXFxS2hBOC1zRHVzQm5sUXJCbTU5ZUJRYzFOZzBnQ3lCNWRlM0p3UHB0RThDWV9zVkVzdl9USDE3RGlsRE5hdnJhQjhpMUlJUHVZamFHY1dRWEZNdFNFeXRLaURJN2sxa0xQUlJ6OVM3R2V2cW9ZSHdWR3dJSXdUejM1Q3AyMnJJSWozVGM5MHhMS09XdTlvYjRUeVl6RlY0Nw?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-16T20:42:02+00:00
-
-## Form 4 Apple Inc For: 16 December By Investing.com - Investing.com India
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0tWNzlGSjl0Q09PLWZieW5HaGU4UXNMaGI2NDFYYnVmVWhnWjEtVElMbHQ4aUx1ZTRybDdWVlQyUjY5VW9BYWdKMDR0WUdJOFEwRTNSYWlZaWFFbEJvYy1nMXRIWlNJUXFXMUhydTVhemR0bEZNdmNJcnJieG1uMlAzdXJuT1Uya09IR3pWU3hmeTV5RWExZw?oc=5
-- **Source:** Investing.com India
-- **Published:** 2026-12-16T20:08:58+00:00
-
-## AI Stocks Without Dividends? Direxion’s New Amazon, Apple, Microsoft ETFs Target 20% Income - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZG03bV9VMFdrZWRBMV9VZUxPbzM3X3RuZ0ZfUWdvMXhfNXRMQTVXc0NsZTFVNWhnNHZXWlJneUlXcTRkVlpaeTRRVGszVDdqRzhSYmZWZ1R4YkZQODhRT2FQUnZBdzZ6TlpkMXhLaV9tSGQ5NUVxeGpkblFRVk5YYlBTUmgxRlFVbmR0WllJMDVmQXBJazh1ZFVBdVZGNHRBZ2dGUU5nWUl2NW9YU1ZOY2NtN0lVeHZIYjFBVVNsN2p4S2lNUzZQR09UMnlqcXloZUFROTFZbjRQYVkzaG44?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-16T18:58:22+00:00
