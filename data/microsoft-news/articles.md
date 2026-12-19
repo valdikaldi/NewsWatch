@@ -1,8 +1,116 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-12-18T21:39:35.405536+00:00 · 50 articles_
+_Last updated: 2026-12-19T01:02:40.762317+00:00 · 50 articles_
 
 ---
+
+## Omaha IT expert explains Microsoft's flaw, nemesIIS, and the restoration process - KETV
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPRmJMek4yNlZWenRhU2dGbEtfZkd1d3FqUGF6NG1TNjZSb09JVGZXRVNRX2dIYzFsLXVJbTMtOFQtMFVzZFpkYzQyY3JCczJCR1lSckR2bDN4VG9PbnoyOFVaLWpNT1NyejYtbFBFdlZXeTlmSWZQUm04UGhNNTVWR3ZLVjVMOUdzd0hPRHFVeFNTWmh6dlZIUlZOVjl4UlU?oc=5
+- **Source:** KETV
+- **Published:** 2026-12-19T00:24:00+00:00
+
+## MSFT: Microsoft Joins Post-Quantum Cryptography Alliance - GuruFocus
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxOZkUzZFphY003OG9XTzJMUEZLWC1Vai01Q3MyMjQwdmlJMXpMTzdJWF85SFBKMWd3RjYtdFlBVUJxMzJRcWZDbThIdjFienVCanBDd2dXU2x1Z2ppRlFMUmFPR3NINjE1YUE2UzBTRGM4bWlKaTdaQTJQbDVxTXpDcFlvdHRJV0FTZHpqSEFvZi1iT1JYeWlEdA?oc=5
+- **Source:** GuruFocus
+- **Published:** 2026-12-19T00:21:03+00:00
+
+## “11 people did not build Microsoft Copilot Cowork,” counters Satya Nadella’s ex-adviser, as Microsoft’s own blog says “many employees have contributed” - Windows Latest
+
+- **URL:** https://news.google.com/rss/articles/CBMikwJBVV95cUxQbnNvcmVKQUNjM2RveXZIRG5ZMGYtU1pnNWNPUW1PTDNJcWt3MHlXMXdxXy10cmxjcjVFYU5tVFNmNkR1dEdjZkdWVjZIS1NwUFc0QmpYUE82TGtDV2xrWU9xUUVXclFNTTZPSmo5VzJkXzFYT1o2QWFXTmhuRE9WbEVuTVprU2txZjBwcjl6T3hMTDMzMUJJS0lfeVVDc1UwVm9xekpjUHNMMjFKeTBuT1NSYWJuZ0dfTU5VbDhaYVpqZWlNQXpCcmdJMEVCOTRDY2J6WnV1TXZyU0VkZU51N092Z05sUWF1R1Y2SXFGLVhfMEpldkdIUmJfUGQwOUEzN3BTckhfTm1NajFhUnV6WG5IRQ?oc=5
+- **Source:** Windows Latest
+- **Published:** 2026-12-18T23:30:05+00:00
+
+## Microsoft AI CEO Mustafa Suleyman says higher taxes should fund UBI as AI displaces jobs - Crypto Briefing
+
+- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE5qa3BNdGtrWjUzRTNCM1J2QVRMaWlLUjc1aE81UkZqVDFQcWxpMjVFLU1CNHR1LV9uM0pKX2xRcnBabzJSUTFGT0ZKdzRaejRWSk5PZ3ZIRGZKbHFKSTB1cXIxbnl6SzlIcVhvQmdEVDY?oc=5
+- **Source:** Crypto Briefing
+- **Published:** 2026-12-18T23:29:55+00:00
+
+## Salesboom Workspace Brings CRM, RevOps and Projects Into Microsoft Teams - The Tennessean
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxNdmR4OHhYaTAyblFDT2NZcWNQTS1aTzhYbW14SkFfMXh2YVFCNWxfdUprWGhLWDRtR3c0b0NOVUM4QkpVZkludGQ1QVhKNVNjckZIdXpoUEJpTmY1VGFlWFc2R2ZQM2NJTGFaWG5INHhhYWJ4Zy1ISUc3eTJoLVI2SERORUwzZVBzbC1lZTNxX3pqelJvaW12Vms4YzFjYXZIZ09BMl9GUzRVQU41dW5vM2VhNjhqcFQzbzNkYTZwTndxRjZ4?oc=5
+- **Source:** The Tennessean
+- **Published:** 2026-12-18T23:28:02+00:00
+
+## Microsoft Fast-Tracks Security Over Fears AI Could Crack Encryption - Newsweek
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnpzYWpXUi1wRjl3NVN6NjRTbi1sOGNxckFFYWZxVTNKXzlGZlpjTUJud3lnWFNybGlwaXhHRloxaVNPRFhMRTNuTUdXS0ZYUkVhdFJvZ1lLTzJmUWxNQ1Q0ejhvS3F5SW1qZVJxLUhGQjhwWDVEZUduTVZ3aDJQZU54ZGx0WGhJcy1MQm1ZdTIxbkFwQXdlM3dDS3NVc3F4Z0xr?oc=5
+- **Source:** Newsweek
+- **Published:** 2026-12-18T23:28:00+00:00
+
+## Microsoft slashes quantum-safe deadline as encryption fears mount - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHBvcHVuaGx6bUlqRHJWeHdEUkgtOWdvS1FkZ3FPTy1keERudEZxMGtJaVhsSnl0SEFHZXJWeDR2RTV6YVllem1BMFN3alNyelpoclVCbEM2RGc4XzZndm0wZHpBWUpCRmZkWXJ0VktyOHpyaVZidzlpSDZKa2w3a1JHMkU2a1BYZ0o2VDd6VlduZFRkMVE?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-18T23:09:00+00:00
+
+## FILE PHOTO: Microsoft issues emergency fix for critical flaw under active attack - The Daily News | Texas' Oldest Newspaper
+
+- **URL:** https://news.google.com/rss/articles/CBMiggJBVV95cUxQbE9fdjU1ZzRJWVBsUjJjNlFfSUFMZFRZajJnNDFtLUsyZGdTd3ZQSUJDeXM4YVNxRFVrWnpyN2pZc3REaUduSWhrTnJuVEdjYUQwOTBhS3oyb0VqZm1mZUk3NzZ0TzdGbGpzbHo3YWN6R3hCWmhjZ3ZUcWN6U1RYNGY2UUNGT00wam9nelRKZTlURHJRYk0xYzNkdlQ0XzRHNTVGNlhDUGtGYlNWT1FoS0gtLWhaWlJPbjhOV1ZwcUN4d1hEY1llSU03SEtTWk5yN0QwY1ZhT0NLNWp1TE5neEotbGNIUUFJbjFiY0R2emtsQ3YzUG1ETElTWTNsY01pZ1E?oc=5
+- **Source:** The Daily News | Texas' Oldest Newspaper
+- **Published:** 2026-12-18T23:04:58+00:00
+
+## Put Microsoft Office Home 2024 on your computer for a one-time $114.97 - Mashable
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPbEUtdE03YzkzcUlod2tSWTVrYjRtaHZpeTlPcWptSDc2bVhvTmo4ZWJQU0VBNWh3dlhMLS04czlaQ21TOWM2ZmY2enZiZjVES0Q4RzY5bmotaEFBUmtQTEpDUmFiTW9FNU95Zjd2VXE5UVlzTUlVcDY5MElkajhDSHV2X25SRVFqMmdNZnU0X0xQNXdDb1E?oc=5
+- **Source:** Mashable
+- **Published:** 2026-12-18T23:01:03+00:00
+
+## CDL Group Asks If Microsoft Warrant Breaches Data Order - Law360
+
+- **URL:** https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sdW9oWklhSHpfZExlakwzLU91VzB0MjNENUtLRkJjWWFJaFd5YVhZR1lNbVIwMWlsQmxpTmFZbUlEdlU4OXM0X3FIbmc0RFRNd3RCTGZB0gFWQVVfeXFMTWx1b2haSWFIel9kTGVqTDMtT3VXMHQyM0Q1S0tGQmNZYUloV3lhWFlHWU1tUjAxaWxCbGlOYVltSUR2VTg5czRfcUhuZzREVE13dEJMZkE?oc=5
+- **Source:** Law360
+- **Published:** 2026-12-18T22:55:00+00:00
+
+## Microsoft and Amazon Will Accelerate the Transition to Post-Quantum Encryption Due to AI Threats - Oninvest
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHZRY1VaTXBzWlBSOTBJYXRnSUxKZ1JCeTU4UURzMDd1SFB5U1VjTFBxY1J6TElHa2V2VzE3NnR1NmVLbTZ2Q1JOMUh4Y0tEYXIxTm00aDlrR2thcGNjWnIySkNLLXpRbFRCTHMtZ01XaTJmRUZFVjB2eEVPUlVybTFxR3VJNmVfbmhfRUpyXzJMVnZSWFFnZGhtVFdpeVVTZ1F2THBIWGMwdVc1Q05lZ2o4MmluYmVFUWJORHZObDlGcHN0R3RN?oc=5
+- **Source:** Oninvest
+- **Published:** 2026-12-18T22:51:28+00:00
+
+## Database Mail in SQL Server is about to break, and Microsoft doesn't have a proper solution - Neowin
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxNbnF6MjJYdTE1Q2Z4YTgzSmJQRmRMdms0eU5wM0Iza3pDVVlhNXRIdWxPbERFTzFDaDEtSnVlc09rSmpVcDJEbmRRQ2NoT0FpN1VvZWNxNjQ5d3B1QTBHc2ozS0dDalhBejBQTzJWRnRwWjNVQmtmNV9DNWJEbjBmNEhaQTBEMnVKZ2dhS0RlRXpHUlpkanctM3JXQlR6REExdURWb0JWRzlPNk9wYWVXMXJqaVk5NW5GdlE?oc=5
+- **Source:** Neowin
+- **Published:** 2026-12-18T22:44:01+00:00
+
+## Microsoft Backs Off New Outlook Push, Classic App Supported Until at Least 2035 - TechPowerUp
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxOVm02YUpEalgyOHY3Y2ZxWW1IYnVRSU9jSnhlN0dTVnRyM3BLR3hhQUV3bzFWZ0I3SGNvcnBYeHl3MmlfR3I4Ull3alJ6ei01a2FzV2NGdXlNWV9NXzVDckNacERqWmJjZ0RFcWt3SEQtUGVOdWwwX3lZR3VhMjdRNk44eGFZM3VlSG5YaVpRdi1TYjBNWldfWU1PcUhRSjY2SnRUck9yZTRGbnRFNERSWEZMY9IBuAFBVV95cUxPdXdFbWNobFZoWXRYeDhBcmt6dERJUnQ1UzdlWDMwY2oxcnVzS3FSa2FIN0g0alhPdWpWUVJrN29qUU9wN1djYmIwVk92U2Y3NzU1cFRlYnF5Z1pEMVRLc1prcGpMcjlkQTlzUVdocWw5ekoxaXZOWWk4Mi13VTItSktOQmFmdEg4c0I1SzhHWnNHbkgwT1hNYWJ4WktzT0hiUVAyNTNqMEkzdE12WkJjNjhXc3F1RlB5?oc=5
+- **Source:** TechPowerUp
+- **Published:** 2026-12-18T22:41:09+00:00
+
+## Brookhaven, Microsoft Hackathon Yields AI Agents for Synchrotron Data - ExecutiveGov
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1BWQnFaWTRod0NWY1U4OHd5ZDF1N3pEMDc3aFAxNGp3eEp1bmNJS0hBalNzWEtSbWVaLWtNUUVQU0hJdHZwR0xDVmpfNElpUHZLVWtzdUkta1JwTUd5TXVWWTd3MWFuaFZ1X3NIT0hUVThRUGZ1bEpILTJlaWRtVlY2eWlsWEpmZFBVQ0FGVE1zY21aQVZJ?oc=5
+- **Source:** ExecutiveGov
+- **Published:** 2026-12-18T22:26:19+00:00
+
+## (MSFT) Microsoft Moves Quantum-Safe Encryption Target to 2027 - GuruFocus
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxPMlZhTXFVVHROb0JZSXlmei02Rl93aVlUX0FRVUZmeXZPYy1lNDk0bHB0OFp6b1h3TUxxemVxUHRCR3BDcXlUN2RILXJudzhDRzhfTmVsdERtTWlzZUJrdkktSWxrM3ZyVHNONTRoVlpSTksySjNaSTJ6NFF6a3JMblpWMU9vYjFaSkg4VXJPa2dkUFpqVkd0N05sVkJWZw?oc=5
+- **Source:** GuruFocus
+- **Published:** 2026-12-18T22:18:23+00:00
+
+## Windows 11's December update keeps failing at 99%, and Microsoft's fix is surprisingly drastic - How-To Geek
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGlrQjVGdW8wUVNTVVE3dm01ZzRtU0s0eFZNbzhaNlYxV0RIRVVlZEp4OTUzbVdObDFXblI5UlNOUXNNRU1GbEpFV0NEZFlyYnU5RkI1cVVLSEt5M0wxT0NYZWdWRDB2TVp3dkZMck5aMGpkWTBHQ0Z6NXNTQmdqYmxPN2txOG9SazR6dUJ4RUkwdw?oc=5
+- **Source:** How-To Geek
+- **Published:** 2026-12-18T22:09:15+00:00
+
+## Microsoft speeds up security upgrade as AI advances faster than expected - Fox Business
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UMTlmblFtdXJyQnZYTFpnRW1BcDBLR2Z6LXZSZDAwQUU3SjNlNjlET0lpLTUxcWNjQkZvUks2UWVvMTZ5eTBsTDJscFo0ZTA3cUZEYU9MaFlYTXc?oc=5
+- **Source:** Fox Business
+- **Published:** 2026-12-18T22:04:24+00:00
+
+## Microsoft has given classic Outlook another 6 years, and it should spend them fixing the new one - How-To Geek
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxOY2tzN3N5TElSdGFFM3hMYjVlNldOYjJNVGx0TVBxRm82cXUzUG0xQzhiR19DeEdPTGdLYXJlR3VtMUxvZmlha0dJdGFNTTVXVEh4SHBpVWE3V2pSS3o2YjJ2YWJ6X2NIaWxRQlMtMzI3WjFiN1QzbnZ3bTV6bXVqRnRZbk1VaEdoSGc4Y0RzRQ?oc=5
+- **Source:** How-To Geek
+- **Published:** 2026-12-18T22:00:15+00:00
 
 ## Microsoft confirms a Windows 11 update in 2027 will reduce RAM usage again, and testers get it in January - Windows Latest
 
@@ -195,111 +303,3 @@ _Last updated: 2026-12-18T21:39:35.405536+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUxmRUhyMWJGNDB1UkJzN1JkMXIzY1RmYldZeWhGZVVsbG1mNzNyRzd3WXhaNTdMajBMT2RCUnl4Um9FV2RteW56TU1JUFdvcE45WGtnVkNHZEVGTmk5SWxJTFhMMkdhTEhzN0hGQm1DR1J3RFR4ZWNvRW5qWlFQRC0tOFk0VnBFQnk1U1phNmJUdTdGTW4zanZ2d29kQWRZbndMaA?oc=5
 - **Source:** Managed Services Journal
 - **Published:** 2026-12-18T18:00:24+00:00
-
-## Fears AI will crack encryption prompts urgent warning from Microsoft - ABC News & Headlines – Australian Broadcasting Corporation
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNNV9fLWdYVm40SFpFazhORmo4SDl3ODZIcno2MmhCVjQ4RGpZZEFuRUVHcEYweXlQc21KM05FTktVcW1Bd28tR3dYc2kzVGo0clJ1a0FmQUNNaDhTVTFQajRoei1KUTVSc1BGanAxRnQ2bmFlZHZmdlN6a0xEbGxuU293SnhSeUpMUTc1VkZObk9SY3BMYlE?oc=5
-- **Source:** ABC News & Headlines – Australian Broadcasting Corporation
-- **Published:** 2026-12-18T18:00:00+00:00
-
-## Microsoft Speeds Up Efforts to Protect Against AI-Assisted Cyberattacks - marketscreener.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQUl2WWlmY04zUDJBVTIwSnRHR21SXzR5M2FpNE9YOXFkaTcyYndlNHJPV3FUYVNlWGFaa3VMOEM3dDhfOUZSaklrRVpQTlkzRUFReG94Y0t2dXAzWXNRRnNjWk5NRjJCOGFOUWdXV2JFbUxLSUIteXlOZ0xXaHBydWlsVW45MmxDc283bmxTa3JacEh4cUNKWVZmaktUb0tnbFJ2ZUFHUHdyNi1vZENEWmRtU21sNUpJTDFfbzB1UXJnUQ?oc=5
-- **Source:** marketscreener.com
-- **Published:** 2026-12-18T17:56:17+00:00
-
-## Microsoft moves up quantum-resistant encryption deadline to 2027 - Quartz
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTFB5R2VKY0JKMUdJT1FKaDNnQ1puUmZRenZLcEplekNkU3UzZG4tMG1WZ29oWUhpTjFRN2dYQXdKaWZsLU9qd25qNjBXdE1ET1BlMTR0eGtWUklsR3VrZ3RzX2xOUjM4cnZpcVliUi0wZ3NvZFpNeW91UTYxM3l5Y28?oc=5
-- **Source:** Quartz
-- **Published:** 2026-12-18T17:44:46+00:00
-
-## Microsoft Legend of the Week: Big Play Slay - Philadelphia Eagles
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxNeW11dkprV09KN1dQSmRwZ2g1VF9ib0pmRElMOEFFSUJlN1FZMjRpZXhvMUlWbi1IbzJHZWlSZkJJRl9ucGRuWGtQNGJfcXdiNlduLTlLeDBseUh3UEQ1dnVvWTREcFpxV3pVS2tiSHZJa2hjRVhmSzJqQUtNbkw5WXotNTRQSjB1M2pfNmI2RmlnTXRoTFNZWGpFaTg4ZzY3LXRFSzR6NjktMGFNbkdIMUF1Q2NOQlZNVEhDVWNoQ0pUV1pJ?oc=5
-- **Source:** Philadelphia Eagles
-- **Published:** 2026-12-18T17:35:04+00:00
-
-## Hackers Pose as IT Support on Microsoft Teams to Steal SharePoint Files - Hackread
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE1ScjdXZW1jWExCbmlRREk4QXB5RzM5WExaZWU3SW5sRFZCZjljV2NsUVRXUG83VUlvZ1kwQkNtVEI1UVRmMjNkbThQZlE5QXl2dVQtTm5lX1JPXzFwM3NOSE5oUS1maXdFX3pXQXdCblNmbDBPOV85dG5NNFd1dw?oc=5
-- **Source:** Hackread
-- **Published:** 2026-12-18T17:33:39+00:00
-
-## Microsoft sets 2027 target for quantum-safe security - Breakingthenews.net
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOeDVGOXFqTkJxZ1BkNVFFcHZFYzIxbGlBZ3B6WXhxNHR4NlZjbGN6MFhyelFMVnQyZ0hyZ3Q0dFdxUUhzRnp0VVduMU5XNGNCbmhORVM1d1JYVXgxcl9mYjhORFo2dG5pMS1td1ZqRTJSbXIxSG9jd0FsbGQwNk5BN0IwN1hSS202NDFoWnd4OWxRSDJTR2IxRV8tQWFhZw?oc=5
-- **Source:** Breakingthenews.net
-- **Published:** 2026-12-18T17:32:00+00:00
-
-## Microsoft Shares Extend Rebound Friday as Wall Street Names It a 2027 Favorite Despite Citi's Lower Target - International Business Times Australia
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxNOWJCWWFtRWRkVUp5SmZ1YzNnekNNMzYycHlmMDRKbjVYa2RxRWR5azY1YVdZTmhkTEhtSzhlM1E1RXNhbnJyM1JEdHh4dzFRa3B5d0I4bDVKZ3FpeHJrclFIeS02NXVCYTZzMVZpYndCQ25WUFB5aTFVcnhldGZudU1OZnU0UE1GOXdTeEJiUDAyZUk?oc=5
-- **Source:** International Business Times Australia
-- **Published:** 2026-12-18T17:30:39+00:00
-
-## Windows 11 Haptic Mice: Microsoft and TITAN Haptics at CES 2027 - Hardware Busters
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLUpaS2hQWE5leEpRZldlbXRMdmxOZlVpNm5iNU5NVEtDUW5nN0loLUFYX2Y5bmI5V1k3eVhZZjRrY0tOci1TemU5VXhiRktnUURxUGE5X21SblhhQ0ktY19pZ2RSaXJ0Z19TZVJGM1JSQW5GTEsyOHNCSUdrTGxhdEEySFpLRGQ3Ulhn?oc=5
-- **Source:** Hardware Busters
-- **Published:** 2026-12-18T17:30:00+00:00
-
-## Microsoft accused of using patented technology in AI systems - The News International
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2IteUExQTdkcURKVlBTZklmVDNlc1ZWWEVKb1lCNC0ybU45NFg4MWFxanF4d3BNSjV1cjJGaUhTOEtaUEpuVWV5bUVGbk53bzRYRlg2T0dBVDFDWWtPaEpyVkh4SHlnQjEzQ1Q2Q1NpbDZtVGZKMXA4d0pUaHltMnFsRTZBeTNlQU04bWllWmtlOUpuZHJWNVA0QkVwVlBpcXVEYdIBoAFBVV95cUxOOFpjeUREd3hPdGJvazlrdjdNQXJPQVk4TktfWmxOX0hSYlgwV05xcTcxWDZfSzE1ejhKQmFtWHBvU3ZIQm9DN1J3TF8wa0pfd20yWGxLLWtXelNLYk81bWNKZ19YSnF3LUd6aFlPOVZjd2VNRmlZV2pZMzdIc0VtZ0tWc19EZEtMUWlhS2F4MWJ2MVRqektQUUFFQUJGcnEt?oc=5
-- **Source:** The News International
-- **Published:** 2026-12-18T17:28:00+00:00
-
-## Microsoft plans post-quantum encryption shift by 2027 amid AI security risks - Crypto Briefing
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPVXZya3J3RXR0dURmYkMyYXZZZU5YX0dGZ1psYlN5ZDRnNkNiR0Ewenp3VWwyWHZjcUNlZVBoOTBWd2hKOHBDY0k5QlVNREFmWnVwLWwyVnM0WUNxOGVtZzYzV3dGZEF4LWFDMVc4RWR5WFpTOXVLcF9RTXhrN2ZHbkRBMjY4V2JEZUlHWlpla3JJU0dHZnhPb2F2YWJ2TTFSQWpiRzRBVQ?oc=5
-- **Source:** Crypto Briefing
-- **Published:** 2026-12-18T17:21:00+00:00
-
-## Microsoft faces a boycott campaign over Israel that reached Xbox - qz.com
-
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE1FZ2xMZzBxS1c4NWNnSGNkWlZzY1MtUTR3M1hYX3RKcmNnSUJiVnc0UV9ONFhfTGJyeFNtTUdYMWlBU3ByNDNGbmU4WVNMNGFWbUY1WGZWOHctdkhNZ3FaeGY5OU1KUk9fMVUxTkdRbUhwZw?oc=5
-- **Source:** qz.com
-- **Published:** 2026-12-18T17:14:05+00:00
-
-## Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats - The Lufkin Daily News
-
-- **URL:** https://news.google.com/rss/articles/CBMikgJBVV95cUxQZUx1anZwVXNIX3ZubmRReGFmM0dFN2pkbVZrS2NIUEhZaWYyUFNWT1dNM3RqdElpSVFEUW5GLWx2bVJ1M2tFX3FfZDlxSGhNQnVTbkpjcXRxSVNNQjRMRjNVN0t2MjZWUnhIc0ZDMFJrQjFQNVg1QkJ2NzRyeFNvYmRXeER0YVB4ekNaOXM5LUtrWEV4UzM1c2JxRkE0b0hVNnRqa19oRWdnTVpSRUhFcl9Jc1ByMHZlWUZoQ0M3djFFazFIN1phdmhPUS10WFJxaHJIaTVWSlJka1pYMURELVo5eVJZQlJyS1pSODNYMGtTN296TzhpNVl2Tm5rNkxYSVA4WW1xUkNzRHhvczZJb19B?oc=5
-- **Source:** The Lufkin Daily News
-- **Published:** 2026-12-18T17:10:01+00:00
-
-## Microsoft sued over technology used in AI processing chips - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPRGx5cm9CUG9aUmlKWENBdFhoS2xPMWpGTm9JZk9QejhXcjN0ZkROSnZzQy1WeGNsS2hrZ19zVVc5eGZCc2xXSHBlVkE5ZXVIN2kxY0RNZVI0dnlxakhUalNNek1YZm03Z0pZYU9XWXVaUlYyLUs5VEpSWG40SWZQTVVPRjBPWDZrVGtjemJ4OHFwbGJkVFR5bTNfRFEyUzdjalAtaHY1M2l0MHhNTExEVlJ4VlpOalpwa0YzYTdkVUFhSy1GWFhv?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-18T17:09:04+00:00
-
-## Microsoft to transition to post-quantum cryptography by end of 2027 - Crypto Briefing
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQa1dUWmlqUmNVb2FrbEc2Uk5XNi12N2pPcV8tOWNPdEt3OTY0Z0pKdlh2MVhhdWh2QnRvSFJpbUdnYXVyRWluTEtUeGo4ekE3eXBORmR2VENOZV9Yb2tDbDl5NXprS0h6QkI5N1RmNndyNWJEb3EyRlpfNVJ0R0hKckhGUGFBc1lfeWVvNnNpeTR2MWQzaEtLZW94TQ?oc=5
-- **Source:** Crypto Briefing
-- **Published:** 2026-12-18T17:08:57+00:00
-
-## Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats - Reuters
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-18T17:06:07+00:00
-
-## Microsoft joins Post-Quantum Cryptography Alliance to standardize algorithm swaps - Crypto Briefing
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFcxRWFQWTRNOE52QWVLd0hEMllLWmxHUWh5RmVVYXdDakR6VzdkNXFFNnY1cHBESmxUb05NcTF0bmNWaDJaQ0FxVDR0LXMzUzlnb0RNd1FiR2tHUVVhLU9HYm1EWE4yMUJ1TnQ2Vnp1ODVLRlFkRlJMWFMxNndPQXR2M2w?oc=5
-- **Source:** Crypto Briefing
-- **Published:** 2026-12-18T17:05:27+00:00
-
-## Microsoft to adopt post-quantum encryption by end of 2025 - Bloomberg - StreetInsider
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGZhbzhrSWk3c0tRREhodXNuNlBIWjhsazEtVU5xeExEbVZOQnlqR3lmek1OTHhJTDFKOXptc2FKYXlMejdmQ3ZtUkJld0JQZ3ZrZ1g0TmUtY3d0dU12TGhDQk96ZzQweUdiSWJmS3ZOZDdJeHBfdGNLcEJZaF9EU1hPdWhVejFMMXZadm1SWUtkdEtXNzdmd01KZEVCOXBHOFVEelJaX1NleVd3NzhKWWNITDJ6YlNGSmRGYWFJMEpNU2kwUWtF?oc=5
-- **Source:** StreetInsider
-- **Published:** 2026-12-18T17:04:52+00:00
-
-## Amazon, Microsoft join AI pact after Trump says he ‘agreed’ to let them - The Daily Chronicle
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ29sbDI3b0dvY0MzaWJJMHJQUFFETm5mdXEzdy1ic21NOHpsbjFrRzctS2R4SWpIanRmWWxCOEJ1SXVjVlJvS3F2ZU5sV3dRRGRlbzJKRnJ5ZktsMmZscWQ5TDZmdlRVaUtHTC11QmFZMk4xeWFkR3lodFhTT3ZPMVF2SXVBbHRnNWY1dGpSU3dadFZERkJrRlNSeWx3bURMYnYxQ1IwTlA1djJI?oc=5
-- **Source:** The Daily Chronicle
-- **Published:** 2026-12-18T17:02:24+00:00

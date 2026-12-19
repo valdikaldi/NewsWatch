@@ -1,8 +1,20 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-18T21:39:37.218933+00:00 · 50 articles_
+_Last updated: 2026-12-19T01:02:41.122639+00:00 · 50 articles_
 
 ---
+
+## Air France Boeing 777 Diverted to Iceland After Emergency Alert During Transatlantic Flight Route - KarloBag.eu
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0NPblkyRlRvX0dkUUtFRy16dDZmUHM0NmxZWW8zQkNxTXRTMno4R0VZakR0RWlZV0ViSk5Ob1RjVzZuRTVKQ2ZidThxaEF6YVVHRkZ0U2Rjdm82aERUM0d1MEdRal95dHl5VFlGcENuU3B5c1Z4MmJZT01IT19EcDZEX2g5cExEZi01VXJkV1dKYnYzcldIVHZEWkdJaTZvN21XaFRmVDhkSFlaTDJSYWZPOHhmUW0w?oc=5
+- **Source:** KarloBag.eu
+- **Published:** 2026-12-19T00:16:05+00:00
+
+## Iceland to Trial AI Skin Screening at Five Clinics - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxPWDlZbHBCeElJeF9Zb1JLZExYaERNNHBvUU9kYTNNVldLeFNrRFFKLXcyWFpPMWhWVkFZeEVBWFFyU1lIUEdfYV85WXh6RExwYUtGNjFXWTJKQUkyd0J0UnlPMnpSTjVsYXFFc3MyVWRicUxrbjlHcmhtTXpsRUEzRlZtMA?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-18T23:00:00+00:00
 
 ## Iceland and Nordic Neighbours to Coordinate Travel Warnings - Iceland Review
 
@@ -291,15 +303,3 @@ _Last updated: 2026-12-18T21:39:37.218933+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPNmxHSUZqc1lHakJ1TEh6aDhocThQSlRQbkhZMU9RU05PaEtIbm1KaVZMWm1DTGxnQThSdk04MEw3dV9vX2dfbjRHRVJGZmdlQWZ0SHBfY3dFbjZlSTBiYVFUWDJpQ1dhejZEYVBGUG1aWjBPa3dITGszemJOaDN5cVpmSTdiS1NyTGdfYnlzLW1NSUJM?oc=5
 - **Source:** Yahoo Finance
 - **Published:** 2026-12-17T16:02:00+00:00
-
-## Genre Keyword: Dinosaur Adventure (Iceland) - Box Office Mojo
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOeVpIdXI5RVcxeGNMVFozLU1jWmdfQzBkSXRQTVVSUFRZbFNTX1Z1d3NUeDB0d1VUdDc4TlBKQWpySi1ONmJjaVBDTFN1OVhYUGRmQUpWTk1lTnQta1JySnlkaUk3RkFuaHBtbzZhRDRGN0pIMG9BZU5JODQtenRUSTRSWFU?oc=5
-- **Source:** Box Office Mojo
-- **Published:** 2026-12-17T15:24:19+00:00
-
-## Supermarket shoppers can get 230 party food bites for £10 – here's how - Salisbury Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmdXc1FDcmFZeVk5RG0xSThWYl9xUHpCQURKVmZBRmRxU0VoZkFzaWE3QmdtaUhPSmx2LVRWaWdETzRKLVN1TERqZmNySk5CcW51aTZXLV9mbkVLYXp4U2hVa3lweUplME9sekpTREs5VmZxYXlKVlVjU2pqdzVKcElaVU4zY0I4SUZ3WmV5ZFVWbjVENUw4OFJKcGpxdEY5MkttSkNrVDg0S0p4TDZoTXFpTnIxWnc?oc=5
-- **Source:** Salisbury Journal
-- **Published:** 2026-12-17T15:10:04+00:00

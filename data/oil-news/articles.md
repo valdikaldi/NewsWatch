@@ -1,8 +1,146 @@
 # NewsWatch — Oil News
 
-_Last updated: 2026-12-18T21:39:40.963926+00:00 · 50 articles_
+_Last updated: 2026-12-19T01:02:42.012958+00:00 · 50 articles_
 
 ---
+
+## On-going attacks resurrect the risk premium in oil prices - Oil & Gas Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMWwyV0RjYXNaVVJpT2F3REs2T0NGM0FoQlhLLVR3Q3JpeExtX2piRVNDaTJTWk1ENGdJODdKY2ZxMUJZUE9VY1NaN2tnb0EyOGZKTXYtRmFxcWFGd2NGNWhDMmQ0V0dXTEtXTlZZNUduZjFZNXp2VkRCVVhBR1hndW54YmhxTmxRTFh6MVQ1QzlQdjUtY0xkLTU2TnQya3JIOUlxUU9uM19wU1F2V0ROczRTNlJxRU4yWkZXLU94Zm9CUDJ2VGpJRA?oc=5
+- **Source:** Oil & Gas Journal
+- **Published:** 2026-12-19T00:37:26+00:00
+
+## Winter fuels outlook favors natural gas users over oil and electricity consumers - hpenews.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi9gFBVV95cUxQREJ0bmNnMDZ2M0M2VkVBZ2FhR3o2U2lpYTQwVFN1UnRlTGdISjJLSUFLOC1Edko3ZmEwNlRQNTNuWDZrTzExS1BqZXJJQ2lBTm9pbjg1WlFFMTJEalg3dWhza25jYjY0V2dqQ0Q3d2VLY253b2VvTkNuTm1VbG9DWDFRbjRSYXMtenNycFdERF9tcXRrZE1qZ3dLYzR4S2IwTVZPZm5nWnJveFhOUXVJZmx4TFI1UHg0Umo5a19POVFEcC1SQUI1MnB1eU9CdjByeVc2UVRPU1k2LUNRMm1LZ1QxRXZMbnc3c3V1MVdxcW1pX3U1VVE?oc=5
+- **Source:** hpenews.com
+- **Published:** 2026-12-19T00:10:39+00:00
+
+## Major Russian Oil Refinery Ablaze After Reported Drone Strike - Kyiv Post
+
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WanVVWmxZdjFBTkc4T2o1LS1LRjhucW1GcUY0R1BMRjlZeXNyMGM5WFFaNlN2QVRlWTIyRTRDbnBnYmpYYlYzN1MyMA?oc=5
+- **Source:** Kyiv Post
+- **Published:** 2026-12-19T00:08:31+00:00
+
+## Coldiretti Brings Puglian Olive Oil to Northern Italy for Christmas - Olive Oil Times
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxQZU1Eb24wSWtZVEk5UWZBZDVaanhsUTV2aGlnYlhQWFpMcFd2ejNweWxLX3dSQTFYRVVjbDNoTGREVDB5LThNa0RQZmdkQlo0R05NVU5VcUN5bU5qcElYSlExUUh0TE83S2FIa2RYek5obk1KYmd5NUJ6VG02bl9wc3V0TTF4bWc0VENCU3ZGekJXd3A3LXRVR2owRlFrVUotTG5uY2RRckVJMVNoQVc0?oc=5
+- **Source:** Olive Oil Times
+- **Published:** 2026-12-19T00:06:40+00:00
+
+## White House keeps 20-year oil and gas drilling ban around Chaco Canyon - KOB 4
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxOejlHdnFuQ0xPZ090MmRITkg0ZUNtdnJ2a0txQXVhU0RRVkpEZXFWTWxYUVB3clZfY1kwdVNWeDN4a1pKbHlvcnNYblpWX3NWSDRZTVAta2pzWEhKNHhHM2VzNEthR3Vhejhvc0w4Mi0yTGhOVm53TzRIVUFpY01lRHl3ZllBNEJKWUpwblJoMGx2RHFUSWhIM01hbHF6eHQzU2JScA?oc=5
+- **Source:** KOB 4
+- **Published:** 2026-12-19T00:06:33+00:00
+
+## PA Oil & Gas Industrial Facilities: Permit Notices, Opportunities To Comment - December 19 - PA Environment Digest Blog
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlhGdjFYWDdvLTNzLURIak12cUhCQXZSYUNDZTJVNGhENHhFYkRrSzdEV1h0dDVQSmoyNE5yYWprYURqdkRsZ3JNaGxXWk5BdW1IR0NaeFhGTXRVZDl4NnYtVGVSaDdQNDB3UG51OFh3Wm8tNHh6VUtDLU04SjZzV3NQMWNDTEtEazJFTk53WlN4OHctV3IxTkZ1cHZNaDNxdXFVVzdB?oc=5
+- **Source:** PA Environment Digest Blog
+- **Published:** 2026-12-19T00:06:20+00:00
+
+## Hart Energy’s 26 Most Engaging Oil, Gas Stories of 2026 - Hart Energy
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPcDduTTRkbjhSU0RjaTNYQzVlX1Q3X1NtNXcwNHpPdWFBZVJjZmpGYi1aaFkwMlhsUTJJWUFBOGRXVmZaYk53ZFlURGdhdDNqVVVPN0RLc1gxeXh0emVBQVV0WGVFLUZTblloNzlmNWNPMmx5dlplNDVmMzYxTXJzUldQWTdkTkd1QU1UMENSQ3hkS2dFTmlnbXBiQnlKR0ZyWlIyYmREZldmNHZjTEJnb0E3RjFFZw?oc=5
+- **Source:** Hart Energy
+- **Published:** 2026-12-18T23:39:50+00:00
+
+## Trump administration maintains oil, gas leasing ban near New Mexico’s Chaco Canyon - SRN News
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHQzVUVvSGVzcEFIdDEyVTJ0UmpEQzFmVjdnWExIeWMzVEwwa1NKaWtCTGdyeVVaVFFZTGtPNjF5QmlwdVZzaTAwZk5GVUFiVTd2QVZxZU1jVEk0Mloxb3U0MlgyRzRjREY0NTU4WEZOMXd5MUdUeHhCeTRMc2JtUmoyWE5pcGJ3MWdlcHdmZnNSRWI4R3pXcUN0cWJ6VEMyOEJN?oc=5
+- **Source:** SRN News
+- **Published:** 2026-12-18T23:31:20+00:00
+
+## Trump won’t get rid of buffer that blocks new oil and gas drilling around historic Chaco park - The Press Democrat
+
+- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTFA1bHZZdlhZa2dldkJ4b29hTk5jSmJIWFM4TkJ3Y3hEMWdsQzlnbjV5ajU3bFNPRGRmUUZ4ZTU3SldNNzk4ajBRanI5dHhQVzA5WXczazJVRHllaWx1ZzkzV3FaMjFFSWdSWmkxalN5bTNsR2ExSEhr?oc=5
+- **Source:** The Press Democrat
+- **Published:** 2026-12-18T23:27:23+00:00
+
+## Trump won’t get rid of buffer that blocks new oil and gas drilling around historic Chaco park - Pioneer Press
+
+- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTFAwamZFdXB5VUMyaTgzUVgxaTZhai12NWJsUmVXa0lNZlQ4Q3g2cWx1TTVIWFZyUnY1MXVsSWxrdGU1ZVN4SFZhVnh2NDBHQVFBQW1yLTlVT3QyWm9IeFRWOTFQc0tITmpZcFFzYkI1dy1sbzA?oc=5
+- **Source:** Pioneer Press
+- **Published:** 2026-12-18T23:19:46+00:00
+
+## US Interior Department reverses plan to revoke Chaco Canyon oil and gas protections - Source New Mexico
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNc1Q1Q3FRdWNoZWdpNVd4SkdOZmhxYjRQYjRYOGlBakE0UlY2YXNpcllDYkpnTjNJdjM1NkZtOUwwMXVGYmJrOHRzMDdXTzY2WV9od0xaNWNWbGhOSkZBYl8zS25ONkZzOHlET2phZ2NVZFNqRm9tQ0FKTjItNV9MSHN3dURTUUxkb1pNMUI4Y3dvcTgwN0hBQThKN2ZRR0RoV1JrSkVKQzdwRlIzQ0t2eEdZRldSV1U?oc=5
+- **Source:** Source New Mexico
+- **Published:** 2026-12-18T23:15:06+00:00
+
+## 360 Energy Pulse: What mattered this week in energy - Oil & Gas 360
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczlIUy01ZEQzMW5YazdLb1VaZFFiUW5GamFMcGhZWjZ2bV9IVTBwa2VLUHhUMkdOSGtXb21zZ1psT2lhUFlWS3JBdmFWY3RHbUNuMy1CVzc2Y25uZGNzZy1rNkgxQnI5c0E4Z2lTU3pHUlI1U0pPVVdsMEZaZ1FicHRmZWZUVVBaUHVz?oc=5
+- **Source:** Oil & Gas 360
+- **Published:** 2026-12-18T22:45:43+00:00
+
+## Trump Administration Upholds 20‑Year Oil and Gas Ban Around Chaco Canyon - Forth.News
+
+- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YcXBvNGxtZmVmU3NOQk5QV2VjcDg0eGVpRi0wODdmR0dmWjJGMjJQcDNCTnJKOGpidWtyYzlCUUIxUUR1MnhBM25Ld3V4QW9aV3h2MDJ0QXdHcjYwZXZGTk93?oc=5
+- **Source:** Forth.News
+- **Published:** 2026-12-18T22:38:29+00:00
+
+## Exclusive: Heinrich secures deal with the White House to keep Chaco Canyon oil and gas ban in place - New Mexico Political Report
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxON2pBdUtCdXdKSUpxZC1QVFJqeEVDdWlQM01TQjMtNWJLeGxtLWhtMXphQWs5OVpmV3g1bW1Vc2dteUdNWGk2bEFtZDlUNEZBVkhrYUdPWGhrRmJfZ2FLcHFnS25zdlRmanF6emRacUlzX29oRmd0WXRfWkFqTUkzdGtzT0VpNXNUYy1XNGRIZE1ZWkVnVWNCc2hSNW5QZmN6bWstTW5SUXdvOUJubHRLMkpIWFUyajNsUnN1OFlFaEdSWU9BMW9TSFY5RWJwNEN3N0xFSGU5UQ?oc=5
+- **Source:** New Mexico Political Report
+- **Published:** 2026-12-18T22:31:39+00:00
+
+## Trump administration maintains oil, gas leasing ban near New Mexico's Chaco Canyon - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcDN6NkJxLWhxclNCc2hLZzFNT0R1d3JDazBmaFJpVmlHdW1aQUxVT3RZWGptN2ppM1Z2WWlOWlNTTEdPeEF1WWI2Y094ZFZ1WE55TGFtdkxITGRWMEtCd2xxM0hPbzBjR3RocDJMUGZnMHYycUo0T2QyZ0RfX3lha3owRWl6dFpBdFB4bG4tV0dtRUtVWTltbHVldzd5ZlpJalhiVmFOcDB2RnZnNHJlS1psZWYyOWpjemlCMjI1UGd4Ukl1a2tLVFFKemZaU1g0TDZmY0NIakttMzZNZkVlYmRCamx0Zw?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-18T22:30:23+00:00
+
+## Iraq Replaces SOMO Chief Amid Oil-Smuggling Crackdown: 6 outlets compared - NewsCord
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQMFg4YWVOWW9WSlBBV3RsczJ6VDl3ZmktYmJERTJjaWRTZk9HM1llcENMVXVtYVRYdnY1M1N0V1dIZkx5SDZIQ013QThiYXFqT1ZUOUl3ckdzaWcxLXY0R2QwdHpmNnJ0TzYyWUljQklPT3lHQXp4WFc2S2NvNVZQLUJPNXJPX2pfdmZRTnVwd0ZGRktqa2NHNndaTnF3dFFNQnpWSWVoZzdJN2FtTElQSHdITnA1aFZEekFBeFdhWXhUZXdXM3c?oc=5
+- **Source:** NewsCord
+- **Published:** 2026-12-18T22:25:26+00:00
+
+## Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks - Energy Connects
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUlMVHNZaU9XaGptS29WTEtsSnlfbnk0WlI1OThSZXh3ZGgzX3h6ajlrZ2lpZU9EQ0FzU0N4ZlROLWdNZUZKRW9SVGYtY0pDZmExd01YVVJxV254NkxuVkVPVXlTYVRwLTR2MzEyU3RObHBxdVNOQmJBYU0xaE9ReUdLZVQtTllDelM2U3RCM2c1dElZZXZYM1NIMGpyM2RSenhBMnFqRndkOG1ZVkN4UTE2QVR6Tmc?oc=5
+- **Source:** Energy Connects
+- **Published:** 2026-12-18T22:18:45+00:00
+
+## Oil Prices Get Headlines. Oilfield Services Get Spending. - VanEck
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxOemdDR1hpT0tqSW1Wd2g1enN5U1hoX0tBX0phZ3Q3Vm5pczdCRUM5ZlRYUjEySEpUTWo5bE1xdHRoZnB3bHViNDBvMlpVNGZ2bGVQbEpEWnhoR1hIaDdFSGpteTZYdXBGQkNOejg3SG8wM0l0d2NtRUswVE9zS25PWHM0bzV2dHV4em5xZVdZdHFScXBLQ2k2U3JzRThZQTNOaGlHa2VsYUdrM2VMc3c?oc=5
+- **Source:** VanEck
+- **Published:** 2026-12-18T22:09:00+00:00
+
+## Trump administration to maintain oil and gas leasing buffer around Chaco Canyon - KOAT
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZnNZTkVZd2pYdjZLQ0FrcnY0VlFuU1BLT1kzdjI0UUkxbk04QTZFd0dDV1pSUGtMZ3hvclRoRG9QUTVkMEJNQmJJRDV4OFdocVd6NzNHLUZybUdKbWFDdkdlN3NyNV9NeTJXRUVWbGdqeW9YNkltT1NqUlBXMmZteHhmRTREQkJYUWk5RC1QMG41MWpuamc3VG1EQVRsVHJESEI2YXNzUDVyeXNWQlRpdmJQdUwyMEZu?oc=5
+- **Source:** KOAT
+- **Published:** 2026-12-18T22:08:00+00:00
+
+## Crude Prices Slip as Middle East Oil Flows Remain Resilient - Nasdaq
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnBwM281cU5GT0ljSmZ4NzFSVXdMSGh3Q3dVWG1fTVkxQjRlRUwtNm93eGJXTFZFd0RiT3p2cGZ6aVhmeUhuNDE0dng4UkdIeXNVamhEYld5TE1Pam5JNHVhbWpIdXJxR0E5dTUzVEdBaGtZMjNtQlEzYV9tSmJldm9WczNNNW1JeTlxMGxHVmRhQQ?oc=5
+- **Source:** Nasdaq
+- **Published:** 2026-12-18T22:03:00+00:00
+
+## Not All Olive Oils Are Made the Same: Why This Olive Oil Brand Has More Health Benefits - TMJ4 News
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGdRM2gwR2puR25SODBwaHlUcFdNRXBqQTNZbFYxaVZQSWY3V0NxYU5OM2tVSC1PSkY2dFcwRUFDVTdBWEltWTUtdlNYa2p6UFViOHJkcGswdmxoaC1RY25FRmZxU0lYNHFIS0FyVldEQlF2WUZ0VWtPbjlycTJQNHBSTmVwWm04emJaVE5aemZRTTZXREJONzhHaHJOc3liQlo1TVpfMGExZWF2NHRmSFI4TWtJNEt5YklkSUpuWDJ1ZDZhZzJWWkFTOA?oc=5
+- **Source:** TMJ4 News
+- **Published:** 2026-12-18T22:02:01+00:00
+
+## Trump won’t get rid of buffer that blocks new oil and gas drilling around historic Chaco park - Idaho State Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMi_wFBVV95cUxOelVXUkJwOENMMTg0U2Q3SkdfMEN6SnpfN3hqdUMzUUFURE9jNUROWG1yeTlFdzBPdTBiWHJsX0VPd3VralQzYnQ2TVgtN1NyQ1pLbUhzcWJ5Vkt0eEVWa0xxVG84ZDNQdTk2OEo0UVlaa2tTOGhrQ0MyUzV3QXRaZTVmV2l2RnVheTFTbVZra190MXplMDNPYW51QmRDc29LUzN1d3ZTZ1p6QjZHeVZ1cWRzbHBPOEthdkFTRWF5WFFGZzZCME1Hbm1SRzUyRHY2emdUMGRRV2ZLWlQ4Sk5aMjhYbk9BczF3Mnd5ZTZhdUlSVzR6QUZlTkJzSFdFT0E?oc=5
+- **Source:** Idaho State Journal
+- **Published:** 2026-12-18T21:57:26+00:00
+
+## 2026 LJAC Oil Kings U17 AAA vs CBHA Bulls U17 - FloHockey
+
+- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhaElaZXhWZmVTdHJFSk9BVk9pU3IwU3NtX2g1MmphWlI4NE44QmhkNkZ6dHEyNXpFSGdYRFpCZXVnSmtfQkpyVHF2bEVtYnJmUDVrVlB3bng?oc=5
+- **Source:** FloHockey
+- **Published:** 2026-12-18T21:56:39+00:00
 
 ## Number of Oil-Covered Birds Found Along California Coast Climbs to Nearly 500 as Rescue Efforts Continue - People.com
 
@@ -165,141 +303,3 @@ _Last updated: 2026-12-18T21:39:40.963926+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE82bjBqNFNkY1JaMjlETWpDaEkxOEdfWnhhREhieVZMT2JmZ1ZHN1FpYmlBbU9oMElKU0FBMWZvdlJJWE84QzFLdXQ5RkFFOGpJQmFlUFhobnJndUE?oc=5
 - **Source:** Fox Business
 - **Published:** 2026-12-18T19:34:21+00:00
-
-## Oil Targeted in the Houthi Ports of Salif and Ras Isa - The Maritime Executive
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVB0SmFqMnRMT3FCTjU3X094Vzhja2IyQXpxSmdvbTI3cDVnYXJBZDFIVlNIYXllNGEtaEgweDZXT2FaTzNVVXN5a3ExREFFVi1Sd0FZM3pCcjc4NEhOM095WnlaaW9zUUg5aGxnT0ZSS1R3c1JGYm5NSEd3LWtGdU43UWw3RG15N3p2X01iSENpcFktLURv?oc=5
-- **Source:** The Maritime Executive
-- **Published:** 2026-12-18T19:25:06+00:00
-
-## Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Tests New Highs As Iran Attacks Tankers - FXEmpire
-
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkNhYUJVSFFjVHhKSEc4VjAxaFdYVEZDaE9LUFE2OVBVLXR4Smt2TlZVM0JNT1p0VmN6SE9nME4tQXA3cXNoNW14X29QVDRnby1GelF1TmZkQ1NNZUJiZEZSR2NYdmM3Z1VOcl9kRGVXenROVGwyRVFBTnp3U2g1TW1oS2Flbl84RmpCMERqZW5zR2xSYkxfdDFaZlZmbWxwX05iWkNfc0FiaUd4dXd4QjZkb2U5NmJQZEptNFBBUzBrS280eU15STFfZEk2OHM?oc=5
-- **Source:** FXEmpire
-- **Published:** 2026-12-18T19:14:22+00:00
-
-## Gran Tierra completes $1.33 billion South American asset divestiture - Oil & Gas 360
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQd2x6ZldsQTNxLWVaUkdwVEVsM2huZVR1N2c0ajFibXA4ek5tbkZhVXotS2tGZ2E2dDFQU202bGFLaE41MVdLdEswbFRJemRVQzlEUkR6NVBISk5tTEozRUpHX2VUNmd0TGl0TDNXMC0yenMwQWUtLXdqalNIb2FTczFEMGhqSnJ1anRrd2tyUC1JQWNKT1ZaWHl6a28yZw?oc=5
-- **Source:** Oil & Gas 360
-- **Published:** 2026-12-18T19:10:29+00:00
-
-## Russian national sentenced for cyber-attacks on oil, gas infrastructure - North Penn Now
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEF4U2dwc2g4OWVrVm1TQ3FuUFlSckFWcHgtMlE3dzJ1aC1RVWRIMGZCS21fVm9uZTFBcVkyWl9SZUFJWHd2WWpyX0ZXUGVFTEhwWTlFa2RhZ21peUlDaHViY1dtUVFValdjeTJJT3NQaS1iX01halF3UWxocDNlZmJlMUpwUVdabm1wMG9iZXVoWEhVYWlsNzFjMmxMei00WHlZaS1FaDYtYkd6dmFv?oc=5
-- **Source:** North Penn Now
-- **Published:** 2026-12-18T19:01:00+00:00
-
-## U.S. Oil Drilling Continues to Increase - Crude Oil Prices Today | OilPrice.com
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkd6aE9WX3FpOEREZV96WWx6V1FMYVoyVGdXLXkzOXVrZllWMHIybUdnSTVlQU5yM2kzWmxvd0dfNzdlcXVSVjZEQ0l3bkRlNk5VZzJOZjVvaHotUFl0d1FaYlVGVzh1WkpvRkxrd3k5V1BMaVFsR2hUTEpRQWFwSjk0V1p4MnPSAYwBQVVfeXFMUFd5bW12NGhSbi04Z1FSd2dYLTJYSGRkV3hsZVE3LWpGV29EOFgySjI4RzlEQ0Q4a3ZaZHBFV0FaZGZmaVpjclRTS2dUb3hQNENtdG1HSkpkUFNoOFFyLTFrSzB3blNrbklFM2F6TUZoOXNLWmtmTU4wWjNfZ2cxc0FvakNrUG5mcGRRZUg?oc=5
-- **Source:** Crude Oil Prices Today | OilPrice.com
-- **Published:** 2026-12-18T19:00:00+00:00
-
-## Malawian entrepreneur powers cooking stoves with old engine oil - DW.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVRpNmtQVmFEM0hFQmFqakJnMUFRUzFMR1hJVDFMd3ZZMDlLZ3JQbjlRSURjZFl4QnJRbHBSMWFHbE03M0tsdXhhUnotOVpYY25rRm5vcndHc2NaRU4zQjJWQlNrRXpXUWVMV3MtbGZ0M3FiOEF6YlowLXFHVmlPY0tlSmtLcDc2SG1IRm56THU3Y2ppRFdETk1qZE5aRENBamc?oc=5
-- **Source:** DW.com
-- **Published:** 2026-12-18T18:56:15+00:00
-
-## U.S. rig count increased by 4, is at 612 - Oil & Gas 360
-
-- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE1HODEwcnVJMTFpRW90eEF0aWFaVHJONGpva0IyLVk3eEl5eVhiVndXdm1lNUE1akt1T01NWHNsbnlzRFhIVEFPS1p6dktmQVhxN0FtY1ZzNDNKTzJyc3J0MGRPcTFRX1NBSnc?oc=5
-- **Source:** Oil & Gas 360
-- **Published:** 2026-12-18T18:40:39+00:00
-
-## Mills welcomes McPheeters as interim police chief - Oil City News
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNVEFxaUd0UGZFMWExZmtMNHcwWGVXeU04SjV2a0ZKT0lVTDBYZE9WcGxKY1FKWGlKdGFlbEQ4QWJPbUZyT3F3X0ZxeFRTQ1QzdXVnZHV4ZWNKTHFWdGVtWk9CejI2Q3ZIaXVMRDV4NkRqQUdSWGVTVlZROE54UVl4eHhEMmRxYWJyQk9Uc1dZZWJtR3JyOHNz?oc=5
-- **Source:** Oil City News
-- **Published:** 2026-12-18T18:39:11+00:00
-
-## The Austin Butler Body Oil Department Is No Longer Hiring - Jezebel
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE44MTV3TDNfeHlnQ2plYmZDRzZnb0pkeTh4R09Ha2dERHg4b3VNUFFmeEZYbzFTTEF5TTR1UFFIUzdaMVkzaFdaUWF1ejFyc1FwcDVFdmluZ25HYU01R0ZZamJmSTQxUXp2OGdwRw?oc=5
-- **Source:** Jezebel
-- **Published:** 2026-12-18T18:29:04+00:00
-
-## Hundreds of oily birds rescued along California coast linked to 1953 shipwreck - Sacramento Bee
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZlBDV2Z2UmpSdnItUS1BVnRDUk8wekg0Y0pLLTgzUGROd0l4SHBCWEM0b2pESEdCYUhUenQwbUlXOGFqQmpvVjBxSTc0ZWJBOEpRRlNkdFNhbDFSTUFPSDFLNVJrNUplVkdVMtIBbEFVX3lxTFA2UGtBTjMxWXlNY3pSZklGSVlrR2wyYzFjTXlPcUZjWTJ4WHgwM3dvb1JYSmI0WDRRYVZrcTMyYzNmYlV4NTczX0MtdWJWSUYzZW9wWjgtaHo4OEZicVV1SmVqUGp5WmZvSWJ1aw?oc=5
-- **Source:** Sacramento Bee
-- **Published:** 2026-12-18T18:22:35+00:00
-
-## Organic chloride contamination keeps 2%–5% of North Dakota oil production offline - Oil & Gas 360
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNTE9fNVNyMnhrcFpBV0dRRjB1cmlSUDQzWV94Ul95MjR3UmpGVVZIdjNnZWI5TG1mMUNxMTNCVW81V21YUG5DWlE3bC11OWhwc196a3lSTklDV1EzWkJHTDVhUk5MVUF0V2JDVUZjQzgxUndrTVl2cVZUV3JaTmJ5d1gxaU5GN01KTGtoVkIxM0tKaWxldnZuUFVXTktFTFZkeVJ4WXkyMktpbFdRYWc?oc=5
-- **Source:** Oil & Gas 360
-- **Published:** 2026-12-18T18:20:19+00:00
-
-## US Baker Hughes Oil Rig Count (Dec/18) 476 vs. Exp. 471 (Prev. 472) - Newsquawk
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQSU1KNC02Rk44MHBVZUp4TzdmelU3dG9fc2tFZzl5OERjSVdsYk8xcUtfY29neG1sT3dYRVhpNnd1Wlo4NzZQazhsS1VNT2wyd1ZuSjkzZXRYY3FHVlhidXR5ZUhNN29HX1kzcHJ0SzIxY1o0M3RMOWZzVFUxWnJpNzRJdGpidlZhSU1uQVpoblNXWXM5TnBXTzlFSQ?oc=5
-- **Source:** Newsquawk
-- **Published:** 2026-12-18T18:20:00+00:00
-
-## Middle East Supply Concerns Underpin Crude Oil Prices - Nasdaq
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPbXBpbUxmM2d0NkhWdnZQR3NxUFlibEhzbU50TjV5NGFFWE84Vm5SQ19ZQndNcjd0dEl6Uk5kM3haeTdwN2lRT1BRQkRmZ0J3QXlGSGRpMVBFaUEyVlN2TmRUeGtZT2hVVTNpdGE2U3RBRGJWLWcwU3N6ME14djF3SEczRWxaRGZGU2ZXaFZR?oc=5
-- **Source:** Nasdaq
-- **Published:** 2026-12-18T18:11:00+00:00
-
-## Oil prices rebound as Middle East tensions challenge supply outlook - Oil & Gas 360
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQTURva29ENjBKaFpONVhYVXlteFpFNlRSVUN3YVhPRnRPVmU5Q040T3dhSGEzcVNaY0N0VVlmSEpjUDZLUndmZ29tRTIyZTJORnJxODlvZWY3RGZiUENOM2FIUHhncWZCQndMSWpQWmlrTmViZFh3S3BLWDlGSnI3ZVpJcDZWMnM2TnVLVW5HLWZ2cnFJaGJLbVBnemdjUQ?oc=5
-- **Source:** Oil & Gas 360
-- **Published:** 2026-12-18T18:00:45+00:00
-
-## heating oil - WQOW
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWw5WU85dF9GUEZqZTE1Ni1sN09rX0toRnBLYlNMQkxTcTB6U2k4dWhBY0xoclV4MHJZaHNwZFNLMGdnRDFxanFlSVZIR250bGdjc2Z4M2ZIWmVqU2dOak1OQi01Y3h6RW8tMlA1bFR5NDhwR0ZsMUw2WldjOF9wUzZfZzB4WXc?oc=5
-- **Source:** WQOW
-- **Published:** 2026-12-18T17:58:56+00:00
-
-## Here’s a List of Gulf Energy Infrastructure Damaged in Iran War - EnergyNow.com
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxONmpSQUpsbFBZdHJBVzE5RksxTlV3a01Mb0c1bHktX0RSeXhLR3c1bC1JZ3FBUUtWcEYzbkNWZEV1SXQ1QUl2LW1oR0VMa2lvQ0dycm1QMHRWQmpRUjNDOTlqZ2xoU2xkOWZab25sb1R6UW56QWJqb0h0NjRaX3RiOFpCQTc5UzQtRjlMWFBFWG9QazFHQnpHTg?oc=5
-- **Source:** EnergyNow.com
-- **Published:** 2026-12-18T17:49:26+00:00
-
-## Heating oil in Maine drops under $5 - WABI
-
-- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE5zeG9RYWZZSU5yOENrMHJhQ25pNnoycTJqQWhZWWh6U05hOVVzYU1vZmZtVkl3WVFiZ0swV1dpSGNMeUp6a20xLUJicXR0YUNhcjdiSm10ZXl0dXFvNGhsRFA2M1N4MGVQenU1c0pYODRUSzhUNlpoag?oc=5
-- **Source:** WABI
-- **Published:** 2026-12-18T17:49:00+00:00
-
-## Heating oil in Maine drops under $5 - KSLA
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTFBaVmJ4Z1NsYUxtTGF2d2NIaUtDdzRwZGpXZ2RrVTBhb0hqNEpOcGZfSnE1Ynp6bXFaQnhYTy16aHhSUUlvUHQ4bUVVdXNhT2ZkenJYdUtrZk8yejgzMFIzT1I5Y1pkSnIycmFjTTJ2SmItMml2ZExRdjNn?oc=5
-- **Source:** KSLA
-- **Published:** 2026-12-18T17:49:00+00:00
-
-## Heating oil in Maine drops under $5 - AZ Family
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYmI1aFVaTS1Ld0xHVmtzZmlMNXNwalVlSkVZYUl2dDhMdHNJalBtclZHcUVabzVRSVJIXzY3RF9uVEgwLS1QUFZEbTNsSG1PbFdSaUg3TjlTOF9tZEdPa0tXN1dObTBrcGUwVGwyVnJUN19sd2J1a1Zvc0xFa00?oc=5
-- **Source:** AZ Family
-- **Published:** 2026-12-18T17:49:00+00:00
-
-## Heating oil in Maine drops under $5 - WOWT
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTFBxOTNLTmZjek1Fbk4wbVdvMkVKVkUxT3RmZjV6N1pGTmtZVlJmM3RwUlJnMThWSmJTektkeGxwTG1OU25VX0YtTlNRSjdZTExVUFRjbjZsUkdOSmlURzc1d3FMc2QyNFQ0U2dNT0t5TU1OYXlzN2t5eEFB?oc=5
-- **Source:** WOWT
-- **Published:** 2026-12-18T17:49:00+00:00
-
-## Heating oil in Maine drops under $5 - fox8live.com
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE1zQnNGVC1RQWZ4VlItWlRDR0RXbVA4N05VbmV2eFJrWkNJdk1qdEwzbE5IdjBKUUx3YTEzZWNGdGlGbkkwaVZ2bUJ6aWdPbHhnd3oxblBINU1wMXExZ1JMUTFtMFlzY3JfZkxpeFp5S2U2Vnpvd3RKMHRrdG1TY2c?oc=5
-- **Source:** fox8live.com
-- **Published:** 2026-12-18T17:49:00+00:00
-
-## Heating oil in Maine drops under $5 - WTVG
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE4yQ2ZTVmtFODA4ZW5tRFc4ZnNMSXloRTRqenR0Q1lMcGdKRDRpekxkMEU5WHpDWEROZTBGUDB5eElzZk54aGpJUFNXWTNodWlTMlpuTDZwRjJtajZLYkxiUldkRFpmeGFIc2Z0VEVHYkJpd084d0dibzBVMA?oc=5
-- **Source:** WTVG
-- **Published:** 2026-12-18T17:49:00+00:00
-
-## Heating oil in Maine drops under $5 - fox10tv.com
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE84Y3BJdzJGVjM5WU40OE5DTGhEN2hVNGZRNFoxSjM3dGhGN3A0RWdCeHZkeW5JNVFxY214Z3dtZ3llQUhSd3FvR05qdFJWdVo3SWp4dmFlQ3oyeWs1d0Y4ZTl0dXpVOThSZ3hYUDZYNlFxUDM0U2lpZ0t5X1c1QQ?oc=5
-- **Source:** fox10tv.com
-- **Published:** 2026-12-18T17:49:00+00:00

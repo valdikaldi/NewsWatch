@@ -1,8 +1,38 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-18T21:39:39.167654+00:00 · 50 articles_
+_Last updated: 2026-12-19T01:02:41.515108+00:00 · 50 articles_
 
 ---
+
+## US Energy Secretary Chris Wright visits ORNL for supercomputer celebration - WBIR
+
+- **URL:** https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU2cxYUNVWUc5WU4zSVZiQWJIQnNIUS1fWHVNd1JROU9GQTUwZjJsT2tKRUxzVThXa3VubVFrVF9SWmlFRGhXMjcwTnd3S3g1bFJvOGJCNE11eU9tZDhybnI0anJXTHlpN0xTbmlLLXZITVVldnRfenBhUnBqWm00YUwybGJRRDFpeU9iSHJ5N0NHcEtQQ3NPLXR4STBCdVE1VVZaSS1pVWNwRzlIRnZHcV9tNW9OZGNCYlhRSzNfTUNXRGNfaG1mRkJuTC1GSU54ZjNHWjZ1dEhpWG84bFczVXhPNVRneWc?oc=5
+- **Source:** WBIR
+- **Published:** 2026-12-18T23:49:00+00:00
+
+## Sec. Wright: We’ll Use Lux Supercomputer to Help Harness Fusion Energy for the First Time Ever - Howl.link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GZjdMQ3NyY2FyMWVjWEFTYjc1aUE2S3AwX1poWS03VGtGLVRpcHFYX1FsUkxjVmpUTHFj?oc=5
+- **Source:** Howl.link
+- **Published:** 2026-12-18T23:22:21+00:00
+
+## New fusion breakthrough could deliver 1,000 times its input energy - New Atlas
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVpVeFU2MU4yTENuOFR0ZGh3dHBtRndBNTFhYXdsQjZLSklpbnROY21DNjJRQkQ2bEF4MUd0Q2RzZnBxZ254Z3Y0bWpQc2hTdHlEQmRVd0huWWRibF9QT2gwaWFtQm9rd2pCZlpkaEs1T3lIbzZmY3hVbExsUHEya1RZNA?oc=5
+- **Source:** New Atlas
+- **Published:** 2026-12-18T23:13:57+00:00
+
+## WWII Veteran Who Drove Bergen County Students On School Bus Has Died - Patch
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxQRE5lbDh3Uk5CTjlvWlMtbFRZLUR5WG5ieTQ0NWtYazJaVVJGcE95R2NYMC1yTkJVRUdzSTN5ZVFjNHpzM2JxaWR2TDNvZTVSTWFGaWsxcWYzOERyMWI5TzJhX0VXX21UY2F6bnZwNktfNnBxVDNhVlZXUEI5OVlHT0JNWDhqWHR5QUFiU0ZxSEVNb1NvV2tDRng1UC1fRWx6bnNzN2Z6c9IBvAFBVV95cUxPWXJJcGZGSE9JZ1dvWFhfVkVWTmo2QkhYeWQzczA4dnZueEs1d0pVQ1dnQmpDa3JoWTZNdTI4bEVRTGdIUUhpWi1yTFRqdnVRSGFhU1Rselh5QzVlcmZrQnJpWVFIWlNsM2d0TloweTJ3VTRlT3g3VUlPTG1yVVp0OHZNWGdFVkpXMXhKdF8xc0doOXR4UmxMVC1zcWIyTUFRMFhqYV9RNlFjQVpDMlM3cGZVN2FfWVNrcHNLYg?oc=5
+- **Source:** Patch
+- **Published:** 2026-12-18T23:11:42+00:00
+
+## Inertia Enterprises aims to complete fusion laser demonstrator by 2029 - Pleasanton Weekly
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQdDZ5WGphaG1GZUExdTRXU2s0UkdQbTB4Y2g4UUpocmREdFpad1Y0V1E4YmROZ2RaV1BDZU5aWXBqc2g3YnVsN0lfYUZzWWRXMXdUSWFNSE5Qa3ZFVXhON3Mxa3kzM3VvM1M1TWs5U3VKM1lIY2dmMzhic18wQ0Rrb3R1eUl5dUJ3Ui10QloxS3FzMm5hRTJLd3VnVEFOeVAyMTB6cG83bTVOakhNb0UxZVZDcnYwSmVaQVZuSDNhMnlGcWI0?oc=5
+- **Source:** Pleasanton Weekly
+- **Published:** 2026-12-18T21:50:44+00:00
 
 ## Trump Media Names New Legal Chief After Nuclear Fusion Merger - Bloomberg Law News
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-18T21:39:39.167654+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5
 - **Source:** Live Science
 - **Published:** 2026-12-17T17:07:04+00:00
-
-## Colorado utility studies a 400 MW laser fusion plant at its coal site - MLQ.ai
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOTDFxcE1rSmMyYS1rSnBqZ2o0OUlmempvMUZiRjBKX2xVXzZmRlJ1ZUdITEQtc0VvZlZ2SnBCMXVaQjNvajdMM0F5X2l2QjFXLXh5NkhmNWcyTXJoZlRtaTMzcm9rWnJPRlRSdXZRUGplOGRsT3RSSFNSYTJZellUSl95VUlXeHc2QjBRbUt1UWVUV2Vk?oc=5
-- **Source:** MLQ.ai
-- **Published:** 2026-12-17T16:54:27+00:00
-
-## Trump Media Takes Control of Nuclear Fusion Company TAE Technologies - gadget.qoo10.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNdG9rdzZjU1NwNEl6ZFdTZDlfMHlqX2o1Q0ZQR29tM3FTdnVjeHM2amtIQkNIOXpUZGRkZExNX21oTHVreS1TVjczTi0zNFBWT0dhemlrZkpEcVRfbThjM2NTek8yblJwdGEtenU2SUJNamJudnZFSi1LcThRWkxPUlVIU2Q?oc=5
-- **Source:** gadget.qoo10.co.id
-- **Published:** 2026-12-17T16:27:34+00:00
-
-## Trump Media Acquires Nuclear Fusion Company Co Founded by Harry Hamlin - BeritaJejaring.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTFBnZHN4S1RGeEc5bER2elNrdkZQN3UxU2tvN3lCbjRPMUJzZ0VOWXVBdDFXVGp4aDZXak9scFpXdW5FYVRPcC1TSTVSQ2V5d1E1TGRTWC1iNkFmRGc5X1o2enJvNndBNnRtRllJSFlBSHRiR1JrVC16OGJpbm0?oc=5
-- **Source:** BeritaJejaring.co.id
-- **Published:** 2026-12-17T16:26:21+00:00
-
-## Trump Media Acquires Nuclear Fusion Company TAE Technologies - cwibc.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE01ZFRnM1d4amlxcWRLM0RJSFFTOVpsTy0xX0xRbk15N2o2TTMwOVpPdGtFZDdaQXB0eFZDTGE0cWp3RS1aVFFiakFYRUlmbEVrQXBrLXdhWGdJTjVMZjRrUFBqbzFmYy1GREJFdlV2UUw?oc=5
-- **Source:** cwibc.co.id
-- **Published:** 2026-12-17T16:26:18+00:00
-
-## Two UW-Madison Spinoffs Help Fuel Wisconsin’s Fusion Ambitions - Urban Milwaukee
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQbHhZSFMzSzA5S0EyNUdHSWZmZVhRcl9Ydl9WaWdYQ29wNTEwOUt3YUsyZXBwRzlfaERacm9SQXI5aEQwd1dQSFZpaklVYjJDaFhiOXJyOWROWC1yOEEwdFJhVGNjaGxVbDhWTkRETk5MYVk2akpZTnZ1YjR4SEVhNHdjN3ZzSlg0UEp5WkQzdTBCR2FKMmNrWXhkRFpXVUt6ZFE?oc=5
-- **Source:** Urban Milwaukee
-- **Published:** 2026-12-17T16:12:00+00:00
