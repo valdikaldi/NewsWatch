@@ -1,8 +1,44 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-20T15:36:33.935654+00:00 · 50 articles_
+_Last updated: 2026-12-20T19:49:49.638358+00:00 · 50 articles_
 
 ---
+
+## Flatey’s Island Church Marks a Century - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNMzRXSTVFZnpzd0ZMWXEwN1dJd2dSQmlzRmhrSXhHSkp4YmxMbDdHbDZOTi14cEhTRlk1cWJNanlsNnVIUVVrS3hrVnZnWDdDLW1RckkzWGMyNWpQZ3FsU1RCZDdPQmFWb2ktaG02Tm04aWIwamFLaFFjUEhnLXFwTXloX3M?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-20T19:00:17+00:00
+
+## Only One in Five Icelanders Report Preparing for an Emergency - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUhRRnpRVGdET0M2aUdsRXFFVC0yai00OXZaTTVwZ2JCQkF6Q0xZdGVWOVpic1psQ0pGZXJsalo2U0RvYnJMWU5Vb3d2MExsQ0JyVG55MnVqZlYzX1Q4MURCbXZ3MVV3SWFJWFZpeU1XemVsWHF6SlRsSkdYOGZhc3NRejNUNjgxZVh1dl9ncTM?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-20T18:00:40+00:00
+
+## Polar Bears on the Move in Iceland: Cub Shot - blue News
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPRlo5WWY2c3ZtREFjV0dnVzI1ZFVOTmczUHNrOVBPRng5dkJ2WVRtNm5GLXJCNVZQUFk1Nnoyd1prVnRnWndONUNXQ04zQU5oQWdrN2FSd3ZaZGZ4a1U5Y25qRmpqMlBNVGoyYWRISXNzQzZ5S1JvNG5GdG5LWVpNMDk2WDZuTmVMS21WNmhnSDlyNjh0?oc=5
+- **Source:** blue News
+- **Published:** 2026-12-20T17:34:47+00:00
+
+## Search for polar bear continues after cub was shot - mbl.is
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYXJ2ZWFZRnVoa0cxcm9PaWhOdFRSZUdpRFRHZUhsWHhJTWduRWlBemE1QndRX29tMnRaTW5FRHVHX3dJNlBRdm1DRlhEYTQtVDJGYkk3M01qVy1POXlPam4zOFR0VHNLd3NQZUl6Y0dZbExyQnZ4VWFQdXU3dVY0clVKTmUyQ3l5RUtNZ3llUGlCYkt1c1FxLWs5NWl6VWVaaldYXzFLNmxNX0U?oc=5
+- **Source:** mbl.is
+- **Published:** 2026-12-20T17:08:00+00:00
+
+## 66 Hours in Iceland with HOKA and 66° North - Office Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE9SSFpaa19pN3dhODZKeTFob2lJR2hGUUpfZjlMcUw5V0hvRFZSUEpHZkcyTk51WXdvYXZIRkFFa0RYd0plUUVwYTFWZWp1NndKUHRGMGNaalExQmotYkRfWlRaMEVuRVNaeDJlZ2NydFlsOHhJRGp1ZERWRGR2T2c?oc=5
+- **Source:** Office Magazine
+- **Published:** 2026-12-20T16:28:18+00:00
+
+## Adult Polar Bear Remains Missing After Cub Is Killed on Skagi - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQak5XdDJIMllvakRLMVhuRjhKU3hjNmFNMEl0bGdaY1ctSVR0STVnRVhjb2NnYUw3cjJjUm9YeFhlb2dSOGd4ZzA3Qm5FN1FBMVV6dGc5NXdlbjZmemJzZUp6REZEZnBQa1BVeWEyM3BvOFB2VVYzdXpWdlpKVVFxVXpJYUItbnZ3TTBLOVcxd1RpUGlkYXo1SHgwYVdTZw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-20T15:46:04+00:00
 
 ## Niedźwiedzie polarne na północy Islandii - RÚV.is
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-20T15:36:33.935654+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxObS13RUZwRW5GTGMwczFoMjFneTRBM0pBQVJZbFR6NTY3bDZKaXB5SzZwa21hYjVLRUtLb2RrSHVwTlRmdlJFalF1WG5pbnJ5dnk5RllZZzJxVGJlRUEyU0xveGJaZkFZR1haSE5aNFVWSFNfbUt0d2RxQWF4bl9EZmgtWGdSc3IyaV9CSTZBSjdjM2ZrdExuQzV1UXptRnpCZ0YteG5zYXNDYWxZZ3dtb1c0eGZBTmY1Y1djNtIBwgFBVV95cUxPeHVJMDRERjZ3b1JDRFdhVUoxU2xGVW1SSjFhRjQ5WmNjUDlaZnpNYlBkYllabmVQM1pEZEhpMmNTTGJvSW9CeGk0bDFSN242S2xyVi11bzgteTdTV1I0SW41N2NCX3ZFTHI1RXJqdHAxSlBncjRiSTNLTEF1QjItcmZZcE1vSmZ2eWEwRFFTbExpbzBEQjNOSzhKZnpob254NXhoZ2FFSE9td1lBVENtdE1DR0wyVHFJRG5rSUMzajBmZw?oc=5
 - **Source:** NST Online
 - **Published:** 2026-12-19T13:06:54+00:00
-
-## Iceland Ranks Fifth in European Living Standards Study - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNVW11eXNvQ3MxX0t6WUJDQ0JOMEZHN2hWNWlnNDcxdV9TYU5YTHR6dW91R3ZnaUEzUndueUhQRDlCUEpXXzltOVVQZmczZk5ZTXpJTDVMOFM5Zk1qQU1GNTBBMEtwSUpsOUJsVzUxNWdwWUx2U24xWlRDY2NNUEp6T09yQTFlXzlZbFNoWQ?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-19T13:00:17+00:00
-
-## Air France flight diverted to Iceland after cargo hold alarm - Operativ Məlumat Mərkəzi
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxPalRWTUtfeXNWYTRiVUJxTklYalpNT3pnN3p4cGRiVzhDT3NUMWF2cHhXWVBiczdCRGxKQURBM2tsck9XMDRRcm5TclhqM0FkWjI0MExQYVB0RnY4VTlmNVlyY0ZHbHNtVl9mQ0ZtYXRXNHRFTnFnTnBRenowR3FiUC10MlhTcUpzWlBINFRjYXZmRURseXRYMUZXSHg?oc=5
-- **Source:** Operativ Məlumat Mərkəzi
-- **Published:** 2026-12-19T12:05:15+00:00
-
-## Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm - Anadolu Ajansı
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm1lTmhIcEYwYS1nUFBLbU5pcDhIc3licXp3VW56eDNHS3dJeG5hRUJBU3FHWFVEc3VobVVRQWpPSG5PV3dtS0J1eXltSDhHZEFhREJ2UFhWVHNfSk9kc3ZFcjcxbHhONVlna1gtb0h6VWxNd0Ytc0REOXM2VDdMN1VXZzdjWkN2Wm1PQXlIVDRLR3lfNEZhTHRMNkNxN1pnLUhhWjUtbE1BcldUYV9zSEVITmJEUWs?oc=5
-- **Source:** Anadolu Ajansı
-- **Published:** 2026-12-19T12:02:17+00:00
-
-## Air France Flight Diverts to Iceland: 309 Passengers Safe - Travel Tourister
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ25iZ3J3Mlc5R1RBSkJkaUF5VjVjRmd5ajRNYUFhbHhYUkowSWhNdGxJZDJvck5fWTVWcUJBbVZhMG8xeUc0VURjUE1rUmw5TENsOHZRNXZkMmFZTWtBMHpmelFTRjdQMnB5Wnl1RmFUanFQLVZTLWtZQ2t3cGo3MnlKa1Zha1BPNlpIZXlRNUx6ZW1JZ1JiMHRNSWR4RGh0Z3Y4Y3dmN05pZw?oc=5
-- **Source:** Travel Tourister
-- **Published:** 2026-12-19T11:41:07+00:00
-
-## Danish-Icelandic coaching duo Jeppe and Tinna Ludvigsen to guide Indian shuttlers ahead of LA 2028 - IANS LIVE
-
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxQMmZReUpkdXZ5Z0l6SjNycV9sQ0poU2lBR0xoQ1dwbHZXeHpob0EtaUNOaVF0cElDYXNlaUtXMjM1QWhVVkFmOFpKV0Q2d2FHZ2p0SWo4SlZSOW1tdDNoa3lGbWZ3Qzc1NXhMaF9ISkFEM3JLYVZtQTVLN3FINndWS19lTW9nc3Vndmg0ckZTb2xUbEpwenY2NUxKX2JSMFVvWGtyZVNHYUV1NkRjVkw4TUMzZWVsSHVlMG51SVVCMXB4cm84N1RDWTUzeF9iZWM?oc=5
-- **Source:** IANS LIVE
-- **Published:** 2026-12-19T10:38:00+00:00
-
-## Supermarket shoppers can get 230 party food bites for £10 – here's how - The Argus
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2RiRVNsRnRpVEkxQmhxTm5VcEtkbHNkMVBhUWY1RmVIODRuR19FSzlJWDdEQUc1a1NkZWpSazJhOFRaZ29mVkNzYW55czBGM2tJMkxFamdBSXF3WjRVS0lOUjlpWkd6ek9YNXlKWThOR2tZVDlQVVBZQTF6VjIwam9KZDc2bmtyRklscUc4YUdKV3d6?oc=5
-- **Source:** The Argus
-- **Published:** 2026-12-19T09:59:15+00:00
