@@ -1,8 +1,44 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-20T19:49:48.727207+00:00 · 50 articles_
+_Last updated: 2026-12-20T23:07:39.198981+00:00 · 50 articles_
 
 ---
+
+## N.C. Supreme Court Lets State’s TikTok Lawsuit Proceed - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxOQWl6ZlUxMjZUVXpWc01HajlWQXUwbmlQbDZTeHFjeDE4b1JHVWFLN01iWlkxX3hfd1JXUGtWY3JJTk1JcnZ5cjlENG1yN0pqNTVVWm1VbWQxalJ2cXA4TzlyczBVOTBoTDdPeGo2TFV2VTNjUXNZT2ZvVFk5ZVBOdVBFNXJZSDZxTG9vQmdJbzE2MWZicE1palViTHVqNmhsbzFN?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-20T22:51:14+00:00
+
+## CPSC Warns Consumers to Stop Using Tristar 6-Quart Power Quick Pot Pressure Cookers Over Burn Risk - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWVrbFBaem1sZjY4UXROMlEteExpM3M2dHl2R3lpaEVra0w4bmV2SWFncUJINWJOTWIzc0NRdG9WanVzNjJMaHdubHFkbndIck5tMUVLcWN4ZjVPenZoSW1XN0FJdHhCWmhDOUF4MVdWaW9OUEkwQUhMeDI0YlAxT29ZSnRSZmZHWGpLT1FjSWFPQQ?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-20T22:51:14+00:00
+
+## New Settlements Dec. 20: Anthology, Koalafi and More - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFBIVGR4MGs3NVBSbVpYT0Q5d3BIZXpYbkN2aTM2SHd5WjVsZXpodmNXOG5hSVY0emJBZmxhX1czS2VBM3FxWll1NGdZVkZjUjJXWWJ4VVd5Uk91SkdzdlRHWV9KR2F5LWVCZThHME44a0RJRFlKbmllNkNtRG1hN2lURFhWb3dxcTFQTFI2RWNXa21VVDhPZi1QbDdybkJSLXBvbEdERkRrZy1Uam1FQ0J3?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-20T22:30:00+00:00
+
+## Apple loses bid to delay Illinois faceprints trial set for April 12, 2027 - PPC Land
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkV2M3NMNjhleHV3eklXOTB6elE1eU5UM3FzZlBTRFUzV1RGWTJ5N0NpbmphY085aXNTRl9IWll6bHpINnY3UzNPdXBCbFZRZnhMYmdxSUdaYXoxVlpWb1Z3XzFTSU45MEM3bGhjdk85ajRGU0JYbkZXMHgzekNFYjJjXzd2SEx4b3M4U09ZVHVTcDBE?oc=5
+- **Source:** PPC Land
+- **Published:** 2026-12-20T22:26:21+00:00
+
+## Ad groups lose €700,000-a-day bid to halt Apple's tracking prompt - PPC Land
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNdkJVR2ZteDlWVmMzSHlQY0xQZExoUm1RZk5NcmtOckhTOFktLVBRNm1zRERuZTBCYmpNN0NJWllFNlVXXzMyZENZeHlNaDVlN00yaklnYms4bS1rV1R2aUl4U01jdWp5VzBPcW5HTmxfSWpEYjBxeHRfZzU5Tk9UNHdHTm5FY3Nwb1ZPcg?oc=5
+- **Source:** PPC Land
+- **Published:** 2026-12-20T22:10:19+00:00
+
+## Japan App Store Regulation Report - App Developer Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5RQ0tiNDEtUkpQOEg4XzRrX3JFUmdXZVNOYWFCRTBfRk55bGFRWjFrWWpUSi1DRlRKSGRhQmo1MWdPcHdtVnFQVWoxZi01ZC1rTUNRM2tWWmRaM0lfRGY5ckIzTlpYX25SQ250VDRfZ2RMbE5GNlE?oc=5
+- **Source:** App Developer Magazine
+- **Published:** 2026-12-20T22:00:07+00:00
 
 ## Apple Stock Outlook Into 2027: Can AAPL Hold $323.18 After 8% Drop? - TradingKey
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-20T19:49:48.727207+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnR6ZjBVczEzeTUzaWtPa0ZJYnJTSF9TWjJScHdmdzZfeTU3WFcybDdEcjh5dHNvQUg1aGRmcGgzNEgyaFNqdzN4ZmRFU3RINjFONWVYWDd4UFlzTVRpd1FDeEgtU21UQ0ltWFlRM3dHYTcxNWRRU3k4eGZkQXFKb3M2azRhUEtKcDVKbmJ3X0I2cGhnelVXU1QxS211eHNlNk05SHZRTzBmMGlDSDBYVw?oc=5
 - **Source:** StreetInsider
 - **Published:** 2026-12-17T23:34:44+00:00
-
-## Apple Principal Accounting Officer Gets Shares and Sells - StockTitan
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPMV9xRV9oOGtNVmR6YXBBaGpwOFo0WDBoMlBaMElVU0NMS2h5UkFzT20zZTRhTGdwV3R2VXM3eUtTdXZnOWhxVGtEXzJBLVRyT1NldU5iTDY2VXZNSEpoRXJlN2tuWERzNlRhaHBvQjdnbDdWUm5QRGNUWFk5NFRETjZ3WTlmQ3hNdFRBM3NaSTMyc290alNSTkIwTExNakRxcms0MTVR?oc=5
-- **Source:** StockTitan
-- **Published:** 2026-12-17T23:34:20+00:00
-
-## Apple SVP Newstead Receives Shares at Vesting and Sells 2,398 - StockTitan
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOTERjZ01LcFJZaVV6Zm43QTZLS0tOTzVHZXlKQXVwVkc5U3BzVnBJYmRZUmJ5TVRnTENQN2ttNUxlVFRLVjZqdm1EQ2p6RkxKNnFmSUhhQnZVcFI3aG1zSkk0VWJDRlJadWVxVUdfdWVxcjdpanJZOTUwa3NURkNMZXhKU1FlSklHZDVKQVR4dFBpNUJXTUhmZURRcWh4STRJOHVIOUN3?oc=5
-- **Source:** StockTitan
-- **Published:** 2026-12-17T23:31:19+00:00
-
-## Meta Holds 94% AI Glasses Market Share as Apple, Google, OpenAI Chase - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmx2V2lSV1ViY2xLUU1pSkFjX0kyYllfV3dCajBNWDE1eHJiMngxRnZJN3YtZXpsX3cxTll1NWxOaFRHNnBUYzN1Z0JuRmxUUV9VV2NMZUo1UEcweHdxdVNUODVseWVvTVp4NXlPX2k4aWpnU1ZhYzFuREY5UFNBT1hfa24weXV2NzRKV1BDc29KSVozRHNzSEU1OGNlR21xUDFTSHdVeDdPRGRQWWx6V05nZXdYSW9mSVBEWkV4VDY?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-17T18:21:10+00:00
-
-## Meta Holds 94% AI Glasses Market Share as Apple, Google, OpenAI Chase - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzRJeFAzd3NRSldpN1JYQlU0U0MxSlM5X2d4Rnk0dDlkS0tOWTNEMWpFb1pCYmNTdlFYTHRRbGNCQndhVWVyRC1VaVMxejJRanJvWFplS1NfTzFoaDc5NlF1ZVBndnVVcDZfbzJ6dk5jZUJXRVEtZDNiR2FmYWlSWXpFTU9WQ0dfSG16Q204R0t6UTJFdDZXMFEzVHp1SzdLbzR4aWRsQmtPekJJT1ExbGJEeGxaclBydlJadmRyMmtzQTA?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-17T18:21:10+00:00
-
-## Apple Gets ‘Long-Term Supply Answer’ with Micron Deal: Dan Ives Says ‘Another Building Block’ for Tech Giant - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwJBVV95cUxNX1Zwbjk5WHpfTkc3ckpSd29fTHJCYlhCbno5Y25MaExRUHE4UFZBUXNtVDJXUlIxX3Zqb2tMRjJyclRxNnVwT29MakZDMjBVcHRNRllxczMxVlpWSkM4aEZtVjlTY2NWQWlkajVFYzBGQm1wa2RXNWMwd3lfZXo0VlNicG5PN21kTjVlNGJOOWFDRERLalRCelIxZHhNekZaemZydGhlOGNzSTRfSHFtWEw1SjQ0YzF2eW1hdlQ2SnpMVUVpcTRIeTFsM0lKTDVFcmppRzlTMXJHUFpmUGtPbklGNGZDRHMwYUkxSXRJa1B0QnBRb2hoaGxpWmJ5cnFKYUV5YWtKYlViS1k?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-17T17:05:03+00:00
-
-## How Apple Stacks Up Against Dell Tech TX And Seagate, And The Rest Of The Technology Hardware, Storage & - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUEpnVlNsV2NsZ0dkYjhFMUlNekJpLUs2UUJuQ2NmeDNxWXVvSlhtdVB1S1dRcVNWUlhVYzYwejA2ckVfd3hGa3ZzdTdvQnZGc0pSa2pvTEhwYzIxTzJBTVJjUF9WU1YyS0tNRDVieUNnQWVFcHp0YjhSbVJBLUVfaHVxbDhzRU5uZV9xVnBlM2dRb3RSN3FTQUdRM1JmdExJZXJDaDVtTjRGSHlIUjJPNjdSZ0dfNjhUMTlJQXdwVTFLMXhySU9UTTE3MFJCLXd1UmJvSTd3OHY3VnJuQjE4TlJpa21kLUU3QUFTWWFnbG14ZnJYeDhF?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-17T16:30:44+00:00

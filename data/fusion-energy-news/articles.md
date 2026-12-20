@@ -1,8 +1,32 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-20T19:49:49.954667+00:00 · 50 articles_
+_Last updated: 2026-12-20T23:07:45.056056+00:00 · 50 articles_
 
 ---
+
+## Gill Jolly reflects on her time as MBIE Chief Science Advisor - Ministry of Business, Innovation & Employment
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOSlVuMzFPUTkwZDladDB3cURKUTE1MlF5VXRleUIxTFpRekV4OHBKOFFYMlhDYlJSdGJVTkJuTlpZSjZwbDY2OThQWmRXaTVUT0M3eWZqa05kVXJZbUxhVmNwTUxxekNsNnpEcUFveXRCTngya2xEb2NIWGxpUTdiajg5dUE4Sy1DRDVpU1Vic25zcE52UlRqQ1JWRm5fQQ?oc=5
+- **Source:** Ministry of Business, Innovation & Employment
+- **Published:** 2026-12-20T22:58:22+00:00
+
+## Windsor Workshop Brings Holiday Creativity to Glass Art - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc2piSWRpc19YY2pqcURoeDdBZDI4WWFMdndNcXZoUl9MbUJ6TnAwQTA1TkcyVXZpSjd6YXQ3NmVscEJxcndqVEctMUM3bUpEQ2x1NWNrcERya2M4OFR4aUgxYldLX3JTN0tDNlNEZHlVY2w4dDlKM2MxanR1SHhYUkxySXlRRjVZeElTc3hQcENtVG9feVNiQllISVgwRXp2QnMwMHNLNmgyUQ?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-20T21:00:00+00:00
+
+## US Senate Authorizes Year-Round E15 Sales in Farm Bill - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxNNExRaTJuS1FWaFJGV0lJUmtMeHh6TGoxN2RUQlBUTjlDbW5feU8wbVdvRzhfS1NEeFJ2RkgwLVp5WVFTckpkLTloZkxzWDdBMzdlNGNOV1NvMDNVek5BNjZfU2dicUp5ZlN3bV9NZEZaVklKU0RGZHZVcEJHTXQ3eTZaRTViMm8?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-20T20:31:51+00:00
+
+## RWE and TotalEnergies Complete 53 OranjeWind Monopiles in the Netherlands - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQR1hVX0RlWUppYVlQdmFDczRGeTBtXzd4UWNfclFDV0R2OGxnMkZacFcwWWlKX01EZURMSDI1T0I5MUZCVjRyOTItNlF5NDB0a0FQdUpoWkVDRGpvbW9vcmVtRHk0YnBGMVdMM0dEemtPMm9VNjZWcnhMX053VXdZNW9wSkx1X25jN3R4QjlRWkgzRWtVNFRpNEROTDUweG1j?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-20T20:01:57+00:00
 
 ## Wildfire Danger, Snow and Bitter Cold to Mark Christmas Week in Northern Colorado - North Forty News
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-20T19:49:49.954667+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPcmRXRGJLa3hhNDVRbkVBWWlMZzBBMm1TcnZnWENaYzFTcE1FV25CXzBtN1hDei14SmFNNFg3WmdqNEVvWkxjRDFLR1FCcXp4UUFid2xEcmJaaWhVdXpXUzdfLUVNRk5QeEV1YWhnUUhndDdYQm9ib0dwYlhOYk1DSWw2c3phemFNcFhNQkNwQ0tjQ0tlbUJNaFBXbzdEMWVMM2FvcWJ2ZV8yVk05WktyMUt0Y3Mydw?oc=5
 - **Source:** North Forty News
 - **Published:** 2026-12-18T17:00:00+00:00
-
-## Tech3 | OYO checks in, Atomberg fans the IPO frenzy; VCs spark India's nuclear startup ambitions; and more - Moneycontrol.com
-
-- **URL:** https://news.google.com/rss/articles/CBMihgJBVV95cUxNV1g0V3JUVW5OTzA4dFZoallqcXIxRGFZd2tuMnp2dmgxN1ozQUdLX1ZEX0lvb3dYa2l6bmNHZWt1Z2Y0SUdzbVh1NDVQdnhjZEtydmxiWWVOdEprd1RybTNWQkhoVF9TSzRPWmwzcV9nUFJrWjhrSzdleklMSzd0RE5XMmlKdkZyVUI1NE55dnE3RnBUV09yeHBGVFphb2Q1bC1IWlZuLXhuSTNXSjNLejhuMWlFQ1dYT3VHNjN5TE5BRkc0ZVRtVlItdzFRR2xOa3FjMkVoR0Z4WjlsSFJMVDZ2MVVGU29yRFpKQ1ZIVkxaZ1ZFRWgtQ3Q5SGxpaF9pVHo1RThB?oc=5
-- **Source:** Moneycontrol.com
-- **Published:** 2026-12-18T15:14:56+00:00
-
-## Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5
-- **Source:** IFLScience
-- **Published:** 2026-12-18T15:13:46+00:00
-
-## Article spotlight: Alessio Giacometti on nuclear fusion’s haunting history - AIP.ORG
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE41eWU3WjZQZlFyR3V1SWl4X05jZ1hmeUJQSi1ROFg1c3QzNnEzWk0xOWJrTEZ1WHNaVDdGdHR6dUdvTFYtaWFqRW0wZHJZeFJQOEJYU3FLemplWjhUMU9mcjdiS3dpbHVuSThETkRIdVE?oc=5
-- **Source:** AIP.ORG
-- **Published:** 2026-12-18T15:06:53+00:00
-
-## How to Grapple With the Coming Sci-Fi Future - Time Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxORHBXX1lzSTRIS09WYlIzNFVwclJoU1N6c1J6V2JhMVBpazFod3dJTHQ2ZUJEZkp2VlJjb1pIN1A1emRfQ3NMdW1aWm9UUWxYUVpKbU5WQ1R1azB6ZmE5X0JydHFIQVJ6QVZCMXNqQzlLazlxRHhnWTZpdUtMZ2EyUEJqam9DTTlxcW94Zlo4QWVORTA?oc=5
-- **Source:** Time Magazine
-- **Published:** 2026-12-18T15:00:00+00:00
