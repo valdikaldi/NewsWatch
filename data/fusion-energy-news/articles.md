@@ -1,8 +1,110 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-19T22:49:38.904792+00:00 · 50 articles_
+_Last updated: 2026-12-20T09:56:59.742042+00:00 · 50 articles_
 
 ---
+
+## AMD Powers Lux Supercomputer For US Science And Sovereign AI - Quantum Zeitgeist
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQYzFzN1V2YlpRVTBaeXp2QnRVT05FMUYwMjZVTzQyWEgxZVg1SmFWcXExU1Y5RHhfZlZneTE4R3cwNkgtVDZGVG51aUdVMFEwTDdrUFNscmpIRkkxeS00WXRpMzZadXBjRnVzVzFKb0NjQzNabEIyY3B4LTRmVEhoVU5R?oc=5
+- **Source:** Quantum Zeitgeist
+- **Published:** 2026-12-20T09:46:31+00:00
+
+## Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware - Help Net Security
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5
+- **Source:** Help Net Security
+- **Published:** 2026-12-20T09:00:32+00:00
+
+## NRC publishes report on tritium release at Shine facility - American Nuclear Society -- ANS
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXJVNVRJS1JCRk5JRkE4OEpHX0hKdjZkSG43Qk1DRVlCcDBVWmFteGcxVjlEZndVdlpJRkdzM3JiVTEwbVpKWGVkcTNiOHNVQ1pEOGVYS29oMlpuZzVTUXphUmNhNkdXSlhBMTZwOWpsTUIzVEU3WGlDeDlEd0VSY2JXM3ZIWEw5RkpnT3ZSOXYyQ2pTOWVjSEtpM0M?oc=5
+- **Source:** American Nuclear Society -- ANS
+- **Published:** 2026-12-20T06:03:55+00:00
+
+## FEMA unlocks $1 billion for 2028 Olympics security — far below L.A.’s estimated bill - Los Angeles Times
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnAyZWwtbW94ZlRJZGdfTXc3NFVEZEN6b1lOZ2E1UlEwNk1pU1Vud2FaNDlmTUpBSVJ6X05oT19kTUk2ei1ZS1QyNmttVkJHeEo0WGdDcndpMGZXbGJFS2NvYkdrbGduOHhEVzduSXhvWEJ6SC1WSUp3OUxtY2ZlWFJoUkZ0SnJzNG9FM1diRkltUFZBT3RSNzh6c0d6SlRHVlR0MjdJck85VW56TEFPOXN3?oc=5
+- **Source:** Los Angeles Times
+- **Published:** 2026-12-20T04:51:00+00:00
+
+## Three Arrested Following Two Larimer County Pursuits - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOZktPTjNvUTZKSUVrdWQzSEk4QlpNT0xGVGpOb2NiWE9hd2M3bWRSekZTVmh0Ul9KNVA0RU5TVFJab0F4RldFWjI4Uk9yU0xMM0h1dGMyaC1mOWVWb1owTWpLRHFlYkE4UDZEdVJQWXFDQUdUTUxLWGdEaTRqQU5ZdUJIWUNlMERRbERwd3pzOHJVTUlzMVctRGJn?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-20T04:40:46+00:00
+
+## Crews Contain Grass Fire Near I-25 in Weld County - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNTFBhZHJtYzlINElTVUJKZVFCSGp6bGVWaXlIQjdvMDJPdTZvcWZjYkZTVGdVLWZRZ281dnBKLVZTRmdVb2Y2cy1JVXB4Z0loV0pnMWpINnlUS3lKWWs4QkF5a0o2d28tcEViYnFxTXM0aTNhMlVLSEdoamliNTVCVmtWUXpBSF9hNGhJMVhLMjh1b1duTUE?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-20T04:27:32+00:00
+
+## Bear roaming Thousand Oaks captured and released into national forest - Los Angeles Times
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzN5RzJDdW9qbUp1V0w5LVhjNHVMRDFQTFdJVXdHU1hvU2tmV2FZQV93ejlGQ1RrUVJSeWlOT0FuZ2kxS1NWOS12RzBmZnMzWGtuczRSa3BLSWJTMmNDOWVJcm5xS0c2Zmkxenowa1RVSVh5X1JMaWdBQk9vVHdOUGEzaHRpR1AxeTB4RjM0b3hFUzJhTzU3Vnlnd3Q2ZndLeW12c0RfazdzX0pMRGhxVVB6M3JxZ1Mzd2c?oc=5
+- **Source:** Los Angeles Times
+- **Published:** 2026-12-20T03:44:28+00:00
+
+## Nature predicts significant scientific breakthroughs in 2027. - Vietnam.vn
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2VncE0zM25sSm4tUzNOQ3pMaTduZkk4Y3RJYjNkdm9JOWZKYkU1aDhiY1V1UzZYcHNWMzNoa2N2SElGUVZrRlhBV1ZWbnpJV3RYckxaWklFZ3gyUTRnQ1FPQ1FKcXFiaGltaFBqZFlJT3ZYQUlQTlJBcDVMNmpFZ3Z1ak8yTzZzZWpDYlVPb1RyQQ?oc=5
+- **Source:** Vietnam.vn
+- **Published:** 2026-12-20T03:07:06+00:00
+
+## GitHub Will Hit 40 Billion Pushes in 2027 | Mario Rodriguez｜MTS - finance.biggo.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUUzR2aXFGcUxVWjJUOGVEVnVoV25FcGg3SDA0cF96eVpYWmVPVW9iV2FtM3dVcGk5Z21kU2Z1M3pOeHdHMkx6RTZrNjM0VUc5VkxrRkVfc29xT0oxci1j?oc=5
+- **Source:** finance.biggo.com
+- **Published:** 2026-12-20T02:11:45+00:00
+
+## GitHub's Mario Rodriguez says Copilot Fusion automates a 100-way model choice, and pushes will hit 36-40 billion in 2027 - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YU3JkLTZUdkRnT3dKcWpVRjVqZXBCOGhtOU1HWHVRUWV1MkFoT2JsYjJJYlEyWnlldGJIUFRBdTdWS0hFWms2VC1LU09YWkxJdXBEM1RIMHRzWnM?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-20T02:08:00+00:00
+
+## Kayla See - WMTV 15 NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTE1OMlRDQ2NqQlNaaUpJb0NabFBkNzJkSU9WaG4tOC1xOGQwSWxWR21RcE5FN0tUSXBXR195UFY1UkFZYWFTSTFrd3B6U1IyMmI0S196d2kxWnk3VmtQdlQ3NUtCX3E5M1haV2R4S0prSQ?oc=5
+- **Source:** WMTV 15 NEWS
+- **Published:** 2026-12-20T01:38:00+00:00
+
+## Trump Media and US Fusion Energy Firm TAE Close 'Merger' Deal - Engineering News-Record
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEYxekxoRW1JRnZPblRSc3lIbjJ1cWNLYURvRXFpQ3k0Y202ZEljel9xM3JuamtobHhGX2ZaNi1vcmxkWFVqZEVncERlbDZSS0t6MmpjblNCS3FMbEd0aWlodnpsbFBZSlRUeUFBX0lxM0tvcGZmczNoR2wyQ1RlMGVlV0VValkxQ3BSdTZxb1VDOVRYM3kzU01R?oc=5
+- **Source:** Engineering News-Record
+- **Published:** 2026-12-20T01:32:39+00:00
+
+## Lutty Neika - Anaconda Ft. Bravion Emcee | MP3 Download - Voxtrendy
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5XMUg0amFIVlRGOE5sbThOUUpXam90Q1ZJeW5PdTY4TG5vNFFKQzlXM0M3aUFNWmc3Y0JLSU4yT3djWTJwZnlZNGZmQmEzaWdTT2ExZFRhREtUdDRORmFuelZyOWtScWF2dE0wNnBWSW02b2dtanZBQ0V3?oc=5
+- **Source:** Voxtrendy
+- **Published:** 2026-12-20T00:00:00+00:00
+
+## LeoStayTrill - Till The Wheels Fall Off Ft. Shoday | MP3 Download - Voxtrendy
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3dwSzY0eXBmQzRGZXQ0N2lzOTlac2hWaTRBaUFBVE1RdEgtWFZJdktMZ1Bfa2UwWG85Tnh1MVVfMDZFUEJ4anVUZ0JBZWYzNFdVMks4azBtN29TRk8yelpRaU8talJvWkVCSWlpU0JKQzg1QndnZVF0YmVnWDB0NnFkSDV3c00?oc=5
+- **Source:** Voxtrendy
+- **Published:** 2026-12-20T00:00:00+00:00
+
+## Baba Tundey – GANGSTER LOVE II Remix | MP3 Download - Voxtrendy
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEJlRVA5VXFZTFVfd2FGS2VLYmwzV3EzdHNaOF9FR0hENmZ1UTE1RC0xOTNLa3ZEa0hNQ2hCOUx2Z1I5TkhRZFdlTGZYZVMyYld1WHNSYXh5NWVTRER0aDNyVlJkRW1mQzNfemwybnJhU3h2VHBlQjMyRXdjWTlHRWlncjRpYU82QWhCM2Q2QjFpOEVNNE5FUg?oc=5
+- **Source:** Voxtrendy
+- **Published:** 2026-12-20T00:00:00+00:00
+
+## Fusion Energy Inches Closer to Reality - Coast to Coast AM
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNTXdMaGstYzE5ZlJWVEZyOXpWQmxaQ0ItRmM2Z3czN0FJdWVzNVJIYm5hQno0dE9fd3JBdWlmbTJkR01EU2RhZmNqakw5RGlrOElvS3Q5Y2VYY19qRlF0SjdveXhNMHZHYmVUZU9xdVphSVR6elcxOVJTcU1oRXJIMEVZNmI?oc=5
+- **Source:** Coast to Coast AM
+- **Published:** 2026-12-19T23:50:52+00:00
+
+## Anthropic releases Rattle, a Rust-inspired research language that proves code correct down to machine code - eGamers.io
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWQzODEybmtFNkxFU2UxTTNpblNQT1NMQms4RGZ6bFpMZU5KcS1UR2lENkRoWWJwWHRzcnNKSU1PUVdqOEpkRF9ERjd6cHdHV3NjNXRPa2VXblI3NjRjVENsdXBvQkxTU3ZzTkxFRTNRSVRza1JrcWgyQWE0Nk5BZS1nM0prSHhpb1FEZmV2NWpPeC1vUlY5c2UyS0xxcG5oM2NDRkk3ZFAyMDRBTTRmUDI2eVQzNVZXTjFYMm9vWXhncFE?oc=5
+- **Source:** eGamers.io
+- **Published:** 2026-12-19T23:33:40+00:00
 
 ## Loveland Welcomes Winter with Sunrise Solstice Celebration - North Forty News
 
@@ -201,105 +303,3 @@ _Last updated: 2026-12-19T22:49:38.904792+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNV01PWW42U3NLdklTdm5kTWN0RURkWG1jUEM3OENtTy1ERnEzY2dZQ2hfUWRod0YxMzVpSHRETHd2emZETDNIOVJSckd3X2o0MXpwUEtWc2czcDd2S0llRGFMSWZ1ZWZtUFBHdTJORUdsSjJ2WmtxR0c3a2VTOEI3bzBHRHNIZ0E1Mm1CRUU1ZVNWX1ppYVU1N00wLVpIanQ5ZnJKMw?oc=5
 - **Source:** Manufacturing Today India
 - **Published:** 2026-12-18T14:04:39+00:00
-
-## What’s Wrong With Our Value System (Chapter 6) - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxON1paV3d3UXlLV1BqMlhNb2E1Yk1WMW5aZ045blhoc1NOR1pMNTZicjBWTWtzXy1CR1RyZ3RLUW9JRDA3TnRaRmE0UHpaRzV3QVZGVmhBVzlNbS1xYXVGYUVjc1lPcWFEcy1jWlBOZVAxUEZBYTVxM0JtRWU1cVpfUlJlSnd3dEFtQk41QlJjMlBJZw?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-18T14:00:00+00:00
-
-## 150 million degrees and 90% energy recovery: Helion's David Kirtley on building commercial fusion for AI power - Dealroom
-
-- **URL:** https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWHd4YVVCRTFmS3hJdjZQSExsMldoNFJIVWRCR3JIbzdhRlM0YUZmZFd2SW5pdnlvSkdTWlFXb0VFRDZTbzhMcnZQMWI5Z3pTMEE2S2RIUGt5TVlNbnBMXzNDSU9lbm5tLWtJelNVMEFjNzlOUFdBUnNzU28waFVCUndKdWc5dDdKUXZUMmpSZ0VnTjFkUGIyaElfTlI5QlVlRnFsdklXSlFsQkNnZW9vaFE3aEROOTNDa1lKbExrSTJuTHRhbUNxTk5ZR3BMbEMzVGJhTnNDdGt1UQ?oc=5
-- **Source:** Dealroom
-- **Published:** 2026-12-18T13:12:00+00:00
-
-## English Portal - Nuclear fusion: CEA’s WEST tokamak sets a new world record - cea.fr
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0NtLU52dXZnMEEteTFxOG8zOXpQM1FVUHNRa2FxVlpIUkNlWjVvbHVLQm84bFlnVnE4aFNwdTh0RE56dVJPeU1pMzJMVmV0S3A2Tk0yN3FNa2tFZHlBam1PSWx3RGZtdjZSSy0xN1dqTGw0ajRZY3k0M2xEZU44aUVucXVkMmthU0kySmtNTGJCX0pLR3FmMFpCbnk?oc=5
-- **Source:** cea.fr
-- **Published:** 2026-12-18T13:08:01+00:00
-
-## Truth Social stock sinks to lowest point in history as it undergoes bizarre merger with fusion energy company - MSN
-
-- **URL:** https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlOWdDNGo3UWxfVDRZdjlEMmlDTVBuamhnc2FGMFlQOWRkc2RaN0NPdHJpVGNXRmFYTVBZNVF1aDN2cWRJOC1sSHU4dk9xUjdQZ05meHlWLTdCb2xGVE9oNQ?oc=5
-- **Source:** MSN
-- **Published:** 2026-12-18T13:00:59+00:00
-
-## The Art Institute's 2027 Exhibitions | Nick Drnaso's Next Graphic Novel | A Miesian Labyrinth In Barcelona - Newcity
-
-- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS0lUcXFXNjhhTHlsV0E2eFlfcVhCUUh6N1JBaXBTWkdEQWRGU1ptSVR1bURMb0FWODNiWXFWMmYzSnhhaWVIR3FxUmJoV2Q3UWs4cWs3VHhhaUNSeDZIaklrV0VUU2FlNnoxRzBoclhPbnZvSzRmOGdiLVQzbmw1ZUYtZzNJaVpOQ1NpaU9wZzVGMG80NmUzdjRMeHZPUG9XSnBUeXgwbXBiM05qWXNrYVRfbG0yTVNNVXlkU2d4c3JnSVNGa2dRLXctbWlkWXVsc3c?oc=5
-- **Source:** Newcity
-- **Published:** 2026-12-18T13:00:27+00:00
-
-## Australian University Opens Advanced Laser Research Hub: Week in Brief: 12/18/2026 - Photonics Spectra
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPVC1LUlpXcjRSREtwU2hHdlZTYjlpaV93OWNCNHBCb3NtNjJaM0dER0RvcTd4dnltV1FuSnVLRlNPaHNHNThVWGNWNWpCR2FSeUoyeE54WU5kX3JkMVppRXFuR0tXR1R1UlA5T1RBNzRCbUdoMmpZWWZqc214b1Vweldfb0FkSW9ua1RoYmQtRE4?oc=5
-- **Source:** Photonics Spectra
-- **Published:** 2026-12-18T12:00:00+00:00
-
-## Xcimer Publishes 12 Peer-Reviewed Papers Detailing Athena Fusion Plant Design After Announcing Utility Agreement - Business Wire
-
-- **URL:** https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUE8tanA5VWk1RWNzNzNOUWNOc3UzTWs3RTBsLUlKR2JtdjYwX2VVdjdYNGpDZnkzWVExTTdEa0NhWTlKVF9ERHA2R0tzUDJBSHV5cnZ6N2c5ZWNoYm51d1ppZm9sN3BwQTEwYjVYbHhTOGRYcjNIdzktcklKY1U3TWNHSmlqcVpOaTBfVUZFUnJTc1k4LUwwd2J0ZkhSeUo3ZG1ocGJRWFp2NnFMLTMxSlJJWjZ3UXI3SEdvMVlsV3lReUNyZXpIdkZYUE1KaDYzdUhyS0FCWmhuUnRMZlp3d2R4cHBJT05NeFVvaVREeVF1cURvYU5tZUVlbVNMQQ?oc=5
-- **Source:** Business Wire
-- **Published:** 2026-12-18T11:00:00+00:00
-
-## Chinese company claims fusion record by sustaining superhot plasma for over 5 hours - The Independent
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3lYOGVtMGZHaWhrcVBoYVVsQXBuRk01VkxRYnBGR002VktUbE92anh3dklRaS02OWdVZExoNlBTdzYxYnpPYkYzWDExRjdoQndmZkZfZGFESFUwc2JhSWh0aUFnTFZ1WVNTM2Q1THpCclF2Qzlia1BPM3UtOEdaNEVoVTd2S1JGTWJna21POHF6a1JqMlE?oc=5
-- **Source:** The Independent
-- **Published:** 2026-12-18T10:56:00+00:00
-
-## Yicai Capital Annual Conference Lands in Shanghai: Industrial AI, Controlled Nuclear Fusion and Next-Generation Communications Network Await Breakthroughs - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE90eDg4MmpnSDVBNThsbjVMcTZ5cE9hb0RjcWk4X0VycHZURWFDTXppbDU5ZjRrend5T2RlSmVqeGxTMHNFRkk1RVRaakhhdGdOT3A3Vjh6NWphVnliQWtqS1FqSlM3MVBaTmNQaXVfTnFrbkVDSmc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-18T10:56:00+00:00
-
-## Xcimer Puts Its Athena Fusion Plant Design Through Peer Review - Periskopi
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2ItakNFUWU1aGFpUmZwTGM4WWNZSUNOb01laExLQ0VKcnRmZDZBNlpwd284TTNLWXRwMlNDaUlfMWJZRnk1OEVKRVNwVGRUTnNXUWRhMThfSndYQjE0N1VCQTJGbnZrc09vdXp2aDF3QjhtT3NveU40OUxIdzhkM1F1aVo?oc=5
-- **Source:** Periskopi
-- **Published:** 2026-12-18T10:42:48+00:00
-
-## Cabinet Secretary (CS) for Tourism and Wildlife, Rebecca Miano: Olkaria 1 is iconic; when we are here, it's a fusion of energy, tourism and green energy. Kenya was named the 4th best tourist destination in the world. - Facebook
-
-- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVc1eUdYLUZBTTF3Zlc5dXIyZGcyZTRLTTFJOTBmVVBRWlc5ZXZfQVo1YUp6bEhwN0wyTF94aUxxQ21XQmRaVkE3MXZwb1FscFBRZTh6bmtPdnV6Y0QtSlFOcUlMckFPNWtCdmQxUHBBeUNXLWJQUGtIaEtzMlRJTm9yOVRiZnpQMk1SSUxIUzd4RWpxQ1dWcWkzaW9IeTBRd0NMSXlZaDBOYU80U0JkSTc0Q2VfdDZIQzlvNXYxVHFwb2xLTkQ3R2NGUWt6Y3pFVUpreUtXMEdmbU5zQ0E?oc=5
-- **Source:** Facebook
-- **Published:** 2026-12-18T10:01:00+00:00
-
-## A Fusion Company Put Its Power Plant Design Through Peer Review - WIRED
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3p4bDBuT0l1cGZEZkx3NWF0S25Eb1Y3OURPdVhwaWo0dVQtOElBMW4yZU5xU1ltZWtvekhQOU9aLUtJczlkRTdIRVlNWXE0akprMTd1b0JjY3Z5WU02WE5KYXVoYjVsZWUta0syZ29xMzg5cWl0dFhpb0RtQ1g2WVZ5R0IzdkRtWk5JakJn?oc=5
-- **Source:** WIRED
-- **Published:** 2026-12-18T10:00:00+00:00
-
-## China issues guidelines on nuclear technology breakthroughs through 2035 - South China Morning Post
-
-- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHpQX2prelkzMXBzNkM3dS1pOHVtYVNuMnVBeUhOMEppa1BkRVlIdmhzQWYtMkxpc0o5SFhrQ1Y4cE5FRS10WjRGZ1JqTm82QWQxaXdHaTVBaXZtNV9paWQtd0RuSjIwZUlIQTlrMzNjdkxGeFJ3R01SaG52ay1UX1FfSGRqLXZsZUVwUWU2RGVpMEEySTl1NC1QdUFMT3Mtd25ycm51UW93WW0tWEZmMk53S2V5U3lEWHdrWEtCQUtDOE9QT3fSAcYBQVVfeXFMTzRIclRwTFY3WEVlenBZY3k4dEotM2hNZjdsT1dmdER0MUYtejlZQmw0a0ZUdHRuNUc2NTgxb2tPRkE3a09RVktwVWYzeWtHMkltaDJRUk4wS05EalotLUtFRlFKZkJzbnJJN0Qwd1QyRndJc3A0VlJmcjB6RllGU210NFdlZExheVc1MERDSXNZNkpmQ1JQUjFhRC1hY0hMUndJWDhoLW1qdjBKU2lJbjk3a0YxY0VTMkotWTI1Vy0zbjlTc2h3?oc=5
-- **Source:** South China Morning Post
-- **Published:** 2026-12-18T09:02:31+00:00
-
-## Nature's 2027 Science Landscape: AI Takes On Theoretical Physics, First mRNA Cancer Vaccine Up for Approval - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9lNU9IUjQzWDRuUm0tejdpSDFFcVVUOWNaVzlFNGVpNHY4bWVpV2pJbWRCSHVqV3B2cXFxamY5RnRvS1BfSVprMEJYNXJmbTVHWkVpU0owMG5CdkpQNHNHYTBIRFZ6TmlSQUk2YUVHY1Qwbjg3eXc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-18T07:40:12+00:00
-
-## Engineers: Could fusion be the world’s next power source? - upstatetoday.com
-
-- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUUhKbmo4VlhlSjB5aGhJenBuNE9rZVpCVXMtb3lDcFpVZ3R5OFUxTjZmN2lLZWZlbVdxMXRiXzF1RDh3cmZ3bGVKNVJXUTU4MkJ5Wm02eTBYS0JNWVRRX1pGZlBnVXI4dWZLQkctRmxVZndqU1ZtVjZmcVc1ckxYa0NLeTFTWmZSWmxhM2d5WVdZSlJtZ0hBODVPNDU1TThMLXdBTWd0QlJfWmotRU5PazIwUEsyR1R0ejNwU2gycnZDMDBOZkZycHdSOHVuXzlY?oc=5
-- **Source:** upstatetoday.com
-- **Published:** 2026-12-18T07:00:00+00:00
-
-## Nature highlights AI, medicine and space among science to watch in 2027 - Chosunbiz
-
-- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxPOElTVG5CamZpTWVzdXhybUVSV19wUFhTUkpKNTB3QzdvOUdvNVIxYU1uZFJFMWpIR2FMMENhbTJXTHNBN2hYTU1OUVdwQ3FCUEpJdl92UUdiaDlwRVZQMFE3TFZQRjRIMUhxRTBHV2dpNXlEVGFPQlcya0UxeG54c9IBlAFBVV95cUxNWllDbWMzb1JPLWNYNkJ1WEFoVFc3MmFOTDJpNnRoYlc3dEhDY0FRQUZvazN2UDlRMFBjdG5pbDRGUmNSeUhJb0prNXdhd0pDc2lEVTNsdlNwYTJkcEZmRWtJUTZOQmpiYlpaRWtRdUNIRUxidFZCR3VMTjFHOEpwMkZwRWJuMUU4Q0ZNcG9ZaXpBay1M?oc=5
-- **Source:** Chosunbiz
-- **Published:** 2026-12-18T06:02:00+00:00
-
-## India's nuclear tech startups attract venture capital after SHANTI Act - NewsBytes
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlFlS0ZNN3NhR3hiNmZvMXdmT2J0b1c1Ri1ZbTRKdTVHcW1KaVRDdUdlcVJadlJ6RjdkbzZRZUZteS03T0hTMUJmTnYyYW9jSXl5RW90T2kwcnItNlJ3a2lpZkl5V2t1SFJwcm1kclNSRGFpVEZQUjNMY2dfZVRxWkNIb3I1d3FnV05PemJUYlI2c2x0NE04UkhsM2ZGOTdvb0wwY0F2aDBYeW14TmV5RnFQYWJ3aVct?oc=5
-- **Source:** NewsBytes
-- **Published:** 2026-12-18T05:50:57+00:00
