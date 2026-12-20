@@ -1,8 +1,80 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-20T09:56:59.398408+00:00 · 50 articles_
+_Last updated: 2026-12-20T15:36:33.935654+00:00 · 50 articles_
 
 ---
+
+## Niedźwiedzie polarne na północy Islandii - RÚV.is
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQWHE3WUg4bVFubWhBM1ZxWDdwb0RmRFhjOVhqV3RqdlFJcHZ5Wi1meE51VXIwdjRsZ2h6WHRWdXNmSmxjUWZ2alZmRXh2R2JrY1ZLZ2xkOHRXUldBQ3E1M3N6ZkgwRlo5MExDbEw0XzlmUFV6N3ZwS3ZwcmFDTDNUTExLT0VpOW1OTXRqLQ?oc=5
+- **Source:** RÚV.is
+- **Published:** 2026-12-20T14:46:00+00:00
+
+## Mapping Iceland's Exposure Management Market Across 152 Product Features | HackerNoon - Howl.link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3aXRwcjRWT3dOekI1dTl4TDlQNVRWSjhrZUlNYldCellPTFIwMHFwNHlYTVVSOVQySTQw?oc=5
+- **Source:** Howl.link
+- **Published:** 2026-12-20T14:11:39+00:00
+
+## Polar bears reported near Skagaströnd - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOUURBZlNZSFh0Rk5nX2czZnpkS0VNR2pMVlFmZUFNbHJXTm1pdVNaX04tV2cyNGFyc3hFbUZRWEUxNnhUTk82SDdrTTdkWHNsbkl3S3Fjd1lFbnJnczA1a2dpc19CakpadEk0c0lRZ0VDSlhoT0otanpoclM2QTBRZGFmZFZjZVhsYWZTSGstSHdYaEE?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-20T13:00:00+00:00
+
+## Polar Bear Sighting Reported By Northwest Iceland Police, Order To Stay Indoors In Skagaströnd - The Reykjavík Grapevine
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxNT3MwNllGNllUZkw4RmxJZk8xaEpoc1dwSDhObGlIVUV5VUhrdzVFcXlTZ21TUl9qZTl2dl85bk80TC1UdlRsY3U1REVZVzVsdUhTc3NwTlU1dy1RdkFKbWtBODhLTm1sbU00SWxObWRXS193MXNmQk0xNWtYYlNHUldHVHdfTkhQRkNhREhzVzZGbjU4VG5xcTRHVTRBZ2dYTzNyQkVGVVZhalV0bzE1MUFSUjVxVk1IYTdPTEV3ZDEwSEVLTEdrM1YxRQ?oc=5
+- **Source:** The Reykjavík Grapevine
+- **Published:** 2026-12-20T12:53:42+00:00
+
+## Iceland-Kazakhstan | Squad lists | Women's Under-19 2027 - UEFA.com
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxNcTdKQmRmdENSb2hqa1lzLWNxUUIwcjlLdHN0ZWhUcm8wcUw1aTFqZkE2MTBfTjlaOVNVSHZSaEZsaUVWWi0zZHFYQ2F1TF9XRkhhbGRlQVRDdnZWSW9pQzNqMlp6bFpYLXM1dDdzemRERlJGbE1QY19IQzV2ZmhoMlNra3BEZmc?oc=5
+- **Source:** UEFA.com
+- **Published:** 2026-12-20T12:31:54+00:00
+
+## Iceland-Kazakhstan | Groups | Women's Under-19 2027 - UEFA.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxOOFBOb0Nzc3MxWlpqd2hCWV8yR1dCNWV1Y0txTWM3bWgyVUFtUzVfVWtzZ2Q1ZHJ1cDdpMzJGc0V2M18xZGdrYy1LV3duNjBKRE55SVRJRzBLMzZrVU0wRVRZMlFFLVBZd3RRc3loVVZMNVdzSFdvTVYyODVXRzVJWFhIVTFfbGg0dUE?oc=5
+- **Source:** UEFA.com
+- **Published:** 2026-12-20T12:31:53+00:00
+
+## Iceland-Kazakhstan | Women's Under-19 2027 - UEFA.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSW5lWnJ2X3BlRWxONmJOZTdfR2dGZFdTdFg5a3pRV3NIY1BsQ1loUFQ5Uk9PMTVlM0VKbEhaaGV1cDk4Y1JubXpmU3U1OGhDZVFfWGNGRWNWY1dmSTlwNkpQSndQdVB0MlpRYU52RHAyRzYtc05ZMUY4YmxlamZWODl5ZTQ3Yi1B?oc=5
+- **Source:** UEFA.com
+- **Published:** 2026-12-20T12:31:53+00:00
+
+## ‘Solidarity Is Not Enough’: 200 Nordic and Baltic leaders unite for action against antisemitism - The Jerusalem Post
+
+- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE93LW9BdW9tQkl1X19aZnN4bDZrQU43RXh3TGdpUExGTU1zcVBGVnhOc1NEM2dQeERXOGc1dDV1NDd3ZmtJdTM3bnNlNWN0aURWQlRLMHY1TS1KRjZ2OC1ETkVHOUdoM3doYlE?oc=5
+- **Source:** The Jerusalem Post
+- **Published:** 2026-12-20T12:11:56+00:00
+
+## Discovering Iceland: The Land of Fire, Ice and Wonder - Travel Pulse
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQalBHd2lRdmxUaklYRUNVQ3NLTW5ydW5vNjE0aV9GNlBpWldvXzY5UTh5NjRNaHBDWk02Tm9za2dnak5SZXFsLWMtU3V1YnR4bjJxS0NONFNQUWtxR3kxNTFLUTZwSEgzVWFqMTN6Y1JPQU1TajJieGZRc3o3UUpqZVY0Yy1qRHJ0ZmY1Y1VmdVNsQkZRTzFKU3Zja0VmZw?oc=5
+- **Source:** Travel Pulse
+- **Published:** 2026-12-20T12:00:00+00:00
+
+## Air France AF92 Diverts to Iceland After a Cargo Hold Fire Alarm - MiGFlug
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ3hNZThmdFp0bVB1elVZSndHdjJLTUhXQlZyRlQ4LXpnMmM5c3J0ZzUtR0EtMU83VHJIOXcyUzVOd3RRZXVGZ3EzRmZYU1ctMGJGZF9zdmtZQ0luWnlHbDlYMFMtbGh2OW80WEJQSFFtWGhDeXZJR2ZmWnl4X1dmWGxFbWV6VTRRTEEzdUxKRVVLRi11QlBCcl84NXN3UGxXQ3Jj?oc=5
+- **Source:** MiGFlug
+- **Published:** 2026-12-20T11:53:54+00:00
+
+## Seabourn announces 2029 Arctic season across 5 regions - CruiseMapper
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTBmaU5CRG5Vb0YxeEQ4VENiejBVeVVTcVdfODI5Z1RhU0ppR3J4UzBUZ3o3a2hvVHI0ektjdXFGODdHbzhsQTBJSVlrTkNqMTJaVTNfNWtuWWIyN0ZzLUZuZjRFbkdHbW1Melctd09RN1RVMWFjeVZ2T3pYMGNyeUJzcw?oc=5
+- **Source:** CruiseMapper
+- **Published:** 2026-12-20T11:32:00+00:00
+
+## Cruise lines are betting big on cool-weather ‘coolcations’ - Pirates and Princesses
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPcTJNMnNuNjJOeGY2VzBvSW56MTNQZnV6U0ZfN2tDN21uS2ZXN25BTUU3VzQ5YUVERFZlQ2dIWkVlam5pcEFxOVZDdHZ4dXBRUVhfREJUQlFVbUdmZzZRbkt3UEVMRkZqYl9lTlZ3a25uQzFmUG1YQ0t2MHRkRGJUa1BxT1RaZzZJN2VCaXFvNDRENDFK?oc=5
+- **Source:** Pirates and Princesses
+- **Published:** 2026-12-20T10:05:41+00:00
 
 ## Iceland ready to take on world in cricket with ambition and humor - The Japan Times
 
@@ -231,75 +303,3 @@ _Last updated: 2026-12-20T09:56:59.398408+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2RiRVNsRnRpVEkxQmhxTm5VcEtkbHNkMVBhUWY1RmVIODRuR19FSzlJWDdEQUc1a1NkZWpSazJhOFRaZ29mVkNzYW55czBGM2tJMkxFamdBSXF3WjRVS0lOUjlpWkd6ek9YNXlKWThOR2tZVDlQVVBZQTF6VjIwam9KZDc2bmtyRklscUc4YUdKV3d6?oc=5
 - **Source:** The Argus
 - **Published:** 2026-12-19T09:59:15+00:00
-
-## Air France Boeing 777 Bound for Miami Diverts to Iceland After Emergency Over Possible Fire - AeroXplorer
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnVRMEd4b296bldxLWduWFpYZGtqVEJHVUY3dzZrLWprekNSNGtmUDFJd3VGdV9hM3VCVHhneHpSMXdlb2xpaTh0VVFfX3NWMmJrWWRaSFh5RU1pWDc1NjdIdGJzM0cyQ0dndWNnQnJyZ1B6NWJ0N25MY09MQzZBRHJYUkQ3SzNxQk1ROWxGUzF5eVFUQzFUMGxHaUlXVV9FY1FhVlMwX18xSHhPUzlkSnV2emtOQUtSdXUwRTdrcTRHeHFfX3Zr?oc=5
-- **Source:** AeroXplorer
-- **Published:** 2026-12-19T09:37:01+00:00
-
-## CHRISTMAS SHOP: Iceland worker says avoid the earliest delivery slot - Swansea Bay News
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOczRUQWRMX3NuOEFNTFp0V094UVhrSU45bWFWaFZMZGJ1Qzl2NjlZelBqcjlLS2ducHRjT3FqQnpXSDVWUE5yajk4VmVDMjQ4T2EwcFNVSWJMZzRHSktkRjlUbUs1THNWeF9NRTR5Nmx2d25CZ3AwM21xUXZ1MzdpZkRyR2QzcUEzRUNYYUJBWmlRSENveVlzQzNRRQ?oc=5
-- **Source:** Swansea Bay News
-- **Published:** 2026-12-19T08:00:00+00:00
-
-## Air France jet with 309 passengers lands safely in Iceland - Report.az
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHczNkJkNnhFNFpRU05fM0REb0hrc19EV3RrWjFUaWdyWnVvNVRVdEZhanNrbG9RRGhBR1V5Y0dpaFhMSkZad3N4X000d1FPOFN5akQ1ekF0MkR2alpvUzRsbXdKVjNEU291QmJTQzdEYl9Va2dBSDR3cmlIdm9wMm1oYnhKV2p5aTdHcEJkM3MxMFBqYWlrWkF0OA?oc=5
-- **Source:** Report.az
-- **Published:** 2026-12-19T07:41:06+00:00
-
-## Air France Jet With 309 Passengers Lands Safely in Keflavík - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQVDhpZ0QzbkYtQ0hrWEJvTW13Nmsta0RyaVRTa3RHb3VQdEZKYldhdjZqYmN4U2JwcWJ2SlZjVDJRUWYtUG9ETEROb2drUUFMbC1wTUk3V1dSY2ItXy1icFRGOUJqUDN6VmM3X1g1NFNSMm1Fd2hrNUR3ZFJJYl9QRzhzck0wSFgyc2VrX2NHX1p2eDBlZjEyT01jTQ?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-19T07:00:00+00:00
-
-## Forecasts | Icelandic Meteorological Office - Veðurstofa Íslands
-
-- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzUG5pVVFwTlZQN2p4RkUxSDBxUE85VWRXLUdHNVg2Uld2eUxBNUkwRGcxNmxpY1gySDhrS3JYZU1mQWF0LW55a0lmSQ?oc=5
-- **Source:** Veðurstofa Íslands
-- **Published:** 2026-12-19T06:18:10+00:00
-
-## Miami-Bound Air France 777 Declares Emergency Over Possible Fire, Diverts To Iceland - Simple Flying
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEF3b0dsTHREQkxNVTgtcHZoVF90a2d6cjhRVTFhZmpJVUllVElFY09wdi13aXVqTDk1dVlmdzczem9mdWdpT3o2YXM5WjBUNmQ0N1hEWGhIU3lWQjZCdWY3dzBrY1pFQ1pJYjZjRXVQVnlJMzQ0S3VCNE5nMlNHZVR2TkQwMUEyYUdFa1Z6WQ?oc=5
-- **Source:** Simple Flying
-- **Published:** 2026-12-19T05:03:32+00:00
-
-## The new five-star hotel that unlocks authentic Iceland - The Times
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlUyRjV0bWx6QXY4RG9xSWdrVl8zRklUOGVXUXRsNUV5OFVvczB0M2VvcW5wbWc5dEhsUTN3NktlWDcyQ0FJc18yS2hiS2hvYnAwd0MzSHp6N3p4bFJxMVJGYjFvU0RxcjVsbmY3WGowa2ZaUU81YVNQdnZUamF1SXdGY2ZOYjRlWnhud0dlby1xTjI1N0g1S0ZR?oc=5
-- **Source:** The Times
-- **Published:** 2026-12-19T05:00:00+00:00
-
-## Iceland vs. Cameroon - Live Score - July 07, 2027 - FOX Sports
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1B4NHNtdEZ5bjh5M21sMlVTVndfWXFjeExaTURkM1p0UVV4b0hwbklROWg2RjdfY0RZUDQteXlmeW9hNnNvRHBKVmNkcTdMdnNhWDZGQWRFTnJvc3Q5cXhmLXJVR0k1SXJWalBJVmFYa1pCVEhCSmpLWWRBcWZGZHdVYVJtbkkyai12RmZQSW5tQ1VyeVhjRjlxXzI1YWlMRzRVMGJ3UnFkQm8?oc=5
-- **Source:** FOX Sports
-- **Published:** 2026-12-19T03:28:42+00:00
-
-## PV Sindhu’s New Coaching Chapter: Danish-Icelandic Duo Jeppe and Tinna Ludvigsen Take Charge Ahead of LA 2028 - IndiaSportsHub
-
-- **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLTRSbzFZbXY4OHY5a05GZDBEU0hpb2ZuclJDbHFrZktXX3ZQLUNMWEYtdlpTRy1UN3lmVlpFVHNUNndDSjQ3Qmcwa1VHbFhTSG9yZVNMbHdGcVM2dmNvZ1BIZmRGM1pJaWpmbXJod0dHMzdaMDlBaEw3eVZMY2FoNzJuRXVfUTFSeEtQb2p2ZEQ5UDR3dUIxd2RPcWdkbmJhR0d2TS1wTXpJQmEtTnV2Z1NyUUxfUlUxZFdTbUZ6VEVSX1NOMEFkV09hdzNydC1jbXJxNVlKaWJjRGZpLW5QclVn?oc=5
-- **Source:** IndiaSportsHub
-- **Published:** 2026-12-19T03:20:43+00:00
-
-## This time it’s different, just like the last time: What history tells us about the AI boom - T. Rowe Price
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmI1Z3FrN0t6VVViZUV2THpUU2dDcG5CUUwxeGpNaVJPYTZvNHlZNnpucDFLdml1bDBjSURqUkxEbk9sZnFlb2ZpUHgzRzhxYWdHcUdDaWZGMHY5M0tIbW5EQjJjZGMyRllLSEtKU1VjSEtyRjRKRjhGYkpVV0RheE84ZU9yaUZUa3M4RWowcXJBbnp3bmE3dGpSWFI3SW1uRjdtMw?oc=5
-- **Source:** T. Rowe Price
-- **Published:** 2026-12-19T02:16:26+00:00
-
-## Air France Diverts Boeing 777 to Iceland After Emergency Alert - cwibc.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTE5xbFVWa0FIUEs0OU5XQWtabVdDUkpNR1VjS2hBaS0wMmpyc25xZXVGMGwwVE81YjA1WVVtTXlWRFZYbnptWDJ4RDVMX1lmaUJ4ckpiVGR1UEJFYi1rc0NrWHEwdnpSblg4RHptNE4wTQ?oc=5
-- **Source:** cwibc.co.id
-- **Published:** 2026-12-19T01:28:11+00:00
-
-## Air France Boeing 777 Diverted to Iceland After Emergency Alert During Transatlantic Flight Route - KarloBag.eu
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0NPblkyRlRvX0dkUUtFRy16dDZmUHM0NmxZWW8zQkNxTXRTMno4R0VZakR0RWlZV0ViSk5Ob1RjVzZuRTVKQ2ZidThxaEF6YVVHRkZ0U2Rjdm82aERUM0d1MEdRal95dHl5VFlGcENuU3B5c1Z4MmJZT01IT19EcDZEX2g5cExEZi01VXJkV1dKYnYzcldIVHZEWkdJaTZvN21XaFRmVDhkSFlaTDJSYWZPOHhmUW0w?oc=5
-- **Source:** KarloBag.eu
-- **Published:** 2026-12-19T00:16:05+00:00

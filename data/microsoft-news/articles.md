@@ -1,8 +1,212 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-12-20T09:56:59.022910+00:00 · 50 articles_
+_Last updated: 2026-12-20T15:36:33.457456+00:00 · 50 articles_
 
 ---
+
+## Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions - CyberSecurityNews
+
+- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTFBIbHluajV5dEpROEZBRWozd1Q0YVB0UDZ6REIyMENMRmpqZkhCSUdCMWdRRGM0WV9aQkFfWVVGZUxZa1N6VUZIdGZTQUxiTERVTlBOQUd2V3ZGVmw5aVVtc2w3NW13c3o4c1RsOWtwZGZabVJMLWdZ0gF8QVVfeXFMTW1LZmtrYXJUQmtfMWNxc2tYLWhtVkhBQ2M5Ni11ZXN6TWxnWDU2RWNOT19INEhCTDBfYVFscy04aklrQnVJNXl3ZkRTWUxzcnZGQVNOdmR1LTJ4M3hJZ3dld0tXMVZMQ3Q0cnNNcWloQlhCMmFiWUh3RXBWSQ?oc=5
+- **Source:** CyberSecurityNews
+- **Published:** 2026-12-20T15:34:13+00:00
+
+## MS Office Professional Plus 2019 Is Only $17 for Your Windows PC Right Now - PCMag
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNbEsyc0JSVVo3WUZBbzRyWjI0N20xb3hMRXMxQTJjS0pBNzFtRjlaMW5HOU51WVRPa2h1dHVEcW1nY0xDa1ZnbWxRQ0NtNDJqLUNKb0FQRnluOXpfV3BHTVF2SktQVWFEU0ctYlI3cHhzeER4N2tyWVZhaFRvQ1ZkenhHZUZpajhKUEhkZFc3eHRCYS1FU3RjT1JjS0MySWFGRW5N?oc=5
+- **Source:** PCMag
+- **Published:** 2026-12-20T15:01:41+00:00
+
+## Microsoft brings Meta's latest Muse AI models to Microsoft Foundry - Neowin
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTZMUFZSbTNOejQ5UDFnRWtPSGVCUkFjWE9oWlhUQ2htT0NTXzczMnc1RTBuNElWdGJFNEJpN1NPTHNPLW42QUFpdHJ0cENSRXpITmJZem9XT3I1RmpqbUE5SE1jQ0oyVGxEZ3VwVG5VOXZsRmNPNzBlZ3B3TDlXQW5qcktkb1RWWGFTVTBGODllRnVTZ085NnJn?oc=5
+- **Source:** Neowin
+- **Published:** 2026-12-20T14:58:01+00:00
+
+## Santa Claus Rally: Meta Rose in 8 of 10 Years, Microsoft 2 - FourWeekMBA
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkEtcFJEV2RndFZvZFFJRGFaa01sdjYwYUZBSEYtemJENHBwZzFGaDBRNEtUQWJzQVlMbUhaLXQ4LXdGSHA3WUhyemsyY1Q2ZXczbTdJODQwNTFPSURuVnJDREg2OXN6czNoV25sZ1Y4dmF3c09HblViRHZpR3JQWHhxRHg5QQ?oc=5
+- **Source:** FourWeekMBA
+- **Published:** 2026-12-20T14:49:11+00:00
+
+## Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027 - The Globe and Mail
+
+- **URL:** https://news.google.com/rss/articles/CBMiigJBVV95cUxNanNHRGlWTWhCaEJab3FxQlpseHFOMFIwVnV1RjV4aWpWdkJfei1XZVRXT1JGMldLb3doQXdFOVI5eWx4R0Q5cHc1T1JPS1dwSlJZRnBZRVk0Q2RsdFMwdF9UV2wybzZfTTBlT0tHWGkzNFBsM1l0UFRSeDRKTkxvemU5ZWR0c0I4aTN6eVQwREZ2NEhOVzdnc1hmYk5lc0FRNXV4bXFDd1ZJMnN4Wm5DLVZMSDRuT1JOMnFUeWs0SUtjZk4zQkpNd1F5all6T2tOQnppU2dJcTdDQWo3SUQ3ZFJWWHpuWkRLOG5QNW5xd1lsY3VXeTctZ1lqZ21iQ19qTG40Vmk1ZElpQQ?oc=5
+- **Source:** The Globe and Mail
+- **Published:** 2026-12-20T14:26:55+00:00
+
+## Microsoft AI Chief Suleyman Calls for Higher Taxes on the Rich to Offset AI Job Losses - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFBpSnNGU25yYzVRcUdtSmdKTjNzQkxWcEhfazNfaTZCSm1SYUtESTMtekVTenV0OFowX1BiYzJEWEloeXAtUk9NRmdPcDhlSTNyWG9nRkR4QURMVlphVjdEdkJjeEc2dGdTRlNTdGpoTmFEeEVGM3c?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-20T14:25:00+00:00
+
+## Microsoft Links ARTEX to ConnectWise Breach, Reports DEUTZ Updater Attack - Windows Forum
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUplQjlXRTVfbWYwU1hucGFJOE1Ba0pKOFo0VEhlMEJPWmhla21jYV9WeFV0enZ1N1JicVJGRmY4SFdPNV9DR29pSHpYckhZYm5DUjJEWVFoNWNZWmhkMGlKR1Y5dHBXbTk4TGxZTlFZTWdodWw5aVduUDJrUl80eFpDUWJSSE1yLXMxMXpEWWtXZGFkVUlKUGtONTdJR2RjOGVZNWkzcHFRMElLY2dn?oc=5
+- **Source:** Windows Forum
+- **Published:** 2026-12-20T14:15:30+00:00
+
+## Change These Outlook Settings To Make It More Like Gmail - Engadget
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmJzcUFZa3YzTmpNQ3l3TVN2TFR1bEhLaU5OT0M1NUVzRTJZXzlMeW9Nb0k5RG9ObmFZOUh2aERqNE9heVdNNFlqcmJFYVBqOUFaa2RNbVdQNHo4cFdkOUFZMGRKVFhMY3pSTElvdlg0dC1YTVIzODhRdTN2cEhnRmpRNmNmNzR0Ti1TYQ?oc=5
+- **Source:** Engadget
+- **Published:** 2026-12-20T14:15:00+00:00
+
+## “What is this 2014 era?”: Microsoft is pitching 8GB Windows 11 laptops as up to 40% faster at multitasking, and many users aren’t buying it - Windows Latest
+
+- **URL:** https://news.google.com/rss/articles/CBMihAJBVV95cUxPVjhfX1hITFpoQWxKS1BIUFAyREFtcTQ1MWxwVS1EQTg2VkhlX3pOdnFVWTFTXzkyQXlLRGVoLWlDM1JtUGR3RnJpV1VlTjg2U1RwOU1qZk8xUXVFMXFySC1od3Y5MFNQajVYMVBCb2tTbGtCQ2Z4VFgzTnYzak44OXNyUE5rTTcwcXE2VElPUDR0Z1JtZ0lfdTRPZmNONDdWdXJvWmNqS2daZnhBZTBfcE1sY0MyNU9tN2tLVXpTQU1XeFhJSWI3MWI2clFid0d2NHRaN2xkM1pWUGJaVlBvd0dEQ00zbEFwUWRkcllUNGp3Zkt1OU1URVBXSEpvb0lNTDhrcA?oc=5
+- **Source:** Windows Latest
+- **Published:** 2026-12-20T14:00:44+00:00
+
+## Last Day to Get Microsoft Visual Studio Pro 2026 for Your Dev Team for Just $23.09 - Entrepreneur
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeTBZa0cwT2N2N0VLVW9sTEp2Tkowc2l3cEZCbDVFWVdKOURodWtaRXhYS0FnNDJEQ3J3a29Ob2tQdFk0eHpfeXhmckRadGV2cnRqWFVRcFFUaVlud2FHT1hlR216TmhqMlNpMmcyOWRVSnEwNnVmY3dDdW1JLXNhNGl1dEtFdzRLLThGNVpmNGxmcllRcXA3Ny13cEg4Q0d4a3VRcHVGc2N2NVI5V0xaSGtBM19HZ3U5Z1FGejVTenAyNjVsS2RQWQ?oc=5
+- **Source:** Entrepreneur
+- **Published:** 2026-12-20T14:00:00+00:00
+
+## How to Completely Remove Copilot and Disable AI Features in Windows 11 - Online Tech Tips
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxPSXhRRzZHeGZQNlVoQmwweEsxMGhadHpNOVU2c0NvNWRuZWlXWEM3UUNUWXNtQlU0UmVWUFJWdXh5LXMwUzdlTTN3TVRSOGtqaXZFLVdLNklJcGxWdVlLbnlOSzNERnBLS0xsdGFQZzZDNkxfb21qUGVFVzZxLUp5X2VOOUlQUTJZMnpJeUpOZw?oc=5
+- **Source:** Online Tech Tips
+- **Published:** 2026-12-20T13:58:26+00:00
+
+## AI could wipe out millions of jobs: Why Microsoft AI chief Mustafa Suleyman wants to tax the rich - Livemint
+
+- **URL:** https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOG5qakdra3FsMWQxRU9ISzNwcWFWZFJBeEFzMzgtVEZTNW5aUERJMXJJb2UyS0lfVDdzeUpDUjdCT2V6cWtocjNuR2VNdzBUSzMxaGpSblRmZ3BnOV94VGpCVmV5U3dfeDkyenR5dmJ1MlhTa3kwbXUwaDdYdEZ2d01MWVYxNzhTNXdNNkVfU0twcmt2SDFocUlGMVpnQXRGTGZCWVNDZFdNbnlCVmVmTWVRTG5VaUxCTldyZ01HZWZHZGROZlFDMk9BRFVKckJ4OW5rSzk0Ty05WTJqSXRkSGt2OGdFSFRBM1AyTzFZY9IB9AFBVV95cUxNeVZ6V01oeW9DUVhvREdYdlVuZTJQQ0c5X0o2TklzeWpHZ0M2ZXNQTGVBbnlnTnRkZXlaRzNXcXIweFdJOVRJN2dBT28yM21WckxfcnBMNjFETGREZE4xVm1qd0dReDlhOUc4QUhuR0pmQzlLeDk3TjJ2UHZQWkcwVnJNZmZnTEJHRkJqdGROTXp0VU50Q0hkSTRrZDlQY080SGZEZTBLbVV6YmdBYU1mVThyUFVyWFZNalpDQWR1aHRBdWJ3Ti1PMHZHckZfQnlaSHpVTG5CWGNKcTU2Uk9RSGktUDJaTkZFakxKS2FPYV8yOF8y?oc=5
+- **Source:** Livemint
+- **Published:** 2026-12-20T13:45:13+00:00
+
+## 'Prepare for war': NATO tells Microsoft, Palo Alto Networks as Canada urges residents to stock food, cash - The Economic Times
+
+- **URL:** https://news.google.com/rss/articles/CBMi5AJBVV95cUxPUDdseE5RNHlJd1hOZmZTZkppUG5CQ1EyYlJHb1JzMTliZGx6TXFYMHp2bU5tZHlTcjh2U3diNVhPS0taM24xeVROSVU4Z0JtSWxGNEtTNi14YWpjMi03aDZFQ0dheEpnMGdVelQ1bk10Wjc0dFhpRE82czRCc2JOWjUtVUZEZHJSQUZaU2IxQ0R2WV9DU2J0SUhxRFduaHZyMjRnQ2dTUHFsMmxnMTltbVM5cHlsU2sxMy02cUVQSDZzdzE1c3VlMlJ2bjVZcGxSc0JJVUpWcVVtT0kxdmU5aTRzNURJRE91YXZyYWFoN0tVa0lxa0ZDZFVlS2tIalBWU08yUHh6Y2NobmgxOFdkMmdJZkg2VXM0RzkzdnhlNEhZekhxbHRNOGM5QW45RTA3eXlkbHJyUG4zcXpvQm9ncU0yY1BqcmVrMFlOOUx4bXI4Wmo1dTh0bDhHTFpsWnFSZWI2QtIB6gJBVV95cUxQZS1rdm50RUV1cElJZGROekUzbnB4T2JxRGRRdDV4RUhjRDVLdGVzZVUwRmQxUGE2ZnVjeG5rQlQ1MEJhRUxxSkowcnNPUVhPeUtUMHhSMHNta2YzaGk4aXRFMU4xbTQ1WUtBcUNpT0tpd2JBazl1MGZCUURfT0Vsa3N4dmxjOFFwYU5ja25GVG1Mb0tKdXZSSHd5NncwR0lUMzJYVXhOMWl3ZVBXRHdoeVo0UUh4MkhnNlN2alR5ZVppYWVWbFdvX2QwQ2x3a0owa0dGMWZKYXZMdzlhNjVVS3diV01nWVNVcTV6ZFFNVUFXQ0F0STBtZUdyMm1SOE5Ub2hjM2ViTVVKTWgxdmVKQlNXTHhMTkQ0UkRDQjgxTUJqTXpfUDIzTmxmTkpHck9JUV9neEtkUjdlUkxZU1RrRFZmREJoYzBnR0dhUUVNSmFJb05ZLVZscXRwUlVjdXItLU1PZ040MU5DZw?oc=5
+- **Source:** The Economic Times
+- **Published:** 2026-12-20T13:37:46+00:00
+
+## Washington State Tax Quirk Can Save Microsoft (NASDAQ: MSFT) Shareholders $16,000 Or More By Timing Their Stock Sales Around Jan. 1 - Foreign Policy Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMihAJBVV95cUxOYUV1NlVhS2NJV29YTmJFbWM1RG8wS0NwNi1GNVhxak9kMzJMc1dLR0RUZzN0eDRUNjd3QWJ4QUJISUJRRzg2eHBmcDF1RkluTDd3QWVCQlY5UERHWnoybnJWZ0xWYVhQQ1FDNDB0eEFaWkxxSFhTX2NCdzVpeENTSFAtaERoV3dITkM0SkNtLVA1dnpwTllBcjJkaExpVTJQWGt2MHZsQnhZejVINF9JOFVJU3BVbnpZd3Y1UkpDMDk2QWlWSEt5bDZRb3h0a2lsb3RJNW1SWlptZWNvbk03akNSVU90RG9MaW1SYnkzbDlfQ2o1enk2UkUwTjdnNjdOSUttSQ?oc=5
+- **Source:** Foreign Policy Journal
+- **Published:** 2026-12-20T13:25:00+00:00
+
+## Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce Has to Fight - TIKR.com
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlhYbDRVVnZ5Z3BlVjlOX2I3NGhCbzRqb2tHNEIxMHhqSnZqNy0yLUF0QlRCOC01OEUzTHRyQVpoTGNGOEVNRFZrOXpNREV3dDhiQ0tIWXgwaEt4UmxKNVAtdXRETnE1a0hGM0Vva3VuRVF2b3l5c1R4RlE0RG5VZTM1Z2p1QzYxV1M3eDJCMWhUSG9lMGs0WmZNZjhjYmc2di1UMVd5cWZ4Q2dQa0xtRzMwWUdOUHpIakFHZQ?oc=5
+- **Source:** TIKR.com
+- **Published:** 2026-12-20T13:18:45+00:00
+
+## Microsoft’s MSFS 2024 survey asks if you’d want a web store, hangars and RC drones - MSFS Addons
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1J6VWQwVzAySzFTRnlMRVVwd0IyMUd3c3YxOGxiNDMwa044M01DWi1lOWpuOGxCSTF3cXJiaC1GWWxWUUJpWmJnTFN3MDFyNmxWdTF0VlRIS29kb01zeDFTQlhTVF9uY3BKQ0JNNHZlUDJzenE5MjBrdkJXOWFVamhEUlo0QmRwRUZ1SHhPZmE3Zw?oc=5
+- **Source:** MSFS Addons
+- **Published:** 2026-12-20T13:17:22+00:00
+
+## Microsoft Steps Up Push For Quantum-Resistant Encryption: Reuters - Mena FN
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPeW5yM0dvb19oeE5jUk9Bc24zTnBxV3BHRExiR3lUU3E2UGIwd0FwS2FqaUxYWHQ2aUVhbUk0TWdTdXR0QjR3U1I3NzlodWNHcGUwNjY0MXhXdkQwaEo4RVlJWHFKWkdRWmFOZUFkeXF2U2dubnB1RS1MNjZJUnBmV2JsanhhQnl6c1JndFFKNVpkcVRJVFNJLXV3?oc=5
+- **Source:** Mena FN
+- **Published:** 2026-12-20T13:07:50+00:00
+
+## Trump Admin Targets 47 Companies, MSFT Moves Up Deadline and More: This Week in Tech - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFYzaEl5YzR1ZDVLZXdDM2Nhdk1VNFlabmdxNW9UM1BxTGhLd3VGeS16ekNDQ2h6cGZwc25IZC02UjJHUVRJMUhQZGlPekNuVnhRZzNLakdPVktXTDJMT1l1MzVxS29ETE43VkRUcEVMdGNNLXh0eWZqUGUwMS1kZWRuYktscVpHM3c?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-20T13:00:06+00:00
+
+## Excel now lets you undo individual Copilot edits instead of rolling back the whole batch - Yahoo Tech
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxQdEFieVVNZE5NN0RjcUN4WGswY0NMSUJvVExod0tYYm01YlJuNHJ1VDVqd2FjOFZqSHo1Ym9mR09zYS12a09fWWFRQWpob1BVcHBodkhUaFlBMUZwemtFeHV5MlpPd3JueWVjQUl0blhfbVRTdDc0Nk1Pc2pxWUdNcG1iN24wOERXQ2ZPbU15ZTU2dw?oc=5
+- **Source:** Yahoo Tech
+- **Published:** 2026-12-20T12:59:13+00:00
+
+## YouPro - for YT Videos & Music - تنزيل وتثبيت على Windows | Microsoft Store مجاناً - Microsoft
+
+- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5NRUFzQnY2T1lZeGlxRzNtdVJSTGtFc2ZZSm9jSFpiSmJvbHJDbFdSWEtYb3hFekI0UG9hUVB6Z2lIdDY4dHVxM3QxVnZqY1MyaGozVmJGbkZvM09wSzc2ZDNsY2xwSDd1RHU5MEJYRnQyT1k?oc=5
+- **Source:** Microsoft
+- **Published:** 2026-12-20T12:57:10+00:00
+
+## Copilot Pro Price: Now Microsoft 365 Premium at $19.99 - Digital Boom
+
+- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IZ2dDakFZcDk3RmphWWlNc2xGMFdYZG5zQWJrYzM5V3FxdnNDY1BoVktmcU1wcXVJVjlDblVtcXFyYjJNRzFQVnVLTkRYVERFYnktUGhkZUYwODJ3RkQ4UWVR?oc=5
+- **Source:** Digital Boom
+- **Published:** 2026-12-20T12:14:31+00:00
+
+## ARTEX and agentic AI supply chain attacks: what third-party risk teams need to change - Rescana
+
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE01WkJIVFFWNDhEVWdMMF9lRXlVNlg2Nk1seHYtLURfeU9FN1NwdWRtellmS3cxWk83WW9OSDgxS2VrN0FQR0pZU19EMnpPTElPeU9SNVROYXhzWDFwQURHV2dRczFJVExXMGdZMg?oc=5
+- **Source:** Rescana
+- **Published:** 2026-12-20T12:13:54+00:00
+
+## I replaced Microsoft's AI-filled apps with open-source ones that just do their jobs - MakeUseOf
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN216VDBONGNVWDAyUld6NXFWbmtSLXlFUnlKMHRmZTdtRFZiUG9vNi1iOGpuaU9QWi1SaEdxdWFOUXFZeHZpWTYtM1pYbU1uQVEzeTRVNUdfWTFBQ29Pc28waUNqc1ZsSS14M01QZjVfVjA0V1VIWksyQkJJem1tbDVPM0JXZjlJNzNV?oc=5
+- **Source:** MakeUseOf
+- **Published:** 2026-12-20T12:00:16+00:00
+
+## Today only: Get Windows 11 Pro for just $13 - newscentermaine.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNURibk9VTXo1SG1MUkRGSlFyR3FHMDhpYW05RkJwN1hya29UcHNPeWFLY0lJUGJJN2hNZnlCUjRjRFdwRVpMd29TRTlLNlhqMkJONnYyVVhYTkFZa05lWHNmOW1qVUdhUHN2dl9OWWMwbVUzYWJqWFBkNzNkcVA0ampXZzd4RW9zN1BIVGpQNDJOY0FoSmFXN1c2WmVaZWFuSENrOXc1dzA5clJLRDJVNVQtdEk1aFJFd1dmNXk3SWU3YUxPNlBXSXhnSTFMLWc0c0hDZ2hqR0xVSjR3MjhkM2lJdUxyYTlwZ0hvNENjY0NFQQ?oc=5
+- **Source:** newscentermaine.com
+- **Published:** 2026-12-20T12:00:00+00:00
+
+## Keep MS Word, Excel, and Outlook for life with a $199.97 payment - Mashable
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGlvSmZNYUVva1dUUXJwVElKbUt4c0RYbUFsU2V3RzJiUTFBWmZfYWlEVVlMcjlXZ2dZXzhsWTFTaFJSTm1xNGR0b2JzczV5Rk1wVkhrUVFLbFNqNDJNYnRpOXpOMHVJZ2p3NmpYX1ZMb1ctalRKWkpRSE5nclBBNUtCY0ZFV09Yb2E3bmZ3SE9fcXJjX0lUNlpfVFJZSEdwdVE?oc=5
+- **Source:** Mashable
+- **Published:** 2026-12-20T11:59:26+00:00
+
+## Microsoft accelerates post-quantum encryption development: Reuters - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1djb3F5RWd4ZHlGTVNDTUhac1N0cmJuRF9PTWRuM2ZBQ0EyZFhhYWl0dEZUWUlGSXFoOVJoN1VHOG1qUVYzWjNsQUJxdjNJUWxXU2JWT1puZTNrT1NzSzA4ajJyRXVXM2pUb3FLcmFMajFVSDZ4bHdjcEZEeVNkaUhYQXZUdWVuSjhtODh2MUNJSFlmZGgtWk5Xa3pES0JhVW5fa1NYMnA3RlRyX1lZU05YVkRwZFI5MmdVLXBYX2k3a3B4bHp4Ng?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-20T11:53:00+00:00
+
+## Today in Flight Simulation News – December 19, 2026 - Simulation Daily
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNWU1naGFCWklZeXVMc2wtRmdjLWJ0aVJJNE84dlpOa21YODVOSF9wVDRIQ2xoVUpXcnU4LVZRS2tZSDJmQlE5bDQ5YzV3RzNvMTZDNmk1TG53dVkyU0RwelRPd1FCTW1leU80cDlGRGxiSTlycnE3ZlU2bHRZeEJ5VWxB?oc=5
+- **Source:** Simulation Daily
+- **Published:** 2026-12-20T11:39:14+00:00
+
+## Microsoft moves up its data-protection deadline to 2027, second time this year, citing 'existential' risk - Livemint
+
+- **URL:** https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa0VSQkJ0VXRoWThhbkVPYmp1bTZfY0JjTlUzRHhUZ3dDNFNsZVQ3T05LS3liSzgybEdFZGRSVXBIcFE0UDZ1cno1OW5oSjJHeFVfQVJ6RTlmOHhyRkhxNkJXNkRWeFFnZjBxTHRMLTBYa0dlLUxyWC11Q1ZreTMyLW5OR2tzNHdVZVhma2JIczFpLU8wS3FxeGtYSUZibWZMZUt6SHU0M3BleWFrQ3FRNTB5VElDeGxvbERQMTBVbHViUGhqdFEtZXkzZ0FfOXJPeTJBdFd1QjEzX2plTWY3RlRUZWpWRjc5NUZKTFpNbGN3ZzTSAfgBQVVfeXFMTUFneUpwR3E4NWFZTi1xUWJtOVZ0T1hEUkdVMDFINGlRbGRNNXNLRlVKeDNrQWljVmNULS12MmtUbzVGcGFxb3ZPamFBRlJ5eEg4emd2VS05ZDJtWUFGNmJ3LWpueFhYWTQwZFBTOUF2dlliRWpXV1BqV0YtRmRmbTEtZFk1a2dyenVlZnJtc3pQRmtOYkNmZjN2YWx0ZGlDRHJ4YVMyOEtnd3oyczMtdzNJZWg5U0NBanVkalc1REJhejJIQVJfWlc1dWZGTGNHN3VKOUxTZ2hDQnprdWRocEhybUM0NzgwTjRwRzJRVXRmdHZXcy1JQjQ?oc=5
+- **Source:** Livemint
+- **Published:** 2026-12-20T11:25:16+00:00
+
+## Make your new Mac or PC even better with this Microsoft Office license that lets you work offline - Mashable
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOUGtjb2tjLXVrRFRYN3VwcVJfQ0R0SGdmaXp0SllYUWdMVTZnS0ZJNk9PTWVhOEppMFZRZ0k2WGYxZDBxenlQV0dQYjBVTHh5ZzVRdUVLSmx5VXl3N0dMTVBTNFc1MjZZSTlPM0NfaDFNSUdrTGY5VlpDN1VGdldpdlUtOGI0YUJRTnVrdlo1TGhWRUNQQlRfTldFdS1mR1Zn?oc=5
+- **Source:** Mashable
+- **Published:** 2026-12-20T11:07:36+00:00
+
+## How a would-be Marine pilot became Microsoft's longtime communications chief - Business Insider
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxORjVmd3hVcUs5ak81dmlYRldadGk0NVp1RmpCUlpZaHVwb19faGk0X1Y5X0hlbTA4aXpTakNXSFFBMG5kWGZVbk1oOVFfYjV6V1EtZHBQaVl2YXVMaThuRnlxenV0QWo5dkt4Wm9UUktEVzlfVGdRUG9YcjZpTTRjS0w0SEZkOXlpWE9qcDdOd3Jzc1pFSG1naUgxNmlsVTg?oc=5
+- **Source:** Business Insider
+- **Published:** 2026-12-20T10:55:00+00:00
+
+## Microsoft Post-Quantum Crypto Deadline Slips to 2027 - shattered.io
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxQempxRHowai1vR3ZsRXE0aXZpUHRJYnpmZGlyYU1UaEM2YXVXZXdJcmc3a1QyX3YxQ0NweUpqenR2a25ha2FIMHVGWFUzX1QxQW52ZWQ1YUx2Q2RBWWxmdjRoS3lhZl9BSzh3aHBmWXA0Q3JmX1oyR0pTQ3JMaDloQkZnWVdkSjZXRENEb2VUUlNjZw?oc=5
+- **Source:** shattered.io
+- **Published:** 2026-12-20T10:18:18+00:00
+
+## Microsoft 365 AI Assistants: How to Review and Revoke App Permissions - Windows Forum
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeGlpWUNNaEJZNlJGOXdPZDNQdGM3emR0SzhKQ0piaW1GUWpueFdoOEZXS2FnNE9YS1ZsT2pjUjhYZXEyVjJBc2FzckhnY2lwV3A3TEl5THJza1BkM3dJTGV2TVlRNG5lQXFEZE1VbTZaRUZIbTBhVS1VbHJYa2NRQ0Z2NFE4MmZYUkxhbnk1a1dTaGZvMjlVazNtUkJsS19qcVJfZGpXX192QQ?oc=5
+- **Source:** Windows Forum
+- **Published:** 2026-12-20T10:15:09+00:00
+
+## A new Windows 11 update awaits you — 3 new features coming to your PC - Mashable
+
+- **URL:** https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KV29pLVlSdFRON25GUFZ5VHY5bDU1NDItdWU0cnNCcC1CdTVfMDlya0c3bV91OUlZVVVfcFhhZ1VEMHhwdDkta1NqTHVjeHNBTjRpODFJZ21URUZ5WV91Ng?oc=5
+- **Source:** Mashable
+- **Published:** 2026-12-20T10:00:00+00:00
+
+## RAMageddon changed my mind about 8GB RAM in 2027 — how Apple's MacBook Neo and a 20% faster Windows 11 saved budget laptops - Tom's Guide
+
+- **URL:** https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYlp0dFBIMVo1QlVpZHYwQkV4WHppQm5Ua1NwTXBDMllNMmRSRV9DdjczVWNkeEJUNzVMdml6b3NKNlJFNjVqUFpPNGRtbDhVTWw0YnlPZ09VejM4Sk56dkRlcERXRVprN2ozOThCc3gyUXluSWFSRnRmTDJNZnZGMHdxTDFXQ1NSa3dPNFhuZVc3VEcyRzJiS2M2ekJqbFZQZFZmSTI3RDhPb3hvWnU2WVQ1NnY0bDVrQnM0STFRaTVBVHlmVFM2dm9kOFA5TXl2ZEVkNGdpemIxNXlrWDdLZ3NUZE84Tk10Mkh3NTVKRmtLSTg?oc=5
+- **Source:** Tom's Guide
+- **Published:** 2026-12-20T10:00:00+00:00
 
 ## Microsoft AI CEO Calls for Wealth Taxes to Fund UBI - Bitcoin News
 
@@ -99,207 +303,3 @@ _Last updated: 2026-12-20T09:56:59.022910+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTURaX21uXzdTV0xFWlFYcHFjRERhLThobjJiUHdtdS1aZk1CUUpORkdTUHU2aWRJbGltSUtFcDNZM2lMMVMxYV8yLUpiRXFvN3dXdUFMR2hMS0Q5NEU0MFFQbnJGbnRURkhBbHNzUXlpQlo5Rng5clZfODBtZUJjQS03R2ZPRlBtUHB5bVRWcXl5dGFKNnczbkN6NG12Tlp5YTlRQm1RT3p1SVZ6YTRNUXdHU3ZMWU01?oc=5
 - **Source:** Open Magazine
 - **Published:** 2026-12-20T06:38:02+00:00
-
-## Microsoft and National Grid at odds over UK data centre rules - The Telegraph
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0g4UlpiLXJpWVJqOUMwNXdrSnVNSHBRZ1lrTXB6d2JFMmd3WWtBR2tvUFZJVkJjMExhZFhSTVI1dHVhdERLc01vZzBobjczMnBXUEZobXVaRTJiOS10cjQxeHY1THBsclhmSlhjT3ZnNHQ5SVhQb0Z2Rzl3cHBGLVBvMzEtLWVmTkxDLVhPSnl1ZjY1S3hvMGc4Tlc1cFBWb1RRTGx6cENEQQ?oc=5
-- **Source:** The Telegraph
-- **Published:** 2026-12-20T06:30:00+00:00
-
-## Microsoft speeds up post-quantum encryption switch after NSA warning on AI - Daily Voice Of Asia
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPX2s4dnJHVlozUUR4Y05aWEVFWWNlWnlSX0xqYWZVOV90bF9Ia0s0SnZrR0N6dW5XU3FpS21YdnVTSUpNRWk1d2wxdWhHNGU3cmF5RUc2QjNXeHRDdzc5YkI0c2JFVmJyaDJmczlkY2JNRGJCbjZrMXRZN1NjSEprcUFqdkdVcllOc25FdkhLUmsyUlhEZy1CeXVTX3JHUUR2U18tMFYtd2pQTExlRmcw?oc=5
-- **Source:** Daily Voice Of Asia
-- **Published:** 2026-12-20T06:15:37+00:00
-
-## Missed Cyber Monday? This Microsoft Visio deal is still going for a limited time. - Mashable
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnJMR1pBX0kxUl9lNXRXNmNpU2NsOVplUWZSUEZIblpEVGRsRzRqU0xRUG84aWNnLUVjLUFqcDAxcUhPTUpBcURoeWVNUU9jMUNzX0Rvc0ExRDZFWGhSUHR4YVctNl9vWFdIemJGelZZdVYxb01tS0Z6enNyR2J3al9hSENnb0FBWDUtQUVGc19CZDhUSUF0VzBB?oc=5
-- **Source:** Mashable
-- **Published:** 2026-12-20T06:09:56+00:00
-
-## NATO urges Microsoft and cybersecurity giants to prepare for potential war - UkrMedia News
-
-- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTE5Hdk10RGFEUTJZZFFTMEYzY2xtRzVNbEtHSm9PczBSQl9ZQ1FtejhjQkM4elVITWJ2eER0NVBEZ3RHSlJHc1BFSTNBU3lkODNvLVdxUU5PZEQwLUdnN0lyZGpSSFFxdFEzd1Y2VlRINmNvRmNRSjlJ?oc=5
-- **Source:** UkrMedia News
-- **Published:** 2026-12-20T06:03:38+00:00
-
-## Modern PAM Is Changing How Enterprises Defend Against Stolen Credentials - CyberSecurityNews
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxORnRETnRzTEx4U1BkOXh5dDlyekVXMk91emJmVU5Vbzk0NlJJeU1ISGhkSVFQbkJIcmhoX3lIZnVEQlBxZmxXX3JKRHdjLXRUNXhzeDIyZHBoX0ctX3lEZEVFRDQxNGhkdWkxUlZNbUU4el9uY0pmN25PWUJzaWVzWGxOcWtBTWY1b3FfdFVnZEExOGVtYUFscjExdDU3THJVT1hhbXVB?oc=5
-- **Source:** CyberSecurityNews
-- **Published:** 2026-12-20T05:04:23+00:00
-
-## Today’s the last day to own MS Office 2021 Pro for just $29.97 - Mashable
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDJPU0lQSUJrZlNpcWctSVpXcFZrU21NZHN6b0NPT1hZWFVKeVNWQVNzVUlKTFVfNHl0cFM0MkdGSmpfRDhXRFUzLTZhbHREbExlZmJJSEVhSi1ZNF9PUXlfUWxTcEZoN3JHR3NFakY3UWJLS3ZNWUxZelN1c1dyakxFR2lXRERfMkVTYkltOHQzY0VhZk9MY0VtWmg?oc=5
-- **Source:** Mashable
-- **Published:** 2026-12-20T05:03:12+00:00
-
-## How much Microsoft stock does Satya Nadella own now? About 913,500 shares, worth roughly $413 million - Nacionale
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxOM3k1Z28yZ29tTnY3VFFoLVFzSDdXcGYwRWc1bFMxZEpLU1dJdHEwUDN4c0k3TmdaUFdUMFI4TGpzaUwwTERyaVFYdVRVNjE3NFhxZnpQNUM3b0FFdENVV0hIZXJzUWhwWEhrNDVDTXp4MFRZV3ZVOFRhZjdxRVV2Z0ZMQ19NaW8wWHAxNVpzWWxYdEo5QXFlVXRtV0NjemhzRXU2UWZfcFB2TE1FOHVR?oc=5
-- **Source:** Nacionale
-- **Published:** 2026-12-20T04:52:00+00:00
-
-## Microsoft 365 Personal price: reported U.S. offer - NeoTeo
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxOUDRONVR3cmVjbFgyWGZhSnFPWnAwLXBnbDRLeE1FNXlpRWJTZjV5WWlpVnBoR2hZM0h0MUtaeHpqdktUOUdiWktoNGFQUWkxeWFKaEExMTFvM1FnNVB4MUFEWjR6Y3hMOGNpRy1jOTJhcGxHVnVjNkJPNVJvRzNzV0c1S21rejVHSzVBcWFRZ3NaSWY5eWFJMQ?oc=5
-- **Source:** NeoTeo
-- **Published:** 2026-12-20T04:39:32+00:00
-
-## Higher taxes, wealth redistribution needed to tackle AI job losses, says Microsoft AI CEO - The Economic Times
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUkZhWmhxYU1VMnJyS3c3WDJsNHRNQUtMa2M3VmV5emRZcjVYSElkMG9qcktVX1I4WDNSdVVvNTVOOVVhRmVIZmdyUG9pekdnVTZZb2hibGhVZUh5cU9vcVFvNmxIVU5WWVk2OUd2Mkt6THJaSjVTVGtwTEd1Wm54a1d3SVFfWU1TcnBDaHR1dzlibExwazVUYXBpUzRXM2hJRHhpTFJOb2lWd2FtNHlsOS1GQy1HUU4wb2hLeHZ1LVZuUTFDNkowOUdxcUNCNFpIaUo0T01hLTZ2enZpYlZqRmhTTWNuU0JkemhSUEtRZ3duTG5zZzMtMlZWbWZhejVxS2NwRnV6U0rSAY4CQVVfeXFMTk5iYjdUYlpXOXBYMVluRHlKWmYtR0lVWTFsdElyenNuTVhITENMXzZFQlhIUGZtZ19BbjNaNG1KSjV2VjRRbXJYMDFGWHN3cm4zenEzU1FDRWlyeElkODd3TlNKOGQzendkM1dfSGI2a2JrNU0xWGg3MlR1WTdQN2ZubTN1RHlMcVJrdU1admNkZTJLR0xRWFIwYWpVSFVEYmlxZWg1SFJDbkpXYnV3VjUtSmNZWWFqMmVkYUUyQlExUHdwVTREekxCakVBamlnQ19HY3RlSjZSbVFzWFFuczVVRlkzd2VscEtVdlp4aE9vNXRxVEQ4eUdiT2pfM3B6bmZsQzZGdVRmNnFCQldn?oc=5
-- **Source:** The Economic Times
-- **Published:** 2026-12-20T04:05:38+00:00
-
-## Higher taxes, redistribution of wealth only viable answer to AI job displacement: Microsoft AI CEO - BusinessLine
-
-- **URL:** https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQks2M1ctVk0ta1poaGdiMFBVYmZzUmZtRmM3RG5TZW5NanhtSnRnTGp6bl9Fb2RnRUMyM0VNNGxBSGdOV0RiQ0VsdEdJd0I3NktXdFdYdVJnV0huUUNKM2VHQ2RrTHZEd3hNOVdfVTl3ZEs3a25mZElORXlvTndpS0lUZE1zeHNUREhPY0xneW5DUllOOXBjNk5FNnotaTNnZVJ6Z0ZETDBBbFRSOWtvTnBxN2ROUmNKR21fZGtNMFVDWjZtVi1GS09qek1iMXc3YmMwSXJFU1Zic1JvdVh1MXhYNTRqeFhOcmcxQmVKRW16S3ZPVnfSAfwBQVVfeXFMTmkwYjRkUXhhQ0I1cTB6RGU4M21DVmtwZGJpclR6Z05zdmV0UHRRTC1jMTZyVUZ4dFI2RXJZNWo4eS1tbHoxNzdBODUtbU5xVnNpTFF2cXJQVjg2dUtNc2V3WXdzS254WmJ6VzFycGFXTjhYZElUQWJlcnZ0TUtwMDQ3UjVoTWlNTjhQTGlJMXpNWmlUM2FUc3FfRGVCbWVudXBVbUdjQ0xSeXdUQWlwR1Nmaks1NU1lV0pOZWVmakg0OGtZeWhEd0hFbmNYX2VuZk1OazVrRkZfZHRjNmFyRXRTYVpJNkd2QVhrWGxvSzFIZlc0TVJTdGZFT0JE?oc=5
-- **Source:** BusinessLine
-- **Published:** 2026-12-20T04:04:30+00:00
-
-## Hacking epidemic: Is Microsoft the problem? - The Times Australia
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQeG5kQjZOQ3lUekkxWlNCZmNoUHNuRFdvTGFGNDhLcWI2cl91NmRQMEx4Y0VjeXdMVDhZS2JWT3cybmlJVlJOSDJXUlB0WFNBSHlWUnM4RW5IYURGZnpNYXI3WVhJdURIbnFTaG5RSHQ5d1BrcGJYdnQxbzdmUlhuYThlZnVlUFhySEs5Mkx1R1FJTm8?oc=5
-- **Source:** The Times Australia
-- **Published:** 2026-12-20T03:59:16+00:00
-
-## Did Satya Nadella sell his Microsoft stock? The $285 million sale making the rounds happened in 2021 - Nacionale
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxQSDB4N1N2VUxHQVdyZUVubm5kQ0VrcnVFMEJvU0lXeVRZR1AwNFU1a0JfbWNUV2VDYTVaRGEzamJDajBZMVRiM0NEbHpBdGUzQ0d4UDNJTHpORjBBS1Ntc0RYb3dVdmZfa1BsMUF0aTBJOWFQU05xcC05UUx0WklYSUdENzNZbVd0T0lzdkVkRGE0TG5wM3hERmwwajRLN2paMWVNakozOVUtN3JYbmJZNWRnSTRLNWxfT29TeXEtWQ?oc=5
-- **Source:** Nacionale
-- **Published:** 2026-12-20T03:31:00+00:00
-
-## Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman - Livemint
-
-- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSEJOcHZwWXFkbUMzVmFidnNVNjE1bmhiX3FuY2xoQTNzbnZKUl9vejh2Sm40VHdpSVpPbnFBLXZ4MkJKcjhFajAxUjBKbVE3M1ZBMlA5Z1pTclNDQ1U2ZDBLUWZDM21sWVBja2xuS2RwUjFaaWh3b0w3OUVwNGowN0FuRXl0RnMyT1ZwTWZTQ3ZfSkxTVC0xYWhIVnVFbDV0UkNJSUU4aHRnQXpvRFc5NG9samZEbHprT09hblYwRDBxbjdJVlZyLXRSRXpvRlF0QmFqZ3pBZmlFX3BGNWczYUp0WGdRUzdlQzgzb2NjVHLSAfYBQVVfeXFMUDB6Vmt5MU1wdEN6dDkyN3Z2a25YOWpPbXZjUjRNWG5HREFhXzVSQXFsOGZJa2RBLWxJMDJheklpcnFLWHFWWlVoT2VEX1hSMWI3TWQzWGJITDYxbnM0N3BtWDIyS0h5QV9RbU5uMFVNS0RZbWFTLVp2Z1AxOW0tU0VYZnpaN1VaYUllMjZ6Mncyb3V5UHJIR180dVNPWWZkSDlmNll0a2ZIMy14RUdsSFhxaTh3dHVhY1FNQm5YeHhHS0ZTVmhMVndoaU1FbW5GTE1WNkNibVEwbDZCMGxqcmdkT1FvVTh3QVdoQjRqcldIZjA1Q1J3?oc=5
-- **Source:** Livemint
-- **Published:** 2026-12-20T03:29:39+00:00
-
-## Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027? - Livemint
-
-- **URL:** https://news.google.com/rss/articles/CBMihAJBVV95cUxQaHZqZzBOM0gzZkRNWk5kN1VUMS1rWTk5YzBHR3J5M1ozaURNa3ZpVEVKaE1fSXZ6bnprekFha3Z4RzZxR2xMaFVCU0V1MW9wZjB5cmU1eng2MEVfRGktZnVZWU1takM2UlkzdU5uUXRZdEV5SU44OWx4ZWlzWmJpaENUM0k1QXYxbHZ0d3duM0NLQ05MOXRfWHRMS09hZmhucjFHSWdDRFFpSmROaTRXc1J4V3c0QjJaRTZ6TXpZWFlvT3RVd3FqSEh0NzA3TEprRDJrNFlBNWtMaW5hS1BScEMwM0hjYUpuSWExM1lGblFBaXJKWmdoM1llUGdsalJEanpqU9IBigJBVV95cUxQdFlQdHR3bG0zbFhKLU80SDM0cGFrblp3OTdpdlV3bEpxdHV6Zmo0UUk0bnNIYzR3LUNaRThlMDRNUEdMQ2Z3WmhJbkhrakV3eDVjVTJ0ZkZfTHBxaTl4UnpUc2hGb3lVT0lwR2RFOEVxdXktbDVXWC1jTmpSc3RMb0REOVhpR0FPNEhSUHRlYmlscmN0UHJpbmotUGQ1YXloNG9YVTBLMU9JZ005ZEJROVJKVXdMVk1NeGhLdVV5Zm1oMi0zNjZaeElvLWhqcTlQd1JuaFJqTWRsdGNreW9yQkx6Rk13ckVzd3prdDBLdkc4QjhVZ2RSUEN4YzlPNnBmSkt1eVNVWDBCQQ?oc=5
-- **Source:** Livemint
-- **Published:** 2026-12-20T03:22:35+00:00
-
-## Your new OS awaits — Windows 11 Pro is only $12.97 - Mashable
-
-- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTFBkOWxVdUp1dUxzVFFrU2VnV3Fhek9TSjNVNnBfZmgxcGVKZVl1MlM3MVJpR2ZGd0tINk42enc1WERVUWhOVENyOEFyUlV2czllUGpBX1NNXy1aNHdIMERsMkNnZkJPVEFHc0hFUkpOaw?oc=5
-- **Source:** Mashable
-- **Published:** 2026-12-20T03:22:30+00:00
-
-## Nuclear energy agencies among targets in cybersecurity incidents -- ANS / Nuclear Newswire - American Nuclear Society -- ANS
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXBpbUcxWDVoLVBUTnNjY2d0aHZENDEycHFEN0p0TjlITUVfdHFVM0R1U1BQLWxoTUlsdFRfQzRRcWlfRllpc2lQT1pxSmszb2U1SUIwWXpTcmFoS2YycTI2ZlFVSUdmaVdXOWFOaHVGTkZEN25TUjJ6ZjRHUVlNd1d2cWl0Z3F0cUpGejl6Vmx6a1A4WjAzREg4d0lENWwwclQybk5B?oc=5
-- **Source:** American Nuclear Society -- ANS
-- **Published:** 2026-12-20T03:02:57+00:00
-
-## Get a Windows 11 Pro license for $12.97 with code GIFT30 - Seattle Post-Intelligencer
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOVllzZzRQbk4wamtMN0N2eXliWXNuSXFlcjZldzBjemwwemM2YUpGQ0lUNDloV0NHMnBnRE1hZ1d3RFVuRGZYTHUwOHVCWmN4aDZuZEI2THNLUkR1VU5wNGRhS3hRaTEyTHpwdE83Wm5YVzZtLVNXUlQ3UW9reTdlUlRieXpod29sWTRjMFlOdnJEcjJFYTN3?oc=5
-- **Source:** Seattle Post-Intelligencer
-- **Published:** 2026-12-20T02:47:05+00:00
-
-## "I don't see the AI slop thing that everyone's talking about," says Microsoft's AI CEO, who built his own podcast app with Claude, not Copilot - Windows Latest
-
-- **URL:** https://news.google.com/rss/articles/CBMihwJBVV95cUxOcGtsVFIySzRmVGQxNzgtQWVsVzJDU2VmSFBEUy1UVUwyckpLeDNIOUNIeWEtejBUS2ItemxZSkRSVEE1U0RWdDV6RzA4S01URFNmdnY3YldiOXZQWVVfZDNidVpIbGdIQXBiLVkyOWtGa3NBS2loUXRJQmhiTVVtSlpfOXk4ZXpHRVFBVk4xWVdmNTc2NEh6cXdEM3RwbnNzM1pHaVk3d2pvWDREbHl0djVvUXlmc3VmZlVhNHczR09hQUJqM2M2c0x2UTROVDVIY09KODFGM2owNEo3RE4zSnNLNkI3MWttSHpoTThIWEFZRThPRU92czJtSV9Eb0VVbi1CMmdaRQ?oc=5
-- **Source:** Windows Latest
-- **Published:** 2026-12-20T02:30:37+00:00
-
-## ​Microsoft accelerates encryption security drive to counter AI and quantum threats - The 420.in
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPVERXNjE5SGI2empPejBBSkNrTFN0Y0JmVm1sZlMtVVZqT2VHeDJzN2RNNXdZQy02ZG9Za2hZT1dYd2c5VDVldkI3cGQ2SnlnREtkVjBhNHNGbHRZVi1JV3Fra2ZET210UmdqbDBHeGF1eWNzaDYyUkE1QXBZbkYzM0RNMkpTZlJYNVlHNF9LbTBMQUtsUU5Ydjh0MDJwSkhWY1E?oc=5
-- **Source:** The 420.in
-- **Published:** 2026-12-20T02:22:10+00:00
-
-## Microsoft accelerates post-quantum encryption timeline to 2027 after NSA warning - TechGig
-
-- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOUFCV1NHMUZIRFRLOWNISWh3YzR6TzlEUXlQRG01bWw4YnFOdFh1ZUVMQ0FWOHV4QXhheHViNEQyUHhQRU82cDVFVTRLWmRDQkVlMTNNZmRVWmw1NUNOQVRlVUJvdHZlWFpzM0o2ZUhjb0k1WlZTbDA1V2hhUnBqejY4S1U5T056ejBCLVRJNWdCSE1xQ29wUEZKVmZHeldkOGU4NGlfM091LWJNNjdVYUR3S19DMlZiY2VMZWs0RXE3UEplckZQd9IBzgFBVV95cUxPMUlJdVJUdVA3UWhxbDRCcXRHWXFtSnF5LUdXd056YS1FRWtRdGtYaU5zblhKNUNmYzNENmNiSkgyUll1YWJmaEZscFJsamc0bndBNTl4TURfelRmRjNTUU1ySEtUMEdEWUhJV1hHdEhfQnVCYTZFaFFLZFk4b0l5UFBESWdWQjBKYjdEWkhsNUFHa0lpZXRhQ3ZpeENGeTVjcHVJa2JtMXpYTEZUeExjVml0TVFQVDZLRS1OT3lLWEwzRE4tTS0xUF9VZzdtdw?oc=5
-- **Source:** TechGig
-- **Published:** 2026-12-20T01:38:57+00:00
-
-## 'Only built the cherry on top': Former employee questions Nadella's 11-member Copilot Cowork team - Livemint
-
-- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd1lUQUNZX2g5dFhoZWpfamEzMGk3dkliQXUycXA2ZTVXenJ0Um1YV1B1NzB4OXFLM1U0LVdHeV9EOFJaOFBrZ2ZCdjVveVU5VmFrUWJDd0ZZbU9zdXBnOVpFUjd0dC1heE5nUlc4OHJSclE1NWJQeWV1NGwzaHQ5UmFTQmRqbVZZNUVFOFRRb1JweDFka1Z3R1NqQUc3b05nU0VRdU15M003YTZPSFl1NGYxaWs3bDg4ZVVGSnNWUkZJWHg0NERsMnhleDhFWjdKQnhtMVpYT1V3dkx3aGxSQldCREVBMlRq0gHuAUFVX3lxTE12WU1ZQW15SGJ5QkFrdDg0a0FCeGtDTVRaWEJQX3VCLU83c1p3b014NjdFZDF1eTZ2dzVnY3I3QkZ5M3gyc2J4TjJySm9CZzd6a1BfNFlmOE5ZOHJyNTRZVzdJdzdNdUZoMVc1dndBQzdaOEt3aUJ3ZEtXWmZSRTBJVUdCU1ZhNy1TZk9KS2haaEVucU9qYVlKcml4RmU5VEt6bWFGUXdnSGlCSkotdFg0a21rcWRwZGZsUjlqaVNIc1IxYWdIUUwwVDVXZWJSVy03T2pzdzJSYU9wOHpSYll5LXNacEhuQWdId3BuV1E?oc=5
-- **Source:** Livemint
-- **Published:** 2026-12-20T01:34:27+00:00
-
-## Price cut: Get Microsoft Office 2024 Pro Plus and Windows 11 Pro for just $44 - Cult of Mac
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxPd3NGNnphNkRiVUZKYXAyenM3MGUzbkpzZjhrQUVOWnhOMVRQb3M0aDFadlV1TnpnSmhMRzl0SnRjR1plc0I1UndXSHBxdi1zUDRWczN0RUJzR2Rrbm5iOUYtNUplcUZLdy12Ql9DT3pOMVpTMG5CUDBDSnRjXzVMaUt5eXFBLTNyQllUSDNvYTZZTDg?oc=5
-- **Source:** Cult of Mac
-- **Published:** 2026-12-20T01:29:53+00:00
-
-## Nadella Sold Microsoft Shares Before Washington Tax Took Effect - cwibc.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmeTZaYUF5aWRJcExmUjRKeXFlQmdlZDdzQlp0QmJDNUxoSVBNQkZIUXBsU0ZjVzlZakNDbWVQaFlnc2RyOEYwQnQyWklKMDh0NS13UFZkU1hJalBiamJZc2NUVkxzUQ?oc=5
-- **Source:** cwibc.co.id
-- **Published:** 2026-12-20T01:16:52+00:00
-
-## Nadella Defends AI Spending While Promoting Leaner Teams - cwibc.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aQ2JFcTZDMmo0dEh5bDluLWgxQk1uLW9CQWlCd1JZVXI2aURwTm1IX25uV29oX2x3ekFrcnF6TzUtVER0ZS05a3V1MVY0VTlkS2d2dmF1Z0tOUjR0UjVRNDd3?oc=5
-- **Source:** cwibc.co.id
-- **Published:** 2026-12-20T01:12:57+00:00
-
-## Microsoft has a $33 billion business investors may overlook - TheStreet
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWR1RFplNWwxNlAxcmtlWUdmQXdfQkxUQmxiMHFTNngxemtNUkYwQkQ4eDhlc3VoSnE5d0pyWXRSOTdEOFVyNjBqanR2ZHpZM0Q2Vy1feXd3Y1ZpZHgycDlDZUxGRzlhdG5uSU9DUEN5eWdaZjhtUWlFeG1YSkIxZ29PQ09VSHpxYk1nQjE0Y2lubWhJZDdHdlJB?oc=5
-- **Source:** TheStreet
-- **Published:** 2026-12-20T00:33:00+00:00
-
-## Prime Group Self-Storage AI Data Centers: 347 Sites? - explainx.ai
-
-- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxObHVIUktNTFYxblF1bmFkVUV3R3dJSERGUjlCcjdkS1FLV3FFU1ZZWEoySXJJOWRtanNrdnlOeHJsNmJZWXk4aVJNck9idVFaQnJMN1ZJQS1vTFIwRGJNei1lRXpwcGp2ek5NYW90alBlM3ZvQkR2bmxhRl9qOU5pTVBFZ3hXdWstbUFpNVRpZHpzZTdobjR1UXJXZWoyMU5pN2c0b0VGZVpTX2ZpUHI3MDVQOVZ6YU1SbHBydUtWUzlrNjBhV0xtTWdlTG5Md0dCemhiNXR1SDF2RmJDXzBIcA?oc=5
-- **Source:** explainx.ai
-- **Published:** 2026-12-20T00:00:00+00:00
-
-## Microsoft (NASDAQ: MSFT) Stock Price Trades At A Five-Year Valuation Low Even As Citi Sees 44% Upside To $650 - Foreign Policy Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVFZ2X19zQjcwSGFjeWtmRXJCcDZZNkZZQjRWZ0NEUmh1c3BQLXg0OGxxUVpnMTdOSXd6VEx6RmZjRDJrUlM5Nnc3VE91TEhkWGcyTkg4YXdtUWpoNFJMMW1DMTA4aU9GX1Zib3E2TTkwTk1hWHR0aTh0WFBrQ29Eb1I5dFpZdWNMUGhpSmVCSjVPR3BfMDdIQVNhTzNpekZraERsYXhPUHVRUGlneENMSkx4bEJzMnNlOUhGTmlFX2M0bmpGb0FqNW1uOGZmRlI0Slk0dGZkaXRBcmx6S1o0TkI2WUdscmgw?oc=5
-- **Source:** Foreign Policy Journal
-- **Published:** 2026-12-19T23:35:00+00:00
-
-## Microsoft confirms drivers that skipped its tests reached Windows 11 PCs due to a loophole, and it's closing it in 2027 - Windows Latest
-
-- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUmV0WGYycTZKdWE0R2dPNktWNV9MTGRaQzk0em4wTC1OTWNEaS1xQW0tNTVhRExJLTdFRDNwWlpEZXd5enZjTFZaejBYM3Izc0Nxb3Z4c2N4YUJiZk4takVrc2JqRFA5YjdyY20tSWtMOEUxdTVselRmeTFtSUtvVVBRckliWEMtRlZsTmY5VnJWTG5tb2FfdkdHVzdYX0ZZMjVEanN6YV8wME5GcDlwSXB3T1ZMdkZfZEIxWWxmQkN2NFk1MHd5WjVpclFaRDY3Vlp2RHp2UE1DbGlnOVNaekpkakh6YWJQYjMyUExTaDU?oc=5
-- **Source:** Windows Latest
-- **Published:** 2026-12-19T21:46:53+00:00
-
-## Microsoft AI Chief Warns of Sweeping Job Losses, Calls for Basic Income - UG Diplomat
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFZwcW1uVUtfTExuR3ZNYk1ackJEV2hYQUpLNTZZRGoxdXVYb3VJQ2pfWVc2bXJBc1VNa1VpR0N5MlROa2NhSWxMTFVQVVJjOGdLcEJldEJsZTY2b09mWE5XN29XU2lTNFcxWk5zZ2NpRDFNNnNOU1Q2Q2x2NFR4Vl9IZGluUGJHajczQTB5WC02V052dlNsNndR?oc=5
-- **Source:** UG Diplomat
-- **Published:** 2026-12-19T21:41:55+00:00
-
-## Microsoft retires legacy feature in Office 2016, forcing users to consider an upgrade - Neowin
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxONHlyRUZyRktQamJldU13Q3hrYWN5NmtLalF5dzlFTlhUOHpLQ2dFY29ZNlVhWk51Vm44bzB0aXNTM2FNeFliZWpVakJ0QnBpeExqMlR3QTVBRkMtaWd5RmhubF9Sd2pOLWl5Rk4yNWNnaHVFbjRsZGpGN18yd0VLMzhJeHFld1Z4akpBcXlVeTBrWVVIT2tKTkM3U1VqZVlCT01ZRDVZOU9WSFF6ZWVPMTJIRQ?oc=5
-- **Source:** Neowin
-- **Published:** 2026-12-19T21:36:01+00:00
-
-## Microsoft’s Capex Rose Nearly 6x Since 2023; Sales Rose 75% - FourWeekMBA
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFEyZGt0dHNWdG1tVEtYMU5jMU1zS1FYRWxFMWpJdTZuYzJJZVV0OVpBRFE3VUkxSW1mei1wbE1FR3BZcjZNcDgzRXRWdjBkYkFjLXJ6aEdlekx1dzBIN2cwcHJRQ2ZuNzdYeWRweGwwcjNISGhrbWNWdnJLdDJnY3pYbHd4ODU5U0Q3dg?oc=5
-- **Source:** FourWeekMBA
-- **Published:** 2026-12-19T21:06:54+00:00
-
-## CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. The company, which is now teetering atop a mountain of debt, is at the center of the conversation about how and whether the A.I. bubble will burst. - Facebook
-
-- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQTB3VWtiS3dMcHFrNFRXclNSNkF5UWRLWlhjSWZCOXNNRVFuRDBCeTRDZ0x0VENZaTc5YTBkUDFFQ190TFVkYVJPQkhvc1dCb0Y5NjBPTzFLRWpGdlNGSzZEMnNScm5XY0dnT0dxTE81XzNPYmRPNnBDbEFyTHdFS19PT0NodzNxUENLRm5oOXlZZVdybDlLQmhqeTU3ZFBIUzcxai1XcDkxSld4dTB4WS1UazFvWnN2cGoyVWFKMTVZbUpFR2tYdjVpNkRWRXg3MEM4UQ?oc=5
-- **Source:** Facebook
-- **Published:** 2026-12-19T20:55:03+00:00
-
-## Microsoft: .NET 11 CPU requirement raised to match Windows 11 26H2, 25H2, 24H2 - Neowin
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPZU1Wd0lTVnowajZCUGQ0QUROQlhISzdVTFBRNGdUOFBUN01vejlfSVRoSmU5RnhENlBta250WG5PSDVGV1BGbDlWVXA1S1laVV9QTFlxOGROYlFWVDRpVnpZNnNYLW5KT0M0R0szT0ozV0F6aVc4OHF0UzU1QjRzdW40M3F4Y2szVmFnOWExY3V2MEVWcEVNWi12VXlOOXU1TFJWS2pB?oc=5
-- **Source:** Neowin
-- **Published:** 2026-12-19T20:33:14+00:00
-
-## Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0 - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1lqSGRRM3Nuck13amZld05WejFrSjYxMXQ4RWJSU19PakQ0WmR2WFFSU2hIN2tWdXIwbDBlMVFld1pnNEJ5UlY5YVhZOE9Wd01JYmxWWWtxZGI3M3NrVVhRSDh6UnU5YjlrVTh0UGZRcnhQYUZtWWJERERfS0Y3ck1wWExNTzZqQU9fLW8zTVRzOW1DcE5DOEthZTdMX00?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-19T20:17:00+00:00

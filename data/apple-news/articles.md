@@ -1,8 +1,38 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-20T09:56:58.455469+00:00 · 50 articles_
+_Last updated: 2026-12-20T15:36:32.936823+00:00 · 50 articles_
 
 ---
+
+## Apple Stock Outlook Into 2027: Can AAPL Hold $323.18 After 8% Drop? - TradingKey
+
+- **URL:** https://news.google.com/rss/articles/CBMijwJBVV95cUxPSHNCVnlmMkVwbks5cjgtdm1aZnA4UUVma0JackpKcU1mMXJBUFNJR2FWU2RLeTlUbi1XcGNjUXczc3kwenpXVEVhRHhGYzdHSk5FSzFUbUFRUjFxeno2SVpiTXZoMFFYV25TTWFsOGVDNGNRU0RxLUZObjE2TFpmcGJvVW51SFA1NU1GR0lrMmlNRTZzRUxfSTNXX1JSdlJYU2RtRzBVT1EwaWVIZ1NyZktPbWVyQkdzM1NfRjFoNGxTSDZBUWZYQ1RZNFVvdzZsOXRxam5qZXI2SGtQYndwQ0dCZ1hWVDN3LTlFcktqdHlsWFhwTWc4R3plNldoTk9Ub2dlWEpKWWNSbFRVWlBr?oc=5
+- **Source:** TradingKey
+- **Published:** 2026-12-20T13:02:09+00:00
+
+## Apple Recap: Meta's AI Glasses Lead, Micron Deal and Trump Ballroom Scrutiny - Apple (NASDAQ:AAPL) - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1o2dUhvakFuZHh3ZXNodFlOck9IUDVLSGJGS25lV2V4TmdHczJ5X2pvZ1g3VVFrSnp1ZDV6ekxJSHpqUVNNd05uakM5VjhuQlBwZmhQOGlkMlhVcXlSbVhBVS0zbUw5dlNKOHQ1VHlEVUdIQkItUGZyNFdLZnZmZUNGRjJicG9iMXJRMkJBbG11TmVEVFVORjFuS1BoeDVZci1WWHZ2eEd6aWlQWTlQRkNHVGh5UQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-20T12:00:07+00:00
+
+## Meta Leads the AI Glasses Race as Apple, OpenAI and Markets Raise the Stakes and More: This Week in Appleverse - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi-wFBVV95cUxNX0l4NXl0ZjJiRERPMXB0SE84NVY3ZVU3UTJnbm9MbkZxcVduMF8zdWJVWXBWQVl1eWs1dmIzMGtJNzBqcmd6c1JQYUlza2FBaHNqTjh5ak1UVzJ5dTR0LVpwYXlzQjhOYlJLWjBjSzZ1YUJMSU5FMXZNUXpXQ1JjcmI4ZDJTNVROZjZlaW9YOXhhclg0S1d2OGNhb3lmcGxNYzVYdy1WZVNkSWhpSm1CTHdCb29hTnBDR0ZIa2xVVWN2dlRBSzFER3B5TUhubU9POG81MWt4QkFqazZyWTFLZno5SUdKZ19XZEVNWkZEZ2FuRDE5V3hSU3o5dw?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-20T12:00:07+00:00
+
+## Apple’s $250 million Siri settlement closes Monday, and only US iPhone buyers can claim - astig.ph
+
+- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE1aMFpPQjBjQTRPWlR6NnllX2dpcVRiQnVuUEhPREFJUDhMd3d3RGQ1djZ3RS1lTUc0SGlFMzJLWFZ5LTZBRUtwUzJtOU5xUkk3clVGbktxZXNwZnlCWDBGYjRiRjdFWmREbEFROEtTRTVCcl9NOGpYQzZ3R3A?oc=5
+- **Source:** astig.ph
+- **Published:** 2026-12-20T11:44:36+00:00
+
+## Nikkei 225 Yen Apr 2027 Overview (NIYJ27) - Barron's
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFc0cl9nSjluMFJjREFqYjQzQ3hPakZIRGp6RnZrOFg2R0UwUlR4V1pYankwaWhFVk52bjhhb2dQMk80Skx5Tk9KRTFlcXpUM0t4Q1hyVXVZQUVzb2wzeU5YVVJxZEtRRURqVFNFZF9aQmFsekRRU0xCMVIwM212eGUzamc1Wk0?oc=5
+- **Source:** Barron's
+- **Published:** 2026-12-20T10:36:04+00:00
 
 ## NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-20T09:56:58.455469+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUEpnVlNsV2NsZ0dkYjhFMUlNekJpLUs2UUJuQ2NmeDNxWXVvSlhtdVB1S1dRcVNWUlhVYzYwejA2ckVfd3hGa3ZzdTdvQnZGc0pSa2pvTEhwYzIxTzJBTVJjUF9WU1YyS0tNRDVieUNnQWVFcHp0YjhSbVJBLUVfaHVxbDhzRU5uZV9xVnBlM2dRb3RSN3FTQUdRM1JmdExJZXJDaDVtTjRGSHlIUjJPNjdSZ0dfNjhUMTlJQXdwVTFLMXhySU9UTTE3MFJCLXd1UmJvSTd3OHY3VnJuQjE4TlJpa21kLUU3QUFTWWFnbG14ZnJYeDhF?oc=5
 - **Source:** Benzinga
 - **Published:** 2026-12-17T16:30:44+00:00
-
-## Apple Inc. (AAPL) Stock Price, News, Quote & History - London School of Business and Research (LSBR)
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE1ERTBmTTZud05paFpYOXlBUEZqMnZwTG41U2NoVVhxcDl3VHZpbWNiMmVEQ0Rhc21FUzFsTERqVC02YkNFRTNSZkdPSUxESnNfcV9xelpmSk1BbEZYbldsU1pnUmlDejBsSGRDaGY2OThFU1pEV1lYM2hB?oc=5
-- **Source:** London School of Business and Research (LSBR)
-- **Published:** 2026-12-17T16:28:28+00:00
-
-## Apple's Lead Over Alphabet Just Hit a Record $1.7 Trillion. Is It the Safest Big Tech Stock for 2027? - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa1FRREZWc3BHZkRKOG01dHFGdHNlTXIzVjVqNkFqWThDckE1ejJhQjliQWpjekVfaWxTVFFJM1dTZnlWclI1YklhZzUxTlRFLWdvUjRMZHJlaVh1UnRoS05vR0puV3JqRDFmNnI0RjBVN0ZrRXl0RTdacDRhcko4NzlheWloSVdYYjA4djNMNEJZSWthUVhZXzRUWDNDQ1VmV2pNVFM3ejQ3dm9rc1NOREh2LXdtLXJjaVBFTEtzV25jZUl2YUNCNm94dVo3V3V1X2ZHMFMwdWo?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-17T15:17:00+00:00
-
-## Apple Vision Pro Stock Dwindles in the U.S., Raising Questions About Its Production Future - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5WbHlCUkFXb1pnSXlWOGhJM1hETF9hR1YtTC16S2E5RHJSUkxuZmNBaVU5dGdhcjA2M0NQaFQzdFZocjVidWlXRktFdGdJRUdfdm05b1JJU3NMWG1MdG9XRWo5NHU2QjEzcldLWDJkOUlkeWpCOXfSAXtBVV95cUxNaGo0NkxlUjE2czR3RzRMR09ETlpuNC1FNk5YeWI1ZjVmT0VITkxqck56aHhaR1MyRS0zQm4xZ3RHWDVBM3JZUllrMkNzMTdsczg4aTZYRl82TWMtMDh4cnZPbmJRQlZHUFpEMEVoLWJ4NjJRaG5Jb3BjcFU?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-17T14:02:04+00:00
-
-## Apple’s Creators Call Brings Final Cut Pro and Logic Pro Lessons to YouTube - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE9KUlVRU3pjNkNxajRvdnlQbjhhTHVRTmpQMnBBZE1FQ0U1Ui10SFBwc2gwYjVkVXVkOTdHMWZRcHd0bjRzQ3NaSEx6aGcwNUV6cE1Gb2Z1Z3RIZFYwckU0cDJVMlgyRndLZkJZazVyRGRndGROTlJrVFNB0gF_QVVfeXFMT1lQRVdNcTFLZV93VF84T25kTTJLSGNJSzBlSURNNlo5VTlSTjZlRF9TWFl4bHJFQlllNnBKQzM4THh2NWdOQ3hCNTUxN3VEZVUxR3NmQ09OcEczT1BSSUFtX2pWblRsM2YwWTk1Y2JXS3lCaFl1czI5b3JjN0MzMA?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-17T13:17:12+00:00
-
-## Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance Singapore
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pbUxLdFVNSjJfVjFOUm9UYmFBYUVBRmV5Q3FJU3lfblNtbVNvZjI4N1hEdlVtTnBMYWRCMi0wUTVTUGdxMUhDb0plLWlmcWdqMEE?oc=5
-- **Source:** Yahoo Finance Singapore
-- **Published:** 2026-12-17T08:35:25+00:00

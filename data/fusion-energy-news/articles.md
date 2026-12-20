@@ -1,8 +1,26 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-20T09:56:59.742042+00:00 · 50 articles_
+_Last updated: 2026-12-20T15:36:34.390647+00:00 · 50 articles_
 
 ---
+
+## Truth Social stock sinks to lowest point in history as it undergoes bizarre merger with fusion energy company - MSN
+
+- **URL:** https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlOWdDNGo3UWxfVDRZdjlEMmlDTVBuamhnc2FGMFlQOWRkc2RaN0NPdHJpVGNXRmFYTVBZNVF1aDN2cWRJOC1sSHU4dk9xUjdQZ05meHlWLTdCb2xGVE9oNQ?oc=5
+- **Source:** MSN
+- **Published:** 2026-12-20T15:18:56+00:00
+
+## Several Arrested Following Reports of Gunfire Near Loveland Park - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHBITGk0X0I5WFU4eC1yS21BdmdxazlkTHM3NDY0UXk0M0QzYkNXMk9XcE1UdlFUbnF0c3NBM2Vxa2lOTHdxNmJLQTJwTXpPN1BmbU1hMGtCM3ctU0tSMUJQQW5DTW1WSm8wdEFGMTI2WXI0d2w3aTJSQUlEYlh6Q3BhdXpxdzdTcy1LcVphdkc4R3c0cFVUa2ZiOFo5VWZacURTM2dvNWpmdw?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-20T14:00:00+00:00
+
+## Keeping New Mexico’s economic momentum alive requires bold action in Santa Fe - Rio Rancho Observer Home
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmlxSXV4Uk9yWmNUeUpoVFc5aV9TWG83SEM3NXNrZHVyNmtRc1JsVGpWYmVFQ3pMUVhzZXRzZEZhc19GXy1UeXU5VGdZZjR2ZEktaGsxVW5oTUFheWdranpjQnoxZU92N1ZidlRfRnNhMGNaS2RvaEFERXh2aDF3LUwzcVQ1MnpOUzFlZFNCVE92NUtUWDRUYUtYQk80MURjbVFkT3k2OEI1cVZmLUpobWdSNUNTbVcwNzFz?oc=5
+- **Source:** Rio Rancho Observer Home
+- **Published:** 2026-12-20T13:00:00+00:00
 
 ## AMD Powers Lux Supercomputer For US Science And Sovereign AI - Quantum Zeitgeist
 
@@ -285,21 +303,3 @@ _Last updated: 2026-12-20T09:56:59.742042+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcUpWUElMU3JNMDB3Y0VrM2tRYnZRRE5QRWpjZHhCUWZ2M1h0TktycVNpdVRfMF9qSDc1Zkh4ck94eU1JV2NoVHYwOFF2THNBTm0wVm5ZQ0hNVlZtY296bjZRMzZ4bHBxay1OY2xHYmhocHNLTjRNQVRfc2pOdi1FNWlwaWlWVjhRdW43SlgxeEw5UnBsdGtaSi1tSkJGTlI5N0dUQU1jTVM1NGVCaHZxUjRPUTZiY3o4WjRCamZvSEdZbzNMcWkzUWtjMEViZ3JEeVFCSUR2ZlbSAeABQVVfeXFMTU1MZFB4NFoxUW05N1BzanI4ZzZmNHhzLUNpTkJNaWJvOVlwLW40VHdNOXNwd0IxNFhqVGN6WlZfdHJHRXIwclRPMUJ0a3poM09VMXd4OURfMVVWY0dZMFJXN1B1bkQ2SWItOThVRXliOFJ1LVV2amVoY0haQ1lkMmFlb3o1NzZfN01MaHNkSUY0V1JPLXEzdFlRZWJzdllUaXQ0OTFoc3NtWmNJMDhHcVk5MVZQY1l1U2hpZGhSRGdkc3RERnZaeFVyVTAySlI4WlpKdXhYY056VXU3aEFQU2s?oc=5
 - **Source:** L'Unione Sarda
 - **Published:** 2026-12-18T14:47:01+00:00
-
-## Colorado utility considers deploying Xcimer fusion plant - World Nuclear News
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQQXNoWkRMQ3FhT3FveDVDdHFaNld5eGVscS1JbFo3ZDVSWmVWdWdKY0ZHR083dGZIMEpidnMxNGQ2Ujh1LXJCcFZyN0NtNUc4Q2hJMEtydElLNjZRVmNid3YzZWtDYTZUUy1MdjF2LVd4bDhWV3l5dXFETl9Pb2cxVzd2RjZSTW82ZGdnSmJzMVFIcHI5akRMOUxacW0yZkU3THc?oc=5
-- **Source:** World Nuclear News
-- **Published:** 2026-12-18T14:28:30+00:00
-
-## The future of space propulsion: Inside NASA’s next generation of spacecraft engines - Innovation News Network
-
-- **URL:** https://news.google.com/rss/articles/CBMi6wJBVV95cUxNTUlhMmpSQkZDdzdyVVZ3T2U2Z256REFHZ2JCSWlzejJRVEF3VUZJZE8zVF80XzlPMTAya1BBX2FERmFUT0oySXg3eGY2Rmp2MzFaWjNmRDg4Z21PZTlhZ25SRnE5NFNYcy11V3g5bU1ueGo2V2tiWXZaYUlFT3VGT1lad1pUR0dXMlRGemtmdEZITUhHYk1xbVIydmg1QlFNdEFybWRBR28zSmg3dVc1QXZ6cm1HLXF6Y1lZdlZFSUtsb0dGWTh0OFNMUUZwRU5QSW56NGJNU0RnVzRCbjNQdVhjUkpFV3d3Zm9ReEM5VkxQb3FVV1pRc29UZC1QU19GSy1XdGdORDk2azB4LXZ5V084YWpSYlZsdVhLREZzSHpFQTM2d1VZaXMxMV9CN3Z6cVk2RVY5cXFpdFJpWldzaTZQQ2M2amM0VzlhNDRWeHRMWXN3ODIwS1RHU1FsSkdHTWxGbHdxRWU0WFE?oc=5
-- **Source:** Innovation News Network
-- **Published:** 2026-12-18T14:19:13+00:00
-
-## Energy Singularity sustains fusion plasma for record 5.5 hours - Manufacturing Today India
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNV01PWW42U3NLdklTdm5kTWN0RURkWG1jUEM3OENtTy1ERnEzY2dZQ2hfUWRod0YxMzVpSHRETHd2emZETDNIOVJSckd3X2o0MXpwUEtWc2czcDd2S0llRGFMSWZ1ZWZtUFBHdTJORUdsSjJ2WmtxR0c3a2VTOEI3bzBHRHNIZ0E1Mm1CRUU1ZVNWX1ppYVU1N00wLVpIanQ5ZnJKMw?oc=5
-- **Source:** Manufacturing Today India
-- **Published:** 2026-12-18T14:04:39+00:00
