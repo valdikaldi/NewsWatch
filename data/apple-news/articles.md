@@ -1,8 +1,56 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-21T20:51:57.351157+00:00 · 50 articles_
+_Last updated: 2026-12-22T03:03:21.184625+00:00 · 50 articles_
 
 ---
+
+## Apple Seeks To Ax OpenAI's Counterclaims In IP Theft Case - Law360
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxPRmpDaU9xMXh6U21wY05Xa2JIb2NRQkR4REV5VFJwQk8tV1Q5aDJuUGs3bmYtek1TZGpkSHk3UFFnaVJraHJJN3JrYVdvTXNaRnFLQUR4LThNVHNKWXZZNEtjZG13QW94b0ttb0xiS0Z4LVJsMlRQd2F0cXgwVGNrWURrbEFBa0c0dkRfcU10UmpfaE9WTVp0UnE5VFJJQdIBVkFVX3lxTE1YejVrTGl6SWduVnhfZ2VXTU1hM3R6VVBoa1F6QUcxd1V5UFVJSXJYOWt3dWdLNXBmdlVLQTJzSkdfekw2Wm5oSm5COWNrR21XeDBYRUZn?oc=5
+- **Source:** Law360
+- **Published:** 2026-12-22T01:21:14+00:00
+
+## Donors renew free laptop program for first-year students at Carroll College - NonStop Local Billings
+
+- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTUZyT0J3ZXhkQk94cmZybGx1SFNyMlFSc1R3cFFhVWZQREt1MGxEbHlQeVRXak9DNFhxWGxLNWo3Zk4wRXRpTWJlOFF1MmdjeUxGOXVrbTlJRG5iQXFVM3hrUnkxa0NrbGRRQlJrZEhXY2pndTVrYW9ySHZEaFRPQzhxbmtxaHMtaE95M0luZUFUVDgyWUhwa3RDZzF0NjRMMGxoUzBQVnI4dzBpOVNWZ2haTjlRV3NkM1hZb25jYzA5LTZMaVlkdk9xeEFZMFlOM2Q3bGlib2I0Rk9KRi00VQ?oc=5
+- **Source:** NonStop Local Billings
+- **Published:** 2026-12-22T01:09:00+00:00
+
+## Apple (NASDAQ:AAPL) Stock Price Up 1.3% - What's Next? - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVI0VFdybFQ0VkozQkg4TEFHeDVqbHVQUzBadThJSGdRcE1PTWJ2T1Nod1FxSExFczRhTGd1ZmhTaE5SMTVsQ2J0el9pM0NYaWRWZEpuNkJqUmtCelVrcExFSktocWIzRm15VXlBUGFENHJSYWpNdXFVLTNoVjV1cUsxNG9VU1JIeFFVOUJKVG91QTg1cUlNdEF6R0E1YTdKRklQd0ZwTm9ZZw?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-21T22:34:30+00:00
+
+## Snap Inc. stock outperforms competitors on strong trading day - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWXpzMW11MjVFS3NlbjZSZFdSRURwa2Y0d3FmU3BzeklXQzY5NkpwUExBYUYxNF95M3U0VFk1b0hVcGwwQlNTNmsyaHZDUjk5OTlzUzE4X1Rwa3YxMUtjOFlIYUsza2lfTG94UUpQTXFKSFc2VTloY1FTOENaMW5nS3ZqX2xEYzZtYUd6N3h6cEplOHp2bHdLQXlqZTNUX1hWaFVrYmJnakJmZnZLRzhSX1ZTTG9rbW5QVUxPN1pOV2xqTGhReUFhQmJTWWc4VFdOYzZjSQ?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-21T22:32:00+00:00
+
+## From $1,000 to More Than $12,000 in a Decade: Apple's Run Continues, With Shares Up More Than 20% in 2026 - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTVVVVFdRa2d1Ykh4VlBvTzJuQnc0ajJWV2J4ZGdXSjAySVBSalQ1SFpkczNScHAza3c2ZTFjR3RRd1FCUU5jUElfbFRLR043Wmh5UjZNc3dmV1hHS3N4VlUzWFVXMjM0REE4aWlXZDI1X3g0QkNwYTJQaTNGRE1rOUtMVG84MEpEX01JVHlZelNtNVZhWUpFZVF6LVhhdXpsUU5tUzN6NGlZLUVndkhtcUFfUmdEb2xPek8wTnVlMHZYdnM0c0RyLU0zUG4zMVpQaG5naGhGbEk?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-21T21:51:00+00:00
+
+## HP Inc. stock outperforms competitors on strong trading day - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxNSmdSN0lRLThlc2dEWTBfS1VnRERfb2gwZkVBUFpJWE5aNDRrNTFna3ZlWW9kbXpiR1B0S0JYOUVEX096U081cTRMTXVpeTVZcmVlcXZRMXAxZWhaVlo1ZExvenMtSzFmUUhJV2k2bGtLTDhXRlhxS2Q1ZnJ1QWVtVFpOQ3cxZzhPelkzck5oNjR6NlJwZTRKYTRWTGhfRWV3STFlX3dxUUt0RzJXVTBmXzBxQ1ZtS3B6Tnc?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-21T21:30:00+00:00
+
+## From $110.7 Million to $2: Judge Slashes Patent Infringement Damages Against Apple - IPWatchdog
+
+- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOWS1jUDZNbl8xMmJSUEFKSmJXZUY3d2ZTSWVVS2dTbE5JU0FwdE9aWkFvYS1mSlg5T2w3VTNqNGNEZkpoVmR5d0dCclBXcGVjU19jMUFOcGh5eGFZN1BBVHNsYWJPOXh1Z3lmYzlZSUZXVlI2VHphZUZHb3RyTExrYV9YNkd6endWVU5IN21uZ0Zjekp0Z3hEUHdaNjVsY2lyYU9XNkJEZzNIRDduWThaLUxGcm0?oc=5
+- **Source:** IPWatchdog
+- **Published:** 2026-12-21T21:17:03+00:00
+
+## Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMisgNBVV95cUxNWGxSZEwtWV9oUDQyS3lkeUhTaTBYbTZ4NGlTc25pSzZxdDFSdlRtRng4QzU2aTRrcXNsQXlHU3pRZHRITlFMbWloX0hKNG5HTXc0RmpFYVI5ZGhaSjFBWkVta3A2TVBoaGo5NXROTnNfbF9VZnd2RmtOQjlDQmNZZ1hHZ1R3aENKUmtmX2NVZ3ZjY29CY0F6bmI4RUJYWGlpNTdzalNpdUhkR2M0OVZOX2Q1azZzN1RJZ2kzbktQRmNkY2ZnQXNienN3R0tuQmstUm03OERlWklsTGIxbkt3WHJIbWhoYm1ocHl5dE9LN1ltQWZrS1p5bWhYNlN2RHpYM2FVNjlNZk1DX1FkU0ZCZ0c5QUNwUXpPUHYzUmVZbmxpNGJvenRrc0VoVTZlRGotLXd5cGN4ZnN3WFB0MnZLbTRzcE9HNXNKZjJGLTROV3A3UkVNa3ozUWM2bVpUTkJxaXkwbFRRVGdFMDg1R003TkN3bVVFNnZjdFZyVTViMERnVFhZZEVTeXhZUTFEam9KUGt2NHdTNXdid2V3MnBEbWQ4R3FpS2EwZVdwTGNueXJwUQ?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-21T21:00:01+00:00
 
 ## Apple Faces $250 Million Siri Settlement Over Delayed AI Features - Limapagi
 
@@ -255,51 +303,3 @@ _Last updated: 2026-12-21T20:51:57.351157+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFc0cl9nSjluMFJjREFqYjQzQ3hPakZIRGp6RnZrOFg2R0UwUlR4V1pYankwaWhFVk52bjhhb2dQMk80Skx5Tk9KRTFlcXpUM0t4Q1hyVXVZQUVzb2wzeU5YVVJxZEtRRURqVFNFZF9aQmFsekRRU0xCMVIwM212eGUzamc1Wk0?oc=5
 - **Source:** Barron's
 - **Published:** 2026-12-20T10:36:04+00:00
-
-## NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5
-- **Source:** Yahoo! Finance Canada
-- **Published:** 2026-12-20T09:38:42+00:00
-
-## ROL Stock News Today: Latest Updates & Live Price - MEXC
-
-- **URL:** https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tY09wNVdjMDhrRExzSzJCZ24xZ0Q5MlVtam5heVhYbEZjY3NZWFBrcTBhbVVpdHQwWGw0ajAyTEZqRU9URHZYTGFxMFQ?oc=5
-- **Source:** MEXC
-- **Published:** 2026-12-20T08:41:09+00:00
-
-## Apple's Siri Team Recruits Talent as Next-Generation On-Device Agent Takes Shape - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFBJMTEtX0xWeHI2aE9keFYtZ2R5LVZ0czI3ZnRrdVJFT09fWlItWlhTeG1YSnRSVEo3emxfaTQwSEd6blJuaUUwNlJ4c2JSNXVkV3ZaY2lZbTdVUWtDQjF4TWphcmpJeTVlbUxQQXd3elVDSFN6dHc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-20T04:35:00+00:00
-
-## Apple leverages OpenAI’s legal arguments to counter xAI’s countersuit - صوت الإمارات
-
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxPdHNBUTRPWE1sdmtEY3Jxb0R5TE1Pc2QzTUc2VUpEYkJVd2JaQzhfdWFpTGtiMXk0MnJMclpCemNOUExrdHdHRnp3eFUtTTlVaVE2aDJlMEV3aFZqNHJLSzNSWVpJaVVLcmtPQU9yQ1ozbVVTNE9qWTBya2o2czhLWWFqRVJlOFBDT2poSUluQU9TOUg2aG9RRkdsVm1qRlBLaDlLU21UN3YwSGdQTU5WSE9xSHpiSUNob2ZjMm91bFVHaGMwVzYxdnR1TQ?oc=5
-- **Source:** صوت الإمارات
-- **Published:** 2026-12-20T04:28:23+00:00
-
-## Apple brings Self Service Repair to India, lets users buy genuine device parts - The Indian Express
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUhqbGd3SmZFWERwcWMzdGt0ZXJYeFBYNWZfZDROZWl3TEpuektxWWxmRFp6Z3RIS0Itc3U3amdkOFNROGtTZ0xzcTI4QlF2aUx3Sk9wX0xmYzVCTXV2Uk81dVk1UU54QWhYUF9YZ3Vadkl0LVBkZVJmd084c0dlZW95eE5SVVkwRl9LQ1RpeXgyYkpya1pEMzh5QTnSAaMBQVVfeXFMTmp4RkJ4X0hjY0xxLXFGZ2FjV2JpNTlXMVRKSE85dUkxcTA3VXpPSzhBOGpjQ1VvdHllZUR3WW02Qlp3NVdTQ0JMVmxRNjdkQTZXSjNBZWpIbUJ2TUQ5d003a3N0SjVRdDVmUzNIOE12T2FTZ1VwSlphT0pkY2VBaU1wWEVVbEhJNjJ5R01SdldlTDY0Z00wZDR5b2kwclZibXM4cw?oc=5
-- **Source:** The Indian Express
-- **Published:** 2026-12-20T04:02:00+00:00
-
-## LMP Capital And Income Fund Inc. Q3 2026 Commentary - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3lsdlJ3WkJzSkY3cmpVcnJiQk1yT1pub3ZlZ2RIWlpfMS1QTF9Gd29VVWxuYXVHZ2phTEhMckI0X2JYMzJwR2NrQ1QwazhkQ3BoY00wcF9rYTJTVlRYMzYzYTFwVVZVVm52VFgtaF9KSGpudngwZFJxdmxTSnVNY0hlVTNCSGFIMTJwbkFHUmdmR21wOHc?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-20T03:10:00+00:00
-
-## Earnings Calendar for: - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOTFFxdTJCeXVJNmo3YzkxbXppQ3NFRlRPbm1BZUlXWjgzbG9IYVdGbUg2NzZSVUQ4WTNiWm9QaV94aFRZb2RJelFBeUN2NE42bnhiaDdLd0c4MGtZNW82bVRQdW1ZczZ1M0U4SWdGeUgyb19ybzl2YnE4TE5hLW1VR1dhXzZ1eFJLdkxMbHA5QTVxdw?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-19T23:47:05+00:00
-
-## Micron to Supply $8.5 Billion in US-Made Memory for Apple; Production to Begin in 2028 for 5G Modem - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9XLUFWaEdMenoyLXY2eV9PWG9sYjVTYmwzRlllUjNpd1RNbEFZZDlzeXdCVC1ucW9lMm5uNWREanl3aXVWOEdDcTN1Y1dSeWxvNEZ4SkNQOGxSMy0tQU4zNTBiSlY2VGJhQW4tZjh3eGdWSnNrR0E?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-19T21:25:00+00:00

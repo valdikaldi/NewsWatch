@@ -1,8 +1,74 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-21T20:51:58.969327+00:00 · 50 articles_
+_Last updated: 2026-12-22T03:03:24.721494+00:00 · 50 articles_
 
 ---
+
+## Leakage-safe evaluation of causal decomposition and dual-expert fusion for short-term wind power forecasting - Nature
+
+- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LUUcwWGxQTUU3VUVsTk1NVFlNZGpIMm5KVUdUY1M1ck9fR3czWnRtYkc5b0ZFbHpodDhxVmhfVTlHSzdnVHVNX19MTmpYYjFBZHo1ekxObDAxTjl3Sjdz?oc=5
+- **Source:** Nature
+- **Published:** 2026-12-22T02:17:15+00:00
+
+## [2027 Economic Policy] Beyond Semiconductors to AI, Nuclear, and Quantum... All-Out Push to Secure Future Growth Engines - 아시아경제
+
+- **URL:** https://news.google.com/rss/articles/CBMiZEFVX3lxTE80cXpFU2R6Y0RtRVg1bDVjMlo2RUstODUzS2NPVElLYmJheDdZLWdkclpRaVpQMGd0Q0RtOTRpU1JBTWpjb1NqOTQ2WUoxRm9xM1pMNEpxTEdPQ3VKR0o1dFBjaU0?oc=5
+- **Source:** 아시아경제
+- **Published:** 2026-12-22T01:30:27+00:00
+
+## Candy-Inspired Energy Drinks: Bloom Adds Cotton Candy and Lemon Freezie Flavors to Roster - Trend Hunter
+
+- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE1HQWVJbF9Pb1lObzNMSWp5dzgwblA3ZGctcW10THBWRjRMNmkxNTBzWEl1VnRkS1JUY0prVC1vbG5kQldLNWduY21Lb0VCSk10R1hhMV94bDdUTW5zRDNMQVJyQ2VhcDNYM0p0T3VTREtCaEU?oc=5
+- **Source:** Trend Hunter
+- **Published:** 2026-12-22T01:26:45+00:00
+
+## U.S. Department of Energy FY 2027 Open Solicitation Funds Quantum Routing, Materials, Bioimaging, and Nuclear Physics QIS - Quantum Computing Report
+
+- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWEhEb1c1enVOM1RzTkt6cUc0MzMtOU4wYWNFS054eWdQQUJZUlZxSU84VUl3eHZncDZQcDBWZWhPSHhrb3h4SU1Xd1p3a1NMVXl1Qm9tdUUxanZGbnp4UTRCRFdVR1hxYTdBcW9pUEh5US1HNi1lZHhPdTVzd2NGSFl2ODcxYjlMZ3VxbUtacXVWZUVCMlVrRTdiODBkb2hrdnBtRTlCaTlzOEFaREJIMXp1OG0xekdJOFVXYUNkZHdscWFlMXZfTTY4R2RkbEdBYlQ5RENESGRmeWR3Tlh2NDB1cWxQQ0lq0gHuAUFVX3lxTE53XzZ2anFwV2FBa1BPTDBKY3pNaS1PX1pNTlhkN0ppTzg2RlJNbkhYUy04cnpsb3RlVFdIcDZ1YUowR1hIVlMzeHhFSUJpSFhzbGRXS3pOY3RKbjJDdTlNbmtDdG9nQnRoRV9PMkFvemxvTzBNVUxxZnZqazVnVUJTU1hrOUZjeVRCem5yRnhXSlllV3B4RmFqRkdPa2xlYjFzMmphd29fUUpVT1BRV19vbTRDOGt2NFBSN25OQXdvOEhMbmtIZDNYNk8tdlZZNmRPNkd0M25wcVAyVkxqTGJ4bE1ycFFHVFFOdmZ0b2c?oc=5
+- **Source:** Quantum Computing Report
+- **Published:** 2026-12-22T00:07:42+00:00
+
+## Fermilab’s 2026: Building toward big discoveries and leading innovation - Newswise
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHlrbjlGaGVGRXQ1b3dkNnJuVF92ZVhGZVFxcEp3SXYzSHNfa3Q3V1gtbVM3LW01Y2FEWjBwX3pCQ3JZYjlpOWFQMnk1Y19sNTFPZjZvRGxFcTF3X0lkR2xGbzRsemdRamRRUGFQU0dPYVhrcDVvdy1IMm5YdWNFbU1HYWJyN19samJrVGdmRXFiQm5WSlBHZU4xVWI4QXRFeXFKc0dDSGlaUdIBqgFBVV95cUxNcHlrbjlGaGVGRXQ1b3dkNnJuVF92ZVhGZVFxcEp3SXYzSHNfa3Q3V1gtbVM3LW01Y2FEWjBwX3pCQ3JZYjlpOWFQMnk1Y19sNTFPZjZvRGxFcTF3X0lkR2xGbzRsemdRamRRUGFQU0dPYVhrcDVvdy1IMm5YdWNFbU1HYWJyN19samJrVGdmRXFiQm5WSlBHZU4xVWI4QXRFeXFKc0dDSGlaUQ?oc=5
+- **Source:** Newswise
+- **Published:** 2026-12-21T23:20:00+00:00
+
+## Poll finds 77.8% of voters back fusion energy for AI power needs - scanx.trade
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkYydG13ckk1c1ctNFpCTmdueXU1YnprZG1IMEJXN0pGYWdfUk92WTR4c3V0R2dRV1E3UXdkX0JFakJrcEs2ZWY2dllvVl8xX1pxMUpkSHBYNzZZQUh4cTNlT0F3cmNXUEpOQ1ItRGhrQXRMSFpFVU8zLTdySzFiU1ZDWXYxaXI0eUFOS1Q1RlpmT0I3ckZzdzc4QjNrNTFJb0Z5NzJNdlNzQnN2R3Br?oc=5
+- **Source:** scanx.trade
+- **Published:** 2026-12-21T22:36:27+00:00
+
+## Xcimer Athena: plans for a laser fusion power plant - KarloBag.eu
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNandvNThrVk1zekFTRFU1RUpySU5XYnZpUE9tZWRHMndfVmlCV1h4N2FWcUFyZVl3TFROc1p4U2xncm5SU3J3eEtYQmZFaVdlNEJCNkNZck5JNkFWcEhhYTJqT0ZKQWwybnRkVE5fY0Q3QXdibnpLa1hRUUdXNkxxS2FLUXFrRVVSbEt0cmF6STVzQ29OLUpkUjI4X1duT21zQ2loRmlwQnFFc1FHOFk4S21lN21TdFdkTU54VlpR?oc=5
+- **Source:** KarloBag.eu
+- **Published:** 2026-12-21T22:14:25+00:00
+
+## Can the Broncos Prove Sportsbooks Wrong? - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTUJjWmg0TEw0eFgyV0N3VG95QlB1V3RSZHZQREozMUtfRkFKQ2NUZ1hlcUZ6NnJlTkJKTF9LZDhxRTFjelN2X0J2d1U0TVhtcER4b2ktQ3lHWnlsXzZDZDJQSk5MMmo1TU9ycXM2d2tHT3ZUSzNOMUxxM192aDBjai1JYUJtT01wLWxV?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-21T21:52:15+00:00
+
+## Research on Liquid Metal Walls for Fusion Systems Wins the 2026 Kaul Foundation Prize - Newswise
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxOakwxTDdsMjRGX3pyZUlFWDktTDNhcDhCRDByMUVXZTZwTlNTZUxIbWR4VUpic0ZQc3JUWjRVckZ2eWxzbWN1YnhWTk1VcFZrMmtnb2Z0TTZNdHVTT0lIZU5QeHpjcm96TWhUYXE1VnUxSjdCaTlnMGhkR2c4MkdTQjczX1NqUkxpRTRSTVdPcW1oRFVjbExiODMtT1phWi1ybUpmWi1KenZmSTNyeDRHMnlVcDgyQk8xU043TXdUSEFCdGhxS0Ew0gHHAUFVX3lxTE5qTDFMN2wyNEZfenJlSUVYOS1MM2FwOEJEMHIxRVdlNnBOU1NlTEhtZHhVSmJzRlBzclRaNFVyRnZ5bHNtY3VieFZOTVVwVmsya2dvZnRNNk10dVNPSUhlTlB4emNyb3pNaFRhcTVWdTFKN0JpOWcwaGRHZzgyR1NCNzNfU2pSTGlFNFJNV09xbWhEVWNsTGI4My1PWmFaLXJtSmZaLUp6dmZJM3J4NEcyeVVwODJCTzFTTjdNd1RIQUJ0aHFLQTA?oc=5
+- **Source:** Newswise
+- **Published:** 2026-12-21T21:40:00+00:00
+
+## Easee and Renault UK drive length of the UK solely on wind power - https://megaproject.com/
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOaExYRXRmZmJkOUh2M1IyOE5jUGN2OU8wZ3ItckFLWkNFeG1RaDVka2RJVlV2aHpaQ0JxT2VmSzdUUEZWWFdMTlpaWmdBSEU2Q29GVzVoM1JhSDJYQ3lwQkpFQ0tCTUVuSEJBZ0l0c0l6V0UxQjVDNmF5Z0c0cmdYMl85RWtEeXA3V3NvWEJvVTd0OFRuc21NTURIS2tYNDNpLXVpYl9iNA?oc=5
+- **Source:** https://megaproject.com/
+- **Published:** 2026-12-21T21:28:54+00:00
+
+## Greeley Holiday Fundraiser Brings Community Together for United Way - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT204WHlOQnJ5SUdyakZVanVtcC1vdG9BNDdnQ1RMa1ktZ3FibjVmY2xxR0hBTFRjdlRaR1BwZGswSGc0YmJ0WXNxTF9UdDYwQUtRSDNzX1ItQ1k0Q1ZNU1dpalc1MTZGbDZsYlhYbnlKNjdLTnhTOGxyWjlBdlhYeW90WVBTR21hN2xHYjhjaUdMdHk2VFNtNkxxUnZpUklkNThxc0x2SVBQNzRNVHMwWkJFbGdWQklZRHhDSjh0VlI?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-21T21:00:00+00:00
 
 ## Poudre Fire Authority Welcomes Two New Fire Engines - North Forty News
 
@@ -237,69 +303,3 @@ _Last updated: 2026-12-21T20:51:58.969327+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE9SQUJwcXp6VkJiRzEwTXhyZUp6VjVlQ3VvcG5IMHRTb081aUpCd1pHOGIyell3SWl5VUZ0MWhDRkktQjFsNndUc3ZTb21GUXdTT0NzQnpkSWdoeURlRkpBcV9LaHhyQVBfd2o0YmxvbGlOZDRDdTZsWQ?oc=5
 - **Source:** TrendyHipHop
 - **Published:** 2026-12-21T00:00:00+00:00
-
-## A new breakthrough at the world's only floating nuclear power plant. - Vietnam.vn
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0NOaDBJTWY1c2tBNlBJdmtaS3J5M0hJNWxiaURUZlJOZHFObFd2WGRTcXFhSjl2RXJzcWJmc01yTDB5VjZtZnZ6Ym5yTFlNLW5nUEVtNVhjMm0yOUdWS2JCenJSZC1LZ1hWb1ZVZ3JVdFdzRUpkLUFWOFJVdzBJVUdldDNHOVBvUjhHVVVhYl9YVnBrM0tN?oc=5
-- **Source:** Vietnam.vn
-- **Published:** 2026-12-20T23:28:21+00:00
-
-## Gill Jolly reflects on her time as MBIE Chief Science Advisor - Ministry of Business, Innovation & Employment
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOSlVuMzFPUTkwZDladDB3cURKUTE1MlF5VXRleUIxTFpRekV4OHBKOFFYMlhDYlJSdGJVTkJuTlpZSjZwbDY2OThQWmRXaTVUT0M3eWZqa05kVXJZbUxhVmNwTUxxekNsNnpEcUFveXRCTngya2xEb2NIWGxpUTdiajg5dUE4Sy1DRDVpU1Vic25zcE52UlRqQ1JWRm5fQQ?oc=5
-- **Source:** Ministry of Business, Innovation & Employment
-- **Published:** 2026-12-20T22:58:22+00:00
-
-## Windsor Workshop Brings Holiday Creativity to Glass Art - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc2piSWRpc19YY2pqcURoeDdBZDI4WWFMdndNcXZoUl9MbUJ6TnAwQTA1TkcyVXZpSjd6YXQ3NmVscEJxcndqVEctMUM3bUpEQ2x1NWNrcERya2M4OFR4aUgxYldLX3JTN0tDNlNEZHlVY2w4dDlKM2MxanR1SHhYUkxySXlRRjVZeElTc3hQcENtVG9feVNiQllISVgwRXp2QnMwMHNLNmgyUQ?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-20T21:00:00+00:00
-
-## US Senate Authorizes Year-Round E15 Sales in Farm Bill - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxNNExRaTJuS1FWaFJGV0lJUmtMeHh6TGoxN2RUQlBUTjlDbW5feU8wbVdvRzhfS1NEeFJ2RkgwLVp5WVFTckpkLTloZkxzWDdBMzdlNGNOV1NvMDNVek5BNjZfU2dicUp5ZlN3bV9NZEZaVklKU0RGZHZVcEJHTXQ3eTZaRTViMm8?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-20T20:31:51+00:00
-
-## RWE and TotalEnergies Complete 53 OranjeWind Monopiles in the Netherlands - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQR1hVX0RlWUppYVlQdmFDczRGeTBtXzd4UWNfclFDV0R2OGxnMkZacFcwWWlKX01EZURMSDI1T0I5MUZCVjRyOTItNlF5NDB0a0FQdUpoWkVDRGpvbW9vcmVtRHk0YnBGMVdMM0dEemtPMm9VNjZWcnhMX053VXdZNW9wSkx1X25jN3R4QjlRWkgzRWtVNFRpNEROTDUweG1j?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-20T20:01:57+00:00
-
-## Wildfire Danger, Snow and Bitter Cold to Mark Christmas Week in Northern Colorado - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamY2aGRpOHcyRDdZbVEyRi1zalc0OWxWVjBGU2xSWF93R01GMVdudlktUjFrRWN5eTFGWlZMWTNDZUpTbWVLYlVnWDdJNU5LVnQzd2JSTlk3WGhRT2FlVjNSaVVwbThTOG1HYXVESFJjdjFZd3F3UU45V3M1eG4xMVU5SmhfeEJWcTZ3ZFNLRC1kbWRVQXcxaEdEUXNrSlAxRHhiak1xOUlnanJRVTNPMmJEckFqUXI3alZhY3hqQko1c3M?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-20T18:27:40+00:00
-
-## Truth Social stock sinks to lowest point in history as it undergoes bizarre merger with fusion energy company - MSN
-
-- **URL:** https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlOWdDNGo3UWxfVDRZdjlEMmlDTVBuamhnc2FGMFlQOWRkc2RaN0NPdHJpVGNXRmFYTVBZNVF1aDN2cWRJOC1sSHU4dk9xUjdQZ05meHlWLTdCb2xGVE9oNQ?oc=5
-- **Source:** MSN
-- **Published:** 2026-12-20T15:18:56+00:00
-
-## Several Arrested Following Reports of Gunfire Near Loveland Park - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHBITGk0X0I5WFU4eC1yS21BdmdxazlkTHM3NDY0UXk0M0QzYkNXMk9XcE1UdlFUbnF0c3NBM2Vxa2lOTHdxNmJLQTJwTXpPN1BmbU1hMGtCM3ctU0tSMUJQQW5DTW1WSm8wdEFGMTI2WXI0d2w3aTJSQUlEYlh6Q3BhdXpxdzdTcy1LcVphdkc4R3c0cFVUa2ZiOFo5VWZacURTM2dvNWpmdw?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-20T14:00:00+00:00
-
-## Keeping New Mexico’s economic momentum alive requires bold action in Santa Fe - Rio Rancho Observer Home
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmlxSXV4Uk9yWmNUeUpoVFc5aV9TWG83SEM3NXNrZHVyNmtRc1JsVGpWYmVFQ3pMUVhzZXRzZEZhc19GXy1UeXU5VGdZZjR2ZEktaGsxVW5oTUFheWdranpjQnoxZU92N1ZidlRfRnNhMGNaS2RvaEFERXh2aDF3LUwzcVQ1MnpOUzFlZFNCVE92NUtUWDRUYUtYQk80MURjbVFkT3k2OEI1cVZmLUpobWdSNUNTbVcwNzFz?oc=5
-- **Source:** Rio Rancho Observer Home
-- **Published:** 2026-12-20T13:00:00+00:00
-
-## AMD Powers Lux Supercomputer For US Science And Sovereign AI - Quantum Zeitgeist
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQYzFzN1V2YlpRVTBaeXp2QnRVT05FMUYwMjZVTzQyWEgxZVg1SmFWcXExU1Y5RHhfZlZneTE4R3cwNkgtVDZGVG51aUdVMFEwTDdrUFNscmpIRkkxeS00WXRpMzZadXBjRnVzVzFKb0NjQzNabEIyY3B4LTRmVEhoVU5R?oc=5
-- **Source:** Quantum Zeitgeist
-- **Published:** 2026-12-20T09:46:31+00:00
-
-## Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware - Help Net Security
-
-- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5
-- **Source:** Help Net Security
-- **Published:** 2026-12-20T09:00:32+00:00
