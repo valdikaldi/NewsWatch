@@ -1,8 +1,26 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-22T03:03:21.184625+00:00 · 50 articles_
+_Last updated: 2026-12-22T11:03:06.917875+00:00 · 50 articles_
 
 ---
+
+## Using an iPhone or Mac? CERT-In flags multiple high-severity security vulnerabilities in Apple devices - Mathrubhumi English
+
+- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVThtUFE4WEVpSnQ0LWgzQjBWU29kMjhiNDE1NVZCUWh6S1RDNjd5MjVFVEx5a3FCdWo0Y0o2XzhqN1lzMWVZU3BRN0NXR1ctZmJXdVYxZEF6N0J1YkVTWW0zYlVoYlZ4Qk1oMU9uaVVTNGstSGNYQzBfbkUyTklrdzNfRUg3a3pZVmNWY1NlUUdGYjlBUUt4VWlmZWZjNnRlemJCcGpySDNIcUswWG4wYUs3QjNPamRtNkxiVzZWNkVHMTB0SDA2TkxIS1l3SXF2QVpBbUlZYzluV0RXYmNpUjZ5dFEwQ29y0gHuAUFVX3lxTE5xVExQUmpaa1BNbmZHMDJsZ294WXpLbnZZVnE2WExtZEZjd056YlpORXExcjR1bHhJbG4tTWE2T2F4Q2xHTUd3Uk1NTXNxN2tZYlI5dmpXcFNDb2pkaWZCWHY2Y1lubjhsUkVsTzZrdzBPOTRUY3ZLVTZKdTFYZnU3TzduQlZfUDJzcFI0dU96ZnpCSEdUNnEtcE1fWS1uSlBuSkFpNkIxSkF1bzc2ZmRKWEpaclNFNjJ6Q2lnQWFmYzlnaDctdlJHeGR2Z0wyamdyQUZBOXhaWXY4ZUc4UlBEN0JVWURpQ0d2Wmw3MGc?oc=5
+- **Source:** Mathrubhumi English
+- **Published:** 2026-12-22T09:40:40+00:00
+
+## Rep. Dan Newhouse Sells Off Shares of Apple Inc. (NASDAQ:AAPL) - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPM19sMkw5TklHYkg2RUEzUl9WTTk0Q1l3RzJ6djhINGNMRG52ekhuTERpckZCNTE2Q3RlUlFhZUpzUVZpRVd5bXFPOFg2WnJhblNlVzBqS0JZNjlsLUhIRFBpdUJtTEdmYzdUWTlTRk1YQmE3U2U0UWxLRUlpQV9nZHZ3cUNNZzRRdm9hUTc4Umg0cElGWFd6U3BkN2dXZ0tTV2pWMFdGTk5RdlZGSGJta1pjSkVEdWtleEZqWmZR?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-22T07:04:36+00:00
+
+## Gakumi app links children’s play time to completed worksheets - The Detroit News
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnNBMlBTUGdMRExERTdsV0YtdDlOb0JQVXlLOEVXaHRpMjZvdUExenNRZ29QdnVjcFZtc25wbFhEZXpGNWZxU3hkcWthSkFiWUo3YVB2cXZUaWRQSnh0TzNEdzFLS3FjeEJPQ2JjM1RHTUdFQUo0RFltZXhDNngtVGVQWkxGTFZHNUtkc24tajVMQ2ZuSXQyZkJJSDR3NHJvODg3NkR2SkxtdXMxYWZyTmMzSTdLa2s?oc=5
+- **Source:** The Detroit News
+- **Published:** 2026-12-22T06:38:02+00:00
 
 ## Apple Seeks To Ax OpenAI's Counterclaims In IP Theft Case - Law360
 
@@ -285,21 +303,3 @@ _Last updated: 2026-12-22T03:03:21.184625+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1o2dUhvakFuZHh3ZXNodFlOck9IUDVLSGJGS25lV2V4TmdHczJ5X2pvZ1g3VVFrSnp1ZDV6ekxJSHpqUVNNd05uakM5VjhuQlBwZmhQOGlkMlhVcXlSbVhBVS0zbUw5dlNKOHQ1VHlEVUdIQkItUGZyNFdLZnZmZUNGRjJicG9iMXJRMkJBbG11TmVEVFVORjFuS1BoeDVZci1WWHZ2eEd6aWlQWTlQRkNHVGh5UQ?oc=5
 - **Source:** Benzinga
 - **Published:** 2026-12-20T12:00:07+00:00
-
-## Meta Leads the AI Glasses Race as Apple, OpenAI and Markets Raise the Stakes and More: This Week in Appleverse - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMi-wFBVV95cUxNX0l4NXl0ZjJiRERPMXB0SE84NVY3ZVU3UTJnbm9MbkZxcVduMF8zdWJVWXBWQVl1eWs1dmIzMGtJNzBqcmd6c1JQYUlza2FBaHNqTjh5ak1UVzJ5dTR0LVpwYXlzQjhOYlJLWjBjSzZ1YUJMSU5FMXZNUXpXQ1JjcmI4ZDJTNVROZjZlaW9YOXhhclg0S1d2OGNhb3lmcGxNYzVYdy1WZVNkSWhpSm1CTHdCb29hTnBDR0ZIa2xVVWN2dlRBSzFER3B5TUhubU9POG81MWt4QkFqazZyWTFLZno5SUdKZ19XZEVNWkZEZ2FuRDE5V3hSU3o5dw?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-20T12:00:07+00:00
-
-## Apple’s $250 million Siri settlement closes Monday, and only US iPhone buyers can claim - astig.ph
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE1aMFpPQjBjQTRPWlR6NnllX2dpcVRiQnVuUEhPREFJUDhMd3d3RGQ1djZ3RS1lTUc0SGlFMzJLWFZ5LTZBRUtwUzJtOU5xUkk3clVGbktxZXNwZnlCWDBGYjRiRjdFWmREbEFROEtTRTVCcl9NOGpYQzZ3R3A?oc=5
-- **Source:** astig.ph
-- **Published:** 2026-12-20T11:44:36+00:00
-
-## Nikkei 225 Yen Apr 2027 Overview (NIYJ27) - Barron's
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFc0cl9nSjluMFJjREFqYjQzQ3hPakZIRGp6RnZrOFg2R0UwUlR4V1pYankwaWhFVk52bjhhb2dQMk80Skx5Tk9KRTFlcXpUM0t4Q1hyVXVZQUVzb2wzeU5YVVJxZEtRRURqVFNFZF9aQmFsekRRU0xCMVIwM212eGUzamc1Wk0?oc=5
-- **Source:** Barron's
-- **Published:** 2026-12-20T10:36:04+00:00

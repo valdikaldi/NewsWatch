@@ -1,8 +1,80 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-22T03:03:23.637249+00:00 · 50 articles_
+_Last updated: 2026-12-22T11:03:08.020127+00:00 · 50 articles_
 
 ---
+
+## DW News. . Icelandic authorities shot and killed two polar bears, thought to be a mother and her cub. It's unclear how the pair made it to Iceland, which has no native polar bear population. It's standard practice for authorities to shoot bears that make it to Iceland where they pose a danger to people and livestock. #dwnews - Facebook
+
+- **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcUpYSEtpSFR4OU0yeWNZUVg2NnJpOFpzRmdQc3VwUDd3d2I0ZUtfbWlwcnBGa1paMUoyazlnV1JzdW1TeGxxcDZGbkhpT3dsNUNpd3ZyYUZNb1JnYk5qaGxLVmtIRmw1bjNMb0ptYjRmYkVVeS10WlNucE9vZEVWZUY1cm43enZQS055WmNqV1VvQ2FFMnl4V1AyckFYU0xBNy1kekdDSXo1cUs0QTdxR2RndFp3UF9aZkhobVg4RWlzaVBtczN5VHVPdzgtZGRHM2xwbjE4WkNWZk53NVBzUW9R?oc=5
+- **Source:** Facebook
+- **Published:** 2026-12-22T10:02:31+00:00
+
+## Icelandic police shoot dead two Polar Bears - Rare Bird Alert
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUpwZ2hOSF9fRTc5UEF1WUZCZVJpaVZOenQzOUF6UlJBekFFc3lDZnRsTDEtVlRIT213TERTdFN0d0xJUElnTHBaM3Z1STFub19ZT29HRW9qbTlTX2hpOVBSb3JURFdFV1JocHlUYkFMSmI0bGo2bHlNRVNYQnBCUEJwcVhXelREbWUtMQ?oc=5
+- **Source:** Rare Bird Alert
+- **Published:** 2026-12-22T10:00:16+00:00
+
+## 2 polar bears drift ashore in Iceland, shot dead after hunt with drones, chopper - India Today
+
+- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUthTXdtQmZQTk5NOEpWQWRYazJGakw5b0Q3Nk5CUTZoTk1jNllIanFYeWc5MXBpendDWV9iUW9Jb2tsM28xMmQxVXFkaVBFZGtFaU0wMDVaU1pLbGV3RzFyZHlLeHRGYzJqTVI2WlQ5RWxpREI5NEV0cnJZVGNaa09Ub1pHVng0M0ExTWlPZVZhQmFzU1l6TTJFT19Ldnh0UXNRdHFoOGxuUU9JanFlNmZGdk_SAboBQVVfeXFMT0FTWkktVmFRaUo0SDhudEZPMUFLaWp5b2V2WG1TeXdCNUZQaWJPeUdndnZDN1JzWDhWdlpUVzN4UHBoS0Y4TGpTMEVTM2UzNnBWQmJYdWdXSHlOalJRU094aXp4SzJYTUVIM3lsamM2ZnlZTmRDd19Gb1NRN2kyQVROVU5hd3JCZjRkUTZPYnRYRW9HNzdpUkp5VlhadkJjZVFIR1d2RkZUUlZIMWhwZUM2NjlTQUM0YkxB?oc=5
+- **Source:** India Today
+- **Published:** 2026-12-22T08:56:25+00:00
+
+## From Greenland to Iceland: How did a mother polar bear and her cub who were killed reach Iceland? - Moneycontrol.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdW9hTnFXaWpGZGh5NGdKTXJaTWZoRVp5M3MwSFJLdTRackJtMHpNV3dSQTViREY5QU1lYmlPVmZacndZYmNTaFdmRmx3b1FseGo3N0UyLUtWVGpyVjdNZ19MQzhCaUpnNExPNXYyQUxrYzNlN3dLSmZpdmNJdDFoSHUzOERNWm5OeXp1bDJqZVRxOVQ4cHB5UHV4NUtsSDROU3duZ1ppZU1QVnNTYWRiUVliMGNUcnBLU3lkZ1VjR1BWVy04Z1FaRnBpZFpkQkJJOXdUR1NSZjh6OG1GSEtmZXVMdVJVYmRMYnc?oc=5
+- **Source:** Moneycontrol.com
+- **Published:** 2026-12-22T08:12:37+00:00
+
+## Polar bears killed in Iceland after coming ashore in rare sighting - The Independent
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkVPYUxpMWExd3h3ZlZXeFFpYnVidTBLZWFBZjZOU0xVLXVodmxtUkp1VnFlWWxYWWVFV2VmUWcybWVkeHlzbkFWLXQySlU2a0c0MnFUM016WGFXbWM5Z01xVmpPdlJXdG5NcVlTUy1iS2YyNjJqMDNkcW55RlZDcmpNZlgwSXdnMUdVeVZEYTJIdnFHemphX3hneEFUWElwOEE?oc=5
+- **Source:** The Independent
+- **Published:** 2026-12-22T08:09:00+00:00
+
+## Laxey secures additional power for Icelandic salmon farm expansion - Salmon Business
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPQWtSbTMxY1B3NHNYTG91LUNFWFlqb3ZLR2N0M29kbFRyTVFOUEVfbUxHRkdINDZFdENKWTdibHRranlpakVkajQ0WmFfWldjLWthcGgyQk1sWnBjUDVaeEtsN1FZWHVZRVc1dlV5bkJpaTFpSkN4amp1QWx6SWtkZTVDZW4yMjViNEJlLVlndy15eHE1QklBMUlvdDUxNFE?oc=5
+- **Source:** Salmon Business
+- **Published:** 2026-12-22T08:02:19+00:00
+
+## Mother Mary Bernadette (@mothermarybernadette1): "11 am in Iceland at Reikiavik, Islandia." - Substack
+
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE44UV9TckZ1Y1huY3ljazFfdEZrS2lFWnA2REZlLVlCV0dKT1prR0VTYnloTUJ1c3dQUFJiV1NMR3RINmU5aG1xVkVKc3NlUEtSQ3I5QTNBRzBjQWdPX3p3M25aUlFuaGVDODh4UQ?oc=5
+- **Source:** Substack
+- **Published:** 2026-12-22T08:00:51+00:00
+
+## Iceland Wants to Make Paying for EV Charging Easier - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDQ3M1g5MEw0eHFrUzU3UmFxczlidTc3YWVZX1UyMnNGem1HQ1poUTN0RXZoZVRidk9ROTJJaWtxTWkyZGVmMzN4bEZYdTVVRVhtUjlpWHRBUGM0ZUo5TzJ5VnNLUnhzZ2FYZG9hQTI5UUUzZnoyYmJvVWU1Tkh3NmdNMGRxM3hJbk9rcUxpeXQwTUJaZmRj?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-22T07:00:00+00:00
+
+## Iceland Shoots Dead Two Polar Bears After Rare Sighting Triggers Emergency Hunt - International Business Times UK
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTFBJTHJvOWZRbGJpMTJmMUpzcmRCV0ZsVHpRNUxaRXNKWWxGNkZtaDlva3BRTTA1OEhJRzhidW1NODhCZUhfbmNsY0VHcHA1U1pvWVJiSVJTTVlNb2Zfd3pDam5sdkk4dFJyXy1zRHhWNndGLW1mRU5HQVJR?oc=5
+- **Source:** International Business Times UK
+- **Published:** 2026-12-22T06:55:44+00:00
+
+## Slovenia tops the list of best-performing economies in 2026, while Iceland ranks at the bottom - صوت الإمارات
+
+- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxON1J2SUhMZDJwWWZENlFzbTBmUk1XSTRnNFZxVUpmQVZOVlRpb1NaYTFiR1dsOTBzTzVZVlNDaWtIblA0azdaTEIzbWhoZUk1VlJ4RVB3ZERoUFYzNTVISUNFUmR1LUI3aTdDbnFVelltM1hCZXlob25XNnlTeGowZEpVeElUcVVLWG12dDcxdnpqc0FNYlFrdHNVNm9hTEMzSGZtRTVtRFNabkVqSmQtcC05V3ZtWURjTnE3NjhPLVBkOVZwdnZvN2NxZ1VuYmtJS1B4SEZaRGRzeDcxQ1RpbUFGRQ?oc=5
+- **Source:** صوت الإمارات
+- **Published:** 2026-12-22T06:23:36+00:00
+
+## RVK Brewing Co. Travel Guide - Guide to Iceland
+
+- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE9NMENNOC1YbHh0Mk9xYWtJNlRTOXdLNThPMGVkRC1YNlJlRVVDYWtIMFcxSmlhQzNHbzBET1ljQmNlQlFxb2YxblViTEkxU2RaNnVSV3hlMEJYdHlNUFo0U3VhNW1fNUo4VERoQVdn?oc=5
+- **Source:** Guide to Iceland
+- **Published:** 2026-12-22T05:48:26+00:00
+
+## Twin volcanic craters with red rims sit on black ash plains in the Icelandic Highlands, seen from the air. - Guide to Iceland
+
+- **URL:** https://news.google.com/rss/articles/CBMihgJBVV95cUxON0hoTUZuWHUySEVsRklyT0t2YWFVWWFQMXR0SDhSTXd1SUNjY1BUWkxOR0dEdWVkal9Kcng3WnM0Wi1od0lMRjd4bS1jZ2RaS3BjMW9Wa1RPZHc0WmV6VmRLQ0p4Mjg0Ty1malpRZjJNcFhuTHJrNWdvM0x1d0NnMVlKYnRTVE9LeVdCM29lX2lsTExnWGk4RVZobTh0MnRMZ01IRlBnVGZzMFZNSjIwQm1Ud3daeUhiMWVOdkJKcjVBeGRlSC1fWnpmLXFLSUlIVVY4eWlKT044OFZRVEVQd3JWZ2lmVWZiNGIyRXhkWldaZkJxdDZDWmV4TkJlMGtFeWJ3Qzln?oc=5
+- **Source:** Guide to Iceland
+- **Published:** 2026-12-22T03:38:42+00:00
 
 ## I Tried Thermal Judy Blue Jeans in Iceland: A Review - People.com
 
@@ -231,75 +303,3 @@ _Last updated: 2026-12-22T03:03:23.637249+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxNNnp4MFFIb0tOVi16emwyRk1sN2JhZUFqTGp2aF8yc290RnJIekhHeFYwb05JSmVqSTlRc3diVjc3SWIzWktIVE9uRVg1VXRzNXZBS1NOaW1VYS1wWTZ6Tm55Ukp3eEhTRkp5TGVvOXl6a0w2YmIzRnFJSmg2RjFsVElmOHk4dlNyamZDcnl0YlppajBjSWc?oc=5
 - **Source:** Deeside.com
 - **Published:** 2026-12-21T18:01:38+00:00
-
-## Two polar bears shot dead in Iceland after rare sighting near farm - Geo News
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxPekItaTFNYllKS3dnNGs3aDJWX2NkbUFwXy1ZN1dHZkFOMzNReDZoTFN4alFSTHhWcUpKU3RpMzFkNEYxbTRYbXNVNEZFeF9PSjBwWGZIXzc2WEhFTlo5R0wxUmgxYk1kLWRmbVE5TDMzUkRiV2hsWVhkUERkUUtyV2NOcG51a2NwbUlZRVlHc0NybXBib05vT2p2QVJ4akdE?oc=5
-- **Source:** Geo News
-- **Published:** 2026-12-21T17:56:00+00:00
-
-## 2 polar bears, likely a mother and her cub, came ashore in Iceland. They were killed by police. - Howl.link
-
-- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTE82R2gzT2pWQWtiZmRPay1TRkptS1NvRE9kRTdXSWVONXVNNlBsZDhMT250X2J1a1hleVJV?oc=5
-- **Source:** Howl.link
-- **Published:** 2026-12-21T17:48:29+00:00
-
-## Polar Bears in Iceland: Two Animals Killed After Search - KarloBag.eu
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOERyREpXeHBEQVhKQ2RxQ1VuOUJzdlAtbHR5RVpwazdCRi0tdzJoRDdSZkE5QWlVdmliX3JoZDY1QUJZdTRweTZwZ1N1dm5qaS0wMGY2SUExOV9SVVA0VU05WTdCd3Zvd3c0LTZmSFEzZWhsVDN1RGZscmtaUmxRMVdqYnRSeGhPeWFHdHItcEc3NXR1eVBvOHZaenBYUXFIUFk2aTZvdDF4U19UbTZtc0N2Q1VHZUJB?oc=5
-- **Source:** KarloBag.eu
-- **Published:** 2026-12-21T17:44:38+00:00
-
-## Why did Iceland police shoot dead polar bear and her cub after rare sighting - The Times of India
-
-- **URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSmJ4Y2RwQnNfMFJNSWhnWW1XTlhONnRqSzJ0MG5td3FLLVoweDdrS3I4ZzF4czlQbmtXTzU0S1pMNlppV1lNOXpCcEhtSWoyS1RVRmJid2hlUHNZdGI5bl94TTA3clJHcmJLVnpkNjBDT0VhSW92M053LVlnZVpjMGxlcFRsVmU3NFh6VjJMd29Zc0V6REtuN3AyTlp6eVBhdkZMQU56cEg0SS01Y3NFS2dOMWRTODBjaDlOaG5BdU9rdlNJMVh0SkxjdnBSMnN2T0NJaE5odjBLa256blFlcnZKdVAzd9IB6wFBVV95cUxOWC0teWZfMC1mTjQ5ejlXZW5jeGNNTnJuM2xXaHF2ZmZOSUgxZDVZMk1hdHE5aXVITjhyT19PMmhBVzl2MGpxWWszRk1PSWVGTWp0cFJJMjg2VzVkR1QxeHdlQy1MVXdqS2pWYmxkUDZ2TElqZ0tlUDItQ2NyWjAweXZJa3J0d09YcW9jN2FZNVl4TDhMNEM3VE1qVGhtRzRacHpfS0VLV2hCNkNPNEJrVk5CMHFrLXFaaS1IeWN6dWVzbjVld1lodXZUOThRZjN3UnMyRXpob0gwZXNHa0hqMklhMUMxTEtUbDhz?oc=5
-- **Source:** The Times of India
-- **Published:** 2026-12-21T17:30:00+00:00
-
-## Iceland Christmas starters won't break the bank but 1 thing is missing for me - Glasgow Live
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2J1eVV5V0t0bkhKX1RsSDlXWWhadHo3VjB1OGZoMV9LWDl1NnpzTWNTc1owT1Vsc08yaERWRGFLMWs3cHJ5QVMzcENDQzF0UjJoblBCWG5Ed0J5elVvbGhNLW1QWVlkY01GSGY0WWJLaXlUS1VENS0yVmdhSm9YWjFjMG4wOWZtY21PVWR3bTg0bzNLajlpVzlrNFNqZ2p0WmVR0gGoAUFVX3lxTE5YTlBHTnZPQlZJNVpVZWNjOUtjZG9oTTQyOC1KT0xmV1g2YkxXWmlLaGZJMmpsSUtEak1jcVlhdWkxZjIyb3Rnai1fcHl5MHRpelZIN3Zjck8ya2lNSDhaNHhjTk91TGZ0ZG5rTk9SN2xCdmNLV29Ld2JKMUpUSF9LSFUxYTJzUnJNclpfZkdnWTdIMDZhQWo4X0RHVzlMZ0Zoa0FONGREZg?oc=5
-- **Source:** Glasgow Live
-- **Published:** 2026-12-21T17:27:00+00:00
-
-## Why did police in Iceland kill two polar bears that came ashore? Here's why a sighting is rare in the coun - The Economic Times
-
-- **URL:** https://news.google.com/rss/articles/CBMirAJBVV95cUxPQ1dfRG5qSFBTZ2dsUWlTUWxFTktESjA2SnpycE94YXdjYVJrZjJsNkcxdVR4MksxMzl0VmI5dmtWSkxtNHVBQnE5dlI0eDdLMnF2aUJhZThXQzRnT3hXTXZBQzJ5ZFdIaEw2YVVZUGh3Y2JteU5IMnFBcUNHMjZwSEYtMG1Ta3NTZzUxYnpmTHYxb2s5RXJXeHQ0YTJJN0lIWENfM3RXa0dMT1Y2YkZWaHVOX1NQZzU1QldzSXh5OWt3RFVtQmpFRTFYLTN0U1p2Qm5HSi1MdlVjLWtVYkJOeGVOSURqbGtKZnVid2doNG03VDZsVEVSUm9TRVNJS29lbUdjdXg4OGt2MU1UTkwxWEhxSUtob3QxNUs3QkgtcFRLQWxVSC15X19UM3DSAbICQVVfeXFMTUVYQkNZUllMUGNWc0JsMkNxWVVRRWRFMVEwei0tS09Vc1pMTnFnZEVyRUhyRnlleVVFSmZ1SGFXaXVxTGJEaFVwTnpfWWlKQThkNldFNVItQWxxa2FPV0VvUHNHaDRWbGZ4d0NKZTBUNTZsR1pJM2llWUtUU2JwSzN1V0pZR2YyLWpPbmhad0pWLWgyOTVoaG5JVnFZcTByYkNXNHN3N2RSTWJJekhzU25yUzd3U0ZsVHE4aDVnWkNGdXBpQ3BaS2xQbnNrWFV5T21FYlVhOEdHTm1EeTh4QmJhdG9HTVg2ZmFrZjduRkVkcl84QmRGa3czdFhiZ1ZRWWFvVURiNzJDZFdQWGdQTmpOcmtqbnVJbFRHOV9KQVJ3LVUzMDN4cFB0RUhVZ3pFbnNR?oc=5
-- **Source:** The Economic Times
-- **Published:** 2026-12-21T17:16:02+00:00
-
-## Dwie kolizje drogowe w Akureyri - RÚV.is
-
-- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGNIdHJDQjVCWmg2MmRvTXJ0U0t6ZWlrM2IxaFJ0b00tQi03UU5HNUNfNkhxeTFfQWotV25aanhycnJ3RmdxVEczVVNfYnRlc0VwRmNtZ2FOakNETzdhX1lwMjZYSHVKM1RGT2ExRXBVMWU1Wk0yM1loVEFwRU5ZTg?oc=5
-- **Source:** RÚV.is
-- **Published:** 2026-12-21T17:00:56+00:00
-
-## Iceland’s Christmas Skate Tradition Travels Abroad Again - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxNakNIdVhKZDlEcWhqeDd1Y1RidElQSU03ZFN1czJQajJ2TXF6ZVJrR3FwLTVFdnlIVmFKaDJwTUhGcGRjakFkVHZ3aVlVVUpKRnBGeGpCc1NEV3JCMUdrNDYyLVF6b19mWVdSQ08xUGxqX0RNbjkzNjJsYU5iZXczaVVVdmRQSmx0bER6V0lId09Ra0E?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-21T17:00:23+00:00
-
-## Air France passengers stranded in Iceland after mid-air emergency - The Independent
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPM1IyNC1ITlZUYWxRUDZRc05aNjNzRkdhRWtGM1o2STFINy1zX0xDdmVQMDdwU1VXYk9kdFNnQ2c5N0NKam9RMXRtdUxIemFoS1pTdkJkaElFTG8wUGtQUkM1dS1sZ056eDlMZ2Nzak1kYzZOVGY1QlVCcTBrTXBlSEoyMlZna0E4WWMzR2xHRXplT3pHQTBYOE5BUW9tZDRZaUl3Q1ZzUXJnMnBWOUNxMkEtUQ?oc=5
-- **Source:** The Independent
-- **Published:** 2026-12-21T16:56:00+00:00
-
-## Two road collisions in Akureyri - RÚV.is
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNdFdQVUhtc0FJWElYMkI5WFZmRnBXY0tBZWRjQzl2aGJNVVkyQnpuazZ5N3pmRXBsWl82ZnMyMlNCNXg3LTRjSEZBWkFVOXdBbUVHR2NUWFNnT2Nqa2xLWHlqS1ViTExhZV92UFJYZkg4cWFOUDVjVWlEN0RHQjJ3eVJR?oc=5
-- **Source:** RÚV.is
-- **Published:** 2026-12-21T16:26:00+00:00
-
-## Passengers praise ‘calm’ crew after plane forced into emergency diversion - The Independent
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNMms3cUkzVElDUFJqa3hNVmhNQmZSdllVbXc0dkdzOGFZQU9iaE9NdzAyd1NOX2tDQU43M2lsWVlVUjAwbmZLd1ZKNUhmRWlUQjhqUVJsSEN6UXhTdWJRSU1zay03eXo1d0NGd3JjRk9DVlZpTEN5QTNpbDFId3JqN2VzRDN3MlhDb2lvb2lFRjJWQQ?oc=5
-- **Source:** The Independent
-- **Published:** 2026-12-21T16:11:00+00:00
-
-## Why Were Two Polar Bears Shot Dead in Iceland? Here's What Happened; Check - Asianet Newsable
-
-- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSExHaXJ5SjF1WXJ0ZE1XRFh6REhGYlZCbWZ1WGtzNlotQ1RFYUFKU1RtbE0zTWNqdUgwUllqUDhqWEQxcHc5WjFUTDVWR0YzLTUwSWpqVmJyQlNNRDR0UXlqSTJQdVY0NlZkOHllVnotVER3NXBYbnBfZXBTTEFvODRyV3BrNnRCZ2wzYWxhX25CNTBpZmJHZy11a3paYl9saFRBTUZqU2xPeXhzQVJiUEhaR0Ziby00TW44d2RFMzBCcU01ZVluTtIBzgFBVV95cUxOa0FXSUZ4MWxWbzhYV1lSa2I4Si1ncjU0THRyekRRRFBSWmlYLWszeGZScHcxcll4c041N09OVHJBeGpEUUFPbndEdE03a0lIMnh0dFp1T1IyZkFGR0UyZXpIQ2E2R1NMRk80Yl9oUzE2bER0c05yeWdWRjF6ZHh4QmVjRjM1VGhGekdITHRjek5CZzkxYjJ1SHg1OEhtZVV6NWd2Z182SEtwdW5LX1h1NWd6XzFCSHQ2cmNSdkU0VVJEbTJZRlhnUGU3YTAzUQ?oc=5
-- **Source:** Asianet Newsable
-- **Published:** 2026-12-21T16:03:08+00:00

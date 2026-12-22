@@ -1,8 +1,80 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-22T03:03:24.721494+00:00 · 50 articles_
+_Last updated: 2026-12-22T11:03:08.533215+00:00 · 50 articles_
 
 ---
+
+## Nama PWP launches three tenders for a CO₂ energy storage pilot in Oman - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxONmp4eGQ0MlptamhFUUhONThhNVJ2Y1VSbU5KM2VnVjllQkh5NGp2amJCVzFKQ2FBTE5FVFJmZjU4V0dpSndKWXZMZG1VVE5VdzI4enU1TFdWX2V3RmpORlM3U1U2UEJkanRYa1B0Z1lkdXFVOXJnNjdodGFtN3o2RUprMlpLNUktb2djbGtXV01oRFh3OGdiWHg4OUI?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-22T10:47:04+00:00
+
+## Poll: Nearly 70% of American Likely Voters Support Fusion Reactors - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjJIV2g5NlRUWG53ZEUtWE5KR1JJWTBOZzZQVHNtX2lGVW5fc0VfT09zNV9saC12YnRDVnZUZl9OV2ZLSDFGRXBESmItQ29lbk5zeHRXdmdhUTFiOFlVV0U3OTZ1UDVjVG9pNDB3WTZxZWdRQndCaFpDZGR4NlBPd3liS2ZQWER3QW1zN1dFcXkwdzdK?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-22T10:32:13+00:00
+
+## Korean business groups welcome 2027 economic plan, urge broader support - Chosunbiz
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxON3ZCdXA1VjlpUl9GeTJIaDlmeHlzUUxsaWVhUWV3bnV1WXp0bkdYemdETWV2cG94d185aEZnZEdTdmIxOTFkLUh1OGZDTXJEcWNncUJOeUtKclkxZTNPOWVCUi12bmxtUTlHWnBzNlZXd1NLQ2lCTTVFWkpzLWhUb3pB0gGWAUFVX3lxTE95bWw4b3lvdHg1TDBfTHpXZTAwM0hnaHhvOThicVlPa0xCeEs3alJ2QlNqTFpIQlVjRWhXN2liakxYZVRGZHZMN05CMWR1QmNhWlhIY0RXTVhnQjhEQUpVZ2YwUkQ3V1Y3X2hKU2hLMWhnbVAyM3lOUHozVFpHc1ZxbVpfYzlEQXptSGRXenZHMHppVGlLQQ?oc=5
+- **Source:** Chosunbiz
+- **Published:** 2026-12-22T08:40:00+00:00
+
+## Data centres threaten to blow up NSW’s power supply - MacroBusiness
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWhHZkZVOExiUFN1bFFtQUxlbTVEQW5OS0dwOUhkZDJhRHVzWkg3NTAtM21mTnhRSFppWHpaT2NuYm95S3hlamhZRXl4Njl2bV9hcGpPbGMzQl8tVmF4Y0lrekpkSDVRQ0UtbUJRSDBHMmhLdk5ndzNsZmFJX3dQUF9xMF93ZEVjbS1MOW12dzZselR5cDZn?oc=5
+- **Source:** MacroBusiness
+- **Published:** 2026-12-22T07:07:34+00:00
+
+## General Fusion reported LM26 temperatures above... - Pluang
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDJBYlNDeGVsOG9Cd1BOMzRVOU53WnlCZFNxT0k1NnJVMXFhM2EycHg0QVpEVkVmMzlydFp3UzJYcXZQQjNsdXVvWG03RUg1Z2hLNVlXOFA1dzA5SjB1dVpzRk1lbmpWaUdmT0JjU3dYSG1rLUtJaEVXWGl5cnFTaDN0OWM5aUdEeVpEeGY1eC1MNFNOVDdEeVZR?oc=5
+- **Source:** Pluang
+- **Published:** 2026-12-22T06:53:18+00:00
+
+## Gold, Global War, Mysterious Disease: 5 Baba Vanga predictions for 2027 that have set internet abuzz - India.com
+
+- **URL:** https://news.google.com/rss/articles/CBMilwJBVV95cUxQMHlXVWs2WkptcG01ZlgtRG1OV1pzMDZULUNGNS1QSVhPU3Fqa19JTlJhTTduMkV1Njh3WUVyMXVqYlZtMnhJUGFielVMVTYwZkZkZXV6c0dXSG16dVRoYWZfSlNBeG5PU2lTZ1JXLXB1T3hMX0U0MUFiUl9wdGFFNm9xRTd6MVd6dW8zMWpOZEpiVjN6STRobTR4NmZyanhoODFSQWs2QzNXR0xJa3FOSGZnV0RPejRjOVRlVktEUVBhS0w2dUFZckx3R2EyRGk3YVRxbFV2YnhUOGRMNEVMN3F4aThNV1B3Q0RHVmQ0WU1tVTFDUVR1bzNKS0JZbzJpV2ZwU251WWwwMklVLUlDSTlORnk1NjDSAZwCQVVfeXFMT211MDViZHVtSG1ucGkyemdwOFhUd2Q1TEdybEMzcXJ5MmNFWW5XZWJxRVJuaDNmMEE0cXFLaTFTWU1zR2Z0d25wUE5zaWR5TDF0c0F5dmx0bl9UYWpoUzc2NW4tWl9YXy1IWUJSWFZUb3BEWGFRYXJ6bnlXTV9pbDhuZWJTSVFYUHBKX182LXdWRlhnMEtPeUF6TlRNQ094ZHNOTFlQZDNRN2llSzVRR3VXRlctMHRCV3FlOExMbUFoZ2tCbllMcnN0MXF6aXRnZ3dKcF94ZE9TOWl2ckhFUEl4YTdLWXJkNGdnUFp0UEl4c0M1dFZUUHk4NG50VFlITnE5T25XV3dlSlI0SFBHdjg3LTM0dHYwZDJGeFM?oc=5
+- **Source:** India.com
+- **Published:** 2026-12-22T06:41:50+00:00
+
+## Fusion Developer Achieves Major Scientific Milestone During Its First Year on Nasdaq - The Globe and Mail
+
+- **URL:** https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb2l0WGxid2RtRlA4bmRzUHYzMkx1YUI4R1ZCdmlLeUk5RmI3RmtKUVZEUGczQklCbnNXY3ZBOGpsdk8tWUYtOG94TzE1eUlENTVRWEtKbWRXdFFibzhYekRNOEdCcWdCTjRmWE5MaGptT3NZZ2JfOE52UkVBWjNCTTFsYmNWUHBTbXZEb0R2NXBtbnJJbnpCc1NCYi1jeXZmZXZVYkZYMU1vSDlHakJTeEFUaE1IYzhZcExOSHRtTFVfR2VOUlhYTllXb3ZNVmdfRzNKYjRsUXhjX0VNa2t3cUxVYUtWQUszV1NzWUl6OVJtN0xPdkRrUFd2TDNOWEk?oc=5
+- **Source:** The Globe and Mail
+- **Published:** 2026-12-22T06:35:05+00:00
+
+## Helion’s Orion Fusion Plant Buildings Near Completion - ESG News
+
+- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTFAwdnBzTzNtaldSZXhzMVlOSl9uS1pUZWZJeEVfRjJvSW80S1V6VDVJUllJQnFhMVd4UTdVVkJBUVpKbTNFUzc2VHdPN0JFVE9od09hbVlVaVlPaExDR3I4YjNObXJKcnZGblFz?oc=5
+- **Source:** ESG News
+- **Published:** 2026-12-22T05:54:31+00:00
+
+## South Korea Plans to Sign Nuri Launch Services Purchase Contract Next Year - 파이낸셜뉴스
+
+- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTE44QUVwYTF6elV6blZ6RmJMR3pRVDhWYnhtMFZvekRLeGs0cVJEa1lMamFKcFd6MjdiWkVDckJ4bHRzU2tnVW9TUjVqSVJUcjJNbzAyWnp1Vm4?oc=5
+- **Source:** 파이낸셜뉴스
+- **Published:** 2026-12-22T05:30:18+00:00
+
+## What ‘wowed’ Laser Focus World’s editorial board most during 2026? - Laser Focus World
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNUlcyb3lSS0Z6SEdnTmZkNUpscHNlbERnbGUyTS1YZnRqRldCcE80QW5XeEhBWmZzd2hTc3FFdGpnUnpieFZlaE1vWklWenRtQmZUSTZRZ19JWnlxY2wzN0stRHNQZUZTOWc5YmpnRUU0T2VuSkV6V1FWdUNFVlFudmNVLUt1YWZIcTE3bjVtU3FMb1lQREh5ck5uSzdVWmI2Q1VKcmJNbFc0UDBKeGE4Z0RuLUZRdGNiVUZCMmNR?oc=5
+- **Source:** Laser Focus World
+- **Published:** 2026-12-22T05:08:23+00:00
+
+## Energy Transitions Part 2: Current Warming Mitigation Options Are Inadequate in the Long Run - Countercurrents
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPUU9vR2ZWRjhmdGlzQ3pSVm9HVHlYTkY3aFB1TmE1MlBPeGg1VHNyQmhqcUVScFEwb0U2a1FvVEFlb0VHQ1N5eGEwM1JmUFNKR3hrZE1UZzR4bFE2c2lXUmVGc1hWeUNlNlVGSVhMcmxSdWhVdWFhRURVSE4xUGxPOThITVJZWkU5U0NoZzZJN0ZnS19JbVQxYmZTN2hvSHFnRlBPbUJ1aW1oTFVuOWFqcU9UWHRfMlpEcE1PQVNjSE9jNmNYckQw?oc=5
+- **Source:** Countercurrents
+- **Published:** 2026-12-22T04:28:03+00:00
+
+## 3% potential growth target...Government to Fully Launch 'Mega Project · K-GX · 7 Major Seeds' - 뉴스웍스
+
+- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE5PakpMS29TdklVRWNzNDc2UTVic01yMEkyQWZMMWFJbXlCOEZ3QmdmWWFyNW5Bdl9TeGo3YTNEWUxOOVJVWmtQR3paT1N1Q3Q5ZVVBS1hPMklvbHQwOTQyc2pHWEtnWWF0S1o4WQ?oc=5
+- **Source:** 뉴스웍스
+- **Published:** 2026-12-22T04:01:01+00:00
 
 ## Leakage-safe evaluation of causal decomposition and dual-expert fusion for short-term wind power forecasting - Nature
 
@@ -231,75 +303,3 @@ _Last updated: 2026-12-22T03:03:24.721494+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxQYktoMVU2QTZmNFpSaVN5RDZlSDU5WDRqSzNSZHFGQzhfQW1OSDRzNFhpU2JPVzFTMjBycm95T3RGYVdQMW04UkMyU2JjQ1FpOEdESV9kQ0lVX2h2NFhRa2ZKUENKVzMwb0hPSlFfMXd4OThVLVZoMDRjLXRlcGlQWGd1QllvUmI3c0NndGE3TTFOVXdNOEhNNENYVjNNVVE?oc=5
 - **Source:** Mercator Institute for China Studies
 - **Published:** 2026-12-21T11:20:24+00:00
-
-## Japan's Government Unveils Power GX Strategy, Targeting 5-Year Push for Next-Gen Solar Cells and Priority Zones for Offshore Wind - finance.biggo.com
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5mbGpVWkl3dklIWnRHYXY5Z0JNeWlBSEpyODEtX1o3UGFCblFaUFUwRkRjZEp0V2ZkZ1g5OWRGa3dlLUk4TzVDdUZiWVlmYURJVHRQWEhPVzFzX0FrV01Zc0JBN0xVWnRmdlF6WW5YOXpxS2xxUWc?oc=5
-- **Source:** finance.biggo.com
-- **Published:** 2026-12-21T11:05:00+00:00
-
-## A 70-year-old idea may make cold fusion possible within the next decade - New Scientist
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUWxxZGg1SURaMTZwMjduSDFIRGpRNHlUTVVHOXlkcUh5aERFX3VVOVg0b0lDeHVyUmFTcC1McFdmTDlwbW5jUkFuY29RTDBEbzlqY3h5SjlOdHJZRlN1a3oya0sxUTdRRGJjRGRkM0toZkJ5T3UzSkhXbGxEZnNUS29YbjZGVGFvSG03el9UTnZiRENrZUROcVRQVDhDUjN6UmZSZ1RXNjV6LUhuUlB0bHNJcEJJUTRW?oc=5
-- **Source:** New Scientist
-- **Published:** 2026-12-21T10:31:39+00:00
-
-## Beaver Valley Nuclear Project Targets 960MW Expansion as Amazon Backs $4.2bn Nuclear Investment - Construction Review
-
-- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1Jva05vdHd6RGc1RjNkMGVsZTlVWG5XREVtSzR5Y3ZkSElwek1mZFA3U1hBWmQwa3VpV0VwM29fZ0pudmJlYWhHdk9PcUlZSTRzNDVDaWI2Yzd0RUJRQXcxVWduZnZvdTdzbno2bEFCR1FwbjlsQ1Q1NjYtdl9PYWI0bGpFVHNlQWpWdWc3RmwyNUE3X0M1RFhubF9DQjk5U21MX2J3d1U0RC15QkVkTE5jUG92ZkliU2hxaWJEa0lRZ2NtMU1BOHhKTnY?oc=5
-- **Source:** Construction Review
-- **Published:** 2026-12-21T10:01:33+00:00
-
-## RANKED: The Countries Building the Most Nuclear Power – Visual Capitalist - EnergyNow
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVVma25MYURMM214SFFzeTdEZXYydWtfNTRKZUZVeURvUlBMU2hUdlJmNHhmQ0l3bVItZHFBS25NMUtnZ0hjcDVoeFFoZ3dMT1ZqT3ZfaDFTbWtXdTJrX0NCNmh5MmJxNWRNXzFRd0hHZVFsWWdOWUFhWER5YnVMUVJMZGdIdXotU1RYdWpYdHd6UW8yRVlXZnZnc3lsWEhnSVE?oc=5
-- **Source:** EnergyNow
-- **Published:** 2026-12-21T09:17:24+00:00
-
-## Fusion Romania: 2026, a turning point for the water, gas and sewerage infrastructure materials market - Business Review
-
-- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY0VtTHZqN3hjVzF0eWlHYTd6SGN6ZTZEM1ZTZHNkd1FaZHNiZENYSUx5UzBQeDJTMzdHRndZUVBtdHlVM0xzamFZcURKcDdxbDdsbzM0Ul9qWTlMaXV6LUpwWXBYSnFGMDRzNzBUT05Bb1pzVWIxa2lkYUlkdTFVdUVvWXhnalBFaVctckRBLWlUVkctYmU1V2UteG1HTzhYXzlYSlBmdGdfMFFkTkdPZDFUVENrQXBYTE1pMDc0cW9xUTRnUWdubVN0QUd1T294c2NLY2RB?oc=5
-- **Source:** Business Review
-- **Published:** 2026-12-21T08:24:52+00:00
-
-## Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers - EU-Startups
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFM4MlNKdWUyZU1idmxPMnc5Y0EwSm1LWHNHT1lKTTBVYjE4VXVwNlo3RXloTXlwMnFmd3A2WU16Y0otaHQtR0RUNUlEM0tzbTc4Y2FROG5GakVaejgzZERMTzc3TzJ1a0hJSEdESlBfMTl5eGNIcGthS1ZWZVdWVFlyWHdmaTNVd3pBUnA0RXlsZ1FsTkM1bmNobU5iUkZFcDl5Q3YyS3hPcnhXVGZXRlJDdl9UbFg4RDdvTFhwZ0R2dw?oc=5
-- **Source:** EU-Startups
-- **Published:** 2026-12-21T07:30:57+00:00
-
-## Seen and heard in 2026: fusion in the energy transition - Enlit World
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3BQdUNpeDFWM0NnQXBxRTJITlRmTG14QVFBMnRHNEpjRFotcXFFZzlaYUsxaHVDbnUzRWk4Yml4M292bW8wUDVBaGNTQWV3eHJoSVMtUUxlc29MZlZOM0loT0pjQnVDNld0REFWeE10YzVZX292SGxWc2o3Y3F3ZmJramU3VXJ5LW4zbS1iUQ?oc=5
-- **Source:** Enlit World
-- **Published:** 2026-12-21T06:12:36+00:00
-
-## Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage - SolarQuarter
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFdtT0hRNWJjLXQxTzR0RmZESHg4QXEyQXpEQi1jNnBSTGZrTDBoZnRMUlBSNHBPcm1GcllsWTVDQkR4Y1BHMnRQckt1c2Q1WkVWUGQ1RllaLXpSb2NvSFgxZDlJeEVtOE9yWWdGVEdqOWpLVGVFdXhpaTZRVjVPNFFOY21zd0h1ZjBmekhzOGtQeXVkZEtzZjVnQjEzNFNlZklZY0NvZ0lCd0I5VHpN?oc=5
-- **Source:** SolarQuarter
-- **Published:** 2026-12-21T05:45:00+00:00
-
-## Innovation Blueprint at UWindsor Fusion Reactor & MakerSpace - windsor news
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxQMlZhUGtvSmFmUDhpYkhZOXhjbUdZeHZqUXRMazR3UWY0LXFrQjdBRFJRaEgzZzhscDc0UURvbzRNSjVxclJRcF8xTEJfQlg1NG5ubmhWZ3pOTmtwNlpaZWtpMkxGN0lrWE1XM3QtZEtQOGVTMmtTdGtWVEl0Zk1XX0VFOFFaMU1sV2lOY3pHRFRkQQ?oc=5
-- **Source:** windsor news
-- **Published:** 2026-12-21T02:50:41+00:00
-
-## Trump Media and Truth Social are getting into nuclear fusion. Why? - Mashable
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTFBrLV9jZW9lT1RnQ2F1RzdJVTZEc2dZZ0dFVlJfcGd1T3hqbUJyeXZfX2JxSkNVcm1UU01QSXI5LXVRdWFnX3lza2wzN3ZFdmpMSTE1R2NfQW41aFNLNkhQczRWc0xYZWtVMTNhWWFEek4?oc=5
-- **Source:** Mashable
-- **Published:** 2026-12-21T01:28:46+00:00
-
-## Dessie - Seduction | Music Legal Download - TrendyHipHop
-
-- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rSjZLYjhYbHRVQkRsbEI1dWN3NWE5cnFRWUxJSUY3WVlkbHRGODdyNXVQLWJDOFA2Ums1d3BUWFNtNVdSemszWEdBamRGNmVJbXRhMlJmTHNTZ2FVT3NnVzhxNA?oc=5
-- **Source:** TrendyHipHop
-- **Published:** 2026-12-21T00:00:00+00:00
-
-## Deobi – Nakupenda Ft. Incredible jj - TrendyHipHop
-
-- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE9SQUJwcXp6VkJiRzEwTXhyZUp6VjVlQ3VvcG5IMHRTb081aUpCd1pHOGIyell3SWl5VUZ0MWhDRkktQjFsNndUc3ZTb21GUXdTT0NzQnpkSWdoeURlRkpBcV9LaHhyQVBfd2o0YmxvbGlOZDRDdTZsWQ?oc=5
-- **Source:** TrendyHipHop
-- **Published:** 2026-12-21T00:00:00+00:00
