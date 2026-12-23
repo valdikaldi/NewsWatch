@@ -1,8 +1,38 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-23T18:44:39.107484+00:00 · 50 articles_
+_Last updated: 2026-12-23T23:58:23.676309+00:00 · 50 articles_
 
 ---
+
+## Who Owns Beats? Apple, Since It Bought Dr. Dre’s Brand - Digital Boom
+
+- **URL:** https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BZlV3NEVJWDN4djlsZV93Qi02YVUtLXZpZFFVZGRlanRIcjRCeU1SaEh4aDhvVTZCaWJRU0lzQ0x4bi1lc3RwdC1kOUVEVDBFUldfOU9TOF82cEdVU2c?oc=5
+- **Source:** Digital Boom
+- **Published:** 2026-12-23T23:32:21+00:00
+
+## Apple SVP, GC and Government Affairs Newstead Sells 2,480 Shares - StockTitan
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVBzOFBPTlRxUnU0SXc5MWFlYnRBUDRwRDNiUElkSHo2aExJWXFiYU1JS0RjckROUUlMWERZYjNzV242elBTU1gzZnplSFU2a0tVOG40WGFlQ2dxWHFzbkFRR09zNnpTaDBxQVVvMWt0cklubmk3ejdkeFZ0Z2I1UExzcnlILXBUTnU3Qi1UQnVkenA2ODJCY2ZlMEk4RGR3RDhjZ0pR?oc=5
+- **Source:** StockTitan
+- **Published:** 2026-12-23T23:31:40+00:00
+
+## Apple iPhone Duo: 10 Million Forecast vs. Memory Costs - JournalArta
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPekJ1RTk0eUg5eHhkYkV3YzdodGtNRG8yY2p6ZVN0UWU5S2NDX2J0QjNmRHdQajNJd0xMQjgwNldiYkFhMDFsclllQnplbDFCUmRGRG5ranNXZXFON0dnQkRBSkRhYkdVYjgyNThVLVpGdGU1ODlXbTV5SWVaUTdtZEtoazBUbndfWjU5QUx0SXBNdVktTjdWdDNhc2lYbV9HMjZjRkYxcmMyRm5mYmc?oc=5
+- **Source:** JournalArta
+- **Published:** 2026-12-23T22:37:36+00:00
+
+## C: SEC Form FWP filed by Citigroup Inc. - Quantisnow
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmxDTVFCX3lXQVBhV210NVZxbnlTSldSNnk1UV8za2p6OUpjcllueF9jYlhqMFRrcm4tZ05GNWFMSDhKS1daWFktamhNX21Ea3dDTVVmX0VZNHA4WENwYUhKaVVQY0JZMURUZTJBMnE2cFdfRER4Z191eXBtWGFST0NYdHc?oc=5
+- **Source:** Quantisnow
+- **Published:** 2026-12-23T22:21:23+00:00
+
+## Apple iPhone Settlement Claims Deadline December 21 Final Day - rswebsols
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGdOME5ERzJEOUxBeDlQOUdKRTJ2Q0l0NkNMcm8temY0bnFQQjFoRWNYYW9HMnZjRHlNS3RQam5tNS1jZ01IQlItSTQ4N1FMWXFfRzN6ejNrTndfa2pHMmFZMFBwQnZ2UUQ1MUpEUnlHOWdQSTNzMkJYX0ZKX040NWRnemlsWmwwR0k4NlRZRlNOMjNWbDlSRFYyRXM4WHFoSHhJ?oc=5
+- **Source:** rswebsols
+- **Published:** 2026-12-23T20:00:00+00:00
 
 ## Ives Puts $75-a-Share Price Tag on Apple's Consumer AI Push - BigGo Finance
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-23T18:44:39.107484+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdXV0RTV4MHpzVGFMVGFPb2dHYTV6Zjh3eE9aY1ZvaGRlcXdOLUJjbmJhRXRYT2RIa0pyZ1J3UnUyWXR6dUZmTVFuUG9IVjZfb0toQkhSYUxVMTNnOXlWb2dBZEZoTGlEMGc3WHNUUU9CX2JxclFCV01YcEhlVl9MYzdBUHRLZkRCYWQ3WWRzX1NMV3dST3RsVWNfVU41em1jeTJ2Q19KclpmdFNCeVRjRW9fQ0RMaUhtV21KSDNYTzlJVnAxemN4U1JJYk9xa2Q2VzJKWFlkSWx2UVp1YjdWUjI3VzQyOG9qa25jeHlPdkdDQQ?oc=5
 - **Source:** Benzinga
 - **Published:** 2026-12-21T18:45:14+00:00
-
-## Apple Siri Settlement Offers Up to $95 per iPhone - JournalArta
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGplUDVJcTFoRGxid0RGa29zSDZWN0N1S0pndDBGM1o4X1JSemxMUUVUazFYYlIzYWVPajk0S2s3NnFRdG9kZGJKNnNGSVBLZ0ttWmdJbmN0RHEwNnU1bUFKY0JHbnZpczVfejN5X1RVVzVzUFBlcVlrWC1mS3pJWEQ1RGUxQzlqQ1RF?oc=5
-- **Source:** JournalArta
-- **Published:** 2026-12-21T18:20:31+00:00
-
-## Dan Ives Says Investors Are ‘Mispricing the Growth Trajectory’ of Tech Stocks: Here Are His 5 Picks for 2027 - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMijgJBVV95cUxQeW41bThZV296N29Yd0xXV2MxU0VzR2lzekFEdHZCQWFuQnVDNVVLeFp5c3VRLWtJRG1RRUI3N3h4RmpDX09ZUUFXbC03X0xKSFJkdmxjdko2ZU9jSGctNFUwRFZtc3BfRE9wVk5sOWZiWHVvOGx3aVFTN0ZfeXRVRUlaOWJaYXhST2d6YS12T3ViZlJhMDZ6OFVtZThwQXlFN3RXdzB2MU03TFFjSEJxRFNHbHNIcFNYdktWMGRaYV9TTXZuVUhxbVFaZHN5Mlo3Q0pzTWZtS2JXdmsxc0xqZUJpY05nVlBVVDlRTHVFQ2lMVExnU0FSREZZUmx5YzNaZVp2QVJEc2NiTlh3U0E?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-21T18:20:23+00:00
-
-## CORRECTION FROM SOURCE: BHG Financial Surprises 95 Children with iPads at Miami Heat Game Through Partnership with Bobby Portis Foundation and Amigos for Kids - FinanzNachrichten.de
-
-- **URL:** https://news.google.com/rss/articles/CBMivwJBVV95cUxNMmtWbHVnbTFfMFZZMWRkTmNzTlEyLWpULV9rRWFfTTBQRVhGZE5tU1hQREVjeWJaU29WNkV3THlUaExaTVYyYm10clczRV9hUlhNZnJsdFNSRURjWk9LczQ5Y1Q2cVJYb3BNdk9jYmNwTHk5MWZyVnctRlVfalBLZmh1Y3ZMeWxFNTNiVGtyOEpXZVIwbFVfYXJqcHdEV1JoWUZidTU5LUVsZV9feFZPYnFuWThOUF9nRkxvOGNPd0JKbjEwMmZlR1N6SERnWS10MXlXdlNGUjBhQ04wZkFWUjVZb0NpMVpiXy13ZDg3bnVDSHp2a29QRzFZQ29WSVE4ZE9vX2VqRUd0M3pVc1NxNHozTkJMTzJndnhwNUY3eWJONXhEZEFfU083ejFBUU55VjBHbGtmdTdMWUg1dmNN?oc=5
-- **Source:** FinanzNachrichten.de
-- **Published:** 2026-12-21T18:02:00+00:00
-
-## WJPD charge woman with larceny by employee - Ashe Post & Times
-
-- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdXpvVTBWdnU5bjlPMlk4NlZqZ01feVFjV05jRU5XVV9LMDJXRnZXMzU5MDJOcmU4M18zNlYwSnhfTjN1ZzI4UVhuamhpek5IbF9Fck1qdVR1S21LVEY2WmptbjV0aVMzRGc4Yi1VX1VDUGpIX3VJazRZdHZoZThJRWhKTE1NUmEwT20zeE8taTdtYk05X19TWk95bEgzcXo5a1VNMjY1TzQ4S0plX01ZM3U0eF9JUEp5TDhORVNOTEplSHV6MC1FMk1odG1Nd0xWb2c?oc=5
-- **Source:** Ashe Post & Times
-- **Published:** 2026-12-21T18:00:00+00:00
-
-## Amazon to Allow Instinct AI Agent to Shop Its Store - The Business of Fashion
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNeGl5Mmgyc2RXcmJSOVdOWXluN3NWTndxWk9JcHA1cU1hTWthbUpGT25HMS0xX1F0b2p2TmVKSlNXWXduUXplTzRRbm1HbDR4NWVlLUtYaG1WYjFhZTlFVGNYaEN0MmozNXhiZEFOSDJ5ZFJwZ2haekJUQ21wellvOHV1WjBSMy1OcDZTcklhbnJOb2NYTnozbFFLT2xzZnZrTHZzRg?oc=5
-- **Source:** The Business of Fashion
-- **Published:** 2026-12-21T17:34:47+00:00

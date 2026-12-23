@@ -1,8 +1,82 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-23T18:44:40.538215+00:00 · 50 articles_
+_Last updated: 2026-12-23T23:58:25.066023+00:00 · 50 articles_
 
 ---
+
+## Impressive Growth Metrics Can Become a Fundraising Liability for Korean Startups - KoreaTechDesk
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQYjUyeUtaYVFvUmdZeVQ4VmVXWEloamQ5QmlOdmR6TDItUllDUURIYXkxNENGZlZxa2FHeWV0RV9Xa2RHNFdRWWRTcXRrRkYzbExwUWY3V2hjaHlzcmdYTkpPV0lnVkd5RnlOcGVWRVB5ZlVTdUVNTG8tNG1XdVFLRDNR?oc=5
+- **Source:** KoreaTechDesk
+- **Published:** 2026-12-23T23:00:00+00:00
+
+## Neutron Bytes 2026 Annual Report: Nuclear Energy Blog Insights - Neutron Bytes
+
+- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTFBFRXBDQkFKR2RpdEVHNkpndjZVcTJNWF9FakFPNUZTX21sNUpYcXE2QlQ1X0FaNFJuTXczejZ2a09QMjhuYlBlM0dwT19BZ0F1NWRKWDdZUnl6U3g1S2VUdURZOHdsVjRBOXBEZTdENV9VUkVVV3hZQg?oc=5
+- **Source:** Neutron Bytes
+- **Published:** 2026-12-23T22:45:18+00:00
+
+## 10 Ways to Celebrate Christmas Eve and Christmas Day in Northern Colorado - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0YtaWlobTB0am0xOWcwZkdBQVNrcURsWnZ4c0lqQTRQQVRUaTdZVXQ4THVoby1ZZHBmT2NOaUJTajBCS1NOSFJPYzVBVWR4Rm9qdURXZFhxZmlESVp3ZV92YWd4YUVfXzhHdnVjWjZVaVRyN0pfMnc5VlN1QTR2SzZIUDdSSDdHUTdhaEZKamljdzVZNWdIaGpEZERLTFBKT0E1RTlaRUI2R29Kb1RjMFViSzFuY1lPU21vVmljWDFadw?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-23T22:00:00+00:00
+
+## Truth Social Could Be Sold or Spun Off, and Trump Media Stock Is Down to a Record Low - AOL.com
+
+- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE5qVHA3bGFpRTNOMUc5SEk2bEM4VElvdlRDbFJjVXo2dlQ1bGViQkJIclIwMFFteUxzbFhKR3lrYnpIdVRCMFlkVFdGUXdsR0RVM1hoUWU0YUpTZTFOZGEtTmVOME5PSTZwNDVRUzNrWDBQOFUxMUpXRXdBRjI?oc=5
+- **Source:** AOL.com
+- **Published:** 2026-12-23T21:02:33+00:00
+
+## Who Pays When a Match Never Becomes a Hire? Lessons From Korea's Recruitment Market - KoreaTechDesk
+
+- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE1BcmZoNmVfYTBVLUJBX1FNSE5zZXMybTBoSkl2U0xITEx6eW5XMGQzYVJUbHZ5Q045N0RNbEs4eWZlTWJjdVI0cGlSajlsakJLVFB4VTNEckxpWVF5RnJaY0NJbW5LNUtWczFUM3pSSTNoUkhoSlhmci11Zw?oc=5
+- **Source:** KoreaTechDesk
+- **Published:** 2026-12-23T21:00:00+00:00
+
+## One Person Transported After Reported Explosion and Camper Fire in Loveland - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkdtMlJ1OHk2UHpOYnI4WEtqYnpTUDJvamFfRk94bUhNaUJHMHhhQk91Zm9DYl9PbmlBaVg1c29kbjRTcWI3SGVveEtEcU1wcXVfWXMwb3FLRW1Nb0wwNzk0Z084eGoySUZTZnFNT3pxdkJ6REFINnNweXR1QnB4UlZnS1VxNkZLbHc4X2NMUTZtUm5CNGVUbGdjQm82b3h0UGVud2dmOEdFeEVkV2ZKRkc0Zkw2M19R?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-23T20:59:41+00:00
+
+## Loveland Shelter-in-Place Lifted Following SWAT Arrest - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWxOR3BLdldmWTVvS01YSHNPZFY3RUNWVVJGT0t5X013OWZ0dTViU2MtcnhvZGpXSTBUMk5xamhrTU5wODk5RXYtZGV6NkpOelVGcmN0UzJBc29WWVJxSHYtWExGR2VGR1N4RWE1X3pJSExBUlh4bE1xODN2ZWFDVTEwM1gxTkNXSVhxYS1wbEhrcmZkUmEtb3AzZm54R2xMS2c?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-23T20:45:56+00:00
+
+## In transition: Commercializing fusion power - American Nuclear Society -- ANS
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3dTY0VMN3NiVW9laWFWNTFMX3RqQkIxR3RCYTFLTGNqTUFUQ1VUdW9MdER3NExTS01MWlpDRHF5QzdBLWt1M0NpWE9UNms2NkVabjFDUVR6WWFCaksybF9Oc3RyZUNMYTJEaVc0RG95MjVmNndmT2RvSTZ6UjVPa1R0YVR2TVdK?oc=5
+- **Source:** American Nuclear Society -- ANS
+- **Published:** 2026-12-23T20:30:24+00:00
+
+## Energy Secretary Chris Wright launched the LUX supercomputer at Oak Ridge National Laboratory in Tennessee Friday, calling the AI-driven research project "transformative" and predicting it will save millions of lives through breakthroughs in fusion, cancer treatment, and weather prediction.
+
+Full details in the comments. - Facebook
+
+- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV0RCNDlKdUJJcEotWGpPMG1ZSXNpVlNBVVh2a0tlMDNRTEZVVTRWS2NxVkxUeExBcElwSmU4RXJ5Sl9YVGs4Q2dMVTlkWTFkZFpDMk5IMEhSMkZmTURzbk9ZZXNieG5nRHQ4cTRNVFNGM096dkRxX1F0QjFfWG5BckMybHItOTdtaHZHZkt4UW9EUl85eVVVbmp6X1VNZkF2RmJzdDBlS1gxZHoxRnpZelFQVWJOb0JIM1FuZ0pnM2FkR1prMU9JaExrUTFwZTlONEsyalhwMU5NZGNCb01GZURQbw?oc=5
+- **Source:** Facebook
+- **Published:** 2026-12-23T19:35:00+00:00
+
+## Houllier, McAllister and Gerrard: the Liverpool men who led Aston Villa - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTBwZWNzbDJ3ci1acnE2SzNNN0QyREdnc3ZXWmYxOFJXMHF6ZGtwdkdmS0FQa090Qk1LMHZ4UkFBLV9BcWkwQTJTeGVoZ0RFcGlWRkx6ZlpIdGlhMHVrWGNJZmNJU3R1aFNkWmxLajNrTzVWc3psZTJaVDRLemhUelpwekwxSmh5Si1aYS1NanJ3WlhxcTl2M05Ua2l3VkFNZ05PMHdORWJya01VbXNwX09Vdw?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-23T19:16:23+00:00
+
+## New measurement of diamond phase change could mean increased ICF energy gain - American Nuclear Society -- ANS
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNdmFudXpfajNhRVJSOXoxUW12RVNZTC1XbW1TTmNZNnRacnhGUFpoRUN6VUdoQVlaZlhObVBTNktHZFpXbVFsWjR1OVhkQmg2TGplLWZrOGIwQW16bTlHamJ2NldvTU5TX0w4Y3RrQ2NjajM3bE9uZ3VseFpTc1JBOE4yOEotMHN3bFk2Zll0NUkzaXh4R3UtZG9FOEUxa1hOVW1DbWhZNDFFakhSdkZfTmR3eUlkUQ?oc=5
+- **Source:** American Nuclear Society -- ANS
+- **Published:** 2026-12-23T19:12:29+00:00
+
+## Grid Flexibility and Renewability with BESS - IDTechEx
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNdzRnYmJBZzY0S2JnQUxKN0ZYZUphZ0k3MnhCeHVkV2JSWHp0UWU3NFFkT0R0eEgwS0dMZ09uUU5HZ1pGV3hTbTBJdVI1bUE5S2xYVHVRQ3dzZVFpNFJZRDZNa3ZHbC1hNnBZRXZpUS1OQkpTd3RFQ3NaTEJzeTJLRHhvWVNNU1VLWkdSLWhxRlgwcUFxYm9yVWlB?oc=5
+- **Source:** IDTechEx
+- **Published:** 2026-12-23T18:52:53+00:00
 
 ## Top Hydrogen Stocks To Research - December 23rd - MarketBeat
 
@@ -231,75 +305,3 @@ _Last updated: 2026-12-23T18:44:40.538215+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTFBtYlVfSWwwOXhSNklEaUhJNC1qLVhkeGZmUUJ0cUg2M1VSVlMxZ2lrZ3hOa2QzYzJfUUQzMHA5T3lCYVZINVJyRlBnU2dTTkxzWGpOTHFQZDlFc09NUi1yX005TXYySzUyQkZ4amJFb05KaUtIRURJ?oc=5
 - **Source:** ADS Advance
 - **Published:** 2026-12-22T17:14:00+00:00
-
-## Why Is General Fusion (GFUZ) Stock Up Today? H.C. Wainwright Initiates at Buy, $10 Target - GuruFocus
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1lxVDZ6cUJjOFJYZkdGU3I1cUtsVHMtR1h5Y0tlRWZ3SXZmRlA3UmxLMmV2TEtsVTBvN0F3Nm9OMUVaM1R5N0Fpc09VRWFuOWhLdURPQkx6RmtKbXhkbW01VjBfVFp2Q1RDeHlHUVRjOVhWeHA1VlppSG1FbkZJN1lFT192bkF1YzhacmhpWDk5SWV5dkEzcWdkZTREdXEzdk9RSlRhZ1ZSU19ubmV2V3EzUi13N3E3QTdFRmtn?oc=5
-- **Source:** GuruFocus
-- **Published:** 2026-12-22T16:55:03+00:00
-
-## Truth Social Stock Crashing Precipitously After Merger With Fusion Energy Company - Futurism
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2dndlJzcEpPQXRhaFZxdFhhTktMZDNRZlAyNU1IY1FXNWxzWGdkeDRNV3ZEc2g5ZU1ld2g5OW1Id2w0cUVzd2tKbDh2NGNFdV95UGZoMGFBcmhyVlNJd1JMVV90bm1ySmZvTFpwOEZpNmtWX0lRNm1WbHc5amwyRkE4Z3c4Rk9pV3J2MXlKcldHQ3BJbDB4ZWlEc3RjR00?oc=5
-- **Source:** Futurism
-- **Published:** 2026-12-22T16:43:06+00:00
-
-## Repsol — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oR2hWa3Y4RXBrbC1IQXhBamFha1JHdmtLMUJDU1MzQmNHaTdvOVRvaUFoYVpROHhiNmpCc09KY0RnT2lQdXR5VW9Yd25Edw?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T16:17:41+00:00
-
-## Galp — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZV3FfaFl2T092UGVzNlluYzdhR2Rpc1BGckcya1pxTjByVUl1NV9nQWZaU1IwbFowYTBqcUt0T0hnb1J3aDZVSEJXQQ?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T16:17:37+00:00
-
-## SEG Solar plans AI inspections at $350 Million Texas solar panel factory - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE1EV0lXYmV2Z0FneXZHaVVBLVV5dHNLV2hGUldLV2pIWFZPWUdKV2sydC1mWVVnajVrRXhELXctQ1RCbW5wZWgzbHdRSTNqX2tyVzFDMzR1QjVsMUlJbzhuQmRfeEF4UTFtUGJHVmN5UXdGd0dVOV84a3FXVQ?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-22T16:14:00+00:00
-
-## SSE — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiSkFVX3lxTE8tR3hBWVVNS1lvb28yZENpdlZpUHhnbUhjYno1QmJWM28wOFRGMVNiczNaSWVpN09mQ2hWRFl5Uy0tbDRZMDV4aTlR?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T15:55:21+00:00
-
-## Sumitomo Corporation — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0ZFNobjM5LU5sRlNnd3NDSzBtMG55dzQtMFVzV0tXY2Y5Wk1weWpER1lXaG1VNWdTdG9oYi1ZdVpLZmVCZlJFSFlYTmdhQnZpQmRYZEhBSGxySFV4X1M2cw?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T15:46:15+00:00
-
-## ORLEN — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiTEFVX3lxTFByQlhlRlBVbjd6U0FocE4wcjAwOWk0dXdzOHU3UndFdENOMGNRQ1V4dnA0MEE3TGt0YzdQM01VeUVUQl9qUmE1azg3R0E?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T15:46:07+00:00
-
-## Canadian Natural Resources — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTFBablNwVC1xNmVpajE5Wm9nUnUtVGRYWjViRUk5NS1HOGZnYWRfcGpqTDA3dERJbzNVRVZ4ZE51T3pFMURrWnV6T1BXU3ZxeXBkQVAxbDMzU1pPY0RWU2pWQjlIRkZ0SjYt?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T15:44:38+00:00
-
-## ORNL researchers use machine learning to analyze MSR fuel component - American Nuclear Society -- ANS
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3dUb3dCMUxjcWxfaG10Y3d1MnJ6TkVXamVUVFp0dk01ODBmX0xnaXYtTDBGc1dEeUZHTVVIRGxwS0h1YUZXV3lKV0MtNERBc1B3a0ZiQWNQckVla3hLTUU5Z2gzZUdWSDlta01nVTR4RXlnU1Znd0l2MkxRYjF4NGlqTFpEUXVWcW5NckkyOHlaMEpyRjloS1pjbEZ3MWkxVmxfTlAxVEp3Zw?oc=5
-- **Source:** American Nuclear Society -- ANS
-- **Published:** 2026-12-22T15:32:21+00:00
-
-## Princeton Fusion Lab Opens AI Computer With A Link To IBM's Quantum Cloud - Quantum Zeitgeist
-
-- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHFkTkRLOE1PVDFsSmdCbEFNZmlWTTg4U3l6QndRS3ZUdElib2JIVEdJS0gyWGxtZXJBYVBLRkVXM2JTSzNLVjlxcG45cFVSbGpWRVdlM0Q4aXhfUGFxNjFpWm84bTh0Z1BwSVJxeHRIWm5rSUhzUkoxY1ZPWlpDMg?oc=5
-- **Source:** Quantum Zeitgeist
-- **Published:** 2026-12-22T15:15:53+00:00
-
-## US lab to test Blue Laser Fusion’s nuclear fusion reactor chamber for repeated blasts - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGN4ajAxMDRpZTRidWltM0hDLW4ycXN2d2JpcnNXRzNoZHJ0UDhORDRfY1FsSHNxYzgwX2ZQMTNiLUlJZlJGd2VOMFBlLXNqdU0xTmlSa1VLVzA1NEJNZkwzekdLTC04alpVd0lQaW9LNGhCNWhYRFJ1MDY3Smp5UmRhNzd1cVFWSjFyTEhYRF8?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-22T15:13:00+00:00

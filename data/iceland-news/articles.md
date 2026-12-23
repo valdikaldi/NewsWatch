@@ -1,8 +1,44 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-23T18:44:40.066066+00:00 · 50 articles_
+_Last updated: 2026-12-23T23:58:24.615190+00:00 · 50 articles_
 
 ---
+
+## Iceland's Magical Northern Lights Discovery with Northern News Now & Dan Wolfe - Northern News Now
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQSDM0UG1VbnRIbE85Z09YdFFyQVQxTVo1V2d2bE5udzVPOHpvTFQtbF91dWdfZFpDN3N6cFluRnNPdFRKX0l4bFdqdmh1OHdBQV9pa240VVVPeGowWklPUWh2MU5EZE1Hbl9jWkp5V0pVOE95WkhWUFV2Y2h4eGpHaHdjaW5Edk13OGI5aHlVLUpMM1AwbnBFalNEWktha1lPa0RlQ0ZmcjlGcGxMZDEwMQ?oc=5
+- **Source:** Northern News Now
+- **Published:** 2026-12-23T22:59:49+00:00
+
+## Iceland police kill mother polar bear and cub - RT International
+
+- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTE1GR1ktV0hTVWNnLUFDYzQ5bk5IN0RFNHpsWXhDMmNiYnI5WlJsYWhnbC1USXRuRUNmb2V0Nkp2VTV2dzVER3FtMDFpVks4T1dHYUFUaTZXLTRKOXNyc2xDY0pVWUhkTGJRMkVTNzRlQnrSAXZBVV95cUxNckJBbVAzMHlkMVVEV21icVpHMWNBX0FJZHIwLXBUZXBjemhhYjdDa0NocUF6T216NDZWT09rcnhjaFhBZS1nVHN5TlppaFNJd01GYlBjYmxBdUs0M1QwS1VOZ1psXzVXUG5iNUpfNFFHd0JZd2FB?oc=5
+- **Source:** RT International
+- **Published:** 2026-12-23T22:19:33+00:00
+
+## Killing of stranded polar bears sparks outrage in Iceland (PHOTOS) - Big News Network.com
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUJQWnlQaVBxZkNxNlpBRmhVQWJ0LVFNM0pDVXMzdjhydHNZUExaemNXdk1WcE1kVkRhUGZ1RjdQYWUycHVwNW9UUXR1YXV1Nm5TSXZWbF9sc2J2Z1pkWlRQc3pXeEpUOU5Ea09DTkkzVHA5YmQwcHhlYkV1anlld3VYZzVESmg5Yjd4cW1hbWdIczlMMTJUaTU0dlFGeEF3ZU1RREVOS2trVFUyTTM4?oc=5
+- **Source:** Big News Network.com
+- **Published:** 2026-12-23T22:10:00+00:00
+
+## Medieval Icelanders Imported Dye from Thousands of Miles Away in Asia to Decorate Their Sacred Books - ZME Science
+
+- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQVhMOVRHZFpVOE9WcV8wdWFpVXhOMlFuOFJ2SGFoMFBfMWxZOUlrZnZybW1falpmVVR5Ni13WUpvd2ZRbXhqaGZxSG5kNV9RcF80QzJ3RGdzQ29PU2VabVUyZmNEa0hOTnp0YnQ5UDhlMHp6bEVzSHRmb3VHVFEtR1A0TFQteWZSZXVaeFRRSl9PQmZScUI4N0piUW5EcHI4RmduNlpHbGpXWGdoVWdVbFE3Y0xHVDZnN3dkNjlPNURNd0N6MWZGYnRjRHllSThVc3cyZVhlTmpoTXdhVTVOb0lBVQ?oc=5
+- **Source:** ZME Science
+- **Published:** 2026-12-23T21:22:58+00:00
+
+## Forecasts | Icelandic Meteorological Office - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzUG5pVVFwTlZQN2p4RkUxSDBxUE85VWRXLUdHNVg2Uld2eUxBNUkwRGcxNmxpY1gySDhrS3JYZU1mQWF0LW55a0lmSQ?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-12-23T19:01:34+00:00
+
+## 208 Million ISK Investment to Boost Greenhouse Efficiency - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxOVjJKVngyT0RWQ1llZ2pPWXFzcGpIMDFCejg3cElPc2NsbWt6Wm9IcnNhbnpIUmhCQV9WUnRmaE1Eb2xScEc2X2hxMW53N3ExT1ZWQi1sTW40aHA3NEtvOVFxcHRxeG1tbG93eVBFYlEtMWVhN1ZEaDFDX1F5akJxMnBCU0JkV2hZWnQwUlhzMDhNUGgxNDF1Uw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-23T19:00:26+00:00
 
 ## 'They Were Just Trying To Survive': Iceland Draws Global Fury Over Shooting Of Polar Bear And Her Cub - News18
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-23T18:44:40.066066+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcW5uVzRRc1l2Z3Fvc2R5U0syX1lBLTJuMF9uQ3hpMkRLdkxRZGd1ZUpxczJwY1BlMlhnZzRsQVZtdEstTjdWdjNiQkU5TzNhQ2o0LXVzdm9HUUx1TWwzWXBzQm5fVXA2OHpZQ2hiSHJzS1B5eDduS0M0N09NQkNncG4wZEE1aWVick5hWExqMC02MjBQS2tXQThqMk04MXp1WF9BdWNwRG4ycUFmNERhUFJDSEFja3pBaF9kTFduLVNUMUxmUHA0UW9JeTJYRnF0MjFhdlp3MHI?oc=5
 - **Source:** Guide to Iceland
 - **Published:** 2026-12-23T05:22:15+00:00
-
-## Avalanche | Forecast | Icelandic Meteorological Office - Veðurstofa Íslands
-
-- **URL:** https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yWGFtb1h5b195RHljNFY4SS16d0xvUGJ6OWpDdl9rXzJWZWJjSkkzWmhKT1diX2VwVHZ1OG1LWlNEWVljeF9FWHVyUllRcFQtYW4wRTN3?oc=5
-- **Source:** Veðurstofa Íslands
-- **Published:** 2026-12-23T05:19:22+00:00
-
-## Icelandic police shoot and kill a mother polar bear and cub - Erithazhal News
-
-- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3dF9vaEhrSnlETDZ2NlRtVVE3cG5zOHRRUlJVUWpBV1l6RDFoTmdtMHhKbU84c2d5YUxHNkp6UjAzTzJ3MzRjalhQX2xCM3hTZlFF?oc=5
-- **Source:** Erithazhal News
-- **Published:** 2026-12-23T04:05:05+00:00
-
-## Iceland Cricket Trolls PCB Over PSL Australian Signings - Mathrubhumi English
-
-- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxNUkQtQk44QkU5aUF0SFhrWWQ3bTQ0ajZQUkstRE12ZFZoRmItMXYzWWFyc1V4Uko1aFp6dFppQnZveXQzN1Z6Y0gxenl4bi1sM0MtVjJVSWtFNEwzSmVKQmw0OXZGb2h5MHBqSk5FSXBsTzZzcGhSSS0tSGJaMk1ST3Ita1RtSHBfdmdvTFJZd25IMm9Gb3hDQUxhZVZNMjl2R1JQUWFJOWg1R1hrSUVJbzB5SEpXaFgxZVljc180STdvOVpMVDdoWjBlbVbSAdIBQVVfeXFMTldCVmotNFBIWG1LaTdtZE9GNGRHQ1lUU24yeFkySHJ5OHRtTzVTSkpWSzdKcDZYZmVKbDEyQmd4UXJLbGRCQWtpNjVuVmhRVDhjLWl4Y0xjRVNTYUZPUVlwWnVsMjhkR3VfUWNhVE15Q0hTdlBPcFdNekpRUG9tS0wyY1lrblkzYW90YlAxT2wtUXQxTjhwXzFmdjBsUGNIU3pjZnlPbW1MQzBRaUJ3Sk55ZVlxbkl3Q1BuUE9ZN0trQnN2bkNKOElBaVhHbzJxU1hR?oc=5
-- **Source:** Mathrubhumi English
-- **Published:** 2026-12-23T03:06:35+00:00
-
-## Two polar bears killed in Iceland after rare sighting in country - AIMA Media
-
-- **URL:** https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjWE83SHl3VTl3N0dlTmlid2xfTHgzTnBMd2VaVm1fcm5jQVVsMXlkOTlIWE8tcU4ySlNEUDBXNzVtUzJaUmhDZGZOWWVQSThaTXpvTE1JeTIydlhnYmc?oc=5
-- **Source:** AIMA Media
-- **Published:** 2026-12-23T02:59:28+00:00
-
-## Pictures of Ice Caves in Iceland - Guide to Iceland
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNVEY1OXA4dldPc2dMczFJSHRxSVdtdUtjSHhMWTVjNHFIeUV0SC1wa25XTTdRZHZYWFJxcEdESjFMYlVVX1dQSWhLZ1FZMkpxd1FQOE4xYXc1VlJWOTd2LW5fU05xMXVDbEEya2dzVWdUTHZTRzJIelFIakc5ZlhRUTFLYWNjZ2xhbGFkWHMyVTA3MGcwamR6Vm1rcw?oc=5
-- **Source:** Guide to Iceland
-- **Published:** 2026-12-23T02:51:20+00:00
-
-## Pictures of Iceland from Above - Guide to Iceland
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDR4REkwbjdGSnNYNXpVcVA0bXdBR0xFVWFLR1lNRnVObHZOejVlbTh4RjdxLWdLVjNlUVpJbkxTOWNnYVlIWmtIZ1FucmJ5UDZBT3lWcUlSUVlYczJPTEZSbjJBRExOMUtGejd5dFRrQW9ROUNhcW1nRHBpSnAyckY3RTZKNkVkWUZUamNQekJyTzhsaTJiMER3UnNJYjBEbTMzVWdVMA?oc=5
-- **Source:** Guide to Iceland
-- **Published:** 2026-12-23T02:32:13+00:00
