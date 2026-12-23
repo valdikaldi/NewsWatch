@@ -1,8 +1,68 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-22T18:51:07.477460+00:00 · 50 articles_
+_Last updated: 2026-12-23T00:11:49.892650+00:00 · 50 articles_
 
 ---
+
+## FUN ICELANDAIR CHRISTMAS CAMPAIGN IS PURR-FECT - Travel Industry Today
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQbGcxenJXRC0wcUxtTEtPQWNBZ01YYnhuQUF4R1Q5U09hcUotTDRmMWZnSDZ0Qmo4NVhuNkUyNEhtYzVGUjc1TmxRN0pnMlNuLWdRLVVsY3plc2M1ZWVFanNmZXBIZjRGVi1rVFhxM1F3MnFkMk45ZzdPVFBzcHU1V1NrNWx6Zw?oc=5
+- **Source:** Travel Industry Today
+- **Published:** 2026-12-22T22:55:30+00:00
+
+## Forecasts | Icelandic Meteorological Office - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzUG5pVVFwTlZQN2p4RkUxSDBxUE85VWRXLUdHNVg2Uld2eUxBNUkwRGcxNmxpY1gySDhrS3JYZU1mQWF0LW55a0lmSQ?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-12-22T22:27:47+00:00
+
+## Icelandic Police Kill Polar Bears That Came Ashore - GV Wire
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeFVWSFBNY3NvQXhUWUw1ZXlSYWFlWEZnV1U5RDFXQnhMdk5SWU96MHhBa1c3SVd2eWhmNkFOU1g3WnJvLWJKaHpwQ0dxSUZIdUUwYkRXYTNjQVYtMjlsUFpST3pIcWlQNlpaQmU5VHp5THlrQW9uNEtYRGw1a0FsY0dfNE9mYi1T?oc=5
+- **Source:** GV Wire
+- **Published:** 2026-12-22T21:23:31+00:00
+
+## Iceland Urges Christmas Drivers to Go by Dec. 23 Before Storm - https://deeparrival.com/
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkVWaENZV2M0U29OTWhuX2JiMHpURUFpYjVnNENfOFUwYnVkbUM1aE9YRG16eFZQcjMtdE5MSEJyNE9JYjBWc2MtRXJ0bWxpX1BLejhSMm01R2Vrazl5OVl0bmdreEVRV1JqZW00MkI0cHB2emhuUm5JdjZrNG9Md2xuNHVRek9vVTc4dExqMnE?oc=5
+- **Source:** https://deeparrival.com/
+- **Published:** 2026-12-22T21:19:40+00:00
+
+## Heat Beneath The Himalaya: Building The Legal Architecture For India–Iceland Geothermal Cooperation - Analysis - Eurasia Review
+
+- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN0plVXBRd1dwSVpkLUxpdmpHTko1YzlLa3NTal9kc1oyTGFRampjTnRSQy0tTHp0VVNHRE10cUg5eXN3bjFsc19QdE16QVJwa05JSFpWNVM1aDBjcDNWRmdMLXI5TUNIM3RLb3EzNXV1TlYwbEwtNXQ0cFFJOXVVUEJ2aktDZE9LZzlHZjNlY1AwZlpmXzZ1WmdqcnVFSDRibjAtOUhIT2I4Z3dEOEw4SnJwUF9Fa3UzaTlidkFoQTBhR3dTRDdXNTI2UTdnWmppLWJHNk9qTi1tY3VlVnVQTg?oc=5
+- **Source:** Eurasia Review
+- **Published:** 2026-12-22T20:40:40+00:00
+
+## Weak mag. 2.6 earthquake - Iceland: 4.5 km NNW of Hábunga on Tuesday, Dec 22, 2026, at 05:44 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmhLbzVWd3V6UVAydHliUWhoSXVEcU4zQXB4UlZJTmQ2WHNOZThYX3JqLTNOREhNU1Q0ZVA5MjR3RklUbjc5RWUzYmc5ZDBUVkZBQTVKdWRFZm55LTBaalJfYkVQT1d4Yi1XTDF4YWtRYjN0Zk1tX1pJWnJvcDdGeGpjbWJJTHVLVTMzUjVQRE5abGlyY19ZQXhodXNzTkxmNFpuNXk3WmxzNE80NUt2UFhCd2o0Xy1wdEFpcQ?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-22T20:39:31+00:00
+
+## Two Polar Bears Shot Dead After Search in Iceland - Dailyhunt
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZWFPNjdCU1JGaFFiLXhxWEJjc2lzaVVCbTVhZlBjdFhrYXUyMUM1alh1NVdlUVB5VEpNSV9QZTBFN2IzMFJYOC1YS2FuSkp3S01tVVRCUXV4Ynl3T3lrUGtJTF83bTM5VVViMUttbjBOZGE1c0NMU01aRm1kc3phbDBJSlZXcHF1QUVmWl9WSEJXY3lzUEhTbTZCZHhoZEtSUlJJWW9ndGxDTFFablFHZ0szMmt0N1loMG91cG96ZURLU3lpVGdDdU1jQVBOYkp6ak1WaGdGSQ?oc=5
+- **Source:** Dailyhunt
+- **Published:** 2026-12-22T19:55:15+00:00
+
+## Solutions from Iceland on youth substance use — Independent Community News for Kawartha Lakes - The Lindsay Advocate
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOdmVMLU9UYXl1TjlBUUs2a0tEUW5mV0JpMm5UVHF0SXVFaXdlaGROOUlHZjNvSFVPUGpJdnowS0REQmdHNG0xckR5bnNybC1SMUh6SjQ0SGlWVzhtSm1mNUpkMXh3cUV1QXpxblR5dzVjM0ZnSTdqOFJJdHJDeDZOMzN3bHJYNzRQc2IzSm1udWQzUQ?oc=5
+- **Source:** The Lindsay Advocate
+- **Published:** 2026-12-22T19:45:39+00:00
+
+## 700-Year-Old Norse Old Testament Manuscript Reveals Insect Dye from India - Arkeonews
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3NCVGVyODBkV1hGLVc0Ml9FSHkzQVVFdVBHOEx6VDl4NGNxZ1NKbE94ZHNqZkN5T0ZDSm5FOHR1ZGltWXRvclRPUnotWnpQNTN0aTVJcENlRkZPS1dHUVBLX3BtdGJYUkdvWFpNYzhzRGNqbUFCTno3bi1wNDFhS0M5QzZSQ1BkLThKZjM2ODYwVnFyUE5UWmdubGI?oc=5
+- **Source:** Arkeonews
+- **Published:** 2026-12-22T19:25:54+00:00
+
+## Iceland Calls for Clearer Healthcare Data Rules - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzFEMEtYNVV1NFpxMUxEaVpIUk5ESDNwOGpHc3NScDhqRm1vYmg0dXZtVVFhaE5XZ0l1ZFBFRUdfZk1KcEVhRVVzRUtvbmV2ZkZzWXViVlRINk5LUVFtQnBJaWRwNzRqMFZ5cnM0UkxCbzROaUNKV1JZN1dmRFV2aHBWX2w0T3dUQTNiazExMDAzbVpmclVwRlhZU3NhV0Y5dGpJQ2xCUQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-22T19:00:10+00:00
 
 ## Two Polar Bears Killed in Iceland After Rare Sighting - The Eastern Herald
 
@@ -243,63 +303,3 @@ _Last updated: 2026-12-22T18:51:07.477460+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkVPYUxpMWExd3h3ZlZXeFFpYnVidTBLZWFBZjZOU0xVLXVodmxtUkp1VnFlWWxYWWVFV2VmUWcybWVkeHlzbkFWLXQySlU2a0c0MnFUM016WGFXbWM5Z01xVmpPdlJXdG5NcVlTUy1iS2YyNjJqMDNkcW55RlZDcmpNZlgwSXdnMUdVeVZEYTJIdnFHemphX3hneEFUWElwOEE?oc=5
 - **Source:** The Independent
 - **Published:** 2026-12-22T08:09:00+00:00
-
-## Laxey secures additional power for Icelandic salmon farm expansion - Salmon Business
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPQWtSbTMxY1B3NHNYTG91LUNFWFlqb3ZLR2N0M29kbFRyTVFOUEVfbUxHRkdINDZFdENKWTdibHRranlpakVkajQ0WmFfWldjLWthcGgyQk1sWnBjUDVaeEtsN1FZWHVZRVc1dlV5bkJpaTFpSkN4amp1QWx6SWtkZTVDZW4yMjViNEJlLVlndy15eHE1QklBMUlvdDUxNFE?oc=5
-- **Source:** Salmon Business
-- **Published:** 2026-12-22T08:02:19+00:00
-
-## Mother Mary Bernadette (@mothermarybernadette1): "11 am in Iceland at Reikiavik, Islandia." - Substack
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE44UV9TckZ1Y1huY3ljazFfdEZrS2lFWnA2REZlLVlCV0dKT1prR0VTYnloTUJ1c3dQUFJiV1NMR3RINmU5aG1xVkVKc3NlUEtSQ3I5QTNBRzBjQWdPX3p3M25aUlFuaGVDODh4UQ?oc=5
-- **Source:** Substack
-- **Published:** 2026-12-22T08:00:51+00:00
-
-## Iceland Wants to Make Paying for EV Charging Easier - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDQ3M1g5MEw0eHFrUzU3UmFxczlidTc3YWVZX1UyMnNGem1HQ1poUTN0RXZoZVRidk9ROTJJaWtxTWkyZGVmMzN4bEZYdTVVRVhtUjlpWHRBUGM0ZUo5TzJ5VnNLUnhzZ2FYZG9hQTI5UUUzZnoyYmJvVWU1Tkh3NmdNMGRxM3hJbk9rcUxpeXQwTUJaZmRj?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-22T07:00:00+00:00
-
-## Iceland Shoots Dead Two Polar Bears After Rare Sighting Triggers Emergency Hunt - International Business Times UK
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTFBJTHJvOWZRbGJpMTJmMUpzcmRCV0ZsVHpRNUxaRXNKWWxGNkZtaDlva3BRTTA1OEhJRzhidW1NODhCZUhfbmNsY0VHcHA1U1pvWVJiSVJTTVlNb2Zfd3pDam5sdkk4dFJyXy1zRHhWNndGLW1mRU5HQVJR?oc=5
-- **Source:** International Business Times UK
-- **Published:** 2026-12-22T06:55:44+00:00
-
-## Slovenia tops the list of best-performing economies in 2026, while Iceland ranks at the bottom - صوت الإمارات
-
-- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxON1J2SUhMZDJwWWZENlFzbTBmUk1XSTRnNFZxVUpmQVZOVlRpb1NaYTFiR1dsOTBzTzVZVlNDaWtIblA0azdaTEIzbWhoZUk1VlJ4RVB3ZERoUFYzNTVISUNFUmR1LUI3aTdDbnFVelltM1hCZXlob25XNnlTeGowZEpVeElUcVVLWG12dDcxdnpqc0FNYlFrdHNVNm9hTEMzSGZtRTVtRFNabkVqSmQtcC05V3ZtWURjTnE3NjhPLVBkOVZwdnZvN2NxZ1VuYmtJS1B4SEZaRGRzeDcxQ1RpbUFGRQ?oc=5
-- **Source:** صوت الإمارات
-- **Published:** 2026-12-22T06:23:36+00:00
-
-## RVK Brewing Co. Travel Guide - Guide to Iceland
-
-- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE9NMENNOC1YbHh0Mk9xYWtJNlRTOXdLNThPMGVkRC1YNlJlRVVDYWtIMFcxSmlhQzNHbzBET1ljQmNlQlFxb2YxblViTEkxU2RaNnVSV3hlMEJYdHlNUFo0U3VhNW1fNUo4VERoQVdn?oc=5
-- **Source:** Guide to Iceland
-- **Published:** 2026-12-22T05:48:26+00:00
-
-## Twin volcanic craters with red rims sit on black ash plains in the Icelandic Highlands, seen from the air. - Guide to Iceland
-
-- **URL:** https://news.google.com/rss/articles/CBMihgJBVV95cUxON0hoTUZuWHUySEVsRklyT0t2YWFVWWFQMXR0SDhSTXd1SUNjY1BUWkxOR0dEdWVkal9Kcng3WnM0Wi1od0lMRjd4bS1jZ2RaS3BjMW9Wa1RPZHc0WmV6VmRLQ0p4Mjg0Ty1malpRZjJNcFhuTHJrNWdvM0x1d0NnMVlKYnRTVE9LeVdCM29lX2lsTExnWGk4RVZobTh0MnRMZ01IRlBnVGZzMFZNSjIwQm1Ud3daeUhiMWVOdkJKcjVBeGRlSC1fWnpmLXFLSUlIVVY4eWlKT044OFZRVEVQd3JWZ2lmVWZiNGIyRXhkWldaZkJxdDZDWmV4TkJlMGtFeWJ3Qzln?oc=5
-- **Source:** Guide to Iceland
-- **Published:** 2026-12-22T03:38:42+00:00
-
-## I Tried Thermal Judy Blue Jeans in Iceland: A Review - People.com
-
-- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxPWjVTUTg2SDJUbDBBVURSNVFHM0xkV1JpT1JoQ2RUVWNPUWVSU3ZKUF91c2NDUzQ5djFOTFNtcXhqMkpRaTlIblhHQXdyY2daV1hBb2hLY2Uwa3laMmFCR0FoYWNUQjNMTWNMeXlNeEdjdENUWGRpLW5PeXE0UW9DTGptdw?oc=5
-- **Source:** People.com
-- **Published:** 2026-12-22T02:30:00+00:00
-
-## Iceland in December: 4 Hours of Daylight, Iced Waterfalls and the South Coast Route - stupidDOPE
-
-- **URL:** https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpVEpzaE9IZHFiejZ6dzFob0kzQlZENkVmM3FEWXNuU1A4QzFfWlRxS2hsMDM0SmtJR09seUYwOE9ZOER3NmxwaVBHdGQyclc3bC1iMktJYl9maERldDhBcQ?oc=5
-- **Source:** stupidDOPE
-- **Published:** 2026-12-22T00:39:02+00:00
-
-## Iceland Shoots Polar Bear Cub as Search Continues for Second Bear - www.suaralandak.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE9FZUx1eFlfRU12TGlSRGpoa05DSXBUejBySjBnSjVNckVQaVhfV0c5ME5RaUhJdG9XdG4xeE5aRjdQUDUtc3pNbDJSM3MtNzJxY2NpQVpVT3hZN1QxQklEY3BRLXA4NXlkWlU3VHEyQVBhUQ?oc=5
-- **Source:** www.suaralandak.co.id
-- **Published:** 2026-12-22T00:02:39+00:00

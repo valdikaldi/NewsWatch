@@ -1,8 +1,74 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-22T18:51:07.987491+00:00 · 50 articles_
+_Last updated: 2026-12-23T00:11:50.385709+00:00 · 50 articles_
 
 ---
+
+## US task force says existing laws can hold developers accountable for tech misuse - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjlyMHhJUGc0eUJyVl9CYkhvZG5ZYzUtTjBVbk1hUExjemRabEFJVHB2d1ZRVlBIS3l5MWh4VXpjVUdjRnlHU1duUE1RNDhkYm91dzNrSFA2cWNvQ1dkb1NzODg5ZmxLR3p1d1lYcTVFZm5VV1pKeTdxQXNEYjhCaXppcGp5VmZBVkxmcXp3VWVMekh4SGdLaA?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-22T23:33:00+00:00
+
+## Former nuclear power plant to house giant 2.7 GWh battery, power nearly 300,000 homes - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQMXcwWmU4M2lRaWc1ZWFVVkk1NmpUb0pGNElhMmVxTGlWOGs5X01iN3l4VUo4Skpyc1U4d0dYbFo3SjBLdFBYR25sM1Nxd3Z2eFNqX0llZjh3NU84NzhOS1ZKLWY5ZWZoN1h1Q2dMV2FvN3dVYkNDT2haU01WSmJ6cA?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-22T23:06:00+00:00
+
+## Loveland Traffic Stop Leads to Drug Bust, Suspect Found Hiding in Tree - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOUml1VkI0UWhNMThac0VCQjR6SndkSmV1T2FYR2pqWmVLNmplamNKYXR2N3JCSFE0a0lwOHV6YXpBY3E1NGk1STVkczVIWC1UQ0F3UHpKNV9maHRDNU1hWDhTXzg1aXVLaDc1OXdlTTNPM1BGd0xSSld2REl4ckhoTDB3RnREazcwZWlTc0J1WmVrTkdaUHBTQWJIZTM2V2JMT2tvRGVmazBkeC1uWkgyMA?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-22T23:01:46+00:00
+
+## Fusion’s Superconducting Tape Market Is Finding a New Source of Demand in AI - KoreaTechDesk
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHNqeng3bTNqemMxQ1BzTFhOcS1Dc0V0YktueTNTZDdndUpLRzU0Vkwxek1xSi01VW1jak40S2k0Vkt4Z1kxQW9BcDlTZmxrbVpPNENnMkttTlV1X0QySm9zQTJSRjZwZEZGaXVYcXZ3QzIxQkxnaHNnelhrd2Q1d0V3?oc=5
+- **Source:** KoreaTechDesk
+- **Published:** 2026-12-22T23:00:00+00:00
+
+## YPF — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDSFJiWnJTRXRCS0dQOXhFZHd1VV9DbzBJS2ZsMWtPeXdEd0FEN005MWktN3Z3bWpDLVhBMW1mSkZXMjRlc3VrckVR?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-22T20:49:32+00:00
+
+## TEDx Talk: JLF Director Félicie Albert on Lasers Helping Us ‘Feel' the Universe - Lawrence Livermore National Laboratory (.gov)
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXJ3OFY4Y0Z5V2RsdFlqTUFsNEY0ZzlsOF9UNFFoRmgyS3lFNDE4RzZUenI4RTl2X2JjRmpKUTVpNjg4d1NSZ2l3REVqYkVxdG5yYy1wY0taMWZUbnN3Ymw4a1dxOW9RbkxGVlpEQVgzTXg4OXNsX0RJcDlSWHppZ2JiSlk2cnd1THRxaUppYWY0QXo1WTdESzhMUQ?oc=5
+- **Source:** Lawrence Livermore National Laboratory (.gov)
+- **Published:** 2026-12-22T20:18:18+00:00
+
+## Exodys, newcleo join forces to turn nuclear waste into reactor fuel - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPYnlMdW1lS0h6WS0tVUp3UHZUNWNXNUg5MWtKSUlGb3lUcXA5T21RQUItN2JNRVAtZGcyQ0lZMlpJQk1xazJZb1RGRXBMUDVLMllia3BaTmVPemNPTWIyYjZ3TERvTy1VUTNKS21mMzZaOUl4WTF4ZHNpYzZ1cmU1Slp3?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-22T20:17:00+00:00
+
+## Dominion Energy - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhRjZlLUdZaVlsdWYzeXFTRENTaWZxenE4RmhObXZMMUJmRGpmS1NmQ19OLS1kUnhTN0FtLV9RRVZxUzRZcHNuSzZkVEdneW5pNWYxdW43RHYtZw?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-22T20:10:36+00:00
+
+## Duke Energy - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE55M0FlYk53UXN2UWpLOFVPODhRR3lDVE9BWTVwWERtb2ZKbUxLWEo0aExqZEt0LUM3RjdYR2dkQl91dUpVVjBLM2ZnVG53TmxJQ2R6Wg?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-22T20:10:35+00:00
+
+## Fort Collins Symphony Brings Peter and the Wolf to Life - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQTUtSFBrY2Ewb3ZKbEFVWVdSczkxM196d3JWMmlucVNfNmVGRUg2XzRHeWVzLUlkVFJQQUxzME0xMjI3OVRzX2tWUG53WERBZkhOaVExYkJyR3N1UjZhMzNYZWFIcFFNZ0FkMDBjR0VkUlJjMHdkakJxUUxuUmludExXTlR2eE16Qlh2cWtqallaVkMtWFVtdjhFZF94M3Q4MERpUzRfcldSZw?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-22T20:01:45+00:00
+
+## Naturgy — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiT0FVX3lxTE12aElaRF9yemlJTWtzY1BDaHpDcGRnYnlmWFVPOUNFbUJMVlE5WktRRTV0ZWVoM2pUME5nbEZvSE1xLWFDejB1bHI0UXpYdG8?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-22T19:12:35+00:00
 
 ## First Light Fusion simulations demonstrate pathway to simpler fusion power - ADS Advance
 
@@ -237,69 +303,3 @@ _Last updated: 2026-12-22T18:51:07.987491+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMilwJBVV95cUxQMHlXVWs2WkptcG01ZlgtRG1OV1pzMDZULUNGNS1QSVhPU3Fqa19JTlJhTTduMkV1Njh3WUVyMXVqYlZtMnhJUGFielVMVTYwZkZkZXV6c0dXSG16dVRoYWZfSlNBeG5PU2lTZ1JXLXB1T3hMX0U0MUFiUl9wdGFFNm9xRTd6MVd6dW8zMWpOZEpiVjN6STRobTR4NmZyanhoODFSQWs2QzNXR0xJa3FOSGZnV0RPejRjOVRlVktEUVBhS0w2dUFZckx3R2EyRGk3YVRxbFV2YnhUOGRMNEVMN3F4aThNV1B3Q0RHVmQ0WU1tVTFDUVR1bzNKS0JZbzJpV2ZwU251WWwwMklVLUlDSTlORnk1NjDSAZwCQVVfeXFMT211MDViZHVtSG1ucGkyemdwOFhUd2Q1TEdybEMzcXJ5MmNFWW5XZWJxRVJuaDNmMEE0cXFLaTFTWU1zR2Z0d25wUE5zaWR5TDF0c0F5dmx0bl9UYWpoUzc2NW4tWl9YXy1IWUJSWFZUb3BEWGFRYXJ6bnlXTV9pbDhuZWJTSVFYUHBKX182LXdWRlhnMEtPeUF6TlRNQ094ZHNOTFlQZDNRN2llSzVRR3VXRlctMHRCV3FlOExMbUFoZ2tCbllMcnN0MXF6aXRnZ3dKcF94ZE9TOWl2ckhFUEl4YTdLWXJkNGdnUFp0UEl4c0M1dFZUUHk4NG50VFlITnE5T25XV3dlSlI0SFBHdjg3LTM0dHYwZDJGeFM?oc=5
 - **Source:** India.com
 - **Published:** 2026-12-22T06:41:50+00:00
-
-## Fusion Developer Achieves Major Scientific Milestone During Its First Year on Nasdaq - The Globe and Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb2l0WGxid2RtRlA4bmRzUHYzMkx1YUI4R1ZCdmlLeUk5RmI3RmtKUVZEUGczQklCbnNXY3ZBOGpsdk8tWUYtOG94TzE1eUlENTVRWEtKbWRXdFFibzhYekRNOEdCcWdCTjRmWE5MaGptT3NZZ2JfOE52UkVBWjNCTTFsYmNWUHBTbXZEb0R2NXBtbnJJbnpCc1NCYi1jeXZmZXZVYkZYMU1vSDlHakJTeEFUaE1IYzhZcExOSHRtTFVfR2VOUlhYTllXb3ZNVmdfRzNKYjRsUXhjX0VNa2t3cUxVYUtWQUszV1NzWUl6OVJtN0xPdkRrUFd2TDNOWEk?oc=5
-- **Source:** The Globe and Mail
-- **Published:** 2026-12-22T06:35:05+00:00
-
-## Helion’s Orion Fusion Plant Buildings Near Completion - ESG News
-
-- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTFAwdnBzTzNtaldSZXhzMVlOSl9uS1pUZWZJeEVfRjJvSW80S1V6VDVJUllJQnFhMVd4UTdVVkJBUVpKbTNFUzc2VHdPN0JFVE9od09hbVlVaVlPaExDR3I4YjNObXJKcnZGblFz?oc=5
-- **Source:** ESG News
-- **Published:** 2026-12-22T05:54:31+00:00
-
-## South Korea Plans to Sign Nuri Launch Services Purchase Contract Next Year - 파이낸셜뉴스
-
-- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTE44QUVwYTF6elV6blZ6RmJMR3pRVDhWYnhtMFZvekRLeGs0cVJEa1lMamFKcFd6MjdiWkVDckJ4bHRzU2tnVW9TUjVqSVJUcjJNbzAyWnp1Vm4?oc=5
-- **Source:** 파이낸셜뉴스
-- **Published:** 2026-12-22T05:30:18+00:00
-
-## What ‘wowed’ Laser Focus World’s editorial board most during 2026? - Laser Focus World
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNUlcyb3lSS0Z6SEdnTmZkNUpscHNlbERnbGUyTS1YZnRqRldCcE80QW5XeEhBWmZzd2hTc3FFdGpnUnpieFZlaE1vWklWenRtQmZUSTZRZ19JWnlxY2wzN0stRHNQZUZTOWc5YmpnRUU0T2VuSkV6V1FWdUNFVlFudmNVLUt1YWZIcTE3bjVtU3FMb1lQREh5ck5uSzdVWmI2Q1VKcmJNbFc0UDBKeGE4Z0RuLUZRdGNiVUZCMmNR?oc=5
-- **Source:** Laser Focus World
-- **Published:** 2026-12-22T05:08:23+00:00
-
-## Energy Transitions Part 2: Current Warming Mitigation Options Are Inadequate in the Long Run - Countercurrents
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPUU9vR2ZWRjhmdGlzQ3pSVm9HVHlYTkY3aFB1TmE1MlBPeGg1VHNyQmhqcUVScFEwb0U2a1FvVEFlb0VHQ1N5eGEwM1JmUFNKR3hrZE1UZzR4bFE2c2lXUmVGc1hWeUNlNlVGSVhMcmxSdWhVdWFhRURVSE4xUGxPOThITVJZWkU5U0NoZzZJN0ZnS19JbVQxYmZTN2hvSHFnRlBPbUJ1aW1oTFVuOWFqcU9UWHRfMlpEcE1PQVNjSE9jNmNYckQw?oc=5
-- **Source:** Countercurrents
-- **Published:** 2026-12-22T04:28:03+00:00
-
-## 3% potential growth target...Government to Fully Launch 'Mega Project · K-GX · 7 Major Seeds' - 뉴스웍스
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE5PakpMS29TdklVRWNzNDc2UTVic01yMEkyQWZMMWFJbXlCOEZ3QmdmWWFyNW5Bdl9TeGo3YTNEWUxOOVJVWmtQR3paT1N1Q3Q5ZVVBS1hPMklvbHQwOTQyc2pHWEtnWWF0S1o4WQ?oc=5
-- **Source:** 뉴스웍스
-- **Published:** 2026-12-22T04:01:01+00:00
-
-## Leakage-safe evaluation of causal decomposition and dual-expert fusion for short-term wind power forecasting - Nature
-
-- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LUUcwWGxQTUU3VUVsTk1NVFlNZGpIMm5KVUdUY1M1ck9fR3czWnRtYkc5b0ZFbHpodDhxVmhfVTlHSzdnVHVNX19MTmpYYjFBZHo1ekxObDAxTjl3Sjdz?oc=5
-- **Source:** Nature
-- **Published:** 2026-12-22T02:17:15+00:00
-
-## [2027 Economic Policy] Beyond Semiconductors to AI, Nuclear, and Quantum... All-Out Push to Secure Future Growth Engines - 아시아경제
-
-- **URL:** https://news.google.com/rss/articles/CBMiZEFVX3lxTE80cXpFU2R6Y0RtRVg1bDVjMlo2RUstODUzS2NPVElLYmJheDdZLWdkclpRaVpQMGd0Q0RtOTRpU1JBTWpjb1NqOTQ2WUoxRm9xM1pMNEpxTEdPQ3VKR0o1dFBjaU0?oc=5
-- **Source:** 아시아경제
-- **Published:** 2026-12-22T01:30:27+00:00
-
-## Candy-Inspired Energy Drinks: Bloom Adds Cotton Candy and Lemon Freezie Flavors to Roster - Trend Hunter
-
-- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE1HQWVJbF9Pb1lObzNMSWp5dzgwblA3ZGctcW10THBWRjRMNmkxNTBzWEl1VnRkS1JUY0prVC1vbG5kQldLNWduY21Lb0VCSk10R1hhMV94bDdUTW5zRDNMQVJyQ2VhcDNYM0p0T3VTREtCaEU?oc=5
-- **Source:** Trend Hunter
-- **Published:** 2026-12-22T01:26:45+00:00
-
-## U.S. Department of Energy FY 2027 Open Solicitation Funds Quantum Routing, Materials, Bioimaging, and Nuclear Physics QIS - Quantum Computing Report
-
-- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWEhEb1c1enVOM1RzTkt6cUc0MzMtOU4wYWNFS054eWdQQUJZUlZxSU84VUl3eHZncDZQcDBWZWhPSHhrb3h4SU1Xd1p3a1NMVXl1Qm9tdUUxanZGbnp4UTRCRFdVR1hxYTdBcW9pUEh5US1HNi1lZHhPdTVzd2NGSFl2ODcxYjlMZ3VxbUtacXVWZUVCMlVrRTdiODBkb2hrdnBtRTlCaTlzOEFaREJIMXp1OG0xekdJOFVXYUNkZHdscWFlMXZfTTY4R2RkbEdBYlQ5RENESGRmeWR3Tlh2NDB1cWxQQ0lq0gHuAUFVX3lxTE53XzZ2anFwV2FBa1BPTDBKY3pNaS1PX1pNTlhkN0ppTzg2RlJNbkhYUy04cnpsb3RlVFdIcDZ1YUowR1hIVlMzeHhFSUJpSFhzbGRXS3pOY3RKbjJDdTlNbmtDdG9nQnRoRV9PMkFvemxvTzBNVUxxZnZqazVnVUJTU1hrOUZjeVRCem5yRnhXSlllV3B4RmFqRkdPa2xlYjFzMmphd29fUUpVT1BRV19vbTRDOGt2NFBSN25OQXdvOEhMbmtIZDNYNk8tdlZZNmRPNkd0M25wcVAyVkxqTGJ4bE1ycFFHVFFOdmZ0b2c?oc=5
-- **Source:** Quantum Computing Report
-- **Published:** 2026-12-22T00:07:42+00:00
-
-## Fermilab’s 2026: Building toward big discoveries and leading innovation - Newswise
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHlrbjlGaGVGRXQ1b3dkNnJuVF92ZVhGZVFxcEp3SXYzSHNfa3Q3V1gtbVM3LW01Y2FEWjBwX3pCQ3JZYjlpOWFQMnk1Y19sNTFPZjZvRGxFcTF3X0lkR2xGbzRsemdRamRRUGFQU0dPYVhrcDVvdy1IMm5YdWNFbU1HYWJyN19samJrVGdmRXFiQm5WSlBHZU4xVWI4QXRFeXFKc0dDSGlaUdIBqgFBVV95cUxNcHlrbjlGaGVGRXQ1b3dkNnJuVF92ZVhGZVFxcEp3SXYzSHNfa3Q3V1gtbVM3LW01Y2FEWjBwX3pCQ3JZYjlpOWFQMnk1Y19sNTFPZjZvRGxFcTF3X0lkR2xGbzRsemdRamRRUGFQU0dPYVhrcDVvdy1IMm5YdWNFbU1HYWJyN19samJrVGdmRXFiQm5WSlBHZU4xVWI4QXRFeXFKc0dDSGlaUQ?oc=5
-- **Source:** Newswise
-- **Published:** 2026-12-21T23:20:00+00:00

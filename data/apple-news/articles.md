@@ -1,8 +1,50 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-22T18:51:06.433142+00:00 · 50 articles_
+_Last updated: 2026-12-23T00:11:48.628335+00:00 · 50 articles_
 
 ---
+
+## Retiring Congressman Sells Nike Stock for Big Loss, Bets on Nvidia, AMD for Future Gains - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR1JTcDB4djFhV01WRWxDcDVla011M291blhXaFNSUjFSX3E1bVhCSE01ZnJJU05lSlpCSkF1WGdrNE5MdGZtWlpWaWRTMjNvOHpFTG9DOUp3a0VDLVNxM09sRHYwN2lmQ2Z4ZUhsLVdPZWdKWEFqbFlRZHRWREoxSU56WUZjcXVyNC1saU9odFBjdFBFT3VaM0JPUkpyT042T2FQRmRGMDctVnhFa0NwV2lPUWdROG5CdmxJdlJJUHQ3UHFmS0EzanlQa3lvMklsNnlFTWVnTQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-22T22:31:20+00:00
+
+## Apple Officer Newstead Proposes Sale of 22,564 Shares | AAPL SEC Filing - Form 144 - StockTitan
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQQlZjb2JxNGhGRi1sZ1pybUNvdmpRREN1UWV6bDh6RTZubmpMdFc0WnYtZHdEVjVhUWx0bkh5cWJJbWE1dk5oS19jZHY1dDQyVGc0eFMtME1iQlY3MG1wZndmQlc5WjVSODJSNGpraVJIeVMyTlpxSDRadHlxampaR2pSQkJiUlR0MXZwbDdTVQ?oc=5
+- **Source:** StockTitan
+- **Published:** 2026-12-22T21:22:39+00:00
+
+## Apple posts South Korea notice of App Store violations, as ordered - MLQ.ai
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxNeXAtNFA2b1BTdEdYQ2Ffdm16Z3ZFUEtTQk9SWGJ1dlhPWkR0akRibkliaWVsNi1sRWtzYU5XUEs0RHN5bGFGV3Q1OE51Q0JNZWg3YjlKSUlkc0RTTVpraXRHV0F2VG1IZlJMcS05c0owMGJtS2RNQTNhSzBSOUN6c0UwSmtTTzNvdkRfcDZKeF9wUUxCTW11U0ljVUxOZw?oc=5
+- **Source:** MLQ.ai
+- **Published:** 2026-12-22T20:37:57+00:00
+
+## Apple says security flaw exploited in 'extremely sophisticated attack' - www.marketscreener.com
+
+- **URL:** https://news.google.com/rss/articles/CBMipgJBVV95cUxOM3NIc0p1U25wTjNpRnZBdWFRUV9QMXVxTHFLdEl4VnpNcHRYTkt5MHF2NE5aVjJMLUNVYWlkVHp1WHdRWktWNUdkQ1R3eDYzeTlOZkJkZUNRSUVwSU1PNk5qWWZyQWljYWc4U2NTdURLY1Q1NFRUdVc0YS1JX2dDQl9ZbXQ4QTBOdlg5SHpzTTlwTkFSaGVKa2NUVXF5dnJ6akRvVDFEZ2xlVXRlVVpBMHFDb3FsRm5yRGV3ZTltWlNtVmVzNVowVEdxX1hrQWR5ZWo3Z29xWHNzR3FWVXBsSWFTNVBMV1ctVlVqaFVnQzIwdVVrbnBVc21tZE5PYXFFY0pBbVJwNEt2Y1JJS2RUZ2N2dXl1azhLSFFDYzZzQjNBbUNVbWc?oc=5
+- **Source:** www.marketscreener.com
+- **Published:** 2026-12-22T20:37:16+00:00
+
+## Apple ordered to publicly acknowledge App Store violations in South Korea - 9to5Mac
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcGNCLVRQUVNDNEhzWldxSTljNUhKZUxSalR4MjFad2FWMHAxUDlVRm9zN0lJMGFwaGU0bkZWU1hpcXROeUFFdVZJYVdOYl9sMUROOTh1TTlTTVJzZndMNG9ldy0xZXpvdGFqbkRVSUpZQU5sbTM2WktKODlUVVltcXk5alVNeXZidS1WamNfajJYRlhGdFhQa29LcjhBSlFJT0UtOE1QUGE?oc=5
+- **Source:** 9to5Mac
+- **Published:** 2026-12-22T20:20:00+00:00
+
+## Apple (NASDAQ:AAPL) Chart Hints at a Longer-Term Comeback as Relative Strength Improves - Kalkine Media
+
+- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxQXzNTeXU1WEZLNmZKNERMVVZxMmdnODZ5clY1ajgzLXhiaGdESE1FT19hX3VhLVptYWEwclFxNXhHeHJRVDRSUGVwN0RINVE0eXhMY0J4SmNmbjEyVDdpc2ZkM0puS2xhMGhhQUpfN0ZmN0szSV9tczdWX1Y3d2FmOE5iQUpfQ05zZmZnMjNNU3JWbkw2SWU1Y0xrOExjVDNzTDJ2QUJEYnk0c1M5SEFPSXJZQkFJY3pNM0RLT1dEMmpFaUd2UVBiOEZkOVYxQ0tyWDJrUg?oc=5
+- **Source:** Kalkine Media
+- **Published:** 2026-12-22T20:00:00+00:00
+
+## 2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNUmg3clRvUzE3bzdUSmlJTjdJSUZRTkNBVGp0WEZVdl9BVXRfV1lqTFpsUTRZbDhJbmhnRGZKbFU2SkpGcjdMR3hieE5YNTE2S3lRLUJ6N2o5dlRhVVp1NjlmWi1uSVo1cVVGZHplMndsbmNOb3JwN0hQNDB6R1pDZ0YtTUZRemJxa3BBci02WjF3QVlUWjFjZm5zWWJlUnU2R2lldzNRZkFIcTE0SFBrdVFpN3RhWDA?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-22T19:00:00+00:00
 
 ## Using an iPhone or Mac? CERT-In flags multiple high-severity security vulnerabilities in Apple devices - Mathrubhumi English
 
@@ -261,45 +303,3 @@ _Last updated: 2026-12-22T18:51:06.433142+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxOQWl6ZlUxMjZUVXpWc01HajlWQXUwbmlQbDZTeHFjeDE4b1JHVWFLN01iWlkxX3hfd1JXUGtWY3JJTk1JcnZ5cjlENG1yN0pqNTVVWm1VbWQxalJ2cXA4TzlyczBVOTBoTDdPeGo2TFV2VTNjUXNZT2ZvVFk5ZVBOdVBFNXJZSDZxTG9vQmdJbzE2MWZicE1palViTHVqNmhsbzFN?oc=5
 - **Source:** openclassactions.com
 - **Published:** 2026-12-20T22:51:14+00:00
-
-## CPSC Warns Consumers to Stop Using Tristar 6-Quart Power Quick Pot Pressure Cookers Over Burn Risk - openclassactions.com
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWVrbFBaem1sZjY4UXROMlEteExpM3M2dHl2R3lpaEVra0w4bmV2SWFncUJINWJOTWIzc0NRdG9WanVzNjJMaHdubHFkbndIck5tMUVLcWN4ZjVPenZoSW1XN0FJdHhCWmhDOUF4MVdWaW9OUEkwQUhMeDI0YlAxT29ZSnRSZmZHWGpLT1FjSWFPQQ?oc=5
-- **Source:** openclassactions.com
-- **Published:** 2026-12-20T22:51:14+00:00
-
-## New Settlements Dec. 20: Anthology, Koalafi and More - openclassactions.com
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFBIVGR4MGs3NVBSbVpYT0Q5d3BIZXpYbkN2aTM2SHd5WjVsZXpodmNXOG5hSVY0emJBZmxhX1czS2VBM3FxWll1NGdZVkZjUjJXWWJ4VVd5Uk91SkdzdlRHWV9KR2F5LWVCZThHME44a0RJRFlKbmllNkNtRG1hN2lURFhWb3dxcTFQTFI2RWNXa21VVDhPZi1QbDdybkJSLXBvbEdERkRrZy1Uam1FQ0J3?oc=5
-- **Source:** openclassactions.com
-- **Published:** 2026-12-20T22:30:00+00:00
-
-## Apple loses bid to delay Illinois faceprints trial set for April 12, 2027 - PPC Land
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkV2M3NMNjhleHV3eklXOTB6elE1eU5UM3FzZlBTRFUzV1RGWTJ5N0NpbmphY085aXNTRl9IWll6bHpINnY3UzNPdXBCbFZRZnhMYmdxSUdaYXoxVlpWb1Z3XzFTSU45MEM3bGhjdk85ajRGU0JYbkZXMHgzekNFYjJjXzd2SEx4b3M4U09ZVHVTcDBE?oc=5
-- **Source:** PPC Land
-- **Published:** 2026-12-20T22:26:21+00:00
-
-## Ad groups lose €700,000-a-day bid to halt Apple's tracking prompt - PPC Land
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNdkJVR2ZteDlWVmMzSHlQY0xQZExoUm1RZk5NcmtOckhTOFktLVBRNm1zRERuZTBCYmpNN0NJWllFNlVXXzMyZENZeHlNaDVlN00yaklnYms4bS1rV1R2aUl4U01jdWp5VzBPcW5HTmxfSWpEYjBxeHRfZzU5Tk9UNHdHTm5FY3Nwb1ZPcg?oc=5
-- **Source:** PPC Land
-- **Published:** 2026-12-20T22:10:19+00:00
-
-## Japan App Store Regulation Report - App Developer Magazine
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5RQ0tiNDEtUkpQOEg4XzRrX3JFUmdXZVNOYWFCRTBfRk55bGFRWjFrWWpUSi1DRlRKSGRhQmo1MWdPcHdtVnFQVWoxZi01ZC1rTUNRM2tWWmRaM0lfRGY5ckIzTlpYX25SQ250VDRfZ2RMbE5GNlE?oc=5
-- **Source:** App Developer Magazine
-- **Published:** 2026-12-20T22:00:07+00:00
-
-## Apple Stock Outlook Into 2027: Can AAPL Hold $323.18 After 8% Drop? - TradingKey
-
-- **URL:** https://news.google.com/rss/articles/CBMijwJBVV95cUxPSHNCVnlmMkVwbks5cjgtdm1aZnA4UUVma0JackpKcU1mMXJBUFNJR2FWU2RLeTlUbi1XcGNjUXczc3kwenpXVEVhRHhGYzdHSk5FSzFUbUFRUjFxeno2SVpiTXZoMFFYV25TTWFsOGVDNGNRU0RxLUZObjE2TFpmcGJvVW51SFA1NU1GR0lrMmlNRTZzRUxfSTNXX1JSdlJYU2RtRzBVT1EwaWVIZ1NyZktPbWVyQkdzM1NfRjFoNGxTSDZBUWZYQ1RZNFVvdzZsOXRxam5qZXI2SGtQYndwQ0dCZ1hWVDN3LTlFcktqdHlsWFhwTWc4R3plNldoTk9Ub2dlWEpKWWNSbFRVWlBr?oc=5
-- **Source:** TradingKey
-- **Published:** 2026-12-20T13:02:09+00:00
-
-## Apple Recap: Meta's AI Glasses Lead, Micron Deal and Trump Ballroom Scrutiny - Apple (NASDAQ:AAPL) - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1o2dUhvakFuZHh3ZXNodFlOck9IUDVLSGJGS25lV2V4TmdHczJ5X2pvZ1g3VVFrSnp1ZDV6ekxJSHpqUVNNd05uakM5VjhuQlBwZmhQOGlkMlhVcXlSbVhBVS0zbUw5dlNKOHQ1VHlEVUdIQkItUGZyNFdLZnZmZUNGRjJicG9iMXJRMkJBbG11TmVEVFVORjFuS1BoeDVZci1WWHZ2eEd6aWlQWTlQRkNHVGh5UQ?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-20T12:00:07+00:00

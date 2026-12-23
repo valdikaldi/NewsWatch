@@ -1,5 +1,124 @@
 [
   {
+    "id": "e651bdada258",
+    "title": "WinAppCLI 0.9.0 Preview Adds Microsoft.UI.Reactor Debugging, Audio Recording and CI Updates - Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUkd5V2NEa0t0T3p6ODhZY09WU0pmNnpWSlF0VzVkaWJnckVOb3Rwb3NHTVBfVE1WLWw2TGZDN0FSel82bjJRR21EVS1aSURSR2g0b0tNS2lqdHFpU015MkFLeGpTTlJXNUlQa0pVaEZRWjZNc0UtMDdUV3pXUXowb2pOUGxIb3pFLVg0UWR4TWEyaEplUU93N0tsYzExYkhBV3NUUnQzMk1fclNFNFYtRmdKVkV4X2QtaHhrdFN6TXdibGZudEM4?oc=5",
+    "source": "Windows Forum",
+    "published": "2026-12-22T23:28:45+00:00"
+  },
+  {
+    "id": "1b395cc40a90",
+    "title": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS - Phoronix",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41ZVFzOF9rTExEbE83UjFLcXp5WFloTjcwRFlKSk9WUXM5Zmc0ODZlZ1VEalJ3V3BOVFN4cmVKRmhxSWZhRHFCTGo2MU5kT3ZScVk1QzBIbGRZWHFybGFSQw?oc=5",
+    "source": "Phoronix",
+    "published": "2026-12-22T22:53:00+00:00"
+  },
+  {
+    "id": "008dd3da83a6",
+    "title": "Microsoft, OpenAI and Anthropic pitch AI rules before Democrats take Congress - Cryptopolitan",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkdFNnZPdjRVR1p3SjRMOW9SZFhYMWk1WEFwZEJaRW10QmpvLVFNLV9qRjlzakNmcWhYd2U1VUZhYVFLV2V2N0hNMWxTLUZHdDEtRzhlTmVldS1RTnFBYzNvME1fVmFSd0VLUEVJN05SMkstUFlRRms4SEE1OHZvY3FiWGxiRUxUMmVpM1R2d2IwU0JqMUY2UE1xOUlyNTI3SDhncU5NOUVkdFE?oc=5",
+    "source": "Cryptopolitan",
+    "published": "2026-12-22T22:28:01+00:00"
+  },
+  {
+    "id": "c7bf2dd23fdd",
+    "title": "Is Microsoft Defender Free? Windows 10 and 11 Antivirus vs. Microsoft 365 - Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2JQX3hGNGU0ZVJCeXFxMy1wT2hIZ2FIUzZ5THlBOWV4VVFaQTFMX0ZrR05VQU1mYV9RZkFOeW1JcnZQUFd5MG5yWE9BWnJJOG52ekV4NmU2Wi1JR3lYbERPd2RpRVlKZmJwN2J2RklKVXJFNjhQaDBDODZmUWp2MEVqMGtoM29MSG1PTWV4LVVpZ0IyTG9IS2hRZktEQUgyejRoVHI4cnhSOFlLSnc?oc=5",
+    "source": "Windows Forum",
+    "published": "2026-12-22T22:14:43+00:00"
+  },
+  {
+    "id": "822792871dd9",
+    "title": "Microsoft Agent 365 Inventory Gaps: API Keys Bypass Entra Conditional Access - Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdUxCdG5aTkE1cEdCdTItSVJmaElkd1h2VFRrU0NaZlpZcXJaZVlIZ29LRjVWOVo3d1dtZjV5cW1jZE5xSk9FWEQ3bHdGUWxnUnBrakZzZmxISXpTdDRPeUFfeUp4VHhCc2ltWlRoc1lXd1BTMnUzMjh5Tjk5OU84THZEaVE2VGRlU1NlbEwzVUY2MHA3UUFkNzQ1RjZCXzh5aDJLQlBWYm1KZ3JvSDdfWGNUOA?oc=5",
+    "source": "Windows Forum",
+    "published": "2026-12-22T22:14:19+00:00"
+  },
+  {
+    "id": "d9208cf3c483",
+    "title": "Windows 11 26H1 Upgrade Path: Microsoft Confirms Future Update, 2027 Merger Uncertain - Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkdUeTNYTEJ2LUg0QXRkQ3NYeVA0T2pmVFoySVZROE9vNDh5dWFZeWxsdDB4VFpWTjkxMFh3V0h1cnQwb3hjNTlTMWZZLXQ2NnRDUlF2NmJ0OW13cHhwUzNsTGdBQ3FsbktINEFIU0tiSkdONzhoSFRNU0xqVklpa1lqeS1VRnVrbjFubW1KVU9HRG5kUkFLNlk3ZlBGcHZVOUt5R2dnYkJjZzVlUlZ2YVJoRkFIMVYxR1pFS2NJbW9rMW9hbWk5OXNMTWhLZw?oc=5",
+    "source": "Windows Forum",
+    "published": "2026-12-22T22:12:40+00:00"
+  },
+  {
+    "id": "8e5615ebd992",
+    "title": "Microsoft Isn’t Done Cutting Windows 11’s RAM Usage, With More Optimizations Coming In January 2027 Alongside Welcome Quality-Of-Life Improvements - Wccftech",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONjYwdmZfYmg3ZDE1UE9KLXhrUkNmbWNWcUR3LVUzNldpeXh5NGVlWl84eDRDcVhpd2ZXVlUtNlNGek1PZHlDZ0xaWHJEYUxNRktKRlNfd0tTNUF5Nm13RGgxRklROGVYWXo0eWNYbWJGSDBnZHpyaFpwTDA0THhxbThJUGl0MEIybkJHT2M4SXNTcy1sRWIwcGJScm5yYldUS0kwSVdreGZPaGZ0NFJQQ1NFeElPNW1ZSW5sMWNUVTFlemRKZFdLcEVwNlQ0cm5CakZ5cmRLWHE2X3J5anVCQXFBclJDYVh4TVRLbW5jUFo1UW9QaldDddIB_gFBVV95cUxNWTBZUTJRUFMyXy11ZzBsNnRBY09EMU9PODdYb1FsYzhmUGxRTU5kbi0zNXdxRXJ2enUzbnh2bm5LMnVpQzNvRkpacndMUm9FWTNhRG1aVlJTRFg4UFM1Yks4anBaWTRQeG1qdUxVc0NpQ3AydUx2cUtDZW9BU3pjWTFaNXFibnZQQjhQb0QtSXprb1o5WkRQcFNXcU9PYk5vZ0ZTT0VDR0FoSFNyUW1QS2ZMWWx3YVRja0UwMjNybjdveEl4U2Vvd3phSzJUNnk3anZsZWx5M05uVThjS2N3aDVrX0xfTGZ1M01mMHFObGl4MEdTMGprLXZnN2lidw?oc=5",
+    "source": "Wccftech",
+    "published": "2026-12-22T22:00:19+00:00"
+  },
+  {
+    "id": "789d137a6937",
+    "title": "In Italy, an investigation has been launched against Microsoft over cloud gaming limits - WN Hub",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NMXpJSW5KaThURVF5cC1OV082WkhjNjI5bHZlRTdUSGY3SWxhRDhjczhWdVlac2RJUFJ3UDVSV3R4TEUxdU5ybHlub29JeUk?oc=5",
+    "source": "WN Hub",
+    "published": "2026-12-22T21:45:00+00:00"
+  },
+  {
+    "id": "be886be8248e",
+    "title": "Xbox Outage Blocks Sign-Ins and Game Launches as Microsoft Nears Fix - finchannel",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFBKYlNXMldGTzlPZmN1MWo2SkZZNUdwb3U1QlBrazlhcXowb1pwcndPMHB3SFNrZ0dWenhUNzhrcWxWSWRhZjRCeWFNVm9yYno3ZkRWQ25QSUZqVTUtZi1lTzRQam9xRmtvMDU5TE9ibEVNdm9GOHQtWHR0Qm5iTjhFNmhCckw2RnpqeTJId2ItRTdhQy11d3gyZ1lYczJGSGVRbmJtdEVFVERnMFB2Sl9qMmJuMTFpN1N0LVRJVzNRSkF0MUhmSnpESlI?oc=5",
+    "source": "finchannel",
+    "published": "2026-12-22T21:42:20+00:00"
+  },
+  {
+    "id": "a3d1fe982f6c",
+    "title": "Dicker Data Breach: 62 Microsoft Tenancies Targeted as Entra Logs Near Expiry - Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWhWNlRUT1kwRWJfQ0M0d1NjR3VjelBUenp2T3luSlJtSzNRX20xU2lDWHFXVHVXb3BiUHJoZjBtTTVRNWR5N000d2NWc3ljNVNBSkpIZ3kyYmd6WXhURUZFXzBrM0JpZzhiWnAzMlNDLVppdzBlMEp0X29wd1AwWHgwRW1CTTU3VWJwbDk0c0xUR3YwRUZzNjNlSWtuMUJyVGluY2JqRW9uOTgxUnQxZ3c5bHc?oc=5",
+    "source": "Windows Forum",
+    "published": "2026-12-22T21:39:48+00:00"
+  },
+  {
+    "id": "b52b5ec8e542",
+    "title": "Microsoft’s $35M infrastructure agreement scrutinized during city committee meeting - Cap City News",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaGxqV1dwT3lTSjBnQTBGUlZzeF94TlRON1pSNXdQaGNESmE2bjlFVTd2WjJIZmVkak9NaU1iX1JOTl8zZmQ0eVo1bk9DQU1LdV9tU0RpMjZkM2w3RGZLZXkwaDdmcGlUZ3RSeVAweHo2Q1RhVk9nUjh6QVdMb0xVLTVULWNBeExQV2xBZ0oySGpJdG92RXFoUUFTYUFnSElvMFU1LXBnT1k5aFliVFRVMDVpV0doYmp3TXJxblI5U281UkhC?oc=5",
+    "source": "Cap City News",
+    "published": "2026-12-22T21:30:14+00:00"
+  },
+  {
+    "id": "4836a3997642",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data - BleepingComputer",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVd1QjBoQ1lfaXJIaE8xWVdpUVlCVnpoc1NWbnRNVFgwODRsOVhtS29FRk9WdjZqWVUyMEppcGM0cjlEcnUySnJJbDQwM25KLU1GZmVTODRrZWpIZ0xTdFZrQnpGRm01Rmh6alVVZUo1bGVySG85WFRfMVcwX1l0ZWs3YmpzemIxN2RxQUo2a19YNF9xU25PU0x1SFhhdnpWbGxlWWoyTDJ5aEpvTFdVcmR1Q2zSAboBQVVfeXFMUG90TlltdXdUMkdtS2k5SldIeF9HX3RzM0N2WkRYcjZNTzF6ZWNybDdjTklsYmdydkI2bzhBSnctN05HdDh6SDBNOXFMUURTNWxMRnpXb1hzMDNyMzg4ejUwcExKMnVQcFZiS0NoVDB5cjEwLVBfX1hyV2tNV1dxdjBjUTNhdENhd2xDMjZ5ZzI1NjNFUFhIMXRNTW1qbFJfN2VrU1VMbzBWVGMwT0JyZ1JKOW16LUlMcjhn?oc=5",
+    "source": "BleepingComputer",
+    "published": "2026-12-22T21:25:12+00:00"
+  },
+  {
+    "id": "1b9e96d09ba6",
+    "title": "Microsoft’s 25% price hike weakens case for prepaid Copilot Credits - TechTarget",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVW94d01nb05UNEd1N25fVTFXODZEOFpYejRMUmtZRzRaX2VpU3ZIYUZnWERDaDZUNWdOQmtjeGt4X3pBb1ZsSWFzRjAtUHhDaGlGUjl1cUZuVjhMS1lRTlYxdUJnT3drbHljSmdEVkhQeEhyanlpZW5UdkpRcGJyN0k3azEyaERnRmdHMUNTQ1A0eFRZZ1k5bmNvTVA4bjhBTTYzR2ZoaHc?oc=5",
+    "source": "TechTarget",
+    "published": "2026-12-22T21:20:26+00:00"
+  },
+  {
+    "id": "67a4a83517ef",
+    "title": "Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials - Cybersecurity Dive",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTFJSUNaWmJtcFF2UzlZbWVZT0UyZXZWQkNwR0ZRbmtXNUxLY2p5LW9oZ2duMTBaOW5SSFQxaUZSU0FUTWlFUjI3QW1idDB3dDBhRUt5dV8wTjlMT2UwX2dkdG05NlV5bWZ5YkZjaXhEN2t1SUtnaXVfWENXRWU3ZTI2eVBWaV9hQllnOWFXQ2h0UHFjeVRTLTJEc0s2MEZSY1k3X3JiVlV2NnQy?oc=5",
+    "source": "Cybersecurity Dive",
+    "published": "2026-12-22T20:30:11+00:00"
+  },
+  {
+    "id": "3396ef0d79a3",
+    "title": "ChatGPT for Microsoft Office adds shared chat history - 9to5Mac",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rcklOZ0VYTGlVVGkyWWpMREd1WXVnLXlzZW5sYkplczJwNjhnSE9adFc2dmNRbnYzS3hTVkRQa09INXYwNnVZV1JOSHpIdUtYYnRTYnd5ZE1vUnZmSUlxWVF3QnVOcTJlU0FNcUJWQ19EMGRDR0hhVUVXQQ?oc=5",
+    "source": "9to5Mac",
+    "published": "2026-12-22T20:27:00+00:00"
+  },
+  {
+    "id": "aeffdecb25da",
+    "title": "30-year-old free Microsoft Office alternative finally gets 64-bit Windows version - Neowin",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGVmb25TcEhqc1RlXzVaR1JUd0VDX0NyTWlfejlUbU1IRXIyazlvQnpHMVk0TXgxNzV2N0tINTVncEhRS2xSVHZ4VEJKY1NkNThwbjM3NE1YeXlPVTZmdllmN3Zpb1VZWEFqclJIY1U5NFBONlJnWnRsRE1sWWYtWjFvYUdJNmFZVlpPUkhNYTh5TS1yUEg0cWxzLWZsTDY4cFFfS0NxcEJfck5fQ3lJ?oc=5",
+    "source": "Neowin",
+    "published": "2026-12-22T19:42:01+00:00"
+  },
+  {
+    "id": "d822cde82d36",
+    "title": "Chest Extends Microsoft EES Ordering: What UK Education Partners Should Know - Channel Insider",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVEtR3VMdzNGRDBVaWJSdGE3Mk12aTNVZmRCU05qYUhYV2VWZnNDTEE3enNuRzdGZ21zckpqOHB6bnhNTUlSbnNsY1FkTG5LZ3FwcHE4Vm9FOXNhSVF0QTdCUDVrOWN6dGRrSGlQeGFWSzBiRGZEaHpPaWd3RXNmZXAxZHRIb0hDVjh5SDIwdzB0ZnVJaVE?oc=5",
+    "source": "Channel Insider",
+    "published": "2026-12-22T19:37:58+00:00"
+  },
+  {
     "id": "488123c07fdf",
     "title": "Microsoft Copilot Chat Adds MAI Work Flash Preview for Eligible North American Users - Windows Forum",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmpFZkFvbGpFVlhqTDBrLXUzTnZINWJiNmF3WG8tY3FUR0hMWHgtcUhnRmppR2lGRGROUnhDX1V6YmEtRURUeWs2cExGdC1OSzlqRlpJSEdXYk5sSFBEZjBueWN0VGlKVlZUNjFTUWZOT0l3MUEwaDVwYktUYkRmVS1EMUZJcHFDa1lzMU05ZlZMdlJHTUZ5RHhiNXBCTzlMREdKYnR5QXo0eDhkM05BZW5TUmZNTFhYWDJJdVN1Yw?oc=5",
@@ -229,124 +348,5 @@
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLVJKUThOLWdCTEpPVXhvU2NYemZsYjBkYnBVSF80Q3VCXzFCN2JtNGdWbU9HZ1M2VzE2UHZEbDVqaC1Nb0cwbHkzU0tUZGZiZV9Pdy1fNS1tVVljclZfTkJHZVY3WGVNUUNPMjllQ1A1aGF3ekhrNWpyNWJvMXV0MUpQdzEzQ3RESFQ4akFDSlF1T0cwTjc5ZTRDTUFZZUZtOEFIQ093T2puQW0xRC0tcnNuNlQzQ25KTzA1dFEzVnVuV1FJZzFfdUNfbGVsM2dHWmZtSmR5dl8tSFBQWUZKMVhKd3QxM3BZX184YWFiaFlwX2NGWUlBTnJR?oc=5",
     "source": "PC Gamer",
     "published": "2026-12-22T16:07:00+00:00"
-  },
-  {
-    "id": "1bf529468f37",
-    "title": "Microsoft summons the ghost of Windows XP to close out 2026 - The Register",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeUZZRlpGUVVZUWR5NEt1T19yYnhMd0ZXUkxGZWhDQmdRN2xMZWlJOXJzWGFnX2V2MEU4ZzVYZGxEdWJZQ1dxMlU1dmJMLVF4VHJ3NTJJV0ZfbDhQVmoxUFNNdERiSVRwSUw5N2lWTWprMmVIN2lFQzRBSHRLMFpVVUZsSndYQlhpVGM3LUJseVAxNHdiVjR6TEVzNUZEbXdpcEdLNXZyZE9hbk54OFF3dUQ4bGJ0Nk9JUFc0?oc=5",
-    "source": "The Register",
-    "published": "2026-12-22T16:05:00+00:00"
-  },
-  {
-    "id": "05dd8dfff176",
-    "title": "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry - Microsoft Azure",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQek1RT0dkUTlsQy1OajhhSngzWFRZdDNRM2x3dGxJVEcwUnFMdGVDUUxkb0oyemVUMmZGWkdiakhQMTFRdjF3LWVaVmw2Z0ZIMnBldWVpSU9vaVE1anVtMWswdXFwVXVFd25QZWpwVkpKSHRiQmo4Q3p4c0ZCZ3hNeHBfUE05QWl4S19OS0paZjd4dF9Kb1FfSHRPbzdoSFJBRDBNdzdSMWt1RkpNNWJJNEJKZFZJdFZLUW5MdE5TeEZBV2UxWHhKVGY4S2tWNWR2VDBYZGc0cXBHSXA0RTVOQlRtU3VEOWVpS2RvWm5pLXpGeFlGdFBsQ2ltNi00Zw?oc=5",
-    "source": "Microsoft Azure",
-    "published": "2026-12-22T16:03:52+00:00"
-  },
-  {
-    "id": "5dfe7fd7968d",
-    "title": "Xbox Live outage update: When it will end, what Microsoft is saying - Mashable SEA",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjlnTTdCcm1KYzJ2V0ZvZDdtOXdoOVNuZEtnMGdyYnh4TnZ4UjNOVi13SGdRU2dFbWNrOVdfdGhkbmVKZUdWSlJYNnpXVTYwbGFtaklsbmZZRWUwbUJCSlQ2VE95Ym5aUFZud1BtRzNKRGpPdUNCRkM0T3JQUHBVSjBnMG9jdmFqYkdPcTNOalgwNWxTcy1IUUpXNVQtd0c0ZElr?oc=5",
-    "source": "Mashable SEA",
-    "published": "2026-12-22T16:02:52+00:00"
-  },
-  {
-    "id": "e8777d1749fa",
-    "title": "Could Trusted Enterprise Data Give Microsoft an Edge in the AI Agent Race? - Cloud Wars",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb05Ob1dZZnpSc3FqSTMxc2RCTElBTzRMeE0xMGtrdlFOVFVIVm95RDQ4X2FDTTZ1d1Z1NmFhWVVxemZEQk9vR0tYQTQxTU5mcW5BRG9qRzRETzRDalNuTW9KUzBtWXNCVFAtNURoQmJuME51TTNZSzNlUEZrZG5LTy0zemhOSkcwY3c2bmp4b3prOFhOVFNPcGdrYmJHZVdz?oc=5",
-    "source": "Cloud Wars",
-    "published": "2026-12-22T16:00:00+00:00"
-  },
-  {
-    "id": "e86ca4cca3eb",
-    "title": "IREN Has the Power at Childress. What Does It Take to Bring Microsoft’s AI Clusters Online? - Data Center Frontier",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYUNVdmJEM0VvanJNSWcxZFdLZEdMd2ZvMTVWbUNOLXRVbXRYUTdqUkd1alEyNFFkYjJhb2Zia3p0ZXJhb1hablNJTldZcFZKcjRNZllMNzJkZmY2YlQ2a01XSm5yeFZQTVZVLVlWZzJRckxzNndDQjlfN19FLWJsQk9SMVJpdDNHMDNudE5FeXJTcEoybGp0b3BsQjRma1V2UFpVc2UtN084allJTXliWXcwZ1NuSEQ5UVloMGhERHRCbWNJYWh4X1d4VDBYU2FhbmdNczJiUXpGd25RSHdocksxUkdCXzVhcS1ycVd3?oc=5",
-    "source": "Data Center Frontier",
-    "published": "2026-12-22T15:50:40+00:00"
-  },
-  {
-    "id": "9ec8696cbdcb",
-    "title": "Last call for Microsoft Visio Professional 2024 at $34.97 for Cyber Week — down from $580 - Mashable",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TWUVjN0hCLXlkNzkzTGYxY2Z4VjJScVY0YlJBNXV2MlJWNkxkM0J5aHdJcWw1cU1ZYm1uamlDVzI4WW0xT1FYczJKa1lBRjI2UzdiN1hvdG40emM0em90QXdFUWpzekhOVDRWUU1DZkdiMms?oc=5",
-    "source": "Mashable",
-    "published": "2026-12-22T15:45:50+00:00"
-  },
-  {
-    "id": "e7e5aaad809b",
-    "title": "Xbox Live outage locks players out of accounts, disrupts Minecraft, Fortnite and Roblox - The American Bazaar",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJnZ2FURExDenNqZ0JGN1FEWTlFSExTa0syU2QwSkRoNVNRSThfUGRicVZDakZHQ0dZUVR3V2c2ZGZyTjNyYkhVVWVPeE03dFE5aUZwZERUZm12UF9JYmp2YjJlZXBzU2VuMHF0X2VmWExMSnZUMi1MaTFBVjQ1T3hYcFNlNk02eHpGN3pleFVRRnF4WExFRDJrVVNZc1U0WG1qXzJnMm9zX0xqRWFLSGVjOWJfcjBh?oc=5",
-    "source": "The American Bazaar",
-    "published": "2026-12-22T15:43:17+00:00"
-  },
-  {
-    "id": "7a589656f08c",
-    "title": "Microsoft Stock Holds Steady as Chip Stocks Sink on Export Bill, After Its Best Four-Day Run Since August - International Business Times Australia",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa2RnTG5UUlZrRGVxQjRJYXJ3SGY5bndHLW1CWFc4QWJlUkRZS1lyQVFONW5YVEt3RFo1dHg0Ukh1Y2QwcmlRcGRXTmtjcnZQb3dzRGlPeElEUmY0bExuSElYWkNWMTgyNFZCUS1fa0czdkswU25SeFpDYVo0MW9rVXlKRGhST1k?oc=5",
-    "source": "International Business Times Australia",
-    "published": "2026-12-22T15:28:48+00:00"
-  },
-  {
-    "id": "02dff5d60eb1",
-    "title": "Microsoft Moves Quantum-Safe Target Up to End of 2027 - ERP Today",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yaFdPeUhqbFdfbG9vZWMyOW9zTUdLYUNqbHhvc05fUFU1eU00bXN3UTJKYUxxamRtUUhlQVdfZWZ1M2ZzMmcxWENBX3lWcFFTM3F4cnRnR29sUkJjYVY2V2xGYktrU2kwLThZbkdZWFlZZjVCaEpxbHIyZnY?oc=5",
-    "source": "ERP Today",
-    "published": "2026-12-22T15:26:42+00:00"
-  },
-  {
-    "id": "49cd52b36ace",
-    "title": "Microsoft confirms Xbox outage and Xbox server status. Is the Xbox Network down right now? - Beinsure",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oN2FDWEdtTFRycUhlX2MzcllWM2Nqb3dSNzJ0MU9UZGtCakVJSXRMME4tZDh5cXJ3UlBrQ1MyUkZ4Nm9qWXBYMTNaLTZrSXBKNU9HQ0FBd2dTUU1lLVhudml6dlVDRms?oc=5",
-    "source": "Beinsure",
-    "published": "2026-12-22T15:25:35+00:00"
-  },
-  {
-    "id": "3c4fcf6d8670",
-    "title": "Was Xbox hacked? What Microsoft has said about the cause of the December 22 outage - Nacionale",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQelh6OWp5VXdCT0JGYzctXzFYdTJhMk41a3Y0VE9aTW9NT215eEw4dVlpb09JR1QtT3htTFlENTI4V2VUVGxZc01HbDlTRzRmbkxWRXBUR2hqU2trenMyZEpGbXdWN2FpeHY4QklVRkgydjRFLUFkUldYWHluaTZJY0xGTTZuV2ZCbTJIcUI5VnRiMG5zWm5BQ0paWURXT3Jx?oc=5",
-    "source": "Nacionale",
-    "published": "2026-12-22T15:23:39+00:00"
-  },
-  {
-    "id": "da3153fc3c85",
-    "title": "Paint and Notepad have been account-free since Windows 1.0, but Windows 11 now wants a Microsoft account before you can use their AI tools - Windows Latest",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPLV9uZ1BNMldvaXBlcmlaWTlhQ2hfZ1Jjd0RKV2pHNjlMenlCSTlGR0hhWXVSSk1KWlp4NEhyRlM1NFFtaU9uc2VycU0xS2JHa3dJMXQ2dEtTZ085Uko2WjNKY3VNR1VhVUU2QjhaeGJrd2RBZjVPZEJ4NXc5d1FXcU1QdFFKMXRJZEhUN2ptYW9kUk9EdkMtTV9VNDV4a0Z1b3NoZFVTX3BrZWhMRXZaeC1WTE5PeUY5eWhkV3BXVlN2MmtFWGxUOW1BN3pwalFyOHVnNnVDVGxhd1VsX3huRXpHdU9vSkYwNkpoNmRqOWNfOGtjXzlTMVk3cEJVMVlqWlNLNTlKdkNubzg?oc=5",
-    "source": "Windows Latest",
-    "published": "2026-12-22T15:00:11+00:00"
-  },
-  {
-    "id": "eae907d3657f",
-    "title": "Xbox Is Officially Down Again as Microsoft Scrambles for a Fix - Polygon.com",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KbTNCSUdYVS02SEhKdDhBWkV1MVNUcFVtMjcyYWlnemc3Sy1nRkhrVHNXOUhpaVFEYW53eDNKUER4ZHctMzBVck15RUktcWFHemJMWEdhNDI1dFZaUmxhbE5TbF8?oc=5",
-    "source": "Polygon.com",
-    "published": "2026-12-22T14:51:34+00:00"
-  },
-  {
-    "id": "2e9dafe27166",
-    "title": "Xbox Live Is Down, Microsoft Shares Update on Major Outage - KeenGamer",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnMteTBzc191VXY0Q2JfeFV3ZXkzeDlqaUJRY3pZbkE1eG44VVVveU9oSzNmeG5IZE1EQmtnZ0RTUThmSko2T3p5cHVlME0xUzNlN0Y2ZVlfMHV0ZFhSbTlVbjY0N3pHdHYybzFwSU5jWTY2T0JYR3k1MlBLcm9fLUFkTVpvX1Y4cDljZjNMVWlJTG1DSVhkMEhVektoWXp5Ynd3?oc=5",
-    "source": "KeenGamer",
-    "published": "2026-12-22T14:49:31+00:00"
-  },
-  {
-    "id": "f956bcec1abf",
-    "title": "Microsoft Xbox confirms ‘major outage’, players report sign-in issues: What the company has to say - The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcVozcFEzRjZmYURNV2pWYzhiRzQ1SHBqYXVsMnliQXNGQlZuN0JCRF8xa3RDSjJWakh6VWUwd3h4LW5vdVBzZDIzMDRWSUVFTmpfVUxvNDdjRGR6clZJTVZiTU5BWjh0c0xlS2VEQWp5VmV3b2FGeTI3QVVGWE5KcjVsRUd5UnNRWjZHOWJjTVJuWlBuYm1CYnhIUnhqZDRoRHZLUDJmRWZkSEYtWnl0ODBkSHExSVYzZlR0TG9OcHdwUjlrOG1haFhnTkF6X2lGOXpJem9wUXBIc2p0SEs1M1dSMGZnblFjSExlemEtSzFqdnBWNDd0QUlPbVJDVzdjYlRSMXZaa9IBjAJBVV95cUxOdkJzMmdCNTRDaVdyTnBkeFFvWmVhODAxZmxUbVFFaWdUS0lPbUQzenJUdEQ4UzNRZk95dWFHQUlsU2d4RXZtWnhzdEUwSXRSeTFpbG1xcnoxM1FCbnJoVDdHNE9tN1BWSjhSRUwwRGE4QW51cVFrMXpmUWxvZk05Y3RCOGY0N0ZRWWhEZlRDUmJ4b2hUZlZMZWN2ZS1TVHlGSXRxVWJub3VUWUZBNGo0a1BaRzZyNUhvSTJHdF85RXBVTmI5dkdmVVNSNVNRdl9kZWJjWXFicm5acFAwZTlCdktKaHgwdGxpYXoyQVU2d2p1RkJqcDQ2alBlUzhNX19JWVNiMTFTazNpQWFB?oc=5",
-    "source": "The Times of India",
-    "published": "2026-12-22T14:41:00+00:00"
-  },
-  {
-    "id": "9972cc403fa6",
-    "title": "How to audit your Microsoft Copilot renewal quote before signing - Spiceworks",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZEhEZjItOUlpdHJPT29RSHpKOFdxd3I5ZHNzTzg2SXY3VVZLY2hfVXA2NTRyaDNZY2lKa3R1U09OdHF2QzdiQVExMDRPZFBJX1pZdFNsbVJYUFNxeUR3TU5fVHd3bFpfWkI3TDhHTHh5elJsdTBCTnRCLWpNX2Noa1dBRUhvZkhNdXg1NDdpLS1MSHk3c3lSMFJRRWM5NTU0eXJn?oc=5",
-    "source": "Spiceworks",
-    "published": "2026-12-22T14:40:30+00:00"
-  },
-  {
-    "id": "3d858cea9a2a",
-    "title": "Microsoft's outages since Nov. 12 hit Outlook, Azure, and Xbox Live - qz.com",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JV2JTNzR2V0h1c1l4WVdQZFB2ZGJHR3JmeW5xWm5fTnlXcGZQeGxDaTA4UVdLdHRubWZKR1hRYTd6WDdqelR1dlZpY1JYYnZNUm9sQ08wTEdXckgwd3hfZHFhUGV4eGU0N010NUFTSkY4bms?oc=5",
-    "source": "qz.com",
-    "published": "2026-12-22T14:39:41+00:00"
   }
 ]
