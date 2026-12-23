@@ -1,8 +1,68 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-23T00:11:50.385709+00:00 · 50 articles_
+_Last updated: 2026-12-23T11:13:13.272416+00:00 · 50 articles_
 
 ---
+
+## RNS Hotlist December 23: Atome, Audioboom, Corcel, Creo Medical, Delta Gold, Finseta, First Development, Fusion Antibodies, Halo Minerals, Mendell Helium, Reabold Resources - Vox Markets
+
+- **URL:** https://news.google.com/rss/articles/CBMiowJBVV95cUxQMlo0S201b0pYd05aZDdyTGFRbnFlMnJvclpKbEVDMTFMS2gwUjRwaUVGcldqN28yamdoWjZDcFhwRTVXZURjbDRyMWk1RHhfLWxTbm9GZWhuQ2VRQmZETTd1cGdxNzdqVzQ1WE1rR0pudjJXQkw3MHVPdXJ4aThFejYySy1icGg0LU16M3JDM2JGTW9UQlNOYm9rYjNXY2NZVUhVRE1DNFcxYkJsMHJhMGh2Q1BrSHpmSGRPNm9EdzV2RldObG00S1ktakRncjUzbFV1THNSYlhxMllSZHVlVmw2R1BNZkFwTVFLQWVPaThRdE14RUFsZ3Q0c0gtd3pQLVFMN3lObkR3WENjY0hVREdFRzQxVmFvdFY5ajJEYVNSaDg?oc=5
+- **Source:** Vox Markets
+- **Published:** 2026-12-23T09:05:45+00:00
+
+## ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5
+- **Source:** American Nuclear Society -- ANS
+- **Published:** 2026-12-23T07:00:10+00:00
+
+## Petrobras — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVmdvbWlKMGJZY2JlMzh6N2FLRkNHeEdnYzlNUkxqbnB3bFBCcHhUdWxYQ20wa0FtZGlaVk91Wm5NYzVUaEFlWTBPVVZ1VVhNQVE?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-23T06:56:15+00:00
+
+## Scientists set a new record for ultracold neutron storage density - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWVkxcmo0cjZseERLMTNTR3JubE0xQmRJa2xaRm1QWDgwTHVTRWkzYS1yNFloTzM4c0VTUFM0UXRuZDRON2h5VDRTRlNXbWF3VU1jdk9zYVhma0hUSHUyRVRSZW4ycjJxaGVaTk5lZ3pPdHNsOGU1TnZTMXZUS2V0WnVrZWFJV2lRWmxj?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-23T05:14:00+00:00
+
+## Korea’s Oceans Ministry and NSSC establish SMR rules for nuclear-powered ships by 2035 - dongascience.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uM3NuS1ROWGE0NVdiUkxTU3N1akZPWUZxbWF6VVBUWVpBMFJjQzFzQnZ1bk90QzFfcmdvTlFPa0QtMDk5bEJHUVRMRjllZHo3Z3JMeg?oc=5
+- **Source:** dongascience.com
+- **Published:** 2026-12-23T05:00:00+00:00
+
+## Heat treatment makes aluminum bonds four times stronger by transforming oxide layers - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPY09wSXVObnhXbjFlajl6Zi1KSHk2bTdoT1FHUjNUclpGMFpqWTlvTG9TcWhmcWd1eVZueWFBbDlfZUxCNk9sX2pnaS1vbEUzdHoxR1hTY2lvYTA5NXJJWms0UHJjZmtrUnRyOE5oMlRJV0otbzBWRndmQnlub05LamFhTWdxX1JPWVJkNW5ObXpRUE9MZkE?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-23T04:35:00+00:00
+
+## In Thailand, reggae finds harmony with Buddhist themes for a unique music fusion - ABC News - Breaking News, Latest News and Videos
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOalprV2ZXUjh2dnBvN1Z0Vzh1c21NbTkxNzZ2anhCU3dYR043YU1QWXgzWEhadHluZ1RWblB5TExBeFR1UVhqREpyRUpMRUNveDlrV29RRk9mMndRZ0NwTjE5V1JZcmQtYXJHSU05M3U2YzJscEEyYXNRV2dZcUxhNHZLZTg4b3dHZ2xtbDQ2S0hldmw2RVJTWTZjTlE5ZDN6X1ptX3JhUjZCWE9waEJyOFpn0gG3AUFVX3lxTE9BUk9fTXdhYUxGRy11dXMyX1FsUlR0Z09UV3JiUmpLcnhycElEbDdrTzRRcHBTb1JBaXFEVlMzUVdtNDJHOHd4a2xSd1owQkRFcmg4aHpWS0xOUFJ4YkE1NEluNEU3YnRWalc3cGJzQkNGck9JVVgtamkzMXRLUlFOaHd0RUFkd28zVDdoNkNubHV3bjlvN1dOOFFYc2trY1YwZllXekxid19KRzJhZ0xBUXNKX21yOA?oc=5
+- **Source:** ABC News - Breaking News, Latest News and Videos
+- **Published:** 2026-12-23T03:46:12+00:00
+
+## Walter Bernard Lindquist Obituary Nov 11, 2026 - Legacy | Obituary
+
+- **URL:** https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pblhaX2FqSnltaWh2SVBvNGdFc3VpY2l4X3JLaVZHN25NYnBPbGlqMTJkOHgxYUY2LXFTUGxhUG9MQUlWVXhROXFIUXlmb01HenZJRDR5Q0NEUQ?oc=5
+- **Source:** Legacy | Obituary
+- **Published:** 2026-12-23T03:45:48+00:00
+
+## China syncs 10,621 laser elements in world first, concentrates light intensity 365x - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxOUWZmYmlsWVVIUEF4SG5nTXR4MDc5bzBmZGJ1U0FLN2tEZi1oUFNqSzlSN1ctOHBuRmtOSWJ2UF9YT2ZKM3JhM3FDMUNFQzZISHV0SDNqU3JyQXdOMzl3V0M3dEpRWTI1QmNZTGVqWlVGVHV5WWlQcjBIc2pZVkU1c1dmZ2tIeEE?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-23T01:13:00+00:00
+
+## TotalEnergies — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiV0FVX3lxTE85b2UzMTNwMVdhaDRnNkY0empBYzdEVU5IV2JjQ3l2Y2oyQk9UMGliVFN1OXk0UmFyVkh3bld6NEFMQVVvelFkeVlUNkZPbVREcGxrbnlzRQ?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-23T01:00:24+00:00
 
 ## US task force says existing laws can hold developers accountable for tech misuse - Interesting Engineering
 
@@ -243,63 +303,3 @@ _Last updated: 2026-12-23T00:11:50.385709+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcm41QmMwZndHaDF1a2gyd21wblJtM3JUS3Y1c2oyTFI4YzBPbDY4cWxzbTJyVnd3Vll2VjcwOHh6Z1Bvc1Ryam44ZGo5bUxkZl9SbGlFek9lNC1Qd0xPbWJpV2E5U2t6RDNqclh0MmZ1RTFDazJpaUgzbVdhQkhEOXhtYjBiNDdVMF9CREtER2JNWFFmVGwzZFp2VW15N3FwWl9VdFQ1Q3A3bFJfVFJoaG9xX3FQRFNzRDMzZHc0Tm1od0dSWmhGM3RLdF9ZaEJ0RGc1NWRNVzY2SVlienJz?oc=5
 - **Source:** kalkine.ca
 - **Published:** 2026-12-22T12:00:00+00:00
-
-## CHARBONE ships its first UHP helium cargo to Europe, with Germany as priority market - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPdTNremdxbGZUZkp4R3Fpc0tIUk9HT2o3UkQ2NHlTRHpGZTBrRkt0Zmc5LW5jWDB0RkstQmY3VmcxRngzMGVZWjZ5SU5oSGN4RzljSEV4WW52aEU4OWpRRHBueWRqTTBncjVidUpiNWF3cVNfNHhhS1d1aEQ1ZWp5S2F1anhwTFM3V2xMS0prSm1QcGtaWGptR0RieGNSR05yS0RrZmJVdkZWTkloRFE?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T11:46:51+00:00
-
-## Fusion Developer Achieves Major Scientific Milestone During Its First Year on Nasdaq - The Globe and Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcTlVMzVKeEVqM2U1RnAyRlNPd3dneElMUzFjeVhuZnNCREdMbnE1VjBObVRZODVKVXAyNmVST3Nhc1ZrVzlfUTRTUXA1ZnNPV2lKdGxrMEdzZnRuT05qWmFyT3pHUlNNRnUtTGF4QkpSdjNZdFphOW5MWWt0Zjh2SUVuNkpkb1JtNjhER2JGaWl5Z2ZPcElNTGNwQ1E0ZG9uc0s4NXZHWDlzV3pFZnliSFBhQzQ3d2RSNmFnNFZuakhfZ29TODRvejBDckRUOHd1ekxIeW9SdUxWRFR0OWhrOXJidGJvcnBEM3ViLXJzMHoyU3NQZGc0ZkpRd0MweE0?oc=5
-- **Source:** The Globe and Mail
-- **Published:** 2026-12-22T11:37:30+00:00
-
-## Solar PV Overtakes Wind in Spain's Power Mix With 21.3% Share - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxPMHlQbWNuNWMwa2o2R0x4aW9TNEdFZi1RQ2lHZ3ZZS1FzSUhkU04xRWZSeFlHQ3BwZ2ZWV1RidFY4Nk9ReC02bUVpRXFFVGVlNWhpQWt5TzUzZ2xWRjFYTjIycEM5OWJHclZ1cjBKQlRkZXJycVMwNnM3anRpbXR4cEZnR2QzeTREZ3g4WQ?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T11:31:58+00:00
-
-## Lebanon Signs Amended Contract With CarbonZero for 15 MW of Solar - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHdleWJtSGxGWTNRcXZrWVVMUE01WllVZk9ERDEwUVpHSkpOcVRJWHBlTEprRWhGWU56aDZjeWdzNVlnTDNpWEtDWGN5a1l2aGpna3lsUkZMY1hYVkhvczQ3NTRXYmlyYmJ4WTJZb0FjWDVaUGNMYmtWakxucmFmcEtqZVlkU0Jldlg5NGxGS2ZIbWRKbnc?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T11:17:11+00:00
-
-## Nama PWP launches three tenders for a CO₂ energy storage pilot in Oman - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxONmp4eGQ0MlptamhFUUhONThhNVJ2Y1VSbU5KM2VnVjllQkh5NGp2amJCVzFKQ2FBTE5FVFJmZjU4V0dpSndKWXZMZG1VVE5VdzI4enU1TFdWX2V3RmpORlM3U1U2UEJkanRYa1B0Z1lkdXFVOXJnNjdodGFtN3o2RUprMlpLNUktb2djbGtXV01oRFh3OGdiWHg4OUI?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T10:47:04+00:00
-
-## Poll: Nearly 70% of American Likely Voters Support Fusion Reactors - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjJIV2g5NlRUWG53ZEUtWE5KR1JJWTBOZzZQVHNtX2lGVW5fc0VfT09zNV9saC12YnRDVnZUZl9OV2ZLSDFGRXBESmItQ29lbk5zeHRXdmdhUTFiOFlVV0U3OTZ1UDVjVG9pNDB3WTZxZWdRQndCaFpDZGR4NlBPd3liS2ZQWER3QW1zN1dFcXkwdzdK?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T10:32:13+00:00
-
-## Korean business groups welcome 2027 economic plan, urge broader support - Chosunbiz
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxON3ZCdXA1VjlpUl9GeTJIaDlmeHlzUUxsaWVhUWV3bnV1WXp0bkdYemdETWV2cG94d185aEZnZEdTdmIxOTFkLUh1OGZDTXJEcWNncUJOeUtKclkxZTNPOWVCUi12bmxtUTlHWnBzNlZXd1NLQ2lCTTVFWkpzLWhUb3pB0gGWAUFVX3lxTE95bWw4b3lvdHg1TDBfTHpXZTAwM0hnaHhvOThicVlPa0xCeEs3alJ2QlNqTFpIQlVjRWhXN2liakxYZVRGZHZMN05CMWR1QmNhWlhIY0RXTVhnQjhEQUpVZ2YwUkQ3V1Y3X2hKU2hLMWhnbVAyM3lOUHozVFpHc1ZxbVpfYzlEQXptSGRXenZHMHppVGlLQQ?oc=5
-- **Source:** Chosunbiz
-- **Published:** 2026-12-22T08:40:00+00:00
-
-## Data centres threaten to blow up NSW’s power supply - MacroBusiness
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWhHZkZVOExiUFN1bFFtQUxlbTVEQW5OS0dwOUhkZDJhRHVzWkg3NTAtM21mTnhRSFppWHpaT2NuYm95S3hlamhZRXl4Njl2bV9hcGpPbGMzQl8tVmF4Y0lrekpkSDVRQ0UtbUJRSDBHMmhLdk5ndzNsZmFJX3dQUF9xMF93ZEVjbS1MOW12dzZselR5cDZn?oc=5
-- **Source:** MacroBusiness
-- **Published:** 2026-12-22T07:07:34+00:00
-
-## General Fusion reported LM26 temperatures above... - Pluang
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDJBYlNDeGVsOG9Cd1BOMzRVOU53WnlCZFNxT0k1NnJVMXFhM2EycHg0QVpEVkVmMzlydFp3UzJYcXZQQjNsdXVvWG03RUg1Z2hLNVlXOFA1dzA5SjB1dVpzRk1lbmpWaUdmT0JjU3dYSG1rLUtJaEVXWGl5cnFTaDN0OWM5aUdEeVpEeGY1eC1MNFNOVDdEeVZR?oc=5
-- **Source:** Pluang
-- **Published:** 2026-12-22T06:53:18+00:00
-
-## Gold, Global War, Mysterious Disease: 5 Baba Vanga predictions for 2027 that have set internet abuzz - India.com
-
-- **URL:** https://news.google.com/rss/articles/CBMilwJBVV95cUxQMHlXVWs2WkptcG01ZlgtRG1OV1pzMDZULUNGNS1QSVhPU3Fqa19JTlJhTTduMkV1Njh3WUVyMXVqYlZtMnhJUGFielVMVTYwZkZkZXV6c0dXSG16dVRoYWZfSlNBeG5PU2lTZ1JXLXB1T3hMX0U0MUFiUl9wdGFFNm9xRTd6MVd6dW8zMWpOZEpiVjN6STRobTR4NmZyanhoODFSQWs2QzNXR0xJa3FOSGZnV0RPejRjOVRlVktEUVBhS0w2dUFZckx3R2EyRGk3YVRxbFV2YnhUOGRMNEVMN3F4aThNV1B3Q0RHVmQ0WU1tVTFDUVR1bzNKS0JZbzJpV2ZwU251WWwwMklVLUlDSTlORnk1NjDSAZwCQVVfeXFMT211MDViZHVtSG1ucGkyemdwOFhUd2Q1TEdybEMzcXJ5MmNFWW5XZWJxRVJuaDNmMEE0cXFLaTFTWU1zR2Z0d25wUE5zaWR5TDF0c0F5dmx0bl9UYWpoUzc2NW4tWl9YXy1IWUJSWFZUb3BEWGFRYXJ6bnlXTV9pbDhuZWJTSVFYUHBKX182LXdWRlhnMEtPeUF6TlRNQ094ZHNOTFlQZDNRN2llSzVRR3VXRlctMHRCV3FlOExMbUFoZ2tCbllMcnN0MXF6aXRnZ3dKcF94ZE9TOWl2ckhFUEl4YTdLWXJkNGdnUFp0UEl4c0M1dFZUUHk4NG50VFlITnE5T25XV3dlSlI0SFBHdjg3LTM0dHYwZDJGeFM?oc=5
-- **Source:** India.com
-- **Published:** 2026-12-22T06:41:50+00:00
