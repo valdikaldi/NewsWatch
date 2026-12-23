@@ -1,8 +1,104 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-23T11:13:13.272416+00:00 · 50 articles_
+_Last updated: 2026-12-23T18:44:40.538215+00:00 · 50 articles_
 
 ---
+
+## Top Hydrogen Stocks To Research - December 23rd - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxQNmxKUzQ5VTJONmpPSTR2SHFZVWc1NkZzRE9SemJ3a1JLTElTcG0xa3dwc0Qyb2duUDQ0UWsySnJkeGs1X0JPZVlDSVVJdzhRZWRGYWhKX2pwSy1SY3IzVTBCOHlWREt6dlJ1N3hva2lxYnd3WUgxZWo4TGxacFhGeTBrMkh6MWNLdjFYUWhSS20ydDVOSmNiR3RNUXFid09uaVd4VFJ3UQ?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-23T18:14:48+00:00
+
+## Daedal Systems offers plasma measurement-as-a-service for fusion energy industry - Laser Focus World
+
+- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVFVCM1QyREpHVUM5dEJnVlhCM0pueDB4TGNwZHRxU1JIUmg2alhaZml2ZF8zTzY5SHlMY3B6bGVXb0JOV2ppd2RBeFZWSXJ0dXZkb2FOa1l2ZExBYUlVWGRUeE1BMXZTTVliRy1yX3BoLWJtLWRqTHlvVXpaQ3ZpaTlkN3RYbmhlLVZLWWRCZ3JXbF9IbnhaeGxra21YU0dhSzM1cWlGaXdlNldpRWFUMVB0WXNwcHhFcFBTOHJxWndiU2NVM0NsRzhrdE9rTWNiZXdmRmV0RXJNNFpudzg0?oc=5
+- **Source:** Laser Focus World
+- **Published:** 2026-12-23T17:54:43+00:00
+
+## Larimer County Investigators Release Video of Armed Robbery Suspect - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXpYWHlBeVV2dDBnVFVtcGtzSU9rQlgySnlEQm80aEN0WU41b0Excjd1b2ZYckozakxhUFpDX3VSWlZRUkRxWnVQeEI4QzRlemg1cnRyXzc3MmVJZ1lyQTZGbWZzYTlHcHAzWjNUTkV6Tm9CTHJRQUtRazJ1NzJrdTRsMFAzWU80YjFDV1pPTElxWk9tbVNUTlVoR09UVlVPVF90cFQ3eldZMHZRV3c?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-23T17:03:06+00:00
+
+## Donald Trump Disclosed a 42% Stake in Trump Media. Today It's Sliding 6% Toward $2 as DJT Extends an 83% Plunge This Year - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxOS29HaWJRZ01QWmJnYk1lU3VCa2tIMm5vT2djalhNanhtcEY0SHBxTTRYOW54Z1kwSklRZC0zMlJxVjRwUDAwVmQxVHNXam1DVEhSb1IycEo5QkNSam94d3FnTnhBTkFfMkUyQUE3Mzl5cW5ZeExhWEV3YmktVXBCcmZHcUtpb29GNlducjZ1VFA3S3pRSkNXWnlLOFZYeTVjeGMtNXJ2ZENDS1o3WmNSS3NMQm1ENU02RnJIY1djdklzSTJCQXBUZWhmUXpESFFrdlpuemJNb2ZSTHBQMGVTVmVwbURDSFRpUk1DTVdTQ1g?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-23T16:57:00+00:00
+
+## Anna Best Builds and Teams - Wuthering Waves Guide - Mobalytics
+
+- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaG1mZE05OWc2QUhTMWY0emJjdmJsdEJXRVVMTnJFVXFSVTk0TTBObHRhVFhFdlVIa3lHdGFiQ1JHeFAyeGdCaXpjaDVEczh3bzJqNDFiY01FRjhiQkN2YVo1ZjJoczFZZl93WU1NVDB1cWM?oc=5
+- **Source:** Mobalytics
+- **Published:** 2026-12-23T16:44:45+00:00
+
+## Goldwind — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VNTFTYWQ3VWROaVlERWc0ZWtkVjJZZG1sVlg2Q3RnRllQcGdZVWRuOFdtWU1HSFdOTHZ3SlUwcFN4bWk2dkFlR29SUHBESW56?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-23T16:15:58+00:00
+
+## General Fusion (GFUZ) Jumps 14%, Third Straight Gain - GuruFocus
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQMlRBZi1NcnNjV0NXNzRtcHFWdUdkQUR2Mi1QeDRQd1NzNFVXcFJ0a0VmZUhZZzNTeDU1RnByMi1OUkFUODA2RmJhVzlkX3VvLW5uM2FYTXBRb01XeTVqTmJ5bVkwRHpWVW40OFg1V2pzT0c1ZjZhZm1LeW5VWFF0OFlFSXgwN21mTjdrb3NpRUk?oc=5
+- **Source:** GuruFocus
+- **Published:** 2026-12-23T16:05:02+00:00
+
+## General Fusion Group gains 14%, on track for a three-day soaring streak (GFUZ) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjA4RUlDemVqVjNXTDJXV3VzMWZ3LWZvbWdMNkx1cFdicFVUWmFuaWlFeU91dkxlVEZTYXVFWkE0OHRsclM5cnZmYkJJWTVtX25FRlpwTDEzeFFiUzN4dW40NkNtelFfY2dKSFpjSWM1MjhyaG1sZFdlcnR5N2tvdGVwcjdidEhkRFpZZ1BJWGJDMnRiZGxhY2lMaS0zeVV0dVhVX0ZQTmVGTVk?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-23T15:40:48+00:00
+
+## Here's How Much $1,000 Invested In Alphabet 10 Years Ago Would Be Worth Today - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRExaSFc5NkxTZzVSOHBJaVNwaW9FNXFTeV8ya2dpRlN3WGQ5clN4Mmd4UzBwYkFXc2cwaGRLY2dxNkJVZU9WS05Eb1NNRVR5cDQzRU81V3BaUlFXVkE5MlhlQmZNQkVYX0VmOWFtQ1pXU3F2Uk1VMDBCOFB0b2pId0hpVHBtbkZaNjhDN1RiRUpxc3cwMDM0bGNwWENqR2c4VW9LbHkwam9KNGZqYVQ3RmpjYnRNX3RObDIw?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-23T15:40:15+00:00
+
+## Man Sentenced to 16 Years in Fatal Loveland Fentanyl Case - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNOXJGNmExRW9Ibnh2YlJwdENVbWlBZGp1al9tY1poZ21vY0pFSEIzcHBXWS1ZbXQwQWY3TmttY0pZbWt0aGxBVE91MllDUjNQdW5RT1l3Vno1RlZBTzF0bGlodkVEdjdOdWlMWFRkeUZ1RzZOaktGT0h0dEdLelFWS1Nta2s2dkRHQ2I3aHgzX3VkNXVENUZvdjZJS2dhSjRz?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-23T14:00:00+00:00
+
+## 2026: Rocky Top Year in Review - University of Tennessee, Knoxville
+
+- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTFBCQ1FPMkRpSlEyNWVmSjl0YmFGaFpReXpQRFBWQTBrTjIyMzBtaVpOU3FFajhrS3BsOXBldzZtaGgtV1N4Vk1qd3N6RmVxWXQwaVRINS1iaWE5RXNLYUhSN1lWd3JMWWNYSkNVR25wSDNQNExS?oc=5
+- **Source:** University of Tennessee, Knoxville
+- **Published:** 2026-12-23T13:36:00+00:00
+
+## Swiss researchers develop theory to explain L–H transition in tokamaks - American Nuclear Society -- ANS
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmsydzhaZnE1VFRLdVFjRmNBQV9rYUplSWNpTjdZMnpXYmptRXp0VTdIRmFfYUk2M3AwY0lpRWJWTWIwTlRUcXJvVVlKOEhRQjUtY1Z0Z05CQlJzUmtobTNxcWpOTHZad0VGZ0pLd3IzbFRxZ2NtbzdYWnEyU2UwY29IQTZsNGtnamlDZFc3cFJRenJrVnJuemU2UVlxelA1elhnbnczOE5aeHFM?oc=5
+- **Source:** American Nuclear Society -- ANS
+- **Published:** 2026-12-23T13:18:04+00:00
+
+## Vortex-4-Fusion concludes four years of ambitious European research into laser-driven nuclear fusion - EIN Presswire
+
+- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMG4wXzlwRHJNRGwxZFYzS3NYZzFpVURROXBJNU9mamdKWE5zS3B3X3BNc18zclpZaDhjeGprVTNzMTNsakxPYWJSSWl6ZTh0d3lsbnl5VU9keUN3Sk5xSjl4UW1BYlRHX1lWNWIwcVp1ZEFuNy1UOVdLWWowUkI0MnVidHdVbUxlRzRuRzZOTzhtaFlVcUVINExsZ2htUUJBYXplTUdGd0tQay1qWVJXMVFoTVZhQkU5NHY4UEF5N21wVFpKaUd3S1N0OGdncnpVcXVudVVic3ZpX09ENE9PWA?oc=5
+- **Source:** EIN Presswire
+- **Published:** 2026-12-23T13:02:00+00:00
+
+## Argonne in 2026: Turning powerful ideas into national impact - Argonne National Laboratory (.gov)
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXhUT0FVcnVGZFFkcFdSN3RibGYxV1RDTnFnbV9yVnpJNWlCekhCUVJZZ3c3alVtbkpkWXZnSk5RdlkwTnQ1bF9obmoxY2IwZlpfRnpweHhfXzVRcFE0X1E3dEtrNmxsdGFETnJEUnNJV19pSTB0MXpacGdfeXRjQVpxWnd3WC1Yc0FZZUZsbVA?oc=5
+- **Source:** Argonne National Laboratory (.gov)
+- **Published:** 2026-12-23T12:00:00+00:00
+
+## 'We’re Not Just an AI Story': Gavin Newsom Says California Leads US in Space Tech, Fusion Energy and Quantum Innovation - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMihAJBVV95cUxNeDFyYmM2eVVocW5PVTBfR0cwOHlPWUY4c0h6OHNOSGhQcUlQZEE1dURhakxsUGN5am0teTlURmFVMG85dTNfZTdLX1hOanRVTUlIVjV0MnFhS2g5UVBYMlNnZzlrcmJqTmluOWRWYktTUC1MQkdTeFNyeG90Q1BRWDYzeXpyV3BpemNIcm5hNWxWOVA4cUstNEJQeDdoaGVoTnUya0lXOWlzVVA0S3VqUDdyVkgzdVhocnJFaWNBSlZDZXM4Z25yZnJJM1VOcmc2QV9senVuS3VrVFp4TmJhbWNYMndneklmYVdwZHdHcDkxSUU4ZDZ4UjlQZ2hUdmIzUG9JZg?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-23T11:46:37+00:00
+
+## 'We’re Not Just an AI Story': Gavin Newsom Says California Leads US in Space Tech, Fusion Energy and Quan - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS1dlMFlpUm1KV2hLcEt4TmQ3UE43cHc4RFNBZ0JDaWhNSmR5Ym5JQXRRSFdKbGwxVVE4Qk5oY2RzMWZycHVSb3puWTM4b25idDA2M3V1aV8tN2FoMlNWdlNDd0xHTUp5QkpDYjNkbmpMLTA4OFVFWUdXQURoZ04xd05ZTjh5NUtDYmREVE4xU3B2MkxDR3R2Q19SNWNNR3o0M0xhalRIalpaTmRDR2xrS1ZvQjlDZkhfVEt3SHY2MkQ5V2ZVWGhNSklvWHNZTzlnWjNJZjh3?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-23T11:46:37+00:00
 
 ## RNS Hotlist December 23: Atome, Audioboom, Corcel, Creo Medical, Delta Gold, Finseta, First Development, Fusion Antibodies, Halo Minerals, Mendell Helium, Reabold Resources - Vox Markets
 
@@ -207,99 +303,3 @@ _Last updated: 2026-12-23T11:13:13.272416+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGN4ajAxMDRpZTRidWltM0hDLW4ycXN2d2JpcnNXRzNoZHJ0UDhORDRfY1FsSHNxYzgwX2ZQMTNiLUlJZlJGd2VOMFBlLXNqdU0xTmlSa1VLVzA1NEJNZkwzekdLTC04alpVd0lQaW9LNGhCNWhYRFJ1MDY3Smp5UmRhNzd1cVFWSjFyTEhYRF8?oc=5
 - **Source:** Interesting Engineering
 - **Published:** 2026-12-22T15:13:00+00:00
-
-## Mitsui — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE14RFNxT0M2SlpIV2R0SGR3VUJVMUF1SWNCYk9id1AzYmVFV1lZR1d6RFNQTHRVSzhlOEN0MkE5a2lsWlRMZGtOaG1UOElrZw?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T15:01:13+00:00
-
-## Japanese team achieves seven times faster CO2 release with microwaves - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE9hYS1xbHhDaEpFZHd6bXdXN2pDMkFUQ2x6a3RPYjdmS3FFTnlDZ2duOHFZcWMyYy1vSml2ZHdWMWVXVFl0b0V1Q3hFSUlxY2NiVGR6WVJGUjI3RWI2bFFpbUNaeXR2cENSQmRKVW5wajRidVJ4NE1DU2ZaeTk?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-22T15:01:00+00:00
-
-## ITER: 1,400 metric tons Precisely Positioned into a Narrow Gap - All-About-Industries
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxOdzZ0YlRVdGg1MktQeE40amlCOFVrOHFwLXJKYzlDUTJJMlFpUmktdmNXdWJsVHhsS0oycDBwcWRraG5vNkM4aF8yV3JQeTJRSFJFQlgzSUFqY1d5RFRzelliaVFLLXdZcmtUSHYwN2xBdHJDOF8yb3ItRHNMUmE0Z1pJWFJjcFhSWlVjM29Sdw?oc=5
-- **Source:** All-About-Industries
-- **Published:** 2026-12-22T14:53:50+00:00
-
-## France Hosts Final IAEA Lise Meitner Programme Visit of 2026 - International Atomic Energy Agency
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOLWlvRkJhUW5CMXRpbnlwVll2MzR6enRQTmVqWU1UdXpNOV9WbFgtU2RMaFF2TFdWc1dId3Z0TkVHS3ZTRDBfV09oMUNaS0J1MU1ON3BfcDQtQTduUi1OeWRMREt3Yk0yTWZtSG9IU3ctU1Q4YkRXb3NtdUYyTDBjVVNRZDNLQzFtOFJtWTJ3cHZLYXNIbUs1REVlSFdBdw?oc=5
-- **Source:** International Atomic Energy Agency
-- **Published:** 2026-12-22T14:52:43+00:00
-
-## The extraordinary and the everyday - ITER
-
-- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNFVBWGplODJCNmNIOXc0a1hfc0Z3SU9hVUZEMFhITE1VS1padVBFUjRTZWVMMjk5SFRMOWQ1YW51WWFCRlZxTDV1dW1YaW50RWxpRXg1WlBzOFhGWXZmYmFYd0s2ejZwQkE?oc=5
-- **Source:** ITER
-- **Published:** 2026-12-22T14:25:48+00:00
-
-## Greeley Fire Warns Residents to Stay Off Frozen Ponds - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3poUkRpMWhNUzE4ZjN6MXl5ck0xWlNVcGVEZkVkU3ZBaXAxeEw2SXpFekpESUozZXdvbExzbmZlamFWZktnbVk4THBFaTZDcmpXVnQxLVJLQ3h2RHU5TktHaU9HYkt1Tm1SY2xXX1lvdXFHNkR0akNVa2NYaklyRkJaLTVsT2k0TFJFSm5rU0VMdElOT3R6aDJBYw?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-22T14:18:40+00:00
-
-## Chinese scientists combine more than 10,000 laser beams in world first - South China Morning Post
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZHB3WFF3WXgxOVdrWVZrVGFBVEhaQk5EQW5jSy1COXl5ZHl1UWdmREI2SktIZ0Nhc0Fzdm8yYWc2UmJwOEVxZ1NKdjI4dklPOXlNSnRiOURWQzlUVGVsN3plbmdIRzFJeHM1MFFYTzkya0E4US1IRmNhRjI0Qk9VZ2tBTHFraF83TXRaSzI0emdiSFpadjRjX01QRXNmd25SVGliMEZqR2RldHR2WlR5VEl5NExKRDNs0gG4AUFVX3lxTE1kcHdYUXdZeDE5V2tZVmtUYUFUSFpCTkRBbmNLLUI5eXlkeXVRZ2ZEQjZKS0hnQ2FzQXN2bzJhZzZSYnA4RXFnU0p2Mjh2SU85eU1KdGI5RFZDOVRUZWw3emVuZ0hHMUl4czUwUVhPOTJrQThRLUhGY2FGMjRCT1Vna0FMcWtoXzdNdFpLMjR6Z2JIWlp2NGNfTVBFc2Z3blJUaWIwRmpHZGV0dHZaVHlUSXk0TEpEM2w?oc=5
-- **Source:** South China Morning Post
-- **Published:** 2026-12-22T14:00:12+00:00
-
-## Russia’s Fusion Technology Gets a Major Boost as ITER Expands Its Heating System - Frontier India
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSEtTUEcxdEE0bkY5Y1dBWXhwWEtJeGUydFVIeUxycjhrblNiYjBrZ0g4LWFnYnROZ0xsamJGSUZVV1NVOHlUVWpwSWptS096SlZ1ZHdlMHFseGV2VTc4WWxwUU0zWHphR3pKMkRmaG9JQ0NacW9yZWFpN2V2NE1ZV1NyOVhpOWhrdFJDUTNpU2dkRW1paXRFcUFkczdHRU1DYS0zU19KVUYzQQ?oc=5
-- **Source:** Frontier India
-- **Published:** 2026-12-22T13:55:00+00:00
-
-## Scientists build 2.2-volt flow battery using unwanted reactions - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE1zMlRmX0tVOFJSU0Y0ajc3S2MwZDFTNHdVSDZZU1BiRmdXZkpPdnQ3eVZ1bHF4VlkxTTl3WEhzRzFyRHBHRERKdUxuWGQzajZVMC1jQ19ScUtfSHlFa2ZWblBYbVl1M2RSNDhmUmM5ZVd1dnFVakZGb1hn?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-22T12:53:00+00:00
-
-## H.C. Wainwright initiated coverage on General Fusion Group Ltd. with a new price target - Quantisnow
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPc3IydmVjUlNScjBHZENSVjNiVEp3VjVINDdiYVBQckNqUkFKVHZ5RUpvTXNoaXZ1T05jZ1oyNDlUM3RYREgwbmtEWGtRVjB0T3NIZHB4NlR2RUh0WG84WTFRZnJOVHItWlJFbkkxRE5MdlA0OUpFYkVSblVMcXZtVDFHbC1MSHNJTHU4V1p0OGdITkJPbUNDTmpQeUdmeDZmaGE3cjhybVdERlBH?oc=5
-- **Source:** Quantisnow
-- **Published:** 2026-12-22T12:35:11+00:00
-
-## Slim Fusion ACV Gummies Reviews: A Balanced, Real-World Assessment - NTNU
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPMnUzYUpRUVhfZ0s0NEh6bFRNX0FJQlZnNm5KVWNtVGpOOFY0WHliRWR0R1dudFZmRmJFMjM5TE92RXctOWJXclp1XzRFdkN0eXpoVTk5U1pOb0JLTWZzQ3prSWk4NXVzaTBwd3BhT0ZDRzVJcUxVWXVjdnRVRzlDU1NhbVhrMzZHNG81MGVvR3RJbzJicXhF?oc=5
-- **Source:** NTNU
-- **Published:** 2026-12-22T12:16:08+00:00
-
-## What's Going On With X-Energy Stock Tuesday? - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGRqV2RRV0E2SjlVRWR6MTl4TDIzR1RlX1NoNUNSWWY3TXhyNE5uTHFZWTZXZUQwSmRrM2FFS21mS2dKQjFGRzZIWDYtOGZieDlnN2JSWjFnWUtVT29mM1dvLWdTM01MQ1dtQjFzZDdxWkl5czNVVzBuOHhxelItdWdqdFgxMTlaOEVlVE5CMkJES3BVWFRkYlg5UG9Zck9kVm5zOEtB?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-22T12:04:06+00:00
-
-## The United States imposes a 100% tariff on imported anthracite on national security grounds - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNbFVtR0hIMWdjdU81MHBFbzRjX2hWTGt3ZkY0LXlkNGRZd2lnVFc5QVZiTU9ZTXp1cXZubFdRQnpFcktWb3VlWUpwZDJ6NFFBSmtiT2ZSZDZuZDA3azBobC00Y2kyMnlONmRYdzZSazVaQmRRbUlSVElQeEdSa3RzQVlPd1pqRXEydzlRTUt1RXAwYktDdzZFZXliM1g0QmRCZGw0Z3djUFhENFVZX3V1TTJvS2NXMGc?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T12:02:03+00:00
-
-## 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection - Crunchbase News
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUtPcXpPM0N4UVdRRDNRdFF0c1B6RHV5NXJEeGVVeEh2ajJ1T3JYWjVLNkd0NExJVEdQM1lDNXJMTXlCeUhZSldBWEVsamoweEw3YzJRVUYtbG5vRnZwRlhSVUN3aUctaEhLQUZkMFlBUFM4TGxTUTFWbkJqQ2ZCaTIzYVdjOWlVNUZZNlBTaHdNN2lvLWlBODVMOFE4Ml9Ta0YzbzJHVFhEc19Ka0s3cmJNYnA1TU94SWRuUjdvekk5UQ?oc=5
-- **Source:** Crunchbase News
-- **Published:** 2026-12-22T12:00:40+00:00
-
-## California Nanotechnologies Announces Second Large-Scale Production Order for Advanced Small Modular Reactor Components - TMX Newsfile
-
-- **URL:** https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUXpZMThzQkdkdXJhSWlxbHhhSEZuY2dXT21xTGpJMEtJWXMtT3NqTTRpeWxiX1VKX1NTS29ZUEtfcTZ3THVGRjU5M2x0SFVoM0xlLUxLTGtJYzAtaVJjR1JyRlpuYmVYNGFPY2pVeHlHRjM0SmxYbkZWV3laTURSc0p0YkprS1BuT0VBQ0FCdFhOckdVdlVJbnBybGhUSVhveUtQSk9rQndOSk5yMDBJU0UyN0M5OHZScFI0aFFGRmtiVER2cjJ6bXprRWo2ODR3dzJHckhEUWVDWlNwVjJ0Nk5XcW8zbmFhVG1lWlMwTjhzTjFS?oc=5
-- **Source:** TMX Newsfile
-- **Published:** 2026-12-22T12:00:00+00:00
-
-## California Nanotechnologies Lands Second Large-Scale SMR Boron-Carbide Order, Total Awards Reach US$3.0 Million - kalkine.ca
-
-- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcm41QmMwZndHaDF1a2gyd21wblJtM3JUS3Y1c2oyTFI4YzBPbDY4cWxzbTJyVnd3Vll2VjcwOHh6Z1Bvc1Ryam44ZGo5bUxkZl9SbGlFek9lNC1Qd0xPbWJpV2E5U2t6RDNqclh0MmZ1RTFDazJpaUgzbVdhQkhEOXhtYjBiNDdVMF9CREtER2JNWFFmVGwzZFp2VW15N3FwWl9VdFQ1Q3A3bFJfVFJoaG9xX3FQRFNzRDMzZHc0Tm1od0dSWmhGM3RLdF9ZaEJ0RGc1NWRNVzY2SVlienJz?oc=5
-- **Source:** kalkine.ca
-- **Published:** 2026-12-22T12:00:00+00:00
