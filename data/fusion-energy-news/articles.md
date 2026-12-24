@@ -1,8 +1,32 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-24T11:12:39.449118+00:00 · 50 articles_
+_Last updated: 2026-12-24T18:23:19.956546+00:00 · 50 articles_
 
 ---
+
+## The Big Climate Stories You May Have Missed - The New York Times
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXRpeFNNUkxuU2NVLU51c2tZeUszM3lZYlAydjZ3TmZMQlFzUnJVMFROcXZRWmppYWdxblFBOWgwQ3BHblhCOEtQNWZZSkhpelVROHg4N0MzMkJyWE1mNVQ4U3lzZmVyNmtiS0JtZWJ0OHNTUlFDb0ZIaUZqT3c2ZFhwaEE4Y0k5S2pDSUxCUElvZjRqelE?oc=5
+- **Source:** The New York Times
+- **Published:** 2026-12-24T17:27:06+00:00
+
+## Trump Media board studying dumping money-losing Truth Social: report - Raw Story
+
+- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE9COTQtRDNaWlVVSVlaTklQNTFIazdlblEtRGFRLUdHZkhnOGMyQ19OWVE4eUFMd21mNDNGLXRXUE15XzUxNkhKdkItdkI5NGc4WDBqU1Byc2JFRWtldG05dmNlbFZKTFMxQ3fSAXxBVV95cUxQb3NIc1Ayc1dKNWpfOU9tQTJnemlTZUdZTjRGRWVuU3dhSHpCZDhKZWFFNXNTZzZvQnVtdjVyWFV6bFNxQkQzOXNrblRadndDcHhRSzNmWEVvOFNTZXp6WDZqeFZXTXBYcERSZXZsSl9PYjNfN3NKZGNFQkc5?oc=5
+- **Source:** Raw Story
+- **Published:** 2026-12-24T16:56:00+00:00
+
+## Elon Musk Just Said He’d Be ‘Disappointed’ if Solar Isn’t in Volume Production Within 12 Months. Here’s What It Means for a 65-Year-Old With $200,000 in Tesla - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOUnMxQkdHNFpaQ3ppVE9wYTBhWmZjNnREdWIwa2p1d19EZTBFVkx2eTFIUVZVbVJ5Q01uZW1kWlphWVYyS1lEMGxhbVpfNmhhLVdSZXAzQUhvWXgxNjVfdHlXMkgtMnFxcFNKdnZkcTdDa1UxdjFCWk16X0ppU2ViM2RicVM?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-24T14:51:33+00:00
+
+## Quantum Systems reaches $11bn valuation in Series D extension - VoxelMatters
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxNUy1vU1FFLWE3NmJhQUxBci1QUXZxUXdxNnAyS1BDcE83YkJkVm1FM1otWnNBRHhwY3FFdl9wcUpqUUtxU3doZXVwRlQwR25kTUdpV2h6N3FoZ29HeHZjamI0V1JWbHJodEZJN2czenBwa2FTY3NuaEpvbzhQOEFVb0ZGNmM0Q1Q2STl6ZnhJTjFCOUVa?oc=5
+- **Source:** VoxelMatters
+- **Published:** 2026-12-24T14:31:17+00:00
 
 ## Chart Rundown: December 24 - Vox Markets
 
@@ -281,27 +305,3 @@ Full details in the comments. - Facebook
 - **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxOUWZmYmlsWVVIUEF4SG5nTXR4MDc5bzBmZGJ1U0FLN2tEZi1oUFNqSzlSN1ctOHBuRmtOSWJ2UF9YT2ZKM3JhM3FDMUNFQzZISHV0SDNqU3JyQXdOMzl3V0M3dEpRWTI1QmNZTGVqWlVGVHV5WWlQcjBIc2pZVkU1c1dmZ2tIeEE?oc=5
 - **Source:** Interesting Engineering
 - **Published:** 2026-12-23T01:13:00+00:00
-
-## TotalEnergies — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiV0FVX3lxTE85b2UzMTNwMVdhaDRnNkY0empBYzdEVU5IV2JjQ3l2Y2oyQk9UMGliVFN1OXk0UmFyVkh3bld6NEFMQVVvelFkeVlUNkZPbVREcGxrbnlzRQ?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-23T01:00:24+00:00
-
-## US task force says existing laws can hold developers accountable for tech misuse - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjlyMHhJUGc0eUJyVl9CYkhvZG5ZYzUtTjBVbk1hUExjemRabEFJVHB2d1ZRVlBIS3l5MWh4VXpjVUdjRnlHU1duUE1RNDhkYm91dzNrSFA2cWNvQ1dkb1NzODg5ZmxLR3p1d1lYcTVFZm5VV1pKeTdxQXNEYjhCaXppcGp5VmZBVkxmcXp3VWVMekh4SGdLaA?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-22T23:33:00+00:00
-
-## Former nuclear power plant to house giant 2.7 GWh battery, power nearly 300,000 homes - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQMXcwWmU4M2lRaWc1ZWFVVkk1NmpUb0pGNElhMmVxTGlWOGs5X01iN3l4VUo4Skpyc1U4d0dYbFo3SjBLdFBYR25sM1Nxd3Z2eFNqX0llZjh3NU84NzhOS1ZKLWY5ZWZoN1h1Q2dMV2FvN3dVYkNDT2haU01WSmJ6cA?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-22T23:06:00+00:00
-
-## Loveland Traffic Stop Leads to Drug Bust, Suspect Found Hiding in Tree - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOUml1VkI0UWhNMThac0VCQjR6SndkSmV1T2FYR2pqWmVLNmplamNKYXR2N3JCSFE0a0lwOHV6YXpBY3E1NGk1STVkczVIWC1UQ0F3UHpKNV9maHRDNU1hWDhTXzg1aXVLaDc1OXdlTTNPM1BGd0xSSld2REl4ckhoTDB3RnREazcwZWlTc0J1WmVrTkdaUHBTQWJIZTM2V2JMT2tvRGVmazBkeC1uWkgyMA?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-22T23:01:46+00:00
