@@ -1,8 +1,62 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-23T23:58:25.066023+00:00 · 50 articles_
+_Last updated: 2026-12-24T11:12:39.449118+00:00 · 50 articles_
 
 ---
+
+## Chart Rundown: December 24 - Vox Markets
+
+- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE5MQVJ4cmtjYjJDUXdTNnpMNjR5cVVlcWlXaW1SNXg1elhHSVk5c0NyTmZ5ZGRnLWV1emNzNERGLS13SVg0VVB3b0tHNktRcFo0bWZzU1dURks0c1U2aGh0STZHbW9TRGE3ZWZOd1ZR?oc=5
+- **Source:** Vox Markets
+- **Published:** 2026-12-24T10:53:36+00:00
+
+## China’s NMPA Clears Lunbotinib for Advanced RET Fusion-Positive NSCLC - Securities.io
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQcjd4dGtKVHFoTjJ3SEVGYjRNMERFR3VDZjc1SkZqWnIzTVFSeXc5T3pJWGFnWTFlQlp4VzFwNFVNY2ZZMEQ1MkRUZXA1bHJZVnRJVGJrUXZXTnpzVnRqZEVXbTZwZldTUWNmcjVGbUFaeG1SdXJRZk9IUXhRTWttSXJaV1VyS1Etek9WUXFHSjFRZm1WclBnZ3NfWQ?oc=5
+- **Source:** Securities.io
+- **Published:** 2026-12-24T10:03:06+00:00
+
+## AI And Beyond: Our Top 10 Stories Of 2026 - Mirage News
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNd3U4aURraFNVUmhvRngyaGR0TE1xckFTem1heVlTWFRycDhxNndGVFc2QUxKbzlNVi1jTFA1RUN2MnFJcWcxejlhbGNUbXZCNzNZZWZvY2RHRUVTNmZXcFRucWRBaWtnUERKM1ZPb2kyRmtiU2xYcEg5OEZKMGJob3h3?oc=5
+- **Source:** Mirage News
+- **Published:** 2026-12-24T09:28:00+00:00
+
+## "I Don't Believe in Failure": Curiosity and Determination Shown by 7 Gifted Children on 'The Scientist' - news.sbs.co.kr
+
+- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTFBNRUlYSDVyOWlrYzdVb2w2WW5lTzVYY01kLXFFZ2VGUVE3d3lkeV9TckdfSXVIRTEyc1JsNGZIMGkwTzZtZ2k4REJuNWkyaGhZSkhweGZJY0lxaGdGSjJ1dHcxSG5vcXdYZzl3eUd3?oc=5
+- **Source:** news.sbs.co.kr
+- **Published:** 2026-12-24T07:45:05+00:00
+
+## Japan Adopts POWERR GX Strategy, Outlines Measures to Advance Nuclear Power - 一般社団法人 日本原子力産業協会
+
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mT0FKX1d5UUx5MjV6UmgwMlBIV0J1T2ZJYU1QWTlGUy15ajRFdlpqT2xxV2JZUVF3TnM2VXVRMmVRdlZhN2xPN3VfRQ?oc=5
+- **Source:** 一般社団法人 日本原子力産業協会
+- **Published:** 2026-12-24T07:14:19+00:00
+
+## BANDAI CARD GAMES Fest Orlando 2027: Schedule, Event Card Sets, Prices and Who Can Get In - Polkastarter
+
+- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5ORWlfWEticll4S0d1ZFNoMm0tVVI3Z2tvcGRJN2VUMkVFMEtRTjFDSTVOVll2TmtObVZEYWNHSFJha1czZmRKQ1Bkb2hsZ1cyNWRCQ0xwcTUzTG9uVzhGVXRMblZzclRwZUlSRFRMN3p6Z1U?oc=5
+- **Source:** Polkastarter
+- **Published:** 2026-12-24T07:00:00+00:00
+
+## Energy News Monitor | Volume XXIII, Issue 21 - orfonline.org
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQSThUeDhZUnhiazVrQklWS05ULXJFdEd5UUJtN1ZDSkxMdzcySW0wWmd5cVRrVmpleFotZEZYYlJUVzM4and6aXFZQlF3VFZ6R0tYVWRmcUVHYVRQYlpiQmZEOGoxUWF4TklEaUFXNlRrXzJud3hEYUJPdzdpYjc1enhB?oc=5
+- **Source:** orfonline.org
+- **Published:** 2026-12-24T06:39:19+00:00
+
+## [A]Energy Marker :Gogeta * [E-130](Promotional Crad Pack "Energy Marker Pack 2nd Anniversary Edition") - SNKRDUNK
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHgyaXRoMW8xeTVIY3JwYTd1SVd1R3ptSS1YVlBmdjN2SnF1bmVQSkRDemRERWdobTBFSTZIelhkXzhNV2xhaTc4cVV6MGl6RnEzQzJSNUtEbzJWdVhNYlJYWjNhaGtyS1A4OW9QeEozYnpiQUI0NFpzTXNpa0wtcWZ2YjE?oc=5
+- **Source:** SNKRDUNK
+- **Published:** 2026-12-24T02:05:53+00:00
+
+## Deobi – Nakupenda Ft. Incredible jj - TrendyHipHop
+
+- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE9SQUJwcXp6VkJiRzEwTXhyZUp6VjVlQ3VvcG5IMHRTb081aUpCd1pHOGIyell3SWl5VUZ0MWhDRkktQjFsNndUc3ZTb21GUXdTT0NzQnpkSWdoeURlRkpBcV9LaHhyQVBfd2o0YmxvbGlOZDRDdTZsWQ?oc=5
+- **Source:** TrendyHipHop
+- **Published:** 2026-12-24T00:00:00+00:00
 
 ## Impressive Growth Metrics Can Become a Fundraising Liability for Korean Startups - KoreaTechDesk
 
@@ -251,57 +305,3 @@ Full details in the comments. - Facebook
 - **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOUml1VkI0UWhNMThac0VCQjR6SndkSmV1T2FYR2pqWmVLNmplamNKYXR2N3JCSFE0a0lwOHV6YXpBY3E1NGk1STVkczVIWC1UQ0F3UHpKNV9maHRDNU1hWDhTXzg1aXVLaDc1OXdlTTNPM1BGd0xSSld2REl4ckhoTDB3RnREazcwZWlTc0J1WmVrTkdaUHBTQWJIZTM2V2JMT2tvRGVmazBkeC1uWkgyMA?oc=5
 - **Source:** North Forty News
 - **Published:** 2026-12-22T23:01:46+00:00
-
-## Fusion’s Superconducting Tape Market Is Finding a New Source of Demand in AI - KoreaTechDesk
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHNqeng3bTNqemMxQ1BzTFhOcS1Dc0V0YktueTNTZDdndUpLRzU0Vkwxek1xSi01VW1jak40S2k0Vkt4Z1kxQW9BcDlTZmxrbVpPNENnMkttTlV1X0QySm9zQTJSRjZwZEZGaXVYcXZ3QzIxQkxnaHNnelhrd2Q1d0V3?oc=5
-- **Source:** KoreaTechDesk
-- **Published:** 2026-12-22T23:00:00+00:00
-
-## YPF — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDSFJiWnJTRXRCS0dQOXhFZHd1VV9DbzBJS2ZsMWtPeXdEd0FEN005MWktN3Z3bWpDLVhBMW1mSkZXMjRlc3VrckVR?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T20:49:32+00:00
-
-## TEDx Talk: JLF Director Félicie Albert on Lasers Helping Us ‘Feel' the Universe - Lawrence Livermore National Laboratory (.gov)
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXJ3OFY4Y0Z5V2RsdFlqTUFsNEY0ZzlsOF9UNFFoRmgyS3lFNDE4RzZUenI4RTl2X2JjRmpKUTVpNjg4d1NSZ2l3REVqYkVxdG5yYy1wY0taMWZUbnN3Ymw4a1dxOW9RbkxGVlpEQVgzTXg4OXNsX0RJcDlSWHppZ2JiSlk2cnd1THRxaUppYWY0QXo1WTdESzhMUQ?oc=5
-- **Source:** Lawrence Livermore National Laboratory (.gov)
-- **Published:** 2026-12-22T20:18:18+00:00
-
-## Exodys, newcleo join forces to turn nuclear waste into reactor fuel - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPYnlMdW1lS0h6WS0tVUp3UHZUNWNXNUg5MWtKSUlGb3lUcXA5T21RQUItN2JNRVAtZGcyQ0lZMlpJQk1xazJZb1RGRXBMUDVLMllia3BaTmVPemNPTWIyYjZ3TERvTy1VUTNKS21mMzZaOUl4WTF4ZHNpYzZ1cmU1Slp3?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-22T20:17:00+00:00
-
-## Dominion Energy - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhRjZlLUdZaVlsdWYzeXFTRENTaWZxenE4RmhObXZMMUJmRGpmS1NmQ19OLS1kUnhTN0FtLV9RRVZxUzRZcHNuSzZkVEdneW5pNWYxdW43RHYtZw?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T20:10:36+00:00
-
-## Duke Energy - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE55M0FlYk53UXN2UWpLOFVPODhRR3lDVE9BWTVwWERtb2ZKbUxLWEo0aExqZEt0LUM3RjdYR2dkQl91dUpVVjBLM2ZnVG53TmxJQ2R6Wg?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T20:10:35+00:00
-
-## Fort Collins Symphony Brings Peter and the Wolf to Life - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQTUtSFBrY2Ewb3ZKbEFVWVdSczkxM196d3JWMmlucVNfNmVGRUg2XzRHeWVzLUlkVFJQQUxzME0xMjI3OVRzX2tWUG53WERBZkhOaVExYkJyR3N1UjZhMzNYZWFIcFFNZ0FkMDBjR0VkUlJjMHdkakJxUUxuUmludExXTlR2eE16Qlh2cWtqallaVkMtWFVtdjhFZF94M3Q4MERpUzRfcldSZw?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-22T20:01:45+00:00
-
-## Naturgy — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiT0FVX3lxTE12aElaRF9yemlJTWtzY1BDaHpDcGRnYnlmWFVPOUNFbUJMVlE5WktRRTV0ZWVoM2pUME5nbEZvSE1xLWFDejB1bHI0UXpYdG8?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-22T19:12:35+00:00
-
-## First Light Fusion simulations demonstrate pathway to simpler fusion power - ADS Advance
-
-- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTFBtYlVfSWwwOXhSNklEaUhJNC1qLVhkeGZmUUJ0cUg2M1VSVlMxZ2lrZ3hOa2QzYzJfUUQzMHA5T3lCYVZINVJyRlBnU2dTTkxzWGpOTHFQZDlFc09NUi1yX005TXYySzUyQkZ4amJFb05KaUtIRURJ?oc=5
-- **Source:** ADS Advance
-- **Published:** 2026-12-22T17:14:00+00:00
