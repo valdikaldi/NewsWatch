@@ -1,8 +1,32 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-24T18:23:18.389200+00:00 · 50 articles_
+_Last updated: 2026-12-24T23:56:20.176742+00:00 · 50 articles_
 
 ---
+
+## Iceland Gale Warning: Ring Road Closure Risk on Dec. 25 - https://deeparrival.com/
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQWUJ2eXlKNkw5UTNKRXZSWm1lVFRTMnZpcm5DVXpkWkNhcnVoaHRsczFUODZOZ0J0aGZFUHBfZThlaklMZUF0RG16SU9jVHdWN280OUxHaFo4cGxHMVpROXZRbzZneTUwRFZYd0ZIbFpScHVUSmxKVG14aWQ5Yi1JTGQ3YmsxSldsVmJHS19uSmw0TzBLSDFEaGJ3?oc=5
+- **Source:** https://deeparrival.com/
+- **Published:** 2026-12-24T22:32:10+00:00
+
+## Iceland Offers 180-Day Residence Permit That Cannot Be Renewed - Legit.ng
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQllTMUgySEZSTGNfcFYwd0dMRUNGTnZXeUlBZU04dmdPa01kMnR1TW8zSmkwMF93czFhTFZJLVE3VHBHVFBmX2Nkb0xvMk84UEswdmJzcU1OZnVKdDRxYnZDblA5XzhuekxrYmxwNTlpNEdkdldORTFUVHM5UTBzcGw4OWo1WE40SGJB?oc=5
+- **Source:** Legit.ng
+- **Published:** 2026-12-24T22:14:42+00:00
+
+## Discover the film locations for Supergirl (2026), around the Cairngorms in the Scottish Highlands and in Iceland. - The Worldwide Guide To Movie Locations
+
+- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1USUEwakZRMEFZQ09IMEw1eFVfdVBtRUhDZ3dJaWhlNlUtelFfQ1B4OXN2UVhTY0V5SzJpSmNJNXB3UFVlZE1UZ3hwVmJ5ZVk3bzRkVXE3aWxkREhEQVpHWVdvMFV0Zw?oc=5
+- **Source:** The Worldwide Guide To Movie Locations
+- **Published:** 2026-12-24T21:12:05+00:00
+
+## Iceland Rescue Boat Hafbjörg Sails Christmas Greeting - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOV2NHZkw5QVh4VmFSbHR0emRUTFZsem5sUmZIaEdFbk1TaXBQbVdVRm13cHBQZFVNQlVMMjdfR29ySkx3MlFSaFI0dERJaXY3TUF4YnY5VmRhUTNEVFZGSEYyU3pkeDVTYmpmd3FMZGMzVU9VLTJ4RnRsN0o4eC05cXhqVF9EajdYeFh3RjN6MVlDSFU?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-24T19:00:48+00:00
 
 ## “Merry Christmas in the name of Jesus” - Iceland Monitor
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-24T18:23:18.389200+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxOVjJKVngyT0RWQ1llZ2pPWXFzcGpIMDFCejg3cElPc2NsbWt6Wm9IcnNhbnpIUmhCQV9WUnRmaE1Eb2xScEc2X2hxMW53N3ExT1ZWQi1sTW40aHA3NEtvOVFxcHRxeG1tbG93eVBFYlEtMWVhN1ZEaDFDX1F5akJxMnBCU0JkV2hZWnQwUlhzMDhNUGgxNDF1Uw?oc=5
 - **Source:** Iceland Review
 - **Published:** 2026-12-23T19:00:26+00:00
-
-## 'They Were Just Trying To Survive': Iceland Draws Global Fury Over Shooting Of Polar Bear And Her Cub - News18
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1VDZERTNEgxa01KUjRhZGs4b0lvRWFneER2NVpETXBFcVZlakJ3aFpyenBZTktKSUtUeE9xVmFLT0lnTlQ2UlZMWUhjVHpzRlg3aWpObkRlaWVKeWp2ODRkWEF6TkIzcTRWeXIwQUMzQkMyaU9DR0IxbFRLU1k0VHdyRkhaYXVaSlpaWHRjcTlNc0pkZVFKblpKbG83SmllNmhUMFY3MXZYeWNORU9YUzhOVdIBuAFBVV95cUxPNkpmd3QyVnlBQS05SHB5cUNpWHJZQmw4elRtV2JReWU4Y1RqalZvOVdGN3lTWF9TWHNHS1RkMXJsNlFMLUQ4N2lMampnQlVCOXRub3dJUDB2NHhqYXppLUt2d2MtQU1za3NjSExhQVhBUmdzdXJCaGdzVXZmemxlTi1wcDhLZlNaTURnMmd1dFlqMXRzd3EzUlFqeGUyOEs4d0NoSUxISVlUeVBSZjdnT0kxb3VQcUV1?oc=5
-- **Source:** News18
-- **Published:** 2026-12-23T18:20:50+00:00
-
-## Strætó to increase bus fares - RÚV.is
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE9fRDNTa2JLWnBQSHNiUDVoYzBXZ1h1Tk9WZmcxODR2LWxxc1doMTcta2VDV0dXNVdqb3BWS2J0Q2w0ZWR0RHNGNy11Sk5JeF9KVjBVOV9nbVJvdmx3ZkpWZFNTN0ZHSTdCRWMyQkhHMklXWVBNUnNza3I1M1Q5eWM?oc=5
-- **Source:** RÚV.is
-- **Published:** 2026-12-23T17:37:00+00:00
-
-## Tens of millions of cubic meters of rock may be moving above an Iceland glacier - The Cool Down
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxNeTkzb2ItWjlfa0Itc2pRN2ptVHlzZFhlbDBJamNkTU9NdE9LaWxxOXM0WTdWTkJCczEwVUxhYjVhN09pNDlsRGR0eGZLMlNRVXZNZlRNcXV3WFRTbzFFVk15dXBhQm81dEtlbUtrdDZibkhUZklCYkRGcWw5TnJWZGltamtPT3FiRmNiZmZhLVNtTEp0TGFVNktydTQyeXM?oc=5
-- **Source:** The Cool Down
-- **Published:** 2026-12-23T17:20:00+00:00
-
-## A man threw a Marmite jar at a supermarket manager leaving her 'saturated in blood' - The Western Telegraph
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNcEJMY1FJOC13dXJBR0padTR4ZkdYRlBIaHVUZkM2Rkp3aUFMam1rZ0RNWGR6cFVtWGQwYy1DWGw5OVZPM253WVliZzdablk3NFY3d0xoTzF4RGFjcTkyOUctbjZWSk9zbVlrd2pFcDhtUmFhc2YtYW5MRGh4NXdGSmdWSTl0b1BTVDZyTkQzR0I4em9FbEcwZHhJckhGVDF3SmlrMVdsV29FNkVGclE?oc=5
-- **Source:** The Western Telegraph
-- **Published:** 2026-12-23T17:12:00+00:00

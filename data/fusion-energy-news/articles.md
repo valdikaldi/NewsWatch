@@ -1,8 +1,38 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-24T18:23:19.956546+00:00 · 50 articles_
+_Last updated: 2026-12-24T23:56:20.656028+00:00 · 50 articles_
 
 ---
+
+## Human Bean Toy Drive Brings Holiday Cheer to Northern Colorado Families - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxOVE5jOVJUZGpNeDgyZ1o2UTNIYmdJNEpjMERQSG5lNmhiLTE3RjViMFlTTmJNQXZTdmtDaEVqWFFQX2lzRmc3TlJZYy1hVURTeVR0UkRPSXlSajRlaVluSXBWcThReHJacFpQdjNuLURydGdsTmE5RktQM1pVT3VHM0NKVHZTODEzTGxKXzhwU18zZzcyTkNOVVlXZHVVMEZ1ZDNvNm1Cdnd2bUtYcmhMbTZyZDBtRlhOUWMyX1hYZUNGeUZIbFE?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-24T22:00:00+00:00
+
+## Japan's Nuclear Comeback Is Running Out of Time - Crude Oil Prices Today | OilPrice.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0RXX2ZlazV2SnZRQ2VDQmNNajk1S3RwekVuOEJza2R4QkR4UnQ3bGFCM2lvcG03NndySGNONUZtLWRPQ2tiT3dtMHJCZFI1bUQ5NTk2NzdzWmhvYlVJbU1CQmpXN1NOVjJvc09JV3h2S2FnVHZPd1lsU2NlcWFMZTRNUEp3WFdYUDNGcVZLbnVTR2xfY1dlMTZHbUlxNlhocXR4MEJnMULSAa4BQVVfeXFMTmxKb3A5ZUFXRndzSzJoTUlBNm50MzIwWWxnV0tJNGwxa3BpbzhpLTFaT3JqeHZZeURUTXNSQzZ6WkYwSVdLT3loMzY3YTBUVmZuY0ZJM0djdjJFSHVIRWxPR1dHZF85OFBiNjV0eFNkRjFiT0VQalFNcHVSTDBEamdVQnFmNFZJSDh2T09JVmhsM1czNkF6N0haNG9kZklBSmNxVHhEZzBGYmVaa2lB?oc=5
+- **Source:** Crude Oil Prices Today | OilPrice.com
+- **Published:** 2026-12-24T20:00:00+00:00
+
+## 5 Ways to Connect With Older Loved Ones This Holiday Season - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQektwZTA2UWZHMmlWYktrN0wyZFE1d0xWWml0U3BybVBhQmg0SFVhemV2ZnlNZXptV21pV0xfU3hsR1RMRVpiYXppTUgyeDJsdnJJOHR0cnFBNHBoQk9JUGloQlVRZi1sYWhRZGpKQUlCOER0UmV2Um5TWnE4Q1V1UjNjcEl0V2dhSjMtSFF0NWJPSW9VRGUwd0poVTVONF9yQmkycjJDblJHdjNqZUNreThocWNra1E?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-24T20:00:00+00:00
+
+## Repsol — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oR2hWa3Y4RXBrbC1IQXhBamFha1JHdmtLMUJDU1MzQmNHaTdvOVRvaUFoYVpROHhiNmpCc09KY0RnT2lQdXR5VW9Yd25Edw?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-24T19:41:22+00:00
+
+## The Top 10 Patents of 2026: Brain-Computer Interface Takes Top Spot Ahead of Space Transportation, Quantum Correction Inventions - IPWatchdog
+
+- **URL:** https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV2RMMExBeGdpRlVBeU1FcV9uQlZ1OGhUWXliWEdENlRFZEI4ZVdzcUY4WnM4ejkzemk3cWVKRWlNLXFfaElnSEE1NW9nVGF5TmhKUUtkeDM0cEVLNmZ4YV9WSzlXUmxLRTBWZ0psNEZocUgxZTVscGdsM1ZYbnhzM2dyUFY2NkNfZGI5ZHFxUl93V3pCSHU4U05TTjJoWXFBNUVvQVVEb3dXSHVYS2Z2akUxMHpsSHlONWx4YU5pczlxYTh4TVB4ang4WWNKZ1dmVHFnTm05TVU2RHhBQnJxcGcxVTdLU2l2aFA4U2Fn?oc=5
+- **Source:** IPWatchdog
+- **Published:** 2026-12-24T19:15:58+00:00
 
 ## The Big Climate Stories You May Have Missed - The New York Times
 
@@ -275,33 +305,3 @@ Full details in the comments. - Facebook
 - **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWVkxcmo0cjZseERLMTNTR3JubE0xQmRJa2xaRm1QWDgwTHVTRWkzYS1yNFloTzM4c0VTUFM0UXRuZDRON2h5VDRTRlNXbWF3VU1jdk9zYVhma0hUSHUyRVRSZW4ycjJxaGVaTk5lZ3pPdHNsOGU1TnZTMXZUS2V0WnVrZWFJV2lRWmxj?oc=5
 - **Source:** Interesting Engineering
 - **Published:** 2026-12-23T05:14:00+00:00
-
-## Korea’s Oceans Ministry and NSSC establish SMR rules for nuclear-powered ships by 2035 - dongascience.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uM3NuS1ROWGE0NVdiUkxTU3N1akZPWUZxbWF6VVBUWVpBMFJjQzFzQnZ1bk90QzFfcmdvTlFPa0QtMDk5bEJHUVRMRjllZHo3Z3JMeg?oc=5
-- **Source:** dongascience.com
-- **Published:** 2026-12-23T05:00:00+00:00
-
-## Heat treatment makes aluminum bonds four times stronger by transforming oxide layers - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPY09wSXVObnhXbjFlajl6Zi1KSHk2bTdoT1FHUjNUclpGMFpqWTlvTG9TcWhmcWd1eVZueWFBbDlfZUxCNk9sX2pnaS1vbEUzdHoxR1hTY2lvYTA5NXJJWms0UHJjZmtrUnRyOE5oMlRJV0otbzBWRndmQnlub05LamFhTWdxX1JPWVJkNW5ObXpRUE9MZkE?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-23T04:35:00+00:00
-
-## In Thailand, reggae finds harmony with Buddhist themes for a unique music fusion - ABC News - Breaking News, Latest News and Videos
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOalprV2ZXUjh2dnBvN1Z0Vzh1c21NbTkxNzZ2anhCU3dYR043YU1QWXgzWEhadHluZ1RWblB5TExBeFR1UVhqREpyRUpMRUNveDlrV29RRk9mMndRZ0NwTjE5V1JZcmQtYXJHSU05M3U2YzJscEEyYXNRV2dZcUxhNHZLZTg4b3dHZ2xtbDQ2S0hldmw2RVJTWTZjTlE5ZDN6X1ptX3JhUjZCWE9waEJyOFpn0gG3AUFVX3lxTE9BUk9fTXdhYUxGRy11dXMyX1FsUlR0Z09UV3JiUmpLcnhycElEbDdrTzRRcHBTb1JBaXFEVlMzUVdtNDJHOHd4a2xSd1owQkRFcmg4aHpWS0xOUFJ4YkE1NEluNEU3YnRWalc3cGJzQkNGck9JVVgtamkzMXRLUlFOaHd0RUFkd28zVDdoNkNubHV3bjlvN1dOOFFYc2trY1YwZllXekxid19KRzJhZ0xBUXNKX21yOA?oc=5
-- **Source:** ABC News - Breaking News, Latest News and Videos
-- **Published:** 2026-12-23T03:46:12+00:00
-
-## Walter Bernard Lindquist Obituary Nov 11, 2026 - Legacy | Obituary
-
-- **URL:** https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pblhaX2FqSnltaWh2SVBvNGdFc3VpY2l4X3JLaVZHN25NYnBPbGlqMTJkOHgxYUY2LXFTUGxhUG9MQUlWVXhROXFIUXlmb01HenZJRDR5Q0NEUQ?oc=5
-- **Source:** Legacy | Obituary
-- **Published:** 2026-12-23T03:45:48+00:00
-
-## China syncs 10,621 laser elements in world first, concentrates light intensity 365x - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxOUWZmYmlsWVVIUEF4SG5nTXR4MDc5bzBmZGJ1U0FLN2tEZi1oUFNqSzlSN1ctOHBuRmtOSWJ2UF9YT2ZKM3JhM3FDMUNFQzZISHV0SDNqU3JyQXdOMzl3V0M3dEpRWTI1QmNZTGVqWlVGVHV5WWlQcjBIc2pZVkU1c1dmZ2tIeEE?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-23T01:13:00+00:00

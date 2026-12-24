@@ -1,8 +1,62 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-24T18:23:14.901046+00:00 · 50 articles_
+_Last updated: 2026-12-24T23:56:19.086279+00:00 · 50 articles_
 
 ---
+
+## ‘Extremely Sophisticated Attack’: Apple Issues Warning as iPhone Users Targeted - Longbridge
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kcXF0SzZSV2lZdVFDdmV5enJjdThVcDdVdEpTSnFzRXNFcmlac1YteXZVZFBjZnJxOTdpdWQwNDRDclRjTzB1QkJocmNsdEdOeEE?oc=5
+- **Source:** Longbridge
+- **Published:** 2026-12-24T22:01:28+00:00
+
+## Apple can't read the faceprints. A judge says it holds them anyway - PPC Land
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzMwYUZheFB6QjZ1dHNkU3BSS1RzVmtKbG0tNjE4eE9xWE84NW5vSWFEaHVhclZQaGhIc3oyR3JDaHlFMzlWRnlaZ1VtQWF4SWpaeW05alVELXBiVGZkZVFiN1dyaTIxVWV6X2RTNUdsNnQwaXhYdVhqQk5tQjJhNm1mT1BydEE5cEE?oc=5
+- **Source:** PPC Land
+- **Published:** 2026-12-24T21:41:50+00:00
+
+## HP Inc. stock outperforms competitors on strong trading day - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFJCSWxBdXpzWFZkT2N4RVZpczVJamZNT0lJN2pKWW9HX2h5cUZYSkI0VDdHZEpnZ1c3emstakJSM3N4WElkeVA5dGxpVEVhdnZhYXUyRGQ5cXNtTURhVVZ4TVp2cmk1dmFfV0s2N290ZFNPa2pZQVpKYkNUb2l0cTgwZHNLRXFLTk1MNjgwdl9YYm9oNDd2VEtHOWdkWlRrMDhONlZRV001OFAxZ3EwZ21JdHJvZ04tR0E?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-24T21:30:00+00:00
+
+## MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks? - Finviz
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd1B2MzVyRW1RN09qVHFkTS1HY2hSTjZ6WE4yNzN4RjJoUXBnc09Nd1VSajVuT2Rwa2pGb2VFNkRKQlhia1ljNldlTlRqZ0FZdTJYUEdzclVwWEhlc3JtbC12cXc4T0FzZTA4VnhZd0N3bXJzRlZZSUozNkc4SDJGdXZOVl9zOTNhSTZCZXFFOTVvclVIYzdZdW1xbzBtU19YWENkN2tfNmltMjA?oc=5
+- **Source:** Finviz
+- **Published:** 2026-12-24T20:39:15+00:00
+
+## Apple Reportedly Plans Camera-Equipped AirPods For 2027 - RTTNews
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQeG9KVjFRRmlBWkh1THZ6TkRFbm1HcGhpa243TGRWaURyQjV0dURrbEVUaURtclI0aUZ0WUU2YThTamJZM3liblI4eTlWd1lXbjRETE1ESlBIM2Q4N3pzYmM0dEx4cEtZa2NQMGl6TVRjMGxjbEJYajAxWDgzUzNBTEJpcGlpcm5aQ1ExdHVBUEF4cjdsdlo4?oc=5
+- **Source:** RTTNews
+- **Published:** 2026-12-24T20:36:00+00:00
+
+## Apple (NASDAQ:AAPL) Rules The Blue-Chip Giants With A Lead Nobody Else Can Match - Kalkine Media
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVhaY1Y2U0JSWG9jMXlOSTVhRkRhby0yeUxJalc2TVk4VGlrRU5xR1lxXzdWSzF6UEVyZHZQLXMtbmRQLVl3c0lmYWFjbUExdkRkM2dOeXR0YVpOM3FyamMxNlJDVE93YTBVRVpIa3FPaFdNUzNpOUhPcmVBLWNyQVE2NFJ5UTZDZDJIZlFPMDJZeFlOczFKbmJiOWU3N0FXbThwZ0daV0gxUDNQR3BfajBDVnZmMVluS3plZGJR?oc=5
+- **Source:** Kalkine Media
+- **Published:** 2026-12-24T19:42:00+00:00
+
+## Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History - Yahoo! Finance Canada
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE52VmlnWW8wU2RIQTdZRHNkNlhzSXhpMHUwd29BNmZIV0x2R0pUYkN3SjhldXZIeW5xQTh6UkxienZKWHpwMExhaXZwYXZHM3dBUmc?oc=5
+- **Source:** Yahoo! Finance Canada
+- **Published:** 2026-12-24T19:15:05+00:00
+
+## Amazon.com, Inc. (AMZN) stock price, news, quote and history - Yahoo Finance UK
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FUDFQenF3VGxzbElPQUNQOWFWdmw4VkhoVlY1b1gyRVRaa2Noem9BbzJWbkt2Yi1xS0pLdWVHYTdOakpJUG5ueERzRjFQc0ZFUGc?oc=5
+- **Source:** Yahoo Finance UK
+- **Published:** 2026-12-24T18:54:05+00:00
+
+## Apple Shares Edge Higher on Wall Street Amid Bullish Long-Term Outlook - 재경일보
+
+- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xT3BXTWRZWFp1bUZPcURZbDNUYWlxYkZXMHZHdFEwSzBIa0d1Sk5nN1RRc09qV3RqOExEbjRHWnBtcGxhYTc0NVJhUmc3Q0ZGZC1QbWJBWlRsVDg3NFpkWVFn?oc=5
+- **Source:** 재경일보
+- **Published:** 2026-12-24T18:34:00+00:00
 
 ## Apple (NASDAQ: AAPL) Carries A Hidden $75-Per-Share AI Premium That Markets Have Yet To Price In, Analyst Says - Foreign Policy Journal
 
@@ -249,57 +303,3 @@ _Last updated: 2026-12-24T18:23:14.901046+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWM3dXBPOHdPM0Z6Z3hlUFFQbzFIbGpmZUlwWV85UjRWNVlBZ1FRaUJZNW5MOS01aHNBc0FoR2VfUVJOYmRwaUFNa09wOWV4UVBMa1Q3WGtkVGdoS3pKUGFvX09zWTkycXktbWxmbVJjckpNUjlkd3podVFyQlBXell3?oc=5
 - **Source:** Seeking Alpha
 - **Published:** 2026-12-23T11:02:06+00:00
-
-## Apple: The Memory Crisis Is Handing It The Smartphone Market (NASDAQ:AAPL) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGFDdFo3czRUYTFyMDJ1YnpvWXZXdU44cUFINDFMNW96MmxPcXVpNnNiTnlyYnNSa2pzcFRfUGpXcTNmVWNfMVo0Y2xKUzZMSlV6MG92aXpzZFZ2RFZtQ1BYdWkybW5HMTY0aE5zSmtUblNCVXlNZjZiQmtkYXhHYUx2c3Nod0pORHk2d2hmdWN4TDZ6MExDcjJXV2Y0ODc4Y3c?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-23T06:25:00+00:00
-
-## Apple patches iOS flaw that may have been exploited in targeted attacks - Business Standard
-
-- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQU1uQi1iM3ZjZzM4R0FLSU8tbWJ1WlVzREhVSzRXNjlaMTNud0hsTjdNVC0xLUdhV1RHNFRlazBMbTFHMVFDTF9jV2R3bDNCcU9xRXdyajBaYWdUeV9SNTktUGNHVk1GeHRiZEE5MF9DbXJPZ1BCc1lzaENUdHItZnBWR3NHcXV3ZUtVWFZyQTE1TDBadHktR2ZkbG85eXJNSkJFbGNmalR0V1pJT1h2azZwRmVodnN5aEdLSy1ISVFjdHhiVHNzV0RRMlJQYXlmcHfSAdcBQVVfeXFMTkllYmtrcjNWaWFhYkVmMVE3T0FUSEFyd0Y1R1NfUG5Ob2JTc1ZKQlVibDc0N3N1MzhSQ1J2Vko5Q3otSFp3ZU9LX2prdEs2SFdVXzJuZ0lFNTZIZmt3SDNpV19jeEQ2cldoNmRRUmJNYlJBZVI1NlY5Y3lsd3BVY1duNXVpRnMxOEpydUZCVVZpMWFoREcyaDBOV3U4aExoSlVPNE9pU1UtVEtpSEN2T05KclFHQ3VqcGlLMFotR05zbkZHbndmM0ltOWZ5STVVRXdSUTVDbm8?oc=5
-- **Source:** Business Standard
-- **Published:** 2026-12-23T05:02:00+00:00
-
-## Apple was forced to publicly shame itself on the South Korean App Store homepage. - Vietnam.vn
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjZWRlpTZ0NMNHZVR1kzcHZER3ZRTVhzNDFWMTA1cGRPb2JUbko1RTZRM2VvSDVoNkN6cklPd2NlUWZlX0VJWDd3ay1jOFNLZmJ2ME9MQmpXSzgzNGpmR0dZY2hkS2dxLWZFRVRGUzhzUDM5Zk1lTU44TjM2NzQ5LVlwdW1UV2Qwbm5uaEJrWWZnRm8?oc=5
-- **Source:** Vietnam.vn
-- **Published:** 2026-12-23T02:55:26+00:00
-
-## ‘Extremely Sophisticated Attack’: Apple Issues Warning as iPhone Users Targeted - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQRkEtZmxrVVVySkZYZk1VUUJQeEhRRjJFLW80bUFIeFlPSll0cFFpd3dtT1hrSTFHYW5uY29KNVh5RUN3QlEyTm5CaHdBc1Q4UDJ1LVFaeDBfaEkyTV93bVp1SkNxVmpNX3piQWpFaHlpVlY0OWpsLTZ0NlQzSDEzVk5RMDhKLW9sYXc?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-23T02:13:21+00:00
-
-## ‘Extremely Sophisticated Attack’: Apple Issues Warning as iPhone Users Targeted - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ0hOSVBVR2JtMFliQTc0cm9ZNkpBTF9tdnRERS1JQ2JEVEFPTHpJQTh0aDA1a0FValUzeGJNMVpJQTduSlVFZWU4LWoxajNyZG9wd2ltTmdNVUFpQ3dXSE9kTC14bVhRZTRjaFlhbVhNUDB6OVJRbnpCd2YyMzFxSHNfZ21LVWh5ajF4enJnYmN0bEhkdkdmZVU5UzNpUFRsTjlLMDBqNFNNTkFFaUY3cTA3N2RQY05ZT1Q0d0stU0NEVW94WFdFa3VEMVlvREEy?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-23T02:13:00+00:00
-
-## Form 144 Apple Inc. For: 22 December - Investing.com South Africa
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOejNyajZtcE1vT19idWRGVHZNZ1lzeDVPdk1hYjlqYnFwaTFDMHpKZW9fb2MwbklCUkdTRFJ1cWtJTGx3VldHY21ZU1BZZTdVMlI5cGRkVHpleUhhYnVjVVh1V19pTEhVcE02am9yb2cyOVEwbkFkajRWMDhpWTZsVGtIUHZxRnVoYldvMW43U0pCMU81cTUtdElJSQ?oc=5
-- **Source:** Investing.com South Africa
-- **Published:** 2026-12-23T01:34:17+00:00
-
-## Retiring Congressman Sells Nike Stock for Big Loss, Bets on Nvidia, AMD for Future Gains - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR1JTcDB4djFhV01WRWxDcDVla011M291blhXaFNSUjFSX3E1bVhCSE01ZnJJU05lSlpCSkF1WGdrNE5MdGZtWlpWaWRTMjNvOHpFTG9DOUp3a0VDLVNxM09sRHYwN2lmQ2Z4ZUhsLVdPZWdKWEFqbFlRZHRWREoxSU56WUZjcXVyNC1saU9odFBjdFBFT3VaM0JPUkpyT042T2FQRmRGMDctVnhFa0NwV2lPUWdROG5CdmxJdlJJUHQ3UHFmS0EzanlQa3lvMklsNnlFTWVnTQ?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-22T22:31:20+00:00
-
-## Apple Officer Newstead Proposes Sale of 22,564 Shares | AAPL SEC Filing - Form 144 - StockTitan
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQQlZjb2JxNGhGRi1sZ1pybUNvdmpRREN1UWV6bDh6RTZubmpMdFc0WnYtZHdEVjVhUWx0bkh5cWJJbWE1dk5oS19jZHY1dDQyVGc0eFMtME1iQlY3MG1wZndmQlc5WjVSODJSNGpraVJIeVMyTlpxSDRadHlxampaR2pSQkJiUlR0MXZwbDdTVQ?oc=5
-- **Source:** StockTitan
-- **Published:** 2026-12-22T21:22:39+00:00
-
-## Apple posts South Korea notice of App Store violations, as ordered - MLQ.ai
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxNeXAtNFA2b1BTdEdYQ2Ffdm16Z3ZFUEtTQk9SWGJ1dlhPWkR0akRibkliaWVsNi1sRWtzYU5XUEs0RHN5bGFGV3Q1OE51Q0JNZWg3YjlKSUlkc0RTTVpraXRHV0F2VG1IZlJMcS05c0owMGJtS2RNQTNhSzBSOUN6c0UwSmtTTzNvdkRfcDZKeF9wUUxCTW11U0ljVUxOZw?oc=5
-- **Source:** MLQ.ai
-- **Published:** 2026-12-22T20:37:57+00:00
