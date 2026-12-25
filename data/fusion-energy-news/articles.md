@@ -1,8 +1,50 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-25T11:21:35.452149+00:00 · 50 articles_
+_Last updated: 2026-12-25T18:24:53.322524+00:00 · 50 articles_
 
 ---
+
+## Colorado Lawmakers Challenge $340 Million South Platte River Funding Cut - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNMW55a1RWT3ZpY2Eta3lsWjVpUTJFSmh6b1gyUFBlTDh2TjVGbm10MUVyal9QdGUzSnRxRjB5N2NSNklhdElkT2w3VGVvbjNwNzdsVmVrTjFJTHMtcUpESmJMTUlfQm9xS2FVT1lLQ0RPN3pFSGhKMy1pM2xidmxUX3VqWlZuM01MdTJuQ1pYNExtbDVSR09QTVFmOGlDeVV4VGQ5OExPMVZVcWZOblVCbEZ2SQ?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-25T17:00:00+00:00
+
+## Johnstown Mourns Councilmember and Firefighter Jesse Molinar Jr. - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmJ5eXp2VXl4R21qdTlzcWg0Nk1pZzJBVjF6amNXdkdGdVdndTdMaDBILTdzOGxTTmJiLVdPOVRIMnBmZHYxb3ZsR0UyWG5zTXJya2N1R1E1NHJrOERucUl1MWV4aDBTSEM2ZWtRYXRXQWRiUzBKTHpCbm1wN0ZjVlN3blhIejIyUmYtQWxZZzB6eHBBVXNic21PTWRlQ1hVTTV0WVdKV0k?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-25T16:05:53+00:00
+
+## An Indy 500 polesitter and a DTM champion lead Formula E’s five rookies into the GEN4 era - Grande Prêmio
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxPMlluQTg1ZXI1TnlrUWMteGE2SDdoOW8xYTYtYm0zdjZmY2h6THNaYWlmUy1JX3oya244aXF2TlhZVUU5TzJDVl81dkRDNGNJcTBocGFTQ2Rqbk80eEVtSGdidVFoWjI3d3VUZThIMzBvbTg2a0I0XzA2OVM0ZVdhekd5YnQ5ek9NUl81bEdYbXJRa1ZNMm84X3NCZ2t2QnMzS1NFSXVFVzZpTGJuQkNHY1ppUDBuelg1Qm10c1VFb3NCMXBRSlE?oc=5
+- **Source:** Grande Prêmio
+- **Published:** 2026-12-25T14:30:29+00:00
+
+## A mind-blowing record in space. A cancer vaccine. A new cat. https://nytimes.visitlink.me/6vVIXR - Facebook
+
+- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxQcnE1YXN5MDU3bnlYZENoOGNkWGNpUWNkekRKLVNPZFJYWEN4RlN3T3oxVWRUa3lGamxCYjJjcXFhckFZTVJtNGVpOGtlYTZ1SF9xQXVlOHlVS080WXcxYzQ4ek5LS3h1bXlvOWU1Wll3YTZDLTdUTUZYUURwVTVzSkNkQ0x3X19pelVKUDVXMUpvQUpuNzVrdDQ2TGRCUzRoUkFsYzVTTW9OWHdldmdqS3R2eFU?oc=5
+- **Source:** Facebook
+- **Published:** 2026-12-25T14:07:42+00:00
+
+## General Fusion (NASDAQ: GFUZ) Hits 12-Million-Degree Temperature Milestone As Fusion Stocks Arrive On Public Markets - Foreign Policy Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVzVJLWpCSHRJYlNnR1QwR1RpQmNxOFhMWHZ5V1NZbzgyWC1UTWxURERmRzV5bE9aUnFWNl8xaWNsMHZCMDBudkN3SGMyTkZCSEdHSkZPQUF2MEVYQTlRNzQ5UTBMNW4wMmpSaEVZNjdDTlc2a091X1d1Y2xwSGlLMnZjREhQTmlDWDN2X25LREhrTmVnaVpMQldYRVRBaDJZMG1NYUJjb1JPRGVZTjVoczJfdmNmT0JKdEIxUmNPVGpsZWpPdmhNUGJsUUM3QWhMNXNtaExfMWpVeVJZa056cXRqa09pUFVpRkJ1eTVpVUFtdnl1?oc=5
+- **Source:** Foreign Policy Journal
+- **Published:** 2026-12-25T13:58:10+00:00
+
+## AGL Energy - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaNGxwTXFISW9Ub2pFUU9uV0pBV1dzUGY5d2FyU2lfeHpOZTFyaVgwSm5KSlY5U1RtZENCeHRpRTBRbEhUVVlkaGlMS0VfUFZzYUw4?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-25T13:00:25+00:00
+
+## ‘Strapped for cash’ Trump’s Truth Social may not survive his presidency, experts say - The Independent
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPdG5KNGRZcERJanFqNmFJVWgyMWwwV09CLUJ2Q2hGX2tfZUpaLTdoUnpWYmxFczIxdVNvVVRsZGMteFV6WVQtMFhTT3RSaFhHNHVWUGtVdFlaVXVsYlN5MVpsOW9JRjd2SnVoWU1yUmVKX1RLQ0Y1d2E3dnBfMG94OTJ2Vjdja3BwbjhxcWRYeFJBOXdXeW1qaTRybnQ1SUJjd0ttdXFUUnZnMFRERnRIUA?oc=5
+- **Source:** The Independent
+- **Published:** 2026-12-25T12:54:00+00:00
 
 ## 10 Indian startups that built what once seemed impossible in 2026 - Indian Startup News
 
@@ -263,45 +305,3 @@ Full details in the comments. - Facebook
 - **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQMlRBZi1NcnNjV0NXNzRtcHFWdUdkQUR2Mi1QeDRQd1NzNFVXcFJ0a0VmZUhZZzNTeDU1RnByMi1OUkFUODA2RmJhVzlkX3VvLW5uM2FYTXBRb01XeTVqTmJ5bVkwRHpWVW40OFg1V2pzT0c1ZjZhZm1LeW5VWFF0OFlFSXgwN21mTjdrb3NpRUk?oc=5
 - **Source:** GuruFocus
 - **Published:** 2026-12-23T16:05:02+00:00
-
-## General Fusion Group gains 14%, on track for a three-day soaring streak (GFUZ) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjA4RUlDemVqVjNXTDJXV3VzMWZ3LWZvbWdMNkx1cFdicFVUWmFuaWlFeU91dkxlVEZTYXVFWkE0OHRsclM5cnZmYkJJWTVtX25FRlpwTDEzeFFiUzN4dW40NkNtelFfY2dKSFpjSWM1MjhyaG1sZFdlcnR5N2tvdGVwcjdidEhkRFpZZ1BJWGJDMnRiZGxhY2lMaS0zeVV0dVhVX0ZQTmVGTVk?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-23T15:40:48+00:00
-
-## Here's How Much $1,000 Invested In Alphabet 10 Years Ago Would Be Worth Today - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRExaSFc5NkxTZzVSOHBJaVNwaW9FNXFTeV8ya2dpRlN3WGQ5clN4Mmd4UzBwYkFXc2cwaGRLY2dxNkJVZU9WS05Eb1NNRVR5cDQzRU81V3BaUlFXVkE5MlhlQmZNQkVYX0VmOWFtQ1pXU3F2Uk1VMDBCOFB0b2pId0hpVHBtbkZaNjhDN1RiRUpxc3cwMDM0bGNwWENqR2c4VW9LbHkwam9KNGZqYVQ3RmpjYnRNX3RObDIw?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-23T15:40:15+00:00
-
-## Man Sentenced to 16 Years in Fatal Loveland Fentanyl Case - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNOXJGNmExRW9Ibnh2YlJwdENVbWlBZGp1al9tY1poZ21vY0pFSEIzcHBXWS1ZbXQwQWY3TmttY0pZbWt0aGxBVE91MllDUjNQdW5RT1l3Vno1RlZBTzF0bGlodkVEdjdOdWlMWFRkeUZ1RzZOaktGT0h0dEdLelFWS1Nta2s2dkRHQ2I3aHgzX3VkNXVENUZvdjZJS2dhSjRz?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-23T14:00:00+00:00
-
-## 2026: Rocky Top Year in Review - University of Tennessee, Knoxville
-
-- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTFBCQ1FPMkRpSlEyNWVmSjl0YmFGaFpReXpQRFBWQTBrTjIyMzBtaVpOU3FFajhrS3BsOXBldzZtaGgtV1N4Vk1qd3N6RmVxWXQwaVRINS1iaWE5RXNLYUhSN1lWd3JMWWNYSkNVR25wSDNQNExS?oc=5
-- **Source:** University of Tennessee, Knoxville
-- **Published:** 2026-12-23T13:36:00+00:00
-
-## Swiss researchers develop theory to explain L–H transition in tokamaks - American Nuclear Society -- ANS
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmsydzhaZnE1VFRLdVFjRmNBQV9rYUplSWNpTjdZMnpXYmptRXp0VTdIRmFfYUk2M3AwY0lpRWJWTWIwTlRUcXJvVVlKOEhRQjUtY1Z0Z05CQlJzUmtobTNxcWpOTHZad0VGZ0pLd3IzbFRxZ2NtbzdYWnEyU2UwY29IQTZsNGtnamlDZFc3cFJRenJrVnJuemU2UVlxelA1elhnbnczOE5aeHFM?oc=5
-- **Source:** American Nuclear Society -- ANS
-- **Published:** 2026-12-23T13:18:04+00:00
-
-## Vortex-4-Fusion concludes four years of ambitious European research into laser-driven nuclear fusion - EIN Presswire
-
-- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMG4wXzlwRHJNRGwxZFYzS3NYZzFpVURROXBJNU9mamdKWE5zS3B3X3BNc18zclpZaDhjeGprVTNzMTNsakxPYWJSSWl6ZTh0d3lsbnl5VU9keUN3Sk5xSjl4UW1BYlRHX1lWNWIwcVp1ZEFuNy1UOVdLWWowUkI0MnVidHdVbUxlRzRuRzZOTzhtaFlVcUVINExsZ2htUUJBYXplTUdGd0tQay1qWVJXMVFoTVZhQkU5NHY4UEF5N21wVFpKaUd3S1N0OGdncnpVcXVudVVic3ZpX09ENE9PWA?oc=5
-- **Source:** EIN Presswire
-- **Published:** 2026-12-23T13:02:00+00:00
-
-## Argonne in 2026: Turning powerful ideas into national impact - Argonne National Laboratory (.gov)
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXhUT0FVcnVGZFFkcFdSN3RibGYxV1RDTnFnbV9yVnpJNWlCekhCUVJZZ3c3alVtbkpkWXZnSk5RdlkwTnQ1bF9obmoxY2IwZlpfRnpweHhfXzVRcFE0X1E3dEtrNmxsdGFETnJEUnNJV19pSTB0MXpacGdfeXRjQVpxWnd3WC1Yc0FZZUZsbVA?oc=5
-- **Source:** Argonne National Laboratory (.gov)
-- **Published:** 2026-12-23T12:00:00+00:00

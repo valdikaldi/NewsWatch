@@ -1,8 +1,110 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-25T11:21:35.002569+00:00 · 50 articles_
+_Last updated: 2026-12-25T18:24:51.826023+00:00 · 50 articles_
 
 ---
+
+## Dog owners book Christmas stays a year in advance - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEtWbnZpcGNYTU5kSTdnSkxtbVg3a2pvLVZQdzZwLXBRQmw4TFRPY1V3dHBJSU5rNmVWWS1PaU9MMmpQZU9kVG5IX09ad3lMNzVIM3E0ZEVXcEhIQ0M4WlRpcDdPUm5MZlpCbGdCS2VtRi1BWnpDdXNta0Y3b2FDeWpOcDNmNFFfb1ZuQWx5cEdpaUlBdzdoanAwVHJwTEtnRnpuQWhHSkViUWM0QTZ5QlNrRjZGQQ?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-25T18:20:00+00:00
+
+## Reykjavík Community Café Serves Record Christmas Eve Crowd - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNdUhBaU1QeHZtdG0zWWtiV1o5Zl9Iam15am05RzBaSjZueUlFT3ppY2pYR09fSExyd0cydGU2ZjU4Vmc3aHhZeFFJeWlKQjFZRmlTTkhYZ2htWmc1UkhJVk1EcFlNVUF4VFBCcmJyVEN3M0s0TEdNSmxTTThCa01VdDJoTF9KUDBRTFQxZE9oaw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-25T18:00:00+00:00
+
+## Takk Fyrir to Those Who Miss Christmas So Others Can Have One - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNSTZEeC1OZktoYjBDRjdCYUF4M3ZKSTRlVUNPeTJXRlNpV214c24xM21tTU1oNGpVcHQwUVFmYnNzRnIyb3JmOHJ0Z1FOcTlTVkRKbHZqbHFoRlVCb0k0QThzaXM5SFFnTmtHMVo2MmUtNW56Q0o3N3dHODlrb1dub3NTVk5udmE3WGNRLXJxbHI0Tk1ta3pxSU9PWQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-25T17:00:00+00:00
+
+## "Coach and ego manager": Iceland Cricket takes dig at Gautam Gambhir, adds him to Test disappointments XI 2026 - Cricket Winner
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxNc05ScVZiQUliNzNrbXZwZWFoTDdNNXQ2YXBKOWUxZWFnakZxVHR4djloN2U4T2lsZTMyN0VfanBhOVBCZXBsa0VKRzJXcEluNFRGUUphU21raU5ZZ2xuQnQ3SkpQTHUxM2c5WEtvQ08wNXdENWtfMV9hWFR5M29VMGhLLVJqNXVYZVNlS1NyNTVaR01ZQmk2clV6bDNCV0RnOXpsUnBR?oc=5
+- **Source:** Cricket Winner
+- **Published:** 2026-12-25T16:01:58+00:00
+
+## They might be Iceland's only power metal band, but don't expect Power Paladin to play dress up any time soon. "This genre has become a bit of a joke. It is so much more than LARP metal." - Louder
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlJkbHRwdVhIdlA4aTFTMWg5cTJVbXJMeTI1LUxKZmFvVFlMTHdIR2UzdGtOLTZSTWwxRnRXbHBiLVVCb1FrZVBwNEpEMXRmWG85NjZ1bTAtNVNqdFRiUkl4bVo4VUYtcm1qVDhGcGN3RjRPZjljeXM1blJ0LV9ET0o2bVFRWEFteU9CUU45Qk9LZ0hqczlLN2c3bTlqTUhJYlE2M1RvMjY?oc=5
+- **Source:** Louder
+- **Published:** 2026-12-25T16:00:00+00:00
+
+## Minor mag. 1.1 earthquake - 11.3 km SW of Bláfjallaskáli on Friday, Dec 25, 2026, at 01:13 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV21WVnFDdG9PLWtJei10S1pFMjlFMkJIcUs5ZnR5dGN0dm0xdWsyWlJOUndtUnl2MlViY0IzQVR2TFBUeGZ6dUJCMklzdV9TeTd0RzJ5Y0xYR0dwcXUxWUMtYWYxQXNHclM0SkJGOUNidm5EWDRlRkRYZXNDOFowT19yamxKYUxQWVg2aUdTTm5oMjY3X3dRa1BCQnhFM2g5S3UzTFhtTlhRZmJuNDZUN3Rlc3BobloyR2EyRXBaVm8?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-25T15:33:22+00:00
+
+## Coastal Flooding Damages Vík as Clean-Up Awaits Safer Seas - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxPOHlxTjM5Nm9IOVBDb1YyVmV1YjJXUG1mTHdCVXJReWQ4bTVxWmh0RzlHajdoVHN4TlNIYmJlVHFVOUN5eWdxRmFkSlhLU3NKNEZZaHVmbWctWUF4WnRMVVI5aHRmWUFsemdLTzludFg4M0FwbWswc2lIOHZyMXQ2YVNtcVI?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-25T15:00:00+00:00
+
+## Man in his twenties arrested: Special police unit called in - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnFyVUE3a01fc2NUckJZTmdqejBOOUdva2thMHRabFR4eF9CcDJLSGJZa2d2MFN5UmhCTUNkU2tNYlNWd01fQ0lyVTJzc0cxZ1o4MlVVM1NMbDZqdUI4bjVwZzBVRDVIYmtDLVg5YXpEWDRWVkt0dWp6djVYS3Q3eDd3Tm5XSDJkRWNTcFFwLU1EaTY0bW5obExfSXNTOHdvSjNVMW13?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-25T14:02:00+00:00
+
+## Hallgrímskirkja packed as dozens turned away - Mbl.is
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNa3E3aGlHYTllSGNIOExOVHBpV2lld2U2OTFyRXBhZEZkUlJ0R0ZCQ1dRQXZNUGlrNXZSOTJHYlFwV1hJUmlZUTRSbU1ldmEtVlFkSGhpdjFzWFF1OXBtMHA2UThBWGRFZWoxWjRqa3BtLUhUR3BZX2pzQ2xTZnllREktZmdvc3g5eHZKdFp6TlpUZw?oc=5
+- **Source:** Mbl.is
+- **Published:** 2026-12-25T13:50:00+00:00
+
+## Kirjufell Iceland by TornadoTys - ePHOTOzine
+
+- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTE1QbjZRbnF0UHpmV3ozcEJkTVo3MDdZdkhJOXlBbUFBZ2JQQmttUGx4emkxT0gtWWN6ZXhOSFJCVXlCV0xUQnl1bDJrdlV0OFZEQ2hFME1zUFBFcm1kVlRUd0lUSEJxNmMyNk13?oc=5
+- **Source:** ePHOTOzine
+- **Published:** 2026-12-25T13:22:00+00:00
+
+## Bjarnarh?fn Shark Museum - Iceland by TornadoTys - ePHOTOzine
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPZEluNjR6dElPdTBQOWdZZ0szU21VRGFwOWFtcEVFYzZ6V3BPdVhDblJzZnZrelB6bGlXZ0kydnp6Ql9WVlpldDY2c0o5a2VBbzJLZWlLYjJnaFc3ZkQ2a0pQcUZJRkE5Mld1eVh5ZTdBSFB4ajEzWDlFMnByWTVwZXdB?oc=5
+- **Source:** ePHOTOzine
+- **Published:** 2026-12-25T13:21:59+00:00
+
+## Minor mag. 0.3 earthquake - Iceland: 10.2 km SW of Bláfjallaskáli on Friday, Dec 25, 2026, at 01:13 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxORXZ3WkhkZEVpaEdYMjU0TUV4S2RzN095R3pzaHdyQ2NQMTY3aHVidnhyMW9aTjNuMXRfSnhTUFBLMndMS1otZEJzdFpmLXRBQzVQNl9NQUpteWFBcjBlaU9HdGNiR2FVRy1wdlRhYXlxVC1VS280Uy1ZNktJZVlmTGpIT3FtYlk5YWpMTWM5V1YtNS1LaHRRWlFfUC1SZS1FUUh2NkFjN3phbGc4dWk0XzRrUlpTald6cVV5NGo0RTlwTjc3UUE?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-25T13:17:00+00:00
+
+## Cloquet boxer brings championship belt home from Iceland - Cloquet Pine Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPaDlHQ0tMMGRYb1lYSTdSdDN3VzV4N09WUUFGYTZzLWRzdzVtZEdUaE9pTjJSbnozWjdEekk0d1M5ZVRMOVdtZmJBRFpjdnd4QjY2S01GSy03V0NENlZHZEZBZWZKZGxDTHRaRi15UXRSUU1PNUMtVEVGOUx3RWJsZFA4d2FmQmpCUW51QUo2NC1qRjNjY1piWjhWSQ?oc=5
+- **Source:** Cloquet Pine Journal
+- **Published:** 2026-12-25T13:08:34+00:00
+
+## Iceland Cyber Threat Alert Continues Over Christmas - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVRhR3Y2NmlMVzRrVW1BN2VGVk9naXNKcEZnV19LYWZMWEhaakpXdE5wWFRQRmx2ZkxOLUJ1SExtRFAtZEJobDBfRWFCZUlCTUJNQ1JEQ3kwSzhNUVpMTXFSX0ZWMWZ2YUJ2dFYyN3lmZjhENTlWLThkVXFTd0FJOUNpQ3hwTVZONWdUUXFadWh1UUlyQmpxV3pPVQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-25T13:00:43+00:00
+
+## Westman Islands Ferry Rerouted as Council Pushes for Reliable Winter Service - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOUG1QdURqMFZzb3g4NHo4MFdZOHlJd2NuRzJaWkdBa01oV0J3Nm13T0o5aEdBYnhzeXEtRktaY1QtNV9PVFBaTldwcFBFcm1HYTFhcjlZanZ1aWVBeFJSWng4UGk4OER2dVFlMDBNNzNHUldFbjRvTWZKU0NHVEJtN0lHN3JwSGVpSlB1U0tvZHZpMG1SWHY0Mlp6enRlUQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-25T12:00:00+00:00
+
+## Iceland Polar Bears: Petition Tops 18,000 as Shooting Accounts Conflict - Around Prague
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPOURSOXJSZ0M4dlc2dmVGdHZySmVpeHFzMHRYdXFZZmhnZFZFNkg2RGZETFd4QkZrcWR1dHpKakRmZlJrc3kzYlBFMkh5SGlxblJOMG02dDdfMGtQWWxfM2dyWjhvbHlJZzRreHI3eUFwd0ZIZmw1c1Y2N2RzVDh6bXcwUHlZcFJjVDJERlZVY0lGcGd5X0RHd0UwMWxZWmtlTW01d3d0WnlhVXRX?oc=5
+- **Source:** Around Prague
+- **Published:** 2026-12-25T11:54:33+00:00
+
+## What Is Iceland’s Christmas Book Flood? All About This Cosy Book-Gifting Tradition - Curly Tales
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHFvZFZ5Mk5xY1h3dFp3VTlWZ09ycGtlaW5MZzkzVkxWcVVSYjdNTWZZdkxhQzhlWWNzeFJvV1p1bjdNSTg0MmxPOXJKOUdUc1IzVTBycWswTWlvbElDU2ZmUEQ4VHlwRXJSMmw0dFdKancxQTdvcUh4MGpnTDdqNVZ3YVFudndDRzNaVlRKRVF2SjJKbFcwQjhFZ1VKUzBVMVZNVXE4ZF9NZldJVU1NV0w3aWN0S1XSAbwBQVVfeXFMTUVRVTBzRzBjNGRvbGJpTVgxWXFRSEdFa01lM3hfX24yVUZQdWItVkV5X1VROGJjT3ZRVEpaWGVOSWFzTkw4R2tPNXBRMU1yaUdYRUdabHBDY2p0Mm1Lc25vU01Qakh6TnppcUg2VmpVM0VWNnFUWk1NRjZxVkM4bHNUWXhNVXQxcDgzNG9pLXlUTlJEalFuNHUzWXZTWUV0bFdrbWpKV2J4NzVPWHRiRXpiOGlXbmJzWmJjcVQ?oc=5
+- **Source:** Curly Tales
+- **Published:** 2026-12-25T11:35:47+00:00
 
 ## Spectacular Northern Lights draw tourists during dark Nordic winter - Financial Times
 
@@ -201,105 +303,3 @@ _Last updated: 2026-12-25T11:21:35.002569+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMivAJBVV95cUxQdTNKZG0xdnNkYTBfa2hhSGFCV2Vob2gtZHdrSlZGS1MwRGJvcU94SzlzbnI4X3g0cW43R2xxLXBRT0doV3JnVmdwRVE1ZG9aMnJTMGxCcjdkT1otbEoxX2U3eUIyQ2JLRXk0V09HeU9LbFpFanpiVTdfOTdYemxuZU94VGFKRFVEMmFxektadFA5bmNOX1IyQjU0bGhYV1pZLW9SZ29aZGkxbkF5QjVuMkZmaWJFdVAtdHhRckRTWV9EdWlFYXY3SkR6R3hXZ040TXp0TDRjengyQzY3TXBXM3c4SktaR0wwTU5zdGozYy05WlNMc1hmU2NLWjZYU2JYZ1lwNjdiSDVMWGh0clp1SjktOUgtZFdDVjVfQkJsaEdTc1liLXBjMTk1bDR1eXVSR1hLcGUwNEw0N3NB?oc=5
 - **Source:** AUTOMATON
 - **Published:** 2026-12-24T14:00:00+00:00
-
-## Record number of Icelanders reach the age of 100 - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxORjJQMXg2ckNCazdfalhyQ0FYM043R3l2V2ZObm5MUnpWTm5CVXBmNUJ2QkFObWtkVkowZ0JZZmw5MFBZWkM2WkFCczg4TUVkeThKQ1VJYzVidWZjeXV4YWYtTThwb1BzOFNXbFlPb0M5M0Qza3A4aXM1VXNCdElQdFl1QllxZ2JHSkkzWGUwZHg5YlNfSVVTY09xWVpHbVg4MWJVc3BJNlFBWXl5aU9ybzhZMkw?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-24T13:57:00+00:00
-
-## Iceland Travel Guide: Northern Lights, Glaciers and Geysers - AirGuide Business
-
-- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTE5jRVBieXRsX0NOSWgzZFAzR2ExQlA2UFY3RHpsT2xrYVRRWkNFMmZqRDVWMWZFYTNFcy1keFVOcWhNc1dCZ2lhZTVwR1JWUmdpMmtGQVNqTldMZmF1WFBPaWgyS083Ml92UGE3VXo4Q3Bvd0VmdU1F?oc=5
-- **Source:** AirGuide Business
-- **Published:** 2026-12-24T13:48:38+00:00
-
-## Polar bears in Iceland: why bears arriving from Greenland are shot - Around Prague
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGUwekx5bV9ZSGxIY0ZRamVTOXl6akRTN3lZaEUxZmx6bTZ5YzFQbDdYbVlwWXdjclVVOTFHT2hNUHZBRHBycEVPcVQtMk9KUFVkN1hQaWprTmVTbzhWaHpDT3FCQndweUNBbmNyanVMa1BqcUIwWUNMQ3A3YzkxNzZnQjZyaktBcDhINl9xU0hsa1NqQzVmVlI1OVhCYTNzRjRCZEZOaG1XQnlq?oc=5
-- **Source:** Around Prague
-- **Published:** 2026-12-24T13:25:37+00:00
-
-## New investment fund to improve greenhouse energy efficiency in Iceland - IceNews - Daily News
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmpQcExZOHpmSzlSU3A5WmxOd0Vpb1plMFBtU09DSzFqbkZFNXVIM2VfVUpNVGpUREJSWDBMSlJ6TG85N1VxNHRZcTU0WkV3eVptUFozS2c1X3g1T0RySTc0eDVtZFhLcGpPSFRsWElhdWdHbzF2cXA3X29WVGs3RXlYSExMSmo0RTNXMDBWZUFuSWlVWTk4b25hYjJDOXlTTUJj?oc=5
-- **Source:** IceNews - Daily News
-- **Published:** 2026-12-24T13:17:48+00:00
-
-## Iceland Raises Personal Tax Credit and Income Tax Thresholds by 5.2% - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNVnhzV2dPcnNNSWsyM216R1NMb0JVWFYwdExKd2ItczhRaFJobXBSd1EyM2h4NnVLTGU5SXFwVklUUWQ1MnV6Q1FKUHI4akVzclVSckRQTGJMd3hqQ2h6MHJxdVZzMWdpMzE5TVJTMmhkZnVKX2JqTVVjRUttMXVSNHNrYTQ4UE5XaXhNdw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-24T13:00:44+00:00
-
-## Police release CCTV image following shop thefts in Warrington - Cheshire Constabulary
-
-- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFluQWNuWnJ6aDhMMGI4cHA0aG5rZW1kOFhvOHF5MlRYaXI0c3FSUXV4STJnQ01sN1BfLURUZThDVS1CSXdLdVgyd2xueDU3Ni1zTjV6dHJYYTczX28wX04wbGxYSWt2cFlseTFmT2IzWlpKZWxkeV9ybXdVZGg1RDRjZ3BvRkhMcTcwdFRwVWpOYnpVbEFVTjd4YXgxc0RWSDNwR29OSEdFM1dvdkFicV9yNE41SXJoZUJ6S3c4cDRyQ19vZWtpaw?oc=5
-- **Source:** Cheshire Constabulary
-- **Published:** 2026-12-24T12:47:00+00:00
-
-## Thermal imaging found the female bear; 15 minutes later, she was dead. Authorities disagree over where the shots came from - www.aktu.news
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWkwwMGZhR190Q3FaV3VXU0xBZlRicG9GaUVtQllJRE5EMV84QVk3M2M2anpieGZnMzFwX08ySzNlT0l4SThJMGtXM0M3RXBWYzJGTWQxZThjektKaWZZM1BrdFdHZnJqa254R2ViZF9GMDUtWmhBWFpVNWhzUHdZUWh0VlNNMllvblJJeTdad1hPcE5XSTJYNDZXSGo4b2ZMRkhJVGpZamZnazBySVJfMjQ1YVRpYmQtRWppTnZjRUpDUQ?oc=5
-- **Source:** www.aktu.news
-- **Published:** 2026-12-24T12:17:00+00:00
-
-## Football Simulated Reality League - SRL International Friendlies - Football.com
-
-- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcTZXcGRrb2FXZHFZMHZlQzJ4bURNRTZMdWhwbTRpSjFJSnFOcjZoTTVyNTVOUHBWcVA4M2liMmdyVFZLM29KbFNOR3YzVlhaMmJ6QS0zUmxpbXVmRXQ0a1pZWS1pdkp2Zm5MXzAwc1IyQ3JBaURFYjE3V0VOTzh1d21KdzdoWDNXaHNkWml2THNiVnJwTXRvSk5tN3FHMGJrTGt2anZ0VUluS1oydjVWT2VUcnBWekQzNVllejMtUGJCQnF3VVVDWFV1U0pmUUd0LUJNOQ?oc=5
-- **Source:** Football.com
-- **Published:** 2026-12-24T11:46:12+00:00
-
-## Christmas opening times 2026 - supermarket hours for Aldi, Tesco, Asda, Morrisons, Lidl and more - The Mirror
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmQyNWJEejNOLUFkZ2p2NU9Od0RjUldmb3VQWVotbXd6bkQya1RmU24wM2g5U09pcFVMYklpeTlhR24tNmxldE43b3NRbXhrcVpQSGQ4R3I5LVI1RFZzMHFpSWczT3RjSFh0eV9HLXR0TkdGaUh5VGpVTDZIal9IMjU5RV8wR0NLdVp3Z9IBkgFBVV95cUxORUh5QjFITzJLY2NCNlVpOXRfeS0zV255TXZ4c3lxZHFtTks3LUlaMVdkWnZXV1prVFdXMnYxaTZsY0VWMU94YnNKUVFWbWlWV240Y3hnZEc1OGg2SkVyQ3QxdDVGZUE4V2xvQTNMYjJ5UnBZUkRURUpsd1FsZWUxNGttQnFkRkRPX0hfcWJWalU0Zw?oc=5
-- **Source:** The Mirror
-- **Published:** 2026-12-24T11:31:00+00:00
-
-## The Man Keeping Iceland’s Laufabrauð Christmas Tradition Alive - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTFA4eFVhZmZpR0FKZ01mcERWeFdJZUIzbU02b1VyTENWQnlZOW1haURJRFZJa01JeHM5QmRfSW9jVXNTZEllQzdGTFVjWjJpNUlNUWUxX3RnUFdTT1FpVVJNZTlFXzVXSktPQ3pOUlM5MEQ?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-24T11:00:00+00:00
-
-## Najbardziej świąteczny dom w Reykjavíku - RÚV.is
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQODVPdnNNREZQQzJOZmdrcmljQlc2c0hfODRqTXBWekpoX1RWc0lLUTZfdHZSNlNSaHIzOVcwaFc4VE9LaUJhd3lZZGNOSWpIMXBUUDl0Tmg1MjIyNVFhQ1V6aG9VMTQyOVAxNE0tN1kxNXVRMXBnNW9QTVNPb042SGNWQi1MdG5ZZnJj?oc=5
-- **Source:** RÚV.is
-- **Published:** 2026-12-24T10:52:23+00:00
-
-## Icelandic Power, Bidenomics, and the Iran War - The American Prospect
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQMkxBcW1QeTR1VVlrSmFZZmlrWTdLc1lFQmdvcjZXckNILXJfWUdFNVR3ZGprVVJiM2h6R3F1WjRBcy1FRVJaeXRwNXdyaHRMUXhsWEdsdlRURTNFQlNUenV0a1QzdDVJZU95aHA3Y1BWZkxwRGw0d3Q3bjJXbGY4My13?oc=5
-- **Source:** The American Prospect
-- **Published:** 2026-12-24T10:15:00+00:00
-
-## I’ve perfected my cold-weather packing formula – here’s everything I took to Iceland’s Troll Peninsula - Condé Nast Traveller Middle East
-
-- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxPV0l6SVBwVHV1cnJCcm0yTGZLS0VsU3lUWFNTdk55TDA0ckVlbGFnY3lCMlZhTVZTaG5nTVREVGU1X0w5VTVwQ05RYjh6QWZYazFZUV9LWHZYOF80a2s5QlhFMk8wR2FEajhUdm9Yd1hUYWN1aFZ4WExhZFpBbTd3YWpqYktKQXFsYUpjTWs3RzI2WVdqaDhpRzNCT0JKbTNDUTM0Q21DekdzcHNtQ3BGZUVialo5cGtkczMwc1lDdjRic01tUjlDVjJXa1lKdw?oc=5
-- **Source:** Condé Nast Traveller Middle East
-- **Published:** 2026-12-24T07:34:49+00:00
-
-## Minor mag. 1.4 earthquake - Iceland: 11.0 km NNE of Goðabunga on Thursday, Dec 24, 2026, at 07:15 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVElhU2pxNV9xZlBYSzRaYUowNktBSjBmbEFaRzlOWFVySFNNdE9ZRmJUcGRpVEZWYUdYUlFkbEkzSDZxVW84UlFWUWRfSUpCOVJteXdwY3FVcU1yV2pXZFJFMzlsb3k0MnQwZW9LVjBXYUpDaFZYWFd4WVBiWjRDdDYxZ0xKMzgzS2d1cWhCRVFRYzI2Z3BhX0pfYTl2SDlKYmZEcFM2VWdGX0dUVHNhSTJ2VFdicXhsSk9OOHNGMWM?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-24T07:26:00+00:00
-
-## Severe Gales and Difficult Driving Forecast for Christmas Eve in Iceland - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0FYU2Fwdm9DNEVRbWM1V3N4ZVVRaUwwZWM5RVhnUlBSZnNWdTI1ZGFEbk5SUk1tbHR4ZmVyelJoOUZPY0NnRFJxZC16dE81b2FtcTBwaENBbS1Rd2c4OWF2UGYydHBMOU93R0x1WjV6RjNDakpjN3pqTXA1OG1faFZfcmtZSC1aYkM5WDdpeFN3Ym05UTF4Rk1faw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-24T07:00:00+00:00
-
-## Iceland W Players: Squad List by Position - Footboom
-
-- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOHZYcGNsY1o0QjQtSlRwdXUzbVMwT2VZUHJZcjJDMFdGRWlkbWxpVl9VUXo0cDdON2tQelVuVm8yVlg2WU5GaEIxdjd1a0g3enpNbDM0Z1phYVhvYkVNLVM4eUFWS0FlUUE?oc=5
-- **Source:** Footboom
-- **Published:** 2026-12-24T05:46:46+00:00
-
-## Veðurstofa Íslands | Icelandic Meteorological Office - Veðurstofa Íslands
-
-- **URL:** https://news.google.com/rss/articles/CBMiPEFVX3lxTE8zdk9WTXUwY3NRTHdmTTNHVXZIWW1ZYV9PSUJEU0xfQUw5aHJXR2dPd0xCdFFmMmxHQkY0Zw?oc=5
-- **Source:** Veðurstofa Íslands
-- **Published:** 2026-12-24T05:08:14+00:00
