@@ -1,8 +1,32 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-25T18:24:48.199091+00:00 · 50 articles_
+_Last updated: 2026-12-25T23:43:33.204000+00:00 · 50 articles_
 
 ---
+
+## This Week in Apple: What are friends for? - Six Colors
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxNaVVLQU0zeHFNek50RWlrZDBfNmNLTy13aTBnYlg1WjNxQmJWR2NaT1ZSRXJqRk9IVk1MZWFYMlAzeFptdGlhdUhMY0FGWkJPVy1fcFFab05RZ3M2QndGLUhKb2M4MERVdWo1cC1lcFZzT0FUQkZROEJHMThpNWlSZ0JvWQ?oc=5
+- **Source:** Six Colors
+- **Published:** 2026-12-25T22:00:34+00:00
+
+## Billionaire George Soros' Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26% - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaEpyYU1fOHc4cFhIZFpYNmFUMTM1bEdBOGFIQkJja1RMYmVJWEc1TXF4RVkxR1FHWTBXaDZ1ZEp0RWxWekY1OUxrTzFVcUgxT1h3anBvOXo1TXlsRWM3NFByWTA3QUVTY00tMnRvOGZudGt4RXhzOG44TnFpbVhCUUVmc2djS1BSVFJxaUFFQXNrTVlybk1YbWt1QjAzMk44TVVtMXBYcWxlcHRNTGkzazhMQTRaa3E1N3plMFJNNUhuYjFMVktvbEM4UGZnV2hWbEtVQWdzODVqZVkxei1EX3gyNk5Dc19QVjhJSVl4blU?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-25T21:48:00+00:00
+
+## Alphabet Inc. (GOOG) stock price, news, quote and history - Yahoo Finance UK
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBdnVTMWMxbmx3MXluOVJzaDhoUkljNlN2Wk9FTFlVRDRTS0JmZDYxYUM5a0ZrNFg4WFZXbjZSMl9xNDVPYk53S0tfRDJXQm5JMGc?oc=5
+- **Source:** Yahoo Finance UK
+- **Published:** 2026-12-25T20:27:19+00:00
+
+## Apple xStock (AAPLx) - $346.12 - Bleap
+
+- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zQ3ptQ0t3UzdiTEllaXFySGZSMnQ0UWxGc2VRdURCLVVjTVlRX2I4TDBOSktKdjE0VnlVZDBkenlaX3liUDI2Mmw4WU9mWWFyMjRRYzh2ZGc3V25aa2JB?oc=5
+- **Source:** Bleap
+- **Published:** 2026-12-25T20:10:00+00:00
 
 ## How Apple Stacks Up Against Dell Technologies And Seagate Technology - Benzinga
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-25T18:24:48.199091+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BZlV3NEVJWDN4djlsZV93Qi02YVUtLXZpZFFVZGRlanRIcjRCeU1SaEh4aDhvVTZCaWJRU0lzQ0x4bi1lc3RwdC1kOUVEVDBFUldfOU9TOF82cEdVU2c?oc=5
 - **Source:** Digital Boom
 - **Published:** 2026-12-23T23:32:21+00:00
-
-## Apple SVP, GC and Government Affairs Newstead Sells 2,480 Shares - StockTitan
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVBzOFBPTlRxUnU0SXc5MWFlYnRBUDRwRDNiUElkSHo2aExJWXFiYU1JS0RjckROUUlMWERZYjNzV242elBTU1gzZnplSFU2a0tVOG40WGFlQ2dxWHFzbkFRR09zNnpTaDBxQVVvMWt0cklubmk3ejdkeFZ0Z2I1UExzcnlILXBUTnU3Qi1UQnVkenA2ODJCY2ZlMEk4RGR3RDhjZ0pR?oc=5
-- **Source:** StockTitan
-- **Published:** 2026-12-23T23:31:40+00:00
-
-## Apple iPhone Duo: 10 Million Forecast vs. Memory Costs - JournalArta
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPekJ1RTk0eUg5eHhkYkV3YzdodGtNRG8yY2p6ZVN0UWU5S2NDX2J0QjNmRHdQajNJd0xMQjgwNldiYkFhMDFsclllQnplbDFCUmRGRG5ranNXZXFON0dnQkRBSkRhYkdVYjgyNThVLVpGdGU1ODlXbTV5SWVaUTdtZEtoazBUbndfWjU5QUx0SXBNdVktTjdWdDNhc2lYbV9HMjZjRkYxcmMyRm5mYmc?oc=5
-- **Source:** JournalArta
-- **Published:** 2026-12-23T22:37:36+00:00
-
-## C: SEC Form FWP filed by Citigroup Inc. - Quantisnow
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmxDTVFCX3lXQVBhV210NVZxbnlTSldSNnk1UV8za2p6OUpjcllueF9jYlhqMFRrcm4tZ05GNWFMSDhKS1daWFktamhNX21Ea3dDTVVmX0VZNHA4WENwYUhKaVVQY0JZMURUZTJBMnE2cFdfRER4Z191eXBtWGFST0NYdHc?oc=5
-- **Source:** Quantisnow
-- **Published:** 2026-12-23T22:21:23+00:00
-
-## Apple iPhone Settlement Claims Deadline December 21 Final Day - rswebsols
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGdOME5ERzJEOUxBeDlQOUdKRTJ2Q0l0NkNMcm8temY0bnFQQjFoRWNYYW9HMnZjRHlNS3RQam5tNS1jZ01IQlItSTQ4N1FMWXFfRzN6ejNrTndfa2pHMmFZMFBwQnZ2UUQ1MUpEUnlHOWdQSTNzMkJYX0ZKX040NWRnemlsWmwwR0k4NlRZRlNOMjNWbDlSRFYyRXM4WHFoSHhJ?oc=5
-- **Source:** rswebsols
-- **Published:** 2026-12-23T20:00:00+00:00

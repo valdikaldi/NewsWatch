@@ -1,8 +1,20 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-25T18:24:53.322524+00:00 · 50 articles_
+_Last updated: 2026-12-25T23:43:34.087461+00:00 · 50 articles_
 
 ---
+
+## Off-market insider buying at New Zealand Energy (NZ) - The Globe and Mail
+
+- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHptdmlxMXJqX0YyZjhXUnhrbG9UeWJ6LWlPY0NDZlRPeDFyNnN6MjEyRkwzVTBzTld4ZjZmcmVZYmFaelRFTllOV2x3MXp6UDFMeGppZGZCcVM4SGI1UjdHYWhsZkNHUUVDX21DNS03NFVHaFFWc1EybndoaUpsbms2Y0F2ektQSTc3R0dCNVlCVGVmXy1XM0FiXzhTQjRxV2xtcEtLcGt1Mkd2TlVpem0yMlN1c1dNSWNMdzRESktxSGpjRER2NWNkWVNEQjJhX1E?oc=5
+- **Source:** The Globe and Mail
+- **Published:** 2026-12-25T23:30:23+00:00
+
+## Ares Management — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sZVc5T2ZNMVNvSGZuWlJMU2dNT0RrWHlZV1hwSFVlX1ItcXRZT1p5eV9KaWNRenhjMkdrVHZWTmcyamMzS3NlZHgxZDlySDZMX1JSajl5SWdsQQ?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-25T20:04:01+00:00
 
 ## Colorado Lawmakers Challenge $340 Million South Platte River Funding Cut - North Forty News
 
@@ -293,15 +305,3 @@ Full details in the comments. - Facebook
 - **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaG1mZE05OWc2QUhTMWY0emJjdmJsdEJXRVVMTnJFVXFSVTk0TTBObHRhVFhFdlVIa3lHdGFiQ1JHeFAyeGdCaXpjaDVEczh3bzJqNDFiY01FRjhiQkN2YVo1ZjJoczFZZl93WU1NVDB1cWM?oc=5
 - **Source:** Mobalytics
 - **Published:** 2026-12-23T16:44:45+00:00
-
-## Goldwind — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VNTFTYWQ3VWROaVlERWc0ZWtkVjJZZG1sVlg2Q3RnRllQcGdZVWRuOFdtWU1HSFdOTHZ3SlUwcFN4bWk2dkFlR29SUHBESW56?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-23T16:15:58+00:00
-
-## General Fusion (GFUZ) Jumps 14%, Third Straight Gain - GuruFocus
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQMlRBZi1NcnNjV0NXNzRtcHFWdUdkQUR2Mi1QeDRQd1NzNFVXcFJ0a0VmZUhZZzNTeDU1RnByMi1OUkFUODA2RmJhVzlkX3VvLW5uM2FYTXBRb01XeTVqTmJ5bVkwRHpWVW40OFg1V2pzT0c1ZjZhZm1LeW5VWFF0OFlFSXgwN21mTjdrb3NpRUk?oc=5
-- **Source:** GuruFocus
-- **Published:** 2026-12-23T16:05:02+00:00

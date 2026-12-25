@@ -1,8 +1,104 @@
 # NewsWatch — Oil News
 
-_Last updated: 2026-12-25T18:24:54.963159+00:00 · 50 articles_
+_Last updated: 2026-12-25T23:43:34.596143+00:00 · 50 articles_
 
 ---
+
+## IRGC claims two more oil tankers explode west of Strait of Hormuz - ANI News
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQazA4LTZHS3VRMEVydWFsMVlaZkN2T1liU1hockxVVEhNa2pKN2JwWHVSUnJZdlFZRXdLMzJneVpSVU83OGFYdWx3ZG56elNWQkJmN1NtYkNFUDNReWlOWEdWZ2tmbFBtYllQV1FtTEY0bVZ1TFprclhtdkVEM2JLQmhTYmVkT1BYNWcwcFNkdW91bUtYMW5CT3BoYkdEV2lsNU9NckZUdnlEWndkTk9oUDg0dkFKanhNU2xsa0RwbU5GMXlJ?oc=5
+- **Source:** ANI News
+- **Published:** 2026-12-25T23:39:00+00:00
+
+## Shafaq News..Iran reports fires on two oil tankers near Hormuz - شفق نيوز
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2xveDl3SFVRcnNiQS1yd1Z0NnJ6eDk0MHpTS3dMa3hfSmNkQnhrTjFfWjFJUFA1TGJrMUFGSGhzWXhoc1cxNkZkS1NyUWR4a043TUpGZWpKNXk5LWFRYXpkLXhfTlFycGl5dEpmX3lTV3NhaW1LdElRTkl0MzFvUWt5TQ?oc=5
+- **Source:** شفق نيوز
+- **Published:** 2026-12-25T22:44:28+00:00
+
+## Home heating oil prices are still more than a Dollar a gallon higher than at the same time last year - WUSA9
+
+- **URL:** https://news.google.com/rss/articles/CBMinwJBVV95cUxNV2k2clJva0VReWpMRDZNVXdlRHJzSWZ4Z3REbF9QNkpnY3R1QVBCbWJ5NVRzZXVOLXBWZXdiN2FyZURkeWlhTVZhTmVaNnI0bHIzelB5cjJsNjZDWm1TS1hmalA4T0pyUE9TTG10dUFUdndISXpuYi1QNFhQeGd1a1VlUjBnNnhMNlpIT0hTMENScE9BcjEzZy1wcERLOE1kazQzLVhVYnVwem1lZ09VZDQ3aURTZ09FMTJTaldwQ0ctLU5lNVpsSVM1MUVNZzgwT08yM1Q3NmtlNE90R3BJbWVZUDM4LWVCMEoxNzNBX1VhRGxaN2h4cDdtUVRfUHdWSXpLWXN5aGhndEtPQWlnd2hCYUR6QVBnNW5Ta0NySQ?oc=5
+- **Source:** WUSA9
+- **Published:** 2026-12-25T22:39:00+00:00
+
+## Dow Jones Top Energy Headlines at 4 PM ET: Oil Futures End Mixed Ahead of Holiday Weekend | Diesel ... - Moomoo
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxORmo4bzhVTVNCMkZVM1VVTDdxMU5rejdZQ3NDUmxuMFgxSFFVRUtETk9mVEtlQWdTeHc4VkdMVWtOVVU3RHptcDM5NzIyVjJBUmR4QWpmeEtpYU43V19BWmhTQUJRVElUdloyME15TnhKMWo5eXlZbTVBeEVZSkhXS1dVako2N1dtby1ndVVvNTZsc3c?oc=5
+- **Source:** Moomoo
+- **Published:** 2026-12-25T21:04:50+00:00
+
+## Two oil tankers catch fire after striking naval mines in Strait of Hormuz - İlke Haber Ajansı
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxNZndqU1k3MmprTjZwUTBfLTRSN1h4VzZ1UldvWGxnZXhYTUk5Sy1vQzJaMlFDRlZfQ1RyYk1iWUdvR2IwTHU2OXl5dVBkS1FKRlZzSVRjZk4tSUZnTUktcE5nWXhvTUZlM2s2SUhCSGlxYV9jc0xaZGlFXzl6ZGZfQXF0cWFDMkpjVS1OWFdSZGxaUmhYdEZXamZqMU4yQ2RiRm4yVDByNUJYbUczcGJjZXpn?oc=5
+- **Source:** İlke Haber Ajansı
+- **Published:** 2026-12-25T20:52:52+00:00
+
+## Ethiopia’s Somali region entitled to 50% of oil revenue, President Mustafe says - Hiiraan Online
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxNby1qSF8xbVVOS0Z6ZTRyV2NRX0NOZlFSMkdDdmdnQ2htRFR5MVNncy1LaF9PeVBibm5VRTUxRHBicHpIU24ycXF6YzdsQlJqaDRSVTZueTlESHQ0YUoydVROX2FaR1JUOU0xVW5IWlU4ekx4My1zUTJVbDJDU3J4OUxpNXNPNjJQMzd1T0daVndfcVlBVExOYkM3VUZLSTFONElWakhjTHBQMU1IeFFDZEo0MUE4d1otanY3emtwR1Y0S29walE?oc=5
+- **Source:** Hiiraan Online
+- **Published:** 2026-12-25T20:38:29+00:00
+
+## Oil Tanker Targeted off Saudi Coast, UK Maritime Agency Reports - Fana News -
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQRDYzeWJCQUF0c2xtaFpzbDJONEgzcE5aXzhBcnV6MS1DdG8zTFpfaGU0RFVrX19QQ3JKdjJwSnNEbEFZT2hkaHBMbnFmejFYNjNzdzgwQ1ItNXRGZERqN1BHT19oMnhwR2p2bjlSeTF6ZE8yeWNQN0lrcmNraDVUVDgwbmVXcmZ3cFA2MzBBMTVQQTVZYTdGTVJBZDAycmhUamc?oc=5
+- **Source:** Fana News -
+- **Published:** 2026-12-25T20:36:43+00:00
+
+## New York homeowners switching from oil to gas could face hookup bills of up to $10,000 - Yahoo
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNS0NadmFEQmlHeU0wZDRhcE1IREw5SGdsb2w5WnpSN3ZUS1pnSWthakRuS05EZjFDanhzdUV6WFBfQmlNcjBlVi04TG5MSnNuaTEzMjRfUVVEZ0lEOVNvUHgzNmI3ZVBxb3RkTGpNZW9sVnVGMHJvUk9uUnRORXloUmZ2OGRGZ0R1a2JLenRINzE?oc=5
+- **Source:** Yahoo
+- **Published:** 2026-12-25T20:35:00+00:00
+
+## PT Indo Oil Perkasa Tbk Market Cap – IDX:OILS - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE1zUFlVV1FjXzZQXzJOVDRfeEFaNDJFWlVjb0lxVnRhX01QUTRON1RUUklKenZVQTZDbWYxdXVBSE81elZIV3QzVHdhSUxPRElRWnAybmRQM0U4T1d6YTJJalhETGRvM2NPZy10SEVNWWhER1B2QWc?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-25T20:30:19+00:00
+
+## Australis Oil & Gas Ltd. Market Cap – ASX:ATS - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTE9lcVNtZmtvY05ISTlEM3k3dTFCVXAxWktxalRRT05yMUd0VERuX19BMzdBSXdfS3hRRU1HSXU4MmhsSFFLLUFMZHYzZThCOXVkYzdLdlUzYi1oLXhhNElmTkVjMExYZldNMTdCMEFrMFozbVB3?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-25T20:29:06+00:00
+
+## This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027? - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxObUNiYl90WVlpMWRCRUxqVVp6R2dIV0g0d0Z1M1Q3WUhCTms0X1pMWHdNZ2tGM1M3dE9JNllwNC0yamk2NjZ5OXhNX1RlYi1VS1hpRGFsWjFNWUxCLUs1X2Jtaml4aWdCcGVDbHlkM2Fja2JzTTFtVWpyZnU5akQtWUgzTkU1aWhhU01hbzYxMlo5TklrVmlBNDhDSFgtREpEMlNleXVHMDNiUXo4TS1uMm91MGxxOUNIdktybWFLZk11YktJSnE1YUpWdFE?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-25T20:22:55+00:00
+
+## Two Oil Tankers Catch Fire After Hitting Naval Mines in Eastern Strait of Hormuz - WANA News Agency
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxOWTRzRGZxR3l0VUFjc3lUVW56YU94VElnVWd6Sld1WnkzdktnOE4wNEVOVXVLcEZsYW91OTE3dm9pZzhvb1p6U0c3eUF4WmhHR3pHdW9yd2VYbXRjVEVaMzg1NHI5dnlwRnR0ZmFIdXV5djZFTDdiWjdVanJlYlljTVNBUEtKaGhnTms1U2tIeDlXWlNvVG53eWwzZU81ZW1XZkE?oc=5
+- **Source:** WANA News Agency
+- **Published:** 2026-12-25T20:11:22+00:00
+
+## Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader - Crude Oil Prices Today | OilPrice.com
+
+- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxORnFiSG9WV1VKajNPU3lrQWpxd0tCc3ZMNGx6LW93bWJGdUE3cGJKWjRqN2NZeEJCZmFyeWRTd0tWZVlUNjlkMHVWX1JIX2R5NXp1SUJvSlhpZHBRZEtHU3hyQmVEYU1ZLVhRakpuRy1faTdwRHdya3VsaTU4Z29IZTNLZ3ZpMUg1LXhZemVCdDh3eFJqdFNIbGV5cTFoVnRIcXpCWFM5RkJaQXBqVjg40gG0AUFVX3lxTE5FTDJNWWQ4TU5YNzJZbnJPTzRWQmwtSVV6dEwwTUdWUHNXU0dMUTdDczZjT2VqWFVRUjFlZEJRcWdMVDVSZThPU0poUWRlWFp2dF9OSWhQTExFamF5SjRwSC0yQ0VIMVhHcGtUVUFLZXVQMFNUY0FOZE1XRzgtQlgxUFFvWGxyRWVENDFGVDRpenB4eGNQQ3cxNVBqSldSZlVxTHRDTnlZTThHMjd5bzVKNVZBUw?oc=5
+- **Source:** Crude Oil Prices Today | OilPrice.com
+- **Published:** 2026-12-25T20:00:00+00:00
+
+## Kepler Confirms Iran’s Blockade-Busting Exports - WANA News Agency
+
+- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTE9aQ2ZfUzhuRVNnNjlOa2JncXB0WXktZ3VRZTBIVjlJRmtRWGF6M1NMeEI1WEQ2dFVrUUJSNHd1VkV5QkI1VzBjSEgtWU1zRC1WYnRyMzN5MjhPQUJScUdlYWdsQ0UtcFhSaFlZS1ptR3dGZjBf?oc=5
+- **Source:** WANA News Agency
+- **Published:** 2026-12-25T19:26:02+00:00
+
+## The Good Climate News That Happened in 2026 - Energy Connects
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUJKVGJqOGpLSWNtdmpoYkxqYTB4Y0JRbXJXc1ZrTlk5eGJsLUlDT1JSYTBia1BtckdpRXctaFRaQkRadW1Tb0xzbWVNQkpLX3lDb25iVm9VYnZLVWR5SWNxQ3c4NWNnTGF0Um8wNXlHaWp0aTE1TlpGQWotRGlUZlo5d3RfMWxTNVMtSWY5eE9Pd2dNQ0VOLWtsclUzT2s?oc=5
+- **Source:** Energy Connects
+- **Published:** 2026-12-25T19:20:13+00:00
+
+## Officials: 2026 a year of big bets, tight budgets - Oil City News
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPR2gwOFhtSWJYTzVqZmxqWTczRUVoaHFpREgyY3NhODMzTXRtc0ZVeVpxVG9mRG80eGRCa0lTWVd5YnBTb1FUeXE4Q3VrbTlIQnNkc1FnLW94ZDRfMzhoRFhFdk5ycFRsb3VtdTQ0ejJDWVQ1cDhFYy1uVk13bUkwRUdhU2pOb3pXc1J3NmNMV3kycHRi?oc=5
+- **Source:** Oil City News
+- **Published:** 2026-12-25T19:00:00+00:00
 
 ## How is Iran exporting oil despite the US naval blockade? - Yahoo
 
@@ -210,99 +306,3 @@ https://www.gmanetwork.com/news/money/companies/1013686/up-to-p1-30-liter-gasoli
 - **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTFBtZWpTVjFydGhNWVlqVXU2aTZjTkxPRHBvVkhMVHV5eTMxYTl3Z3FNWVMyZkt5c2VFcFNiTjQ1VWRUaW5qcmJVZzNCbHNHRDJCSTlubU1xRDdhVjU2TjRQVXdCNnl3VXkteGttbW5oZXZGdVg0UnBfS1pIOUs?oc=5
 - **Source:** Aleteia EN
 - **Published:** 2026-12-25T13:29:50+00:00
-
-## Iran’s IRGC claims two oil tankers involved in ship-to-ship transfers ‘hit mines’ near Hormuz - Rudaw
-
-- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZXBoWWlzWnllUHZkVDNfQUhmUnQybVhzd2xVVnpNNW4wTzBnNFl0OU1Ra3lUMHFjb3RwMWtzNTBpS2tqbmhzWVNtMy1mWEhPX2tvT1NiRnBIekZ2Qks3RUlkVzFVc2tQemdkMjdnOFpaRkxJS19sTVVoNFlONGtqZ2t3YTJiUHpILWpROHFOeW5sRE5ZYkx5VENFX3Yya1pUNW1GNE1JMmwwM0tTRm43bkNEQW9XdVd4WEVVRWFkYTRjNEhwOFItSTFVX0F0S0xaMi1NeQ?oc=5
-- **Source:** Rudaw
-- **Published:** 2026-12-25T13:09:33+00:00
-
-## Oil prices stabilize amid Christmas holiday closures - Economies.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0RhUW53NUV0ZkROMTYxLUdPbTc0YzJXMDcycnNvSEE4X0N1LVpRUUo1bTNDZ0I1VUliUjlWM1JWbnVvRlVESjR3X0FaZlh3RGwtWXd6OU5DdG1GNVJwTjNscklhQnV5RjNKVFd3NFZfZHB2OGxjT2Z0MGI3NURRU0tnUk9EVFlKaWhJSjdJb25tU1BWaDM0VU5UTEZGOG1RcW8wMUlaYUc?oc=5
-- **Source:** Economies.com
-- **Published:** 2026-12-25T13:04:44+00:00
-
-## Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks - Iran International
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cb2lITUk5c2gxRFQ0dlM2WElaSTlxa3BKY0tZMW9nTFNrTDJRWGNKQlRXU0VjTldISDdRQi1WWXZmSzdNMEZmTm9Kc1kwSFVtWlE?oc=5
-- **Source:** Iran International
-- **Published:** 2026-12-25T13:03:36+00:00
-
-## Strait of Hormuz blockade hands oil traders record payday - Le Monde.fr
-
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2FrZWtKb2tKbjRmaUxxV1k1dVF5a2VWazdPVktKMWNBX2R1MlQyZFF5VlV3VWtmWDZyLWZrOWFScFJGTVhXamJIMFU2ekNDdV9ad2JGMFBUNnVTejRFTmtQbzJnVUdZRjdtN1p3S3ZWNV95MDZQclNzbkJLdUJfNm1RSW1vYzI5QXlvclBqWXFfeHZYWFlMMGRlczdYbEQwaWptM2RyVmhyUXdwRWtRbXBkNXdQTlZjNlFQdTh0RjVWUVlBekI2eVM0OA?oc=5
-- **Source:** Le Monde.fr
-- **Published:** 2026-12-25T13:00:07+00:00
-
-## Laredo Oil, Inc Market Cap – OTC:LRDC - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9DZk15UjFhZWIyQ0NEYUdRUDl6aDlBanRQd0k2V2VQdmxrbTQ0cW9BcllCZmdDRV9JUTA5WWFIc1hLNjA2cTgtVE4wMzhFd3ZlUXdYOVFGRC1kb2hxNmlKUzlXR2pjVlZtNGNZUDhoMHJJb2tfaGc?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-25T12:41:24+00:00
-
-## Iranian hardliners cast attacks on Iraqi oil tankers as punishment for Baghdad - Iran International
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE42NE5jUmNjYXpjdzhoMGJiVW5IdEtVeUktYmYzZVdfWFlfRzhMZlV5Y2t1b1dqdUkxM2llUjQ5SzN2NVB3OVdxLUF0bUxNc1J1UHc?oc=5
-- **Source:** Iran International
-- **Published:** 2026-12-25T12:39:27+00:00
-
-## We mapped where toxic waste threatens to spew from Oklahoma oil wells - The Frontier
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRk53OENXUzN0WTJqb1JIcDRUOFNUM2pyTHdDLV9UaVN2REVkNk5sZ3EwbThCN3FJWF9Nc1puc3JsS1F6NnU4WVBsNVBtWnZJNG5WOHgzb3dQQzVobGNHYjRBU0FMTGJ6aE9PX2NlRWRvaU5DcUZlZ0RxOWxmSEJWQTFHckNLUzROLXhIemx0SmF2N1JYaDVhckE2ejlhd2RxU2IwUURBa3pCcTA?oc=5
-- **Source:** The Frontier
-- **Published:** 2026-12-25T12:31:32+00:00
-
-## Libya’s 83-year-old military commander formally hands command to 39-year-old son as family retains grip on oil-rich region - Business Insider Africa
-
-- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUXNrNldST0p1Z1dRNDJDcDhyQlI3SXE1bVR5bS1rVVM4eWJ2N2dsWC0yUmU5Z0p2eV9kdFpkeEN6QjhjRTNIUXJjNFY2T2ZPWWVHSUwxQnNKeTVrdGViQWEzUUtxVW9ienRCdlp1QS1KbmNPbzZXRlNrSWtZcXJYTmdtX2FhZE1TM0hMM1A5NVZzZXBBMDNIZU5ZdXFoQVRXUmpnZExvdFZ5LWMtckNfa0VVQ19qakZGcExBQnFlQ3F2WDZ5eTBOb0RDQmVMVEpDbHhtMXhn?oc=5
-- **Source:** Business Insider Africa
-- **Published:** 2026-12-25T11:42:25+00:00
-
-## Christmas Diesel Premium Gives Flexible Oil Refiners a Revenue Edge - Crux Investor
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1haSzFWaUZRSVV0OTdQb05Fa0cyYk90R2otVmlhdk96ZFBzUHkwNWViVFRLMDItZlg1UC0xUVNaaTRSeVR0SDZYMzNhdVA2OENid3lEdUdHT2xmdnNjZ2txNGg4dGt0MGhYZ2VGYXFPNFBWdThRbEI1b0ktMm1BYVV2R3JDaTdROU1vdDFlYkkyejc2S0R3ak5lYWdoZ05iV1h3cQ?oc=5
-- **Source:** Crux Investor
-- **Published:** 2026-12-25T11:40:58+00:00
-
-## Saudi Steel Pipe wins SAR 174 million Aramco order for oil and gas pipes - Oil & Gas Middle East
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE9nc1FfNVZTZjFiYV9LcVVld2hiVlpsam9GanJ0NUtqWFNWU2dpRmRCLWVKaWs2dEtHTFZsTjB1SVBTUXdUSXROaUx6WXE4MW9taVpaZmNyUTJpcEthZGNFMEp3ZUNzMWtpWUpxZjNxR1RETTJva0lkdDRB?oc=5
-- **Source:** Oil & Gas Middle East
-- **Published:** 2026-12-25T11:35:00+00:00
-
-## Talking Points This Week: Permanent Taxes, Temporary Truces And Oil Relief - NDTV Profit
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTJuaGlKdUViTHh4MG90bjJYY1FlSGI5YkRzYldJdEUzdmxib052RFhNdzdEcmpfbE1tMFZVU291aUFXbnk5Q0M1WXpuZmZMOGVDd1pQNHV3NzV6aFhKd0F2TlU0WEY0VlFMcHplaWcxZ2w4VlNTT3hPRk1TdWw4ZEVLb21JTGpZQnpObmw0LVhhelJrNEhZTW1aNHJHM0RyZHlJWFZXUWY2UEFrb0hRWTIyOWVRNWNz0gHAAUFVX3lxTE13SFJJRmdrTlV3RkdvaVY2eF9kUGNVVms5LWlnWUdBb0lERnJNOWNtMVZ5YUItRTNSUXd0emJLdXk0Y3pLdTVJdzRXc0FnWGtxT0xTMzhqQjRONlJfYWhDU3pkUTVZT01pRG1uNEsxTDhiMzRiVFpNd2FpcnhDX0w1ZG9hdENoQTRlMEYxOHpJcGFiY3BLdlBoRkMtUTdIZld5RHpxUjlWUloxbE1TNE1wWmgydXM1cGJHWmt6SV9ENg?oc=5
-- **Source:** NDTV Profit
-- **Published:** 2026-12-25T11:34:05+00:00
-
-## Libya announces reopening of Hamada–Zawiya oil pipeline after eight weeks - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1FVeGR4NnR6WkVuR3ljbHBDekc0eXBGWjhnaC02dlN1LWRWM2liTFktVkVWeGoyZ2ZWYVJZbE9mRk1vaDlGMHlRV0xWNzZsUHpfUm53cHBNbWtSOGFkWE0weDYwdldUaUJRbHZZSGFxalhsMmowN1lrdk91MzFQdEhBN0ZtVld0UVB2ZmVJWlMxQ01ZbExqd0I1QQ?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-25T11:04:53+00:00
-
-## Virden Oil Capitals help prepare 147 hampers with Virden Christmas Cheer - CHVN Radio
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEhsWlN3cGpGUUxWRWpNZDhRQ3BrYTNwTzN0RVpXT2UwcEUyUUVOUTNFRW1VYmRyYzAtalprbm9fd05mRUdESHAwd2hQcHN6Zm9ad0JfQmppR3A2SmhVdGg3TGNVblpSVHU4TFJaeDFMVWdFdGtIYlIybTJRdl94LXJYQ2NvelZBTl9hT2w2MmRnWnktUjBMQTVNWFJaSlpFVWMzUldR?oc=5
-- **Source:** CHVN Radio
-- **Published:** 2026-12-25T11:04:13+00:00
-
-## Ohio Oil & Gas Association names 2027-2028 leadership team - Akron Beacon Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVDh6MXJiVzVaaERYeEI2MGw3b1lZbGtWcHp0Z0ZiZnVsQ0wteDhmVnA4ZnEtSGRiUEw1bkVya3VHdVN1dmNQVV9INUNvdjV3am0xV2x0OExITFJPcFJYRTZEQlZOdUp5dmF3QWQ4QXhacHJXQ2g5aUlyZnNXdnNET0VmUGN5SVZRRnBXMndoNE9ycUhPemVKeXFjT0phVF9fY2JTRWZXXzIweV8zbzgtbHlfb212bkpnZVpEaWMzbnFDYmc?oc=5
-- **Source:** Akron Beacon Journal
-- **Published:** 2026-12-25T11:01:00+00:00
-
-## Iran says 3 oil tankers explode after hitting naval mines in Strait of Hormuz - NewsCord
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE9qNTdVbUpjMWRPd2x1REhvRjRXbnJpaWVncDJXS3d0b2hnVlFCT2gxVE9sRWpqM1hLZmR4X0RhdFpHQ0lKUHVINHlSb1RsMC1pRmkya1pHRVZxWTZnU25KeXFEYzN1UkJsMVN3TThBaFJvdkVjdDl6dktzRkJYTkE?oc=5
-- **Source:** NewsCord
-- **Published:** 2026-12-25T10:54:07+00:00
-
-## Maine’s heating costs are already a crisis. But the solutions are slow-going. - Maine Morning Star
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQR01ncGxyVjFwYmZ1N1VHQ1QxRE9GUjVLd0c2S3RSM254SEZWY29VUTZETW5ma0M0cWdUVkgzdUpXdll4YmZNVmdGTjFPZkVZTDhzb2ZUYXhuR1VkM3JDNFAwSFJicDl6OUZKQVM3cHpHLVJiUmFqY0pYajlYaDZYSkRsS0YySDFuZklkYTRsUXRzNWFQSnlobW1JS2NOemR1bDRRbHFWTUFhMTdwcS10UTF0WUI0QQ?oc=5
-- **Source:** Maine Morning Star
-- **Published:** 2026-12-25T10:41:25+00:00

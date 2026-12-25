@@ -1,8 +1,32 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-25T18:24:51.826023+00:00 · 50 articles_
+_Last updated: 2026-12-25T23:43:33.773546+00:00 · 50 articles_
 
 ---
+
+## Iceland Spring Steps Up Production as Overseas Demand Grows - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQNGI3STFmNUN6UVZyWTdPcVhuVW5wajhxS0pmYmhiQ1JaYk9qQ2c5WlExdGVfMXY5VE1Vd1pYU0lyc2xwV1NBNndMQ2duNHJYNEZucUdiSGJpNVR0Um1wWFVYSlpwRWJEeHpsVGJzZFY1YjZBazRHcXhiSG13X1lEY21CamhoSXBNbFo3ak8zdkg4eWVPSmhtbE1nUDM?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-25T23:00:00+00:00
+
+## Iceland’s Electricity Grid Recovers After Christmas Eve Disruption - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTZOajgzTERhS1haRXNZdklHbG9UYXd5b25mcFFva2RCVmZ0WlFKVHZiYmZhWktJRklWNF9UT2YyaXNJcVFEUlFOdmlMd1YzRUNTanJMbl9kSlRycHItWFpKY25pellxemlPdnpjVmhmNU42b1hlVi1jS2daejlMREoySE8tR1Z6NDJ4ekZLWHRJWDFn?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-25T21:00:00+00:00
+
+## Christmas in Santa Monica | Nat Geo Photo of the Day - National Geographic
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNZlVQWEMyRUhScElBODM0N3ZqVmE0dDFFQUlIVXhIWW0wdFBxWWkwdnNmQ1psTGRwZGE5MFdSMGU3S3hsMmFPUG5RTnFCQUdEX3BiSHJ0YmdSdEF0VHRyeDBFa0MxdDBHWVExUDloQ0o4TkFZZHRqcGZZUDN5a1JGNk1RQ1lSVXlWQzhZUldEa2Rqa2pfanBidEM0LUJVTThmWGJFTzl6cXMzVExo?oc=5
+- **Source:** National Geographic
+- **Published:** 2026-12-25T20:36:18+00:00
+
+## Iceland Proposes Clearer Rules for Carbon Storage Exploration - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxPdkVzUG5tM3g5b3lveDRXV1dIZVgzeU1pcWxldnpKdHRkUXBBQzdzNjJUWmR1X3d1RVk5aVNZT3RKbmt4c2Fxa3REVGVZQV8ybk9jcWEyeDlCa0U4aFMzMlViNmxSclhoVUowOU5vRTd2RnhFZm93ZVcwT25RbExaVjIzUloydkpKUXF0Mm9JdlRSUGc4SllMWjNoM0w?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-25T19:00:20+00:00
 
 ## Dog owners book Christmas stays a year in advance - Iceland Monitor
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-25T18:24:51.826023+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPcnhoNXZnQ05lWFFMb2ZCTnpuZGx6ZjVSNWFJNzk2dl9nOFBIcWtTR3FHSWsxWHMyYnhDLTZHQ3pSWS03Z0FQUzRVbEZhWEIzZTF1VWgtSG1EUlBySlo0RUdiQXRwdEhTTFlnaG53NEpFX0dONEtlX2VoQk5WMlFXdEZROURfUmR0cUJZNExoczQ?oc=5
 - **Source:** Iceland Review
 - **Published:** 2026-12-24T15:00:15+00:00
-
-## Delicious food, great value and less stress: Here's how to make a magical Christmas easy (and affordable) this year - Daily Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVdfM3l4a2lnMWZ2NFJHdzJVQmlTcWZzQUdnT0d1SWhwQ1hvWUxCbUhVdWFOMkFUMUpKdHYzZDB2ZmNoRG1ZTXpyTmc3WGJ5cWJDS2JUdFRpRmVqT1ZLMTFsN0hoY21laThSeDZnM1JLSFRQSkFWbUdYMXh1X2dsa1BKM2h0YWl0aTlWUHllZVVpY1ZCdU9yVUlybTZxM0xwM0hR?oc=5
-- **Source:** Daily Mail
-- **Published:** 2026-12-24T14:54:27+00:00
-
-## Weak mag. 2.3 earthquake - Iceland: 7.0 km N of Grótta on Thursday, Dec 24, 2026, at 01:47 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjEtQUZxX3c5ZzJMaGo2SEh5ME05VDcxbHhUdG9fZFVHVElQVnJ1NHJpb1pEcmhLRXByN1VjRjB3T0VDM3JrLXFhVS1oLU1qOWpYX18yVnY4MDZJcGVsd3VEZmNBSUJIUjJnT0NsTkdCelN2NWwyeEEtVk9mV1FJd2ZmTHp6NHNEeHpQdlpBeFktUXJ6eGF6dVhaWHI4QnNaWFVYRjllRFcyOWYwREkycjI3d2I3RWJm?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-24T14:27:08+00:00
-
-## Iceland Seafood International hf Market Cap – OMXICE:ICESEA - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE1DRW16aTNSUjFZLWNzaWpmTEF1Yl9xN1ltWGZ4UWFURk1XX0U1dlhFYjRibEdyTENyOEFnMDYyUjM0ekdCejQ2T2tvS2pzQ3A3NV9pVGJ1T29hS3ZTZmpiVzJvSllZbHowSHFoaTMydmVxZTY1UFlOcC0zVWU?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-24T14:23:37+00:00
-
-## Kojima Productions built a Death Stranding boardgame, spent two weeks exploring Iceland, and climbed mountains “to better understand the experience” when planning the title, developers say - AUTOMATON
-
-- **URL:** https://news.google.com/rss/articles/CBMivAJBVV95cUxQdTNKZG0xdnNkYTBfa2hhSGFCV2Vob2gtZHdrSlZGS1MwRGJvcU94SzlzbnI4X3g0cW43R2xxLXBRT0doV3JnVmdwRVE1ZG9aMnJTMGxCcjdkT1otbEoxX2U3eUIyQ2JLRXk0V09HeU9LbFpFanpiVTdfOTdYemxuZU94VGFKRFVEMmFxektadFA5bmNOX1IyQjU0bGhYV1pZLW9SZ29aZGkxbkF5QjVuMkZmaWJFdVAtdHhRckRTWV9EdWlFYXY3SkR6R3hXZ040TXp0TDRjengyQzY3TXBXM3c4SktaR0wwTU5zdGozYy05WlNMc1hmU2NLWjZYU2JYZ1lwNjdiSDVMWGh0clp1SjktOUgtZFdDVjVfQkJsaEdTc1liLXBjMTk1bDR1eXVSR1hLcGUwNEw0N3NB?oc=5
-- **Source:** AUTOMATON
-- **Published:** 2026-12-24T14:00:00+00:00
