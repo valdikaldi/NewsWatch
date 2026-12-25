@@ -1,8 +1,44 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-24T23:56:20.656028+00:00 · 50 articles_
+_Last updated: 2026-12-25T11:21:35.452149+00:00 · 50 articles_
 
 ---
+
+## 10 Indian startups that built what once seemed impossible in 2026 - Indian Startup News
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGFfcy1YMmJUTlJwVTlTS3VaaHh1NXJRazBnYUZhZW84SU12M3g0MGRpVk1SaXFPcGF4TUpvNjQzVDM3cUV6UnhLbVZKWGFKc292dm1hWEJidzVvNHVpNFU4OGE3Qkg2N0NyTEZvRUVVbGNUZXpGYmlGQ0hUQUw4Q0I5WkFXZmhkNDd3bDRLT0dBcGJXUTJ0ZWFnQzM5SU4wQk01YUxtWVl0V2E2UmdqRUV6Mmxtd9IBtgFBVV95cUxPcGFfcy1YMmJUTlJwVTlTS3VaaHh1NXJRazBnYUZhZW84SU12M3g0MGRpVk1SaXFPcGF4TUpvNjQzVDM3cUV6UnhLbVZKWGFKc292dm1hWEJidzVvNHVpNFU4OGE3Qkg2N0NyTEZvRUVVbGNUZXpGYmlGQ0hUQUw4Q0I5WkFXZmhkNDd3bDRLT0dBcGJXUTJ0ZWFnQzM5SU4wQk01YUxtWVl0V2E2UmdqRUV6Mmxtdw?oc=5
+- **Source:** Indian Startup News
+- **Published:** 2026-12-25T10:07:30+00:00
+
+## Americans Want Our Nation to Win the Race for Fusion Power - Gatestone Institute
+
+- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE1qQ2paZ1c2VFdxM2c0WGlpLUVza25aX2NhV1RjTXIyZHRtOFJhckxwbXEyUk9aa1dlQXBXem45eHNEMENJcTFUOXU3SUpYMWlwR2g3SVdybnpOREZET05CNkxNcWptdGNKcHJqaWJBR0xkSnFJZXpsTXB2cw?oc=5
+- **Source:** Gatestone Institute
+- **Published:** 2026-12-25T10:00:00+00:00
+
+## China's Top 10 Metal Printing Manufacturers Gain Recognition in the Industry - openPR.com
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVc5VEpoQ2Uta3MyQ1hjTUFTQzhQME5HRzBwdG8wUHBORjdRT1ZhN1NZWUx0NEZUWjNGSGw0eXJXNUpBc2VqWERWc1cydW1RY295REpUNnRYN1QwaDlNOVZSbzNZTzA2bEE3Xy16NU5xcjFobkdxQnhYTXZ5ckVfOHdHc1ZHWDFnZ2d5YXdUSEM2b2pXS0VHaHJqeHA?oc=5
+- **Source:** openPR.com
+- **Published:** 2026-12-25T07:54:07+00:00
+
+## Japan nuclear efforts stall amid reactor and workforce - NewzTodays
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNYUw5MVB4UEM0OVdGV0E2T2Z1c29XQmt3bXNpeGdERk9KS2NzcUV5Sm4xN0tXM2phNktDVjFmOW5MaWNEODlQMUlGb0plMnVrRndFNGVhTzUwXzlfd2lVVnJuX2V3Y0FQT1hrX3Bfcl9WUElsYUlkaUIwMHNYbDY2SVlTTzE0Q005b3ZyTFdpQzRQUQ?oc=5
+- **Source:** NewzTodays
+- **Published:** 2026-12-25T05:15:34+00:00
+
+## Cenovus Energy (TSX:CVE) Stock Still Looks Cheap Against Current Earnings - Simply Wall St
+
+- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxPbDNNc1NUUXFYOXc5YWItbF9xNDBUMlBsaFM2U0dBNlE0bnlIQ21FaU9KYThsaTRjVWlHTTN0SDhWLW9WckpiODlfc0cwemlBSV94enpTVVBkd19LOUZkVC1nS1VtN2dSZTRwTnBIbmctZnNoVUhSN2FxdHlGbWxVZjhrdU9ZZUZDMzRpclZGYXM2OTZnU2N0Q1VWdGREbklPRl9uZ2RTTk5nRnNRVkt1ZEdaOWQ2RUVRX3EzbGl2YW1mTFNuNEtHUnc1cE5GblnSAdQBQVVfeXFMTjVVYmNILUdUX1QwelAxN1h5OUw3WEFnRnF3TnpQVlBKc0ppUS0xeGdKNkUyX1J5WDR3YlNBSVlkTXh1TjlpQzBHYy02M2h2cFBIa0wxZEFYNVIxQ28wRk5OTzFHOGR1OHhJUFZFNURfSlFhX0g4M0NCaG9Zb0RhZUZzaTdkZzZQTWwtaURuRFFFVkpJMVZVRm45VHh6dTdFNlkzVXVBUmpiei1nVkFlLUdOZGJQaDR4RUdSUm9rR0M4MjRFakRTYzMxMDk5ZW9EWW53clc?oc=5
+- **Source:** Simply Wall St
+- **Published:** 2026-12-25T05:11:45+00:00
+
+## Top Central China City Sets Sights on Becoming a Global Core Hub - 36Kr
+
+- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsTW9ZNGR3UDBXSDZhMGNmY2VDcmdqTUtBdDhxSGszRVg3Q19WSV85WnVtWUNseXBQMlMyNUJtdWJSbGpjWFBDUWNJZzRxZjI2dXdv?oc=5
+- **Source:** 36Kr
+- **Published:** 2026-12-25T03:32:50+00:00
 
 ## Human Bean Toy Drive Brings Holiday Cheer to Northern Colorado Families - North Forty News
 
@@ -269,39 +305,3 @@ Full details in the comments. - Facebook
 - **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXhUT0FVcnVGZFFkcFdSN3RibGYxV1RDTnFnbV9yVnpJNWlCekhCUVJZZ3c3alVtbkpkWXZnSk5RdlkwTnQ1bF9obmoxY2IwZlpfRnpweHhfXzVRcFE0X1E3dEtrNmxsdGFETnJEUnNJV19pSTB0MXpacGdfeXRjQVpxWnd3WC1Yc0FZZUZsbVA?oc=5
 - **Source:** Argonne National Laboratory (.gov)
 - **Published:** 2026-12-23T12:00:00+00:00
-
-## 'We’re Not Just an AI Story': Gavin Newsom Says California Leads US in Space Tech, Fusion Energy and Quantum Innovation - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMihAJBVV95cUxNeDFyYmM2eVVocW5PVTBfR0cwOHlPWUY4c0h6OHNOSGhQcUlQZEE1dURhakxsUGN5am0teTlURmFVMG85dTNfZTdLX1hOanRVTUlIVjV0MnFhS2g5UVBYMlNnZzlrcmJqTmluOWRWYktTUC1MQkdTeFNyeG90Q1BRWDYzeXpyV3BpemNIcm5hNWxWOVA4cUstNEJQeDdoaGVoTnUya0lXOWlzVVA0S3VqUDdyVkgzdVhocnJFaWNBSlZDZXM4Z25yZnJJM1VOcmc2QV9senVuS3VrVFp4TmJhbWNYMndneklmYVdwZHdHcDkxSUU4ZDZ4UjlQZ2hUdmIzUG9JZg?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-23T11:46:37+00:00
-
-## 'We’re Not Just an AI Story': Gavin Newsom Says California Leads US in Space Tech, Fusion Energy and Quan - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS1dlMFlpUm1KV2hLcEt4TmQ3UE43cHc4RFNBZ0JDaWhNSmR5Ym5JQXRRSFdKbGwxVVE4Qk5oY2RzMWZycHVSb3puWTM4b25idDA2M3V1aV8tN2FoMlNWdlNDd0xHTUp5QkpDYjNkbmpMLTA4OFVFWUdXQURoZ04xd05ZTjh5NUtDYmREVE4xU3B2MkxDR3R2Q19SNWNNR3o0M0xhalRIalpaTmRDR2xrS1ZvQjlDZkhfVEt3SHY2MkQ5V2ZVWGhNSklvWHNZTzlnWjNJZjh3?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-23T11:46:37+00:00
-
-## RNS Hotlist December 23: Atome, Audioboom, Corcel, Creo Medical, Delta Gold, Finseta, First Development, Fusion Antibodies, Halo Minerals, Mendell Helium, Reabold Resources - Vox Markets
-
-- **URL:** https://news.google.com/rss/articles/CBMiowJBVV95cUxQMlo0S201b0pYd05aZDdyTGFRbnFlMnJvclpKbEVDMTFMS2gwUjRwaUVGcldqN28yamdoWjZDcFhwRTVXZURjbDRyMWk1RHhfLWxTbm9GZWhuQ2VRQmZETTd1cGdxNzdqVzQ1WE1rR0pudjJXQkw3MHVPdXJ4aThFejYySy1icGg0LU16M3JDM2JGTW9UQlNOYm9rYjNXY2NZVUhVRE1DNFcxYkJsMHJhMGh2Q1BrSHpmSGRPNm9EdzV2RldObG00S1ktakRncjUzbFV1THNSYlhxMllSZHVlVmw2R1BNZkFwTVFLQWVPaThRdE14RUFsZ3Q0c0gtd3pQLVFMN3lObkR3WENjY0hVREdFRzQxVmFvdFY5ajJEYVNSaDg?oc=5
-- **Source:** Vox Markets
-- **Published:** 2026-12-23T09:05:45+00:00
-
-## ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5
-- **Source:** American Nuclear Society -- ANS
-- **Published:** 2026-12-23T07:00:10+00:00
-
-## Petrobras — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVmdvbWlKMGJZY2JlMzh6N2FLRkNHeEdnYzlNUkxqbnB3bFBCcHhUdWxYQ20wa0FtZGlaVk91Wm5NYzVUaEFlWTBPVVZ1VVhNQVE?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-23T06:56:15+00:00
-
-## Scientists set a new record for ultracold neutron storage density - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWVkxcmo0cjZseERLMTNTR3JubE0xQmRJa2xaRm1QWDgwTHVTRWkzYS1yNFloTzM4c0VTUFM0UXRuZDRON2h5VDRTRlNXbWF3VU1jdk9zYVhma0hUSHUyRVRSZW4ycjJxaGVaTk5lZ3pPdHNsOGU1TnZTMXZUS2V0WnVrZWFJV2lRWmxj?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-23T05:14:00+00:00

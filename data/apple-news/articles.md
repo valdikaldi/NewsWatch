@@ -1,8 +1,56 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-24T23:56:19.086279+00:00 · 50 articles_
+_Last updated: 2026-12-25T11:21:33.949706+00:00 · 50 articles_
 
 ---
+
+## Apple AirPods Pro 3 Drop to $149 in Holiday Deals - JournalArta
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa2ZTbkFsd0o4azNzZFpRRWNBS2hOWlk0Y2ZGWEt4WkM0SzFTWUNWZ1JLOGlfZ3JiWERxeGVfVXRjWDFqcXlGZThvNDhic3pySG9fbFhDTHJPN0JrWDIwdnphRXJ6c2h3ZWJiRWIwY2tqTWpfODZ1c0daX3VtSGV2cDJpaEtWdXVK?oc=5
+- **Source:** JournalArta
+- **Published:** 2026-12-25T10:51:00+00:00
+
+## 2,901 Amazon.com, Inc. $AMZN Shares Bought by Kentucky Retirement Systems Insurance Trust Fund - InsuranceNewsNet
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxPME9DanRla2lOaHNHMng3YTAwTmExQVg1TXRDcjMyektNbWdHYjZyY3poYmpPcl9hcVFuUC1tMVl2eFkyLWVwNFdwalVJTEhqUHR6dTFRR0VSRmhwT0E2Q0R2ek41dzMwU3hLSTRDUjZ2Mm1CcEdkNGRZbG5LY2lZSzYxLUQ5dldpX3ZOLU9ic1RLeTdmNlFKT0g5MHJVQlVGZi1ldHhWQnJuU3ZyZVFDTjFqaHFib3JqQkdiMFFXYndldDRGaF9J?oc=5
+- **Source:** InsuranceNewsNet
+- **Published:** 2026-12-25T09:45:11+00:00
+
+## (AAPL) Apple's Lean Model Outpaces Big Tech Rivals - GuruFocus
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQVHFRb05uOW1Kd0NWdm5nYkVhTWxjek1NeWxLWi10LXRzRWZzY3RueXlwdTd6NHFLOXBzMEpxX04zOEI4MVVRend6SXJ5ZUp0d3F2NlJkbmNnV0pfSDU3bHliaFVPa05iODJqMjREZ1pzQXB0OUJPdnMxLXZEU0RKZFE1TlczUmd3N05KZjFrMA?oc=5
+- **Source:** GuruFocus
+- **Published:** 2026-12-25T07:25:55+00:00
+
+## Burnham: AI cyberattacks could freeze bank accounts - The Malaysian Reserve
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1A4WFl0NllmVENqQ1c2NzBtMkRhdmVCSXVIb0xNSFpvWVYySkZCSEVHV1NHN000M0NOT0E5UmloU2pCVmhkVTVVbEZkY1BORWRKYUNrZUtMbmdVMDJkeU81eTM0QzFuOVJ6X3VBek9wakJQUEVpeXlCZnNWMGxVVUxicEg0ajdZSE90WGg2ZDFITFRkZkp0NnZB?oc=5
+- **Source:** The Malaysian Reserve
+- **Published:** 2026-12-25T06:13:05+00:00
+
+## META_TITLE_QUOTE - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-25T04:25:34+00:00
+
+## Apple Heads for Fourth Straight Annual Gain! Yorkville Ives Sets $400 Price Target, Sees 17% Upside - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9JZHkxUmJpVTlVRGlsUlloa3pETUgycnduVzRIUUh3V2ZrdGwzMV9WRUp4cWkxaVRxVlJwbW1KWDYzZTZsT0ViMjhON2U4eXI1ZjVWSDhRQWhwbDRaVFR5M2xLV0ttN20zOC0zUGRTYXMyUWxLZnc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-25T02:55:00+00:00
+
+## Apple reveals the winners of the 2026 App Store Awards - Apple
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxPV25VcmRod1VMdVl6anBJTHZ3YUN0SGJGaE83d3JXS0o0YnJHRC1IRmxkUjhNYldEY2NrcWJHUm9XN1l2VHJDZGFtQXBOdnBBOVlkRzRPdkU5OFJkckhIVVZXTk5QOGJZRXpua1Baejc3X0xVb0VqdGxSQ3NqWVRSWGZodnZXaHlqTkI4QU14ZkRMTW1YbkhmQnBFR21Fdw?oc=5
+- **Source:** Apple
+- **Published:** 2026-12-25T02:19:29+00:00
+
+## Chinese podcast platform blocks Anthropic's 'aggressive' web crawlers, accusing it of double standards - SiliconANGLE
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUDZpVC1HTkRNVEdUZDhSMEdRU0gwdXItNlJHQW9LU19QUXpKbU9ac1ozb2FFUzI1cjliNGlfaENrYWMyRFlrUW1JTHBiYzJ2NW00NEFOcnFIYVVvd0tneHVBR0phLVVUNndSbHlMb0x2SV96Y0NqTXN3dVRfX2pFcGxtbUk1SWRFeXZpUjcwekhpYlhrSENvc19hdnh0MllzeG1QRnVnbUtCSzlnQXVwSlRUWnNwWnF2WENCMXo4bWFzS0VtX0RVaVFhZXF6QnVh?oc=5
+- **Source:** SiliconANGLE
+- **Published:** 2026-12-25T01:47:00+00:00
 
 ## ‘Extremely Sophisticated Attack’: Apple Issues Warning as iPhone Users Targeted - Longbridge
 
@@ -255,51 +303,3 @@ _Last updated: 2026-12-24T23:56:19.086279+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxPeDZVcEcwUERSOWV2MDh2LThmVWhZYl9oc1JnM216dDJLX3IySW5RWnQ1eGtaTHNwdC1XWmpnalR0QkJtaW44YU1fMGFsZk1BMVY0NnBHaEZxcDBzQmU2dURsUGdYQ256bWVWSGptakRpX2ZaY1QtX1FaQnRyeDJNZGRqeWo2dTFXS2M0d0FGblIyR1JkWjVSUkNzUngxbmpZTHAxeXBSZlJJWGRFdzdsdkNzUkYyZ2I5SUE?oc=5
 - **Source:** TradingView
 - **Published:** 2026-12-23T15:04:00+00:00
-
-## Wuthering Waves on Apple Devices: Discover the Work Behind Smoother Play - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTFBCSnZOR2FUTmZINGNSaG50bG96X3hvWERKbWNsYTJGTW15ZXladVF5Uld3U1RxdDNNWmxORGRRSjRLLVhDRWlBNUVqOWllNzhpMmliT1RvTkprM1lMdElydGVUYmRkV1JyLUpN0gFwQVVfeXFMTl8wU3BoWWw2M0I1ZmtzTHEydDZWbUtZRS1qbklsY1drNV9pTURaNkY0bUhGMnE1ZzI2Um4xcUp2TF9zOURVUm1pbXdjcG9NV1VmVlRHMnBmTmZiM0t2YzFneTZiZ1J4MGtJQkxCdkJkSA?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-23T14:23:28+00:00
-
-## Apple’s iPhone sales and AI prospects keep Yorkville at $400 - Proactive financial news
-
-- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxOM3lIOEhuV0xHb0xCWms4bmJtbzZxeFJwakkyUTdfQVhnbDNDX1BMbXc0RG5hUk5VVk5CMzJTSkNqUnVRNVRhUnY2QTJlOHkyd1hRdS1WY1YwTDVORjBjNTVHaV8zSS0xR2dNcXFqQ29Zb2pVSzQ4MU95NVplUGFac3ZoejZQaUlteko5RWhhcWs3LW1DMTFmMjltX2duWDRIWEhrNFdpOGhRU09kemYyQW9kNFU1bnNRaDNaX0NVQU1JUHFOOWdHQ1pR?oc=5
-- **Source:** Proactive financial news
-- **Published:** 2026-12-23T13:30:00+00:00
-
-## How to Play Apple Stock Before the iPhone Turns 20 - Barchart.com
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnIxVDJSNnhXYVRXLXRCVTFJOXJsUHR6N3JVZ2UtMFlndVljSzlsMXFOOWVMWG56dlVwbjFEajhYY0xBX2tuRkR6cFZkMFl2NjFIWkQ5UGYta1BKaVlZaXJDNzVjaWRRa3A3Y3VOZVdVWF9JMjlZLThWenlvZk1qWmZLQ3FjMWd4eFRSWnpvazRoc054M0VjVHJn?oc=5
-- **Source:** Barchart.com
-- **Published:** 2026-12-23T13:26:08+00:00
-
-## Apple in focus as Yorkville Ives reiterates Outperform rating on product cycle, Siri AI (AAPL) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnFGUkdRQndsekx0NldZVWx5eVRlRjUydTN4OTZzREJfeHBBaUZwSE1fai1VaFBMa0hoYnN5UVBMNzUwSWFfRHdfU2JCMW1OLXBldGdyZU5YcU1yMmpUZGYwazNka0pieUM0d29CZnl3enRUcUxxQUtmSGJVeXJLLWJyckZoSUdaZmxPdDBxd01SQXhKMDRCMFNjTGxXb3NiVEYyRWR1WV9HQmFlZzFZdURwOWpBUENhRnRHQ3E3NmxCZw?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-23T12:34:04+00:00
-
-## Apple stock faces security risk after targeted-attack warning - AD HOC NEWS
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS2s4NllUV18tNE5keTgxbmhfX0M1OHhYdGJ0VmRpSVNMNXc2MElaZ2lqVV9sTU9zWmZSRTg5eF9CTUpQME96dldmNnpsVC1HTWNKT2ttOThmOFQtdk1mYWhhU0NfaW1ZbkFwM2hMZFR3X1dMT0VTaE1ibzhzQ2NOcW5PenR2cHdzTGI2MEw0Tk9VdE95VDM3emhfOFJwR2trVDBqenJONTV4NW84LTQ4TnFYMTZpamRqNE1zdk9NbjdYZw?oc=5
-- **Source:** AD HOC NEWS
-- **Published:** 2026-12-23T11:52:01+00:00
-
-## 'Best Christmas Present': Jim Cramer Suggests Parents Gift Kids These 5 Stocks That Could Pay Off 20 Years From Now - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMi_gFBVV95cUxONXZoZ0VvRU13S29EWW5lVHVmMEhRdU1vQ2ZSUHpXV0ZibGhfV2ZxX0J0UVBRZVFQMy1ET3dLYk5rN09tV3VHWGk4N1ZmY2VxUFdFVlZaS3M2cFV5U1F4TlVzRE5tOVF3aHFCa3Y0b1RvckdwVnhjcnh6OGVnWXU0ZERkWGxwcFlnRU9xQS0teXhmTW41UHlxOEx0dE1iTHZ5bFdmTV9DNl82Z2FMOW1UWDh4MTRWWXZ2YmZNYmhHN1pOanZsRjlyb0tBQ1FLN0IzZ0ZDS0gtQndzX29pYzVyNzZWQ21oNElkVWF4Z2JLUmc2R0tWS1Z1OVh5NTc5dw?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-23T11:29:23+00:00
-
-## Form 4 Apple Inc For: 23 December By Investing.com - Investing.com India
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQODNULXpqX0dRdjRsUmdIazExWVh2VWpMOGgyN1JIRUtBTzRKaHBuNmd6Y2NRMG0zRktiQnl2RDVjOHBIQmY0d2w0dUFUZ3liU1d1bGZzOXNCeDRaTDZpdDlKc3YxeTIxaDFwWHFaczNxUGg1LUg1dkJvcTZNenJjcnJUV3gwY0NXcFVmd2VOR0ZBcmo1QjlPcQ?oc=5
-- **Source:** Investing.com India
-- **Published:** 2026-12-23T11:24:10+00:00
-
-## Apple: Great Products, Terrible Price (NASDAQ:AAPL) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWM3dXBPOHdPM0Z6Z3hlUFFQbzFIbGpmZUlwWV85UjRWNVlBZ1FRaUJZNW5MOS01aHNBc0FoR2VfUVJOYmRwaUFNa09wOWV4UVBMa1Q3WGtkVGdoS3pKUGFvX09zWTkycXktbWxmbVJjckpNUjlkd3podVFyQlBXell3?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-23T11:02:06+00:00
