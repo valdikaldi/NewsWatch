@@ -1,8 +1,62 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-26T10:50:37.967605+00:00 · 50 articles_
+_Last updated: 2026-12-26T17:25:34.698996+00:00 · 50 articles_
 
 ---
+
+## State pensioners shopping at Iceland handed DWP boost for extra cash - Daily Express
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOOVJTSWNPeTVYUjlNYkl2bU9zSkZIV0ZGNmJPU3N0SmU0aHRtRE9GNUtuemduenh2UjRkYmNqek1VLUZmcldGZV91TUQ1R2lfZElYamR1bjlHTlV5SDhnbFdTWjdkQ2dQMllUallLZy1od1JNbm9qelhqY3lUbDF4Q2p2MjFQSW9aamxoQjVuaEYtZUR3aGdnazBma9IBoAFBVV95cUxPX1BpYUtxMV9Za1pFaFpXRFVjR3RCZGc2Y0FMZmRGM3JjcTJKV1ZIOE1pd1Z0SjRnZmdINHpQUTEzMnhfTEZRUkxSaHhNeFNJdG5hSUg4X2FVWlFuWDVkbHNSb1ZtLXg5NHByUExXd2o4ZXhlSEEwemk0Q2xiYzdQVFdOR2VhX19VbjNWbnZNQ3lxOEZTYTczMW9yeEVXNFlS?oc=5
+- **Source:** Daily Express
+- **Published:** 2026-12-26T17:18:00+00:00
+
+## Fish Factory Buried in 1973 Eruption Reappears in Westman Islands - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNWmUwUGxRcVNkQXBpeGdWVGJNNzV6MTJNeUtXQVpGRFJJSnhuQXFrU3pxdnlmX1QzWUlhc2lJS2cxVEpiUzQyS2d3UGNpdkRMSkN6QjdxdkRjd0wwalVsZENfWlViN3dxM2RlWEpwaHNmd3ExVXdmV0loeWV5UDZwX05sVVdHeDhqS1RyaWFyWnFEREZfUlFpLTM0bw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-26T17:00:00+00:00
+
+## Digital Detox/ Europe Dominates the Best Destinations for 2027 - www.cna.al
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPWGwyU1BPNDNKWWwyZFk4OWI0N2VmWDdPUnNaM25hemFnWEdlTUVnUWJHM05Sbm1fX1l1b3FPY0IzQ3lGY01YU3ZlTUpDT1R3OXlVNG9VTHJHN1N2enFNS0V4aXdZVEZNT3NoYzJYSm95YWNCYlBIQzhqV0xsemtnbDBtMTR4Nl9vYXdybmhhNDNRR3V1OWZfOUJTVmtHR0hZTy1xOVBCOFJmckV4ZTlITnV3?oc=5
+- **Source:** www.cna.al
+- **Published:** 2026-12-26T16:51:22+00:00
+
+## Christmas Visitors Still Drawn to Iceland’s Winter Attractions - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPUk0wa2lpVll0YmFGT1BxbGlvakE3VUZUQ3ZDb05SREo1azZiU2FkOHRZNEptR3I2RmM1S2VQUERYNjJ0VEJPS0VwNWQ1bUhtbVdOZXZrcFJ2d3Y1MkwzZWsxaXdCZHR4STRZSzhBemx2SEtIMTgyS3FVM3hqZUNRUlBFdE1PaTBLYXBHY284UTNrQQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-26T15:00:00+00:00
+
+## Iceland shoots 2 polar bears after rare Skagi Peninsula sighting - NewsBytes
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxQcTJ6RGtaV1VjU1RGb1ljaTFJeWZndl9hZjVVME9RLXdkR21rYWQtZmJGbUg3eHpQbjdJeTBQQTJDbzhQVjJILXlDWWFfd09RVVI0UVI2T2RUczFjQnN6NFVGOWhuU3E5NkxiZnRKUTJuMm5XZERPZGhhRnUtSG1qX0JrRXFTTkUzMzlVZkYzTGVSQkhzR2ttY09SRWxNeFJVQWNiNE5pNHdLUG1lUVE?oc=5
+- **Source:** NewsBytes
+- **Published:** 2026-12-26T14:16:02+00:00
+
+## Mag. 2.7 quake - Iceland: 7.7 km SSW of Skjaldbreið on Saturday, Dec 26, 2026, at 01:41 pm (Reykjavik time) - just now - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdEF6UThjNEtNYU9SRnhkM2wxVGtRdDB3bTQ4bXNqbFVCVWlwYi1tQl9paWVmMHNOanJTajNZYTZzM2xCcU9idWF2TnhKbW9sUHlFRU9TbDdRZ0VqRTBUNy1Wd05sUFYzZmJuQ1dqLVhkb1Q5ajZ5bl9MVVdyNW92UE43WmVLSENHN0FOSDVjMlZMSFRmT3FJQm1PcnlBbEduMTFWWXExdG5rc0VZTG4wS202R1VVaUcxZUJETEFOeVI0Zw?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-26T13:49:00+00:00
+
+## No Serious Injuries Feared After Christmas Day Bus Overturns in South Iceland - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNdThpcXpRRlg5bmh5akhrajM5Zng5VDdCU1dGRjUzcGxPWEd4MkN4NUowNkxxUzhJcDhDQWJ0UHpvS24xRnVNR1VFUXRKNXBKa2xPTHV5T09hbzc0aWhjdDBidHR1TFJKbUVYdTFlX0FPbmxsN25URVRzSHZROTNIbXl4WlgzNzdDanZwTVpHbjBsMzF2VDdZ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-26T13:00:00+00:00
+
+## These Are the Real-Life Landscapes Behind 2026's Biggest Adventure Films - Outside Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPWXlObHQ3NktpSUVWa2RmX1ZaWkJyUDFQUUgxZ2hEcjIxRWtucVJJVUpVdUxFZTZHRjZGSjRtQWVMNVhaVmxkVXpyQVpTSlMyWjF2WWVLbVJJNXdfN3NlcWw5T2tMOVloTFY0dWMyZUxlR3NFQUtoQzRWV2dicV9wNmtYRHo1V0FIVExQTm95WTVLTUhQRnc?oc=5
+- **Source:** Outside Magazine
+- **Published:** 2026-12-26T11:31:45+00:00
+
+## Glacier ice and desert stars win 2026 landscape photo awards - The Weather Channel
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQX01hUGNzeHZsakxFMzRHWVgtV1NzLUU4bVdCVGRCVjBlcy11SFBOOTJrLXJSdmNqM0cyQ2g4OTV5bHg0blBMdVd4c3JSTTJGc2lCS2lQWmFiejZJV1ZMbGNPQ0U4RmVHeXlWcVRSeGxEUDNwNEZxS05ZOEpjeUpTZmI1YmRfdzNjSVhNcGpIWUlFNUJ1N1hKLW52dnJUaU85ZkNtb0xVY2lSc1FTYnZGaVpB?oc=5
+- **Source:** The Weather Channel
+- **Published:** 2026-12-26T11:00:00+00:00
 
 ## Iceland Spring Steps Up Production as Overseas Demand Grows - Iceland Review
 
@@ -249,57 +303,3 @@ _Last updated: 2026-12-26T10:50:37.967605+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWVdNOHN0T0dCaXBoNkpoUmRmZDZfSEJvc01nNnVGNnVWSkh6MTdCUTRDQms5TEQxLTY1cFYtbHVHVlhBTWNWSldwdHM0SjkyTy1UT3Rib2dQUDYxTFRSVGsyNkhkbkMwRVNqcGc5bEltdm5HWGJtTjlTYUkwMUYzQUFuVXNEckJ4TnVSUVlTSGZ6bHRKV0x6cTBMTnNrRkZiaE5QMjNtWGJZSUNzRV9MSWlNa0dfTllFZWo5X0lhQ1NSQWtZRHpLWGlmOUpZZW1sMFhFMXpzdEzSAd4BQVVfeXFMTWtjd29Bd2JMcER2eWpFazV3TlpLck5lczlwdGR5Uk5EcnRHMERKeW1NLWhzd1FER2FaNmNfQWFlZFdCQzRMaGpZR3JGXzNyajEwcHBueHh0THp0RElNZUM2dmtxNGhyUmFQS0dwNFEyclk2THRqV0g2eFVmcTBsSnBSTGhNSTJZakpiS0lfNW4tMzZoT3QyZGEwZ3JkZmxFdzN0SWtZT25ET1JKUi05X19BRmRCakxVempzNEM3T1RLS1NQOFExSzFZTHFydVNVRVFMTG1aTHkyMmJSM0t3?oc=5
 - **Source:** Noticias Ambientales
 - **Published:** 2026-12-24T17:05:14+00:00
-
-## Why Children in Iceland Leave Their Shoes by the Window Before Christmas - Mental Floss
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkxwOWZrTmloTGtLVkFjdVlMMVhrQnU5SGhIYUJIMEdGZjMzYTZIVVpiSHF6eWxxTkp6VE15SFBoYmlJcEZqa1Z3VDRqc2x6N3pDSEZwTl82ZFF6dUFBSk9DXzV1d3VQVXZBZmJpX2lpR3d0SXpzU0xnV00zaWVYMXdjUWRPSmwyTEhnelozeW5MVjVpcjlmSXNLWWZ3Q2Iy?oc=5
-- **Source:** Mental Floss
-- **Published:** 2026-12-24T17:00:00+00:00
-
-## Aren’t Thirteen Yule Lads Enough? - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGZ6S3ZlWFNNRkxCTzJCUnFYVHNmdnRyelpSUFQ5d2xxbTNYTGJnTDA3Rkthc3lFX0FZMV9fTGlMZ1NPNXRQV0xwUG94VzRrOTF1bmlfdlNuc09kb2dCNzQ3a1JPSDRhMGVuMkFtLVl0WkhXSWVZQ3Y2bEdWdWZkbmpn?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-24T17:00:00+00:00
-
-## Photos: Getting Forest Lagoon guests into the Christmas spirit - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPUktILXJJTVVWQjc5bDREWjJ4bHA4X0VaVENSSXJSRmdrUGpqY1BfTDNDemlfMXdNa1owNncxTmlCelBqTUhGRThJdlF1WTNlalp1d0ZqSTJOaGxRM0hoOGM2ODhCZ0FNdnB1OW5jVF9KeUloTlc3TjMxMXkySFFVc040QlR5bmZMNVRlX0s5Mi1Ta1BsVUhHRFZqOXZyMFlCOVMydmNVS2pnRm96eTZnZlUyOTNKNjA?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-24T17:00:00+00:00
-
-## Société des Bains de Mer: Pastry Chef Romain Catala Highlights Iceland for the Christmas Log Competition - Nice-Matin
-
-- **URL:** https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUXZpODRGRklrWlJGSmszdVdTa3I5SGU4TXNQclVBTEJlZk1TZk5jMGtzWlNLeEpIZ2F1MkNCUlFTc05DVC02bENJSXdMWTk3Y2x4V2FHN0xfM04xZHVTUTJZQ3d3b1QxbG8tUS1yYlZpakNsd2RLRGc5QVhjSTl5RUxoQldJcVVJcEoybi1vRG1mdFJrYXk0MFFtQUJDbmw2Y2FCdXlpOEUxUGpPanZkZlFsY2VVV2NPVFpBVjRGeTR5RFRaU1dTSmJwYTR6NFdjM3F0dk9pWWNfR010U25pbDIyaUxCTlNEMlFlZkhwNA?oc=5
-- **Source:** Nice-Matin
-- **Published:** 2026-12-24T16:12:04+00:00
-
-## Visiting the graves of loved ones on Christmas Eve - mbl.is
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTR3djhNQ08xSDlsbHpmbmZnM0I2QjlCSUFxcExQYUlmb0cwSmtqNUJCWlhtOTkzaVp5ZzNQTDk1TlAwbXBMU0ZxUUhaUFRZS1JpTENlNEdycnE4SDUzTkc2bjJBU1FpNm5uSk40VzFPYXBtd0RVZTNHR2VCS1Zfa1ZaRHJrQXRUSFVVVUNjc2xNR0hZblhhVmRR?oc=5
-- **Source:** mbl.is
-- **Published:** 2026-12-24T16:00:00+00:00
-
-## Minor mag. 1.5 earthquake - Iceland: 36.9 km S of Þorlákshöfn on Thursday, Dec 24, 2026, at 01:48 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT1Q2MEFsRmQwN05qR3RmNFBGMHNIZmF0QVI1dmRoNTlOTTVFYzBnQjJJdU5ZYWNsclZ1dGNFSEFmcjhIUllTZFhMQUJ5ZmNUVUVad2k1QVNCWVJnNnRkU2NnWXRYeDZRNW1GSXFSUWV3QjY2a0lGY1RKOVBNeHRMMFdFM0hfVDhVN2ljMy1Ua3FkZFJSbEpPZ1RsQ25McTR2Um1kMWdQVkVmQWlZcXYtWUlSeEhyV0R5N1hoNVpyd3M?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-24T15:35:05+00:00
-
-## MyProtein products launching at Iceland with up to 100g of protein per portion - Retail Times
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRPVldsWEVUbUkzQkZ6SVIxcjRsdG9ENS1ycHZ2Ykg0ZVR1MHNVUi1nS1FBMHVQa2xCeEpna2Y2TkJXVFJCZzNCVmItV3Zram56d2FxYlRDVmt2SWE3YUpDaV9od25HSXBkNlpUNnBvT0RRMHRmZ1NDU1h4Qk1ORHBjRXo1V1d5TE5SVEpkMFhKemRsSmVla2lyUWJ2OURLWUtubHhKWFc?oc=5
-- **Source:** Retail Times
-- **Published:** 2026-12-24T15:16:17+00:00
-
-## Rare polar bear sighting in Iceland ends in fatal police operation - Philippine Canadian Inquirer
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc1BKYXVUQ2ZlMGJoYlRfdE5IUHNZX0hVYWZvNEtLZXk2SjdlQ19PS01LSVhIY0lhb0lqem9EbUJhVnh0b2tGSUdYT0I5QU8xR2taczdzUy05anpwUm5WR2pBV1VGaHR5WWVnbVgxUUpNamJvN25wcTlzbnFLaGZ4UVhpazFtY3p2VVpwNHR6VEZ3WW9Na1JmTjJlaWJud1ozUU1oS2xLR3ZLYVE?oc=5
-- **Source:** Philippine Canadian Inquirer
-- **Published:** 2026-12-24T15:02:54+00:00
-
-## Akureyri’s Hlíðarfjall Ski Area Opens for the Winter Season - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPcnhoNXZnQ05lWFFMb2ZCTnpuZGx6ZjVSNWFJNzk2dl9nOFBIcWtTR3FHSWsxWHMyYnhDLTZHQ3pSWS03Z0FQUzRVbEZhWEIzZTF1VWgtSG1EUlBySlo0RUdiQXRwdEhTTFlnaG53NEpFX0dONEtlX2VoQk5WMlFXdEZROURfUmR0cUJZNExoczQ?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-24T15:00:15+00:00

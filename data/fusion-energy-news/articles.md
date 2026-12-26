@@ -1,8 +1,50 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-26T10:50:46.452879+00:00 · 50 articles_
+_Last updated: 2026-12-26T17:25:35.059856+00:00 · 50 articles_
 
 ---
+
+## Cool Video Explores the Real Science Behind How IRON MAN’s Arc Reactor Actually Works - GeekTyrant
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXpvaDNXMDl1NVZoOHhIWnBYbFdiWGhYaFl1aTcweDBaOEhyckxxU3NLME9EV21ST3NfOVNrVGphcHl2RWZkSlVGMk4wQW1XRjRpbzF6dmRRQzdnNGZxSkEwbjV1WXZCSlVXZnBfUnRpV04tT3Z6R0x2bGFqaFpXcV9fdnZoMnhGSlNDcEV6RVpzQ2VHSzRBVmNYZmJGMEdWZTdWbkxDVDJPRkk?oc=5
+- **Source:** GeekTyrant
+- **Published:** 2026-12-26T17:03:00+00:00
+
+## Avalanche Danger Remains Considerable Above Treeline Near Cameron Pass - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQdkljSVNaS0xMVFc0YldqWF9MVnlaclVHZDdaN3lFWXVZRkNpX0NuV0VLS3pvTV9qUUxjTnZkWk9DRmRrRkNXM1dFU0Fyc3FWNnZNZUhoOGhJVUZIV1hvNFc3RHBFZzRaZ2FicFZST3o4OFBIdHlncWdHdnR1elJ2eWQtQ0dlQnRuOElRUmFQZG5DQUw4dFQya09PMXRndlh6Y3VfeVVvcDBXeUxYMVVNS3Jn?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-26T17:00:00+00:00
+
+## Truth Social’s Daily Users Just Dropped to 261,000 – And Its Parent Company Made Only $3 Million Last Quarter. - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQUzdySDZpdHh5aWFyQ3gyS3BsUVVrVlktZWJkeHp3NG9CRldoT1VMUTFQUmpoUmt0NlRQelc2MWwyUE00LU5WVzJYR2xJUGhCZC0xRnRoYnRsWTVyQzl0eDZ2ZkxZM3Q1ZjZKWFk4VHFOY1NPck42TjFrUU5mX1M0cXRWX0tJaGVEU29WakhQRlFTb2NPbnpVLThPbzNmUQ?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-26T15:29:49+00:00
+
+## Greeley Man Sentenced to 10 Years After DUI Crash Into High School - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWNERFJnYU5OU3JUejROVFhMWjROZjYyeUw2YmNaYmhVR3hJTUZfd2M2bS1CUGNGYTItaXVvdHF3aWtXVkJUZlhZTW1GY0ViMms2ZlA2aXAtTFdfNE9jQk5DT2F3aWZQbnYydW1CX2RmRlhGSVhIWlNnN1QxZGZ3SVRMUTlja3pEbDNEcnpMSnZtS29oWjlZakk5QVNnVTVWTG1kWTZYUUxNelVl?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-26T15:25:44+00:00
+
+## AEIP receives U.S. patent for its VTPM thermoplastic AM architecture - VoxelMatters
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOX0Y2azZVYy1LWUVGWnpPSWVHdkN2X3ZPY3Q3YkVYR2R2dWdYWXFNdnhZQVNGY2V3OUt6YjE1dUR3U0E3b2F1aUpkUDRlbGs0QzBMOWhMWExpQkNmb0VZQU14NFNacUhCUTZ6MGdjMm5sMndhYjU5dGRuemctc1pjUGZNLUtHQzhsQzZhdE1KWVNrWWQ1cHJtTVBWcEs3d9IBowFBVV95cUxPNWhUOWtJMWh0endGQkNEX013dWMyZWREX3BWZjJFdWFiWkFzVlpraG50Rnd4dmZGVmhvWTI2WV9yOVNLVjNMQlRPOHN2YTJmd1U1MVJXWnJfUUl3cGhTVTN2dDVyT0hyWTg5NkxMTGU2ZHljaDBZaWxtWnV6SWhWd1RRVlk2UVh2UzI1Q2FHQTRfSFJwcWx6VENpUXNRNmd6TWQ4?oc=5
+- **Source:** VoxelMatters
+- **Published:** 2026-12-26T14:32:35+00:00
+
+## Swiss researchers develop theory to explain L–H transition in tokamaks - American Nuclear Society -- ANS
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmsydzhaZnE1VFRLdVFjRmNBQV9rYUplSWNpTjdZMnpXYmptRXp0VTdIRmFfYUk2M3AwY0lpRWJWTWIwTlRUcXJvVVlKOEhRQjUtY1Z0Z05CQlJzUmtobTNxcWpOTHZad0VGZ0pLd3IzbFRxZ2NtbzdYWnEyU2UwY29IQTZsNGtnamlDZFc3cFJRenJrVnJuemU2UVlxelA1elhnbnczOE5aeHFM?oc=5
+- **Source:** American Nuclear Society -- ANS
+- **Published:** 2026-12-26T13:47:10+00:00
+
+## Chinese scientists combine more than 10,000 laser beams in world first - The Star
+
+- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxOaUlZQ3A0aE45bjRFTGlDWVBPb3BQcmk2VE4zOHR5TDhwN1AtaWJ5d3Y1bjlLUC13Z1RuZG1aVnBtUENSYVY1cHFoenhjaUVHem9NVkVJU2hRUkQwRU8xT0o2dlJjWndqWHhJXzJsUjFsallxbUs1cTZWZEJyeFd5RzRnSjk5dmFlLWduSTB0VzR1alAxYUZGcVlWbVN3ckZ4ZWF5YXVpZ21KalptN1hyaFpURWJiMmF2TlRXN3JBQzdCd2p5S2V6MmhHV1M?oc=5
+- **Source:** The Star
+- **Published:** 2026-12-26T11:00:00+00:00
 
 ## Off-market insider buying at New Zealand Energy (NZ) - The Globe and Mail
 
@@ -263,45 +305,3 @@ Full details in the comments. - Facebook
 - **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTBwZWNzbDJ3ci1acnE2SzNNN0QyREdnc3ZXWmYxOFJXMHF6ZGtwdkdmS0FQa090Qk1LMHZ4UkFBLV9BcWkwQTJTeGVoZ0RFcGlWRkx6ZlpIdGlhMHVrWGNJZmNJU3R1aFNkWmxLajNrTzVWc3psZTJaVDRLemhUelpwekwxSmh5Si1aYS1NanJ3WlhxcTl2M05Ua2l3VkFNZ05PMHdORWJya01VbXNwX09Vdw?oc=5
 - **Source:** North Forty News
 - **Published:** 2026-12-23T19:16:23+00:00
-
-## New measurement of diamond phase change could mean increased ICF energy gain - American Nuclear Society -- ANS
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNdmFudXpfajNhRVJSOXoxUW12RVNZTC1XbW1TTmNZNnRacnhGUFpoRUN6VUdoQVlaZlhObVBTNktHZFpXbVFsWjR1OVhkQmg2TGplLWZrOGIwQW16bTlHamJ2NldvTU5TX0w4Y3RrQ2NjajM3bE9uZ3VseFpTc1JBOE4yOEotMHN3bFk2Zll0NUkzaXh4R3UtZG9FOEUxa1hOVW1DbWhZNDFFakhSdkZfTmR3eUlkUQ?oc=5
-- **Source:** American Nuclear Society -- ANS
-- **Published:** 2026-12-23T19:12:29+00:00
-
-## Grid Flexibility and Renewability with BESS - IDTechEx
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNdzRnYmJBZzY0S2JnQUxKN0ZYZUphZ0k3MnhCeHVkV2JSWHp0UWU3NFFkT0R0eEgwS0dMZ09uUU5HZ1pGV3hTbTBJdVI1bUE5S2xYVHVRQ3dzZVFpNFJZRDZNa3ZHbC1hNnBZRXZpUS1OQkpTd3RFQ3NaTEJzeTJLRHhvWVNNU1VLWkdSLWhxRlgwcUFxYm9yVWlB?oc=5
-- **Source:** IDTechEx
-- **Published:** 2026-12-23T18:52:53+00:00
-
-## Top Hydrogen Stocks To Research - December 23rd - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxQNmxKUzQ5VTJONmpPSTR2SHFZVWc1NkZzRE9SemJ3a1JLTElTcG0xa3dwc0Qyb2duUDQ0UWsySnJkeGs1X0JPZVlDSVVJdzhRZWRGYWhKX2pwSy1SY3IzVTBCOHlWREt6dlJ1N3hva2lxYnd3WUgxZWo4TGxacFhGeTBrMkh6MWNLdjFYUWhSS20ydDVOSmNiR3RNUXFid09uaVd4VFJ3UQ?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-12-23T18:14:48+00:00
-
-## Daedal Systems offers plasma measurement-as-a-service for fusion energy industry - Laser Focus World
-
-- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVFVCM1QyREpHVUM5dEJnVlhCM0pueDB4TGNwZHRxU1JIUmg2alhaZml2ZF8zTzY5SHlMY3B6bGVXb0JOV2ppd2RBeFZWSXJ0dXZkb2FOa1l2ZExBYUlVWGRUeE1BMXZTTVliRy1yX3BoLWJtLWRqTHlvVXpaQ3ZpaTlkN3RYbmhlLVZLWWRCZ3JXbF9IbnhaeGxra21YU0dhSzM1cWlGaXdlNldpRWFUMVB0WXNwcHhFcFBTOHJxWndiU2NVM0NsRzhrdE9rTWNiZXdmRmV0RXJNNFpudzg0?oc=5
-- **Source:** Laser Focus World
-- **Published:** 2026-12-23T17:54:43+00:00
-
-## Larimer County Investigators Release Video of Armed Robbery Suspect - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXpYWHlBeVV2dDBnVFVtcGtzSU9rQlgySnlEQm80aEN0WU41b0Excjd1b2ZYckozakxhUFpDX3VSWlZRUkRxWnVQeEI4QzRlemg1cnRyXzc3MmVJZ1lyQTZGbWZzYTlHcHAzWjNUTkV6Tm9CTHJRQUtRazJ1NzJrdTRsMFAzWU80YjFDV1pPTElxWk9tbVNUTlVoR09UVlVPVF90cFQ3eldZMHZRV3c?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-23T17:03:06+00:00
-
-## Donald Trump Disclosed a 42% Stake in Trump Media. Today It's Sliding 6% Toward $2 as DJT Extends an 83% Plunge This Year - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMi8AFBVV95cUxOS29HaWJRZ01QWmJnYk1lU3VCa2tIMm5vT2djalhNanhtcEY0SHBxTTRYOW54Z1kwSklRZC0zMlJxVjRwUDAwVmQxVHNXam1DVEhSb1IycEo5QkNSam94d3FnTnhBTkFfMkUyQUE3Mzl5cW5ZeExhWEV3YmktVXBCcmZHcUtpb29GNlducjZ1VFA3S3pRSkNXWnlLOFZYeTVjeGMtNXJ2ZENDS1o3WmNSS3NMQm1ENU02RnJIY1djdklzSTJCQXBUZWhmUXpESFFrdlpuemJNb2ZSTHBQMGVTVmVwbURDSFRpUk1DTVdTQ1g?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-23T16:57:00+00:00
-
-## Anna Best Builds and Teams - Wuthering Waves Guide - Mobalytics
-
-- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaG1mZE05OWc2QUhTMWY0emJjdmJsdEJXRVVMTnJFVXFSVTk0TTBObHRhVFhFdlVIa3lHdGFiQ1JHeFAyeGdCaXpjaDVEczh3bzJqNDFiY01FRjhiQkN2YVo1ZjJoczFZZl93WU1NVDB1cWM?oc=5
-- **Source:** Mobalytics
-- **Published:** 2026-12-23T16:44:45+00:00

@@ -1,8 +1,26 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-26T10:50:23.711208+00:00 · 50 articles_
+_Last updated: 2026-12-26T17:25:33.792567+00:00 · 50 articles_
 
 ---
+
+## Apple’s $136.1B Free Cash Flow Dwarfs 4 Rivals Combined - shattered.io
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPYV9FSUxtU181TXYzbnpHUlFmaVowSE03MzhrMHpXMjRmeHJscGctOXYwaHdvSEhHR3NpbGZxdjQxekZLNHlQdnVYM3AyajZSTzdTdnMzVy10a3FwWHBlQ1dYa0ZJX1pIcWJPNGhDd2NIYnF0SjBxRzMzY09WNEVJRUdlSTdzWHd6ZUE5X3hjeHdwQkkzSmx4WXowR0ZjdjM0Znc?oc=5
+- **Source:** shattered.io
+- **Published:** 2026-12-26T16:18:42+00:00
+
+## As the AI Rally Stumbled in 2026, Why Apple and Berkshire Emerged as the 'Best Hedges' - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5FWjdIZ0JNNTlEZGp0SGtxeEFsMFZ1VC1mS0NFdVhrcFV5cFoybkdkSmRPSnY5d1dkaXZTckstRnFjUGhDajJVU29BSHBtOUJSUG9hTjNSb0traC03c0dGNmpnMDdMZUN2SVZYNm0tQ25MMzJzeUE?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-26T14:25:00+00:00
+
+## Consumer Tech (Dec 21-24): Elon Musk's Neuralink Ready To Implant Device In Human, Meta Faces Sales Ban O - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUVdFUlJtNVZhZ3FnX2JmQkkzalhQTFgzM0Y2NHJUZ054d3dnb0gzX0RRTVN5dFhtbGFqajRSUTVsNXBCekl0eXFaNS1VcmhUVmtmU1lNeEd4YmtPd1BzVVByYmMzSkRZVWwxSUVsY0ZBTDFoZTRFZHQwb2tKX2hpdmg1Rlg5WHpUbWpaMTVtVjNZc1ZTSEc3YkVqdmFtaGdYSjZyZ3lvUHVPVFZGX2didm5RejFWNVd0S1JHb2FTQkQ5dHd3X0Rna2pwY09ucEhwRzVpSElUWUt0cWVVU1AyVENEaW1ORDRtWFpyU183N3dVelhCakpTLUM0TQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-26T13:58:24+00:00
 
 ## This Week in Apple: What are friends for? - Six Colors
 
@@ -285,21 +303,3 @@ _Last updated: 2026-12-26T10:50:23.711208+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTFAxTFgzMmtXclVGeTNZRkd3TnU1ZXJaOFMyelNEZUwzcHlMYUluaC1VTlBvaU9fZG5aVzFtZlZSX2RQSEplMUsxeVBrVTdUS2lRcnQ0WjJUNmJieWtVVzBDU1BoQXB4eW5fVWh6eFViZWdRb0JTN2R2ek9NTWNpdw?oc=5
 - **Source:** GuruFocus
 - **Published:** 2026-12-24T01:01:38+00:00
-
-## Form 4 Apple Inc: Jennifer Newstead (SVP, GC and Government Affairs) For: 22 December - Investing.com Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ1RvU2V0OUFmclR0aW5nYkRJS0hFV3k3STM1SnREVWx3RktTMG80M0xfdU53eERjRHJDd0RFLU1Td2xQVXlFTTBxTUE0cVFEbnRWZmROUFdaaU9Cc0JOejFoNV9xLWVCUW1oNnpaeDVXQ21ELVg2RjQxOFdtdEdwQ1gxbVFsTlRRX1NhSXNuNi05a0VXbGJ6V3dxTU5SQWFBbkxuV29Rc3FKeWphVEJzamxvd0pHZkFfaVlQZFRVRUtVUFQ1NjRFeEwtT1FXaHRtd2Q4RGhFdXo?oc=5
-- **Source:** Investing.com Canada
-- **Published:** 2026-12-24T00:49:07+00:00
-
-## Apple (NASDAQ:AAPL) SVP Jennifer Newstead Sells 2,480 Shares of Stock - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxOeGlxemFPSzJHampuX085dXNHMWVKaWJ3M0pUVkljRmZlMUpWbzg4VDRsc3BGaUZncjJ5bzlTZUFvWVcyZGJVQU1mWEVMYWNLeXJ4OHdqanEwaDBhMUE5andybDNQSUVpS0g1ZHMtbmZWTjFkTEptQzJ4emxHeTBIYWU3V0xxTHJxbERnbmtPOUJEYW9xNlFxODBjMDc3cE92c2I4aEdGdkQtVVNGeHpvYjVmTndrdklSb3AwUTE3ejhkYS1mRHo4?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-12-24T00:13:47+00:00
-
-## Who Owns Beats? Apple, Since It Bought Dr. Dre’s Brand - Digital Boom
-
-- **URL:** https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BZlV3NEVJWDN4djlsZV93Qi02YVUtLXZpZFFVZGRlanRIcjRCeU1SaEh4aDhvVTZCaWJRU0lzQ0x4bi1lc3RwdC1kOUVEVDBFUldfOU9TOF82cEdVU2c?oc=5
-- **Source:** Digital Boom
-- **Published:** 2026-12-23T23:32:21+00:00
