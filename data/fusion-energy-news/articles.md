@@ -1,6 +1,6 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-25T23:43:34.087461+00:00 · 50 articles_
+_Last updated: 2026-12-26T10:50:46.452879+00:00 · 50 articles_
 
 ---
 

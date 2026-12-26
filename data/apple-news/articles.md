@@ -1,6 +1,6 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-25T23:43:33.204000+00:00 · 50 articles_
+_Last updated: 2026-12-26T10:50:23.711208+00:00 · 50 articles_
 
 ---
 
