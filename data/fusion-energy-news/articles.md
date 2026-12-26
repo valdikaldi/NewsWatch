@@ -1,8 +1,20 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-26T17:25:35.059856+00:00 · 50 articles_
+_Last updated: 2026-12-26T21:28:05.126585+00:00 · 50 articles_
 
 ---
+
+## CSU Dining Hall Decision Draws Concerns From Students and Parents - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3RCNEVHbFFMd29KYjNBeVcxNGE4cHFYUndxd2J6dXJSNFdmMTg1Zko2R2FOaHpzbFZoQy1yNTMwTlZJcURmTlFtVXV2LVdnNmFnVXI0TVc5dzNsNC1HNWVvcFR6VEgzWEdqMXMxeFVZLTltVFl5ZzJ6Z2ZQSi1qV1M1QXRiXzRhWDExNWFoS2wxTWZ5YVpQYWNtS3o5ZlF5Z1RRZHBHTmNvWjVjYnMwS2ZCdTduNGZXTmFfUVJR?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-26T21:00:00+00:00
+
+## Northern Colorado Snowpack Trails Seasonal Norms Despite Holiday Snow - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQeldNd21uWEI4SThkZmREdkgtSjFJRS1WT21NeHQ3TldIM3VqeW5nRnNiUjRRN21MbV9QbWF6TGZsZzV4enhScm1xcUlld0tNWWVyQ1RGbTRfams1VVhtWUZMdEZLWWpPOFRVcW53WHpHZk9xbE80MzRMOVgtN2QtRktxV2kxcTZRNXgzNmVnSllXa2xaejdCQTYzSXEzdG5zVGc2bExMTzVha2Nqcmw4SA?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-26T19:00:00+00:00
 
 ## Cool Video Explores the Real Science Behind How IRON MAN’s Arc Reactor Actually Works - GeekTyrant
 
@@ -291,17 +303,3 @@ _Last updated: 2026-12-26T17:25:35.059856+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3dTY0VMN3NiVW9laWFWNTFMX3RqQkIxR3RCYTFLTGNqTUFUQ1VUdW9MdER3NExTS01MWlpDRHF5QzdBLWt1M0NpWE9UNms2NkVabjFDUVR6WWFCaksybF9Oc3RyZUNMYTJEaVc0RG95MjVmNndmT2RvSTZ6UjVPa1R0YVR2TVdK?oc=5
 - **Source:** American Nuclear Society -- ANS
 - **Published:** 2026-12-23T20:30:24+00:00
-
-## Energy Secretary Chris Wright launched the LUX supercomputer at Oak Ridge National Laboratory in Tennessee Friday, calling the AI-driven research project "transformative" and predicting it will save millions of lives through breakthroughs in fusion, cancer treatment, and weather prediction.
-
-Full details in the comments. - Facebook
-
-- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV0RCNDlKdUJJcEotWGpPMG1ZSXNpVlNBVVh2a0tlMDNRTEZVVTRWS2NxVkxUeExBcElwSmU4RXJ5Sl9YVGs4Q2dMVTlkWTFkZFpDMk5IMEhSMkZmTURzbk9ZZXNieG5nRHQ4cTRNVFNGM096dkRxX1F0QjFfWG5BckMybHItOTdtaHZHZkt4UW9EUl85eVVVbmp6X1VNZkF2RmJzdDBlS1gxZHoxRnpZelFQVWJOb0JIM1FuZ0pnM2FkR1prMU9JaExrUTFwZTlONEsyalhwMU5NZGNCb01GZURQbw?oc=5
-- **Source:** Facebook
-- **Published:** 2026-12-23T19:35:00+00:00
-
-## Houllier, McAllister and Gerrard: the Liverpool men who led Aston Villa - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTBwZWNzbDJ3ci1acnE2SzNNN0QyREdnc3ZXWmYxOFJXMHF6ZGtwdkdmS0FQa090Qk1LMHZ4UkFBLV9BcWkwQTJTeGVoZ0RFcGlWRkx6ZlpIdGlhMHVrWGNJZmNJU3R1aFNkWmxLajNrTzVWc3psZTJaVDRLemhUelpwekwxSmh5Si1aYS1NanJ3WlhxcTl2M05Ua2l3VkFNZ05PMHdORWJya01VbXNwX09Vdw?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-23T19:16:23+00:00

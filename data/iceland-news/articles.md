@@ -1,8 +1,38 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-26T17:25:34.698996+00:00 · 50 articles_
+_Last updated: 2026-12-26T21:28:04.241726+00:00 · 50 articles_
 
 ---
+
+## The Best Hallmark Movies Set In Europe, Ranked By Reviews - The List
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxPaXJvc1d1YjlEZHhrWmo2dEhGalU4X3c2RXZJN0tSTEhwcXZVQjc4LWgwYktfVVFzcmNNYVhfNHBvWmJybVNFUFdFOHFWTkxnVDg3ZjFvZGNfNG1wNko5UElfRWUxLXNoQTF5TGREcG92T0tacXN0TEV2YUlPT1ZzMHJnckdqUTB0U0loWDRkOW14Unc?oc=5
+- **Source:** The List
+- **Published:** 2026-12-26T21:15:00+00:00
+
+## Productivity: Lessons from the land of fire and ice - Times.co.nz
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxPUHo4a184Y2hvRXhjMjg4eE5fc3MtZGt3ZlduOHpXc1NBT1BwczU0cldMTkIwX1ZOMlphdEZucTdfalQyVzdhRzlpMVF1TVY2Ym92bGVlQ3J1NktYZm90QUlqLUNFY0I2cmNYNG1ldllLMzVXendWdGlQQVg3QWREbExwX2pmUWJkRDJ6Sg?oc=5
+- **Source:** Times.co.nz
+- **Published:** 2026-12-26T21:07:16+00:00
+
+## Humpback Whales Make a Christmas Visit to Hafnarfjörður Harbour - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmhPNnlTQzZfYUpWTS12SDBHNUdkSWdwVVQzcE41S0RvazM5VFNpc1hsZER0RVFISnY5RW0tUHVVU2xNbDFrTVBTMTU4RmJzSk1WOXNVdzZsOEpnWVBIc0sxZHNDV3NyZE9rNkF4S3hDQVFEaElmekd5R1p1bXBoeEdSeU4xZUl0cHF0VmczODRSX3lZMXc4?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-26T19:00:00+00:00
+
+## Forecasts | Icelandic Meteorological Office - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzUG5pVVFwTlZQN2p4RkUxSDBxUE85VWRXLUdHNVg2Uld2eUxBNUkwRGcxNmxpY1gySDhrS3JYZU1mQWF0LW55a0lmSQ?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-12-26T17:57:33+00:00
+
+## Chaotic opening day at Bláfjöll: “It was madness” - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjFuWmtXeTVUVGdPcGQ5bFdsLXlpbnVqR2JZcFZueU16T3JwWW9Hdi1ubk00Y0loN29Hak01YkRTT0pvVXQ0azB6MDVoZUlhTHh2TWlvVy1OamNyRlptTGNYYTREQ3doQmxMUC1uZ3lSVjdkR3Jqbmt5dHRvTjdsSDF5a2pWdURGNTlMYkx1Ni04VFhPdWNnZzBrc2hhd0U?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-26T17:34:00+00:00
 
 ## State pensioners shopping at Iceland handed DWP boost for extra cash - Daily Express
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-26T17:25:34.698996+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1USUEwakZRMEFZQ09IMEw1eFVfdVBtRUhDZ3dJaWhlNlUtelFfQ1B4OXN2UVhTY0V5SzJpSmNJNXB3UFVlZE1UZ3hwVmJ5ZVk3bzRkVXE3aWxkREhEQVpHWVdvMFV0Zw?oc=5
 - **Source:** The Worldwide Guide To Movie Locations
 - **Published:** 2026-12-24T21:12:05+00:00
-
-## Iceland Rescue Boat Hafbjörg Sails Christmas Greeting - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOV2NHZkw5QVh4VmFSbHR0emRUTFZsem5sUmZIaEdFbk1TaXBQbVdVRm13cHBQZFVNQlVMMjdfR29ySkx3MlFSaFI0dERJaXY3TUF4YnY5VmRhUTNEVFZGSEYyU3pkeDVTYmpmd3FMZGMzVU9VLTJ4RnRsN0o4eC05cXhqVF9EajdYeFh3RjN6MVlDSFU?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-24T19:00:48+00:00
-
-## “Merry Christmas in the name of Jesus” - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNcW42VUI1bXNaaUJNWWFqNlNTRldDdjRsaUNaN2NwalkwWUNFSTZwNzR1S1M5LTRiWVRyMmNrdW9Pam1IbzNoZFBFZXN3TXRVUXgtOUNFYWlOV2pVdEVjM01BWXVMVnA1Z25LRm5NRzFVNXA4VDVfRW1rcV9rbE44c20wb01ROVVqdkxWaWdaeUM4dFNkSm9JbU5IdVFrX0JCMXFLcQ?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-24T18:00:00+00:00
-
-## Disabled mum with £2.54 left slams Iceland as Christmas dinner fails to arrive - Yorkshire Live
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlhlbW1ITjMtYjVWTnFaZEp4MHNzUlhudVhySmRHLTZzeUxvUUJWR0NjS2VtNmFvV3FTeWZIa1RiRU5wYkdDMFRaa1c4YlRtSjZaa1FXMXRZbXJxam5RUzZCWEVOTC1oLWFsM2lOSVNKQzQ5VFQybThTNWtIWk1teEFubFNzcFhBcm5zMExJRFVrWXdxcW5j0gGcAUFVX3lxTE82V1lLNVNrNHg3aHRkMkNNNi1KSmN1X04xbUFOSk5mODYtUWVGcmk3QWhKNHVPaGg0RGlWYjBicXQ5SVo4TVN5LWJPSEhvNGJWaVd1TXUyYW5ZZkJvNEg2cl9yeGJ2ZjhlV2JBUVRid0xjUmhpTEpCbzBQTVg4cnZDU2I2WEQyRnBCUmhQY2h1TnhfZG5zNnRYWXp1Nw?oc=5
-- **Source:** Yorkshire Live
-- **Published:** 2026-12-24T17:49:00+00:00
-
-## Coach And Ego Manager: Iceland Cricket Takes Dig At Gautam Gambhir, Names Him In Test Disappointments XI - Free Press Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ0RjOElHdng3c3VhdUxoUlM4MWE3SkdqODZXcWg0UDVSdWlEOVY1Z3A1djQ2VnQ2SENoVFFRUHZINlpnN1BKZjdjdHUyYzhLVXZ0SHBsRzljMVkyN203MTlKMy0zS1lqWTBpRlgyT1FsQktvN1l4RHdIMDB6SXdTQjFzdGFndEIzdmlYV2p6dkdlZ1k4SExjV3VHcEhSTDU0NkRTbDFsVjIxazBRMTVOV1R4VThHRDNlWjZSbjk4RVE5bGRIeUJVUkZ6eHBwTWo3cDB2ZF9xb3VyYlZlNUp30gHkAUFVX3lxTE05NW5XeEZ0OWZldVMwd1kxdVNvdmNkcEhsZEtLY2VmNmROM0I4bnNBeEdwWE5OQXRLRWdpdFFLWkpDMC14cHhiV1B4aUxxQ0tpY2JuVW5meEJJZzJscWFIbE5keGxvUmpSZzByWU9mUG52N3pvVmZYZUlZR01tZ0M2NGdNUE1kMmhGZzlYcGQ2Y0xmZ2J4MEt0cHctdm5meUlCM2dPSm5jcGdwZEJkT2RFeXRBenptMFFqRlJLNWZnR2VfR0NaTURNOVFQRnlIUTc5cDNxejVEN2JheW5tWkd0TmNOUA?oc=5
-- **Source:** Free Press Journal
-- **Published:** 2026-12-24T17:42:08+00:00
-
-## Iceland shot two polar bears that arrived from Greenland on ice floes, believing them to be dangerous - Noticias Ambientales
-
-- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWVdNOHN0T0dCaXBoNkpoUmRmZDZfSEJvc01nNnVGNnVWSkh6MTdCUTRDQms5TEQxLTY1cFYtbHVHVlhBTWNWSldwdHM0SjkyTy1UT3Rib2dQUDYxTFRSVGsyNkhkbkMwRVNqcGc5bEltdm5HWGJtTjlTYUkwMUYzQUFuVXNEckJ4TnVSUVlTSGZ6bHRKV0x6cTBMTnNrRkZiaE5QMjNtWGJZSUNzRV9MSWlNa0dfTllFZWo5X0lhQ1NSQWtZRHpLWGlmOUpZZW1sMFhFMXpzdEzSAd4BQVVfeXFMTWtjd29Bd2JMcER2eWpFazV3TlpLck5lczlwdGR5Uk5EcnRHMERKeW1NLWhzd1FER2FaNmNfQWFlZFdCQzRMaGpZR3JGXzNyajEwcHBueHh0THp0RElNZUM2dmtxNGhyUmFQS0dwNFEyclk2THRqV0g2eFVmcTBsSnBSTGhNSTJZakpiS0lfNW4tMzZoT3QyZGEwZ3JkZmxFdzN0SWtZT25ET1JKUi05X19BRmRCakxVempzNEM3T1RLS1NQOFExSzFZTHFydVNVRVFMTG1aTHkyMmJSM0t3?oc=5
-- **Source:** Noticias Ambientales
-- **Published:** 2026-12-24T17:05:14+00:00
