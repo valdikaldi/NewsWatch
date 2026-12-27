@@ -1,8 +1,44 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-27T10:58:20.682904+00:00 · 50 articles_
+_Last updated: 2026-12-27T17:50:25.891993+00:00 · 50 articles_
 
 ---
+
+## Metal Additive Manufacturing Printers Market in Australia: Size, Trends and Forecast to 2035 - IndexBox
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxQNVhFd0JLdUIwVTY4TDAwLTdGRzNlbDA1YlU2bkl2U1Vidm5xZ3dCZEY4RkhpUHc2aTQxMlRnTlZ6MHZfWi1xenNJdGJtNUI0aXZHUjRfM2ljWVB4TzRXUEhqRHBnU3VaUmI5bXo4RlhMU0JPYmtMQWw2YlgxaVJ4N2FSMXcxSThpNU44cmJFMUdZZ2M4S29aMVZPbUdGYWdDcUtUQ1kyakpXZGVJMFIyaEZGOUxsZWIzOW1jZXE2UU1sSmU2ZjBB?oc=5
+- **Source:** IndexBox
+- **Published:** 2026-12-27T17:40:07+00:00
+
+## Cold Is Also a Valuable Resource - 조선일보
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxQVUs2TU5obG45TXpFVncxRHh6MlJpbGJWUGpxNFBBY0s2ZjRubWlCT2VZdmpTSzR4WWJ2VE9xRE1xSlhBZjVGQzNrLUJGU04yV1dVY0hqN0NaNjdpQU15bHF1ZXkySzRndWFmaEpJd0YwbEVHUV83TEhzZWtXT2JKT2ktSTl2dVE?oc=5
+- **Source:** 조선일보
+- **Published:** 2026-12-27T15:07:21+00:00
+
+## China completes 582-tonne Superconducting magnet for next-generation fusion Reactor - Mjengo Hub
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxONVNlQ1pnRkNxYXo5UmtobDFrZkVrcnZVLWlYdkloeHB6Wlp3QjQyZnpOVEVzSDg1V1ktQXRTVlhuY1E2bjE2LU56NDdSZVJUa2NaT0xiUE5hS3A0MVBYWUJMRlQ4aU14b1VkXzFjcjhPNTdJbkx5WFRITjRyS1dENFlWME9ZX3FLcFVoQ1hvYkVfc1FUbWtzSTgwR0ltRHF4ZjdaOVFqcHBqbWhYZUlOZU5qbU5YYm1tNXpnNEtCQQ?oc=5
+- **Source:** Mjengo Hub
+- **Published:** 2026-12-27T13:36:08+00:00
+
+## NSSF Twin Towers: Inside the design of Nairobi's proposed 60-storey skyscraper - Mjengo Hub
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQSHZWUzNkUWM3ZUpRMzRJbzBfbDFtMVc1ZUZMV3E5NVJTSVZhckpucUxyTG5HNkdHajNvbTVSSU1iMXJ3SVdTSWg1OXdNUUxBNW9Fbko2aVlSY3l0ZkFyM0dfVHR0b3NkeWpiYmRvb2JvaHg1UHF1ZEN4TVpzLS00R0JoOVZrNnZUWmMyTlZxOTJmcFE1cUtzZjhCaTlXMkNJTGZnSVNtOVhwekl0dXdPM1JwWE5udlhpN1pHTDNzNEphM2dG?oc=5
+- **Source:** Mjengo Hub
+- **Published:** 2026-12-27T13:36:08+00:00
+
+## Cold Fusion’s Revival Is About More Than Cheap Power - dukagjini.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE11VUFEU2RYOGJ3MkxTbmNBbnBTMU1RaVF1NDZxdzhrQ21qX3U5T2JuZUtRNzJlbUIzdmxDSXl5bE9EaUttZTYwMjI0YXZKVnZheUdDNmU2cy0yTVhUQVhnSTFuV19SV2hSOHFkUTRRQ2dvU005ZzhSMU9B?oc=5
+- **Source:** dukagjini.com
+- **Published:** 2026-12-27T11:43:23+00:00
+
+## The Dream of Cold Fusion Is Trying to Rise From the Dead - WIRED
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNeFRQQ3hqa3Q1MTBRMVZheXdCMGo1eGxpckl4eU1mQlFHenN6cGd0NkVicUU1SU4tYjEzX0xYOVVxNkx3QmM1Z3FzYk5jOW9vQW9iWFVfNlZMd05YbTd1ZUZ6MVZQWDdPcXU2UXhfc1NfcEMyMTZJM3V6NzFIcjFfSU9zN2U?oc=5
+- **Source:** WIRED
+- **Published:** 2026-12-27T11:30:00+00:00
 
 ## From Verstappen to Norris – The F1 drivers' best side quests of 2026 - Formula 1
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-27T10:58:20.682904+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTFBNRUlYSDVyOWlrYzdVb2w2WW5lTzVYY01kLXFFZ2VGUVE3d3lkeV9TckdfSXVIRTEyc1JsNGZIMGkwTzZtZ2k4REJuNWkyaGhZSkhweGZJY0lxaGdGSjJ1dHcxSG5vcXdYZzl3eUd3?oc=5
 - **Source:** news.sbs.co.kr
 - **Published:** 2026-12-24T07:45:05+00:00
-
-## Japan Adopts POWERR GX Strategy, Outlines Measures to Advance Nuclear Power - 一般社団法人 日本原子力産業協会
-
-- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mT0FKX1d5UUx5MjV6UmgwMlBIV0J1T2ZJYU1QWTlGUy15ajRFdlpqT2xxV2JZUVF3TnM2VXVRMmVRdlZhN2xPN3VfRQ?oc=5
-- **Source:** 一般社団法人 日本原子力産業協会
-- **Published:** 2026-12-24T07:14:19+00:00
-
-## BANDAI CARD GAMES Fest Orlando 2027: Schedule, Event Card Sets, Prices and Who Can Get In - Polkastarter
-
-- **URL:** https://news.google.com/rss/articles/CBMic0FVX3lxTE5ORWlfWEticll4S0d1ZFNoMm0tVVI3Z2tvcGRJN2VUMkVFMEtRTjFDSTVOVll2TmtObVZEYWNHSFJha1czZmRKQ1Bkb2hsZ1cyNWRCQ0xwcTUzTG9uVzhGVXRMblZzclRwZUlSRFRMN3p6Z1U?oc=5
-- **Source:** Polkastarter
-- **Published:** 2026-12-24T07:00:00+00:00
-
-## Energy News Monitor | Volume XXIII, Issue 21 - orfonline.org
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQSThUeDhZUnhiazVrQklWS05ULXJFdEd5UUJtN1ZDSkxMdzcySW0wWmd5cVRrVmpleFotZEZYYlJUVzM4and6aXFZQlF3VFZ6R0tYVWRmcUVHYVRQYlpiQmZEOGoxUWF4TklEaUFXNlRrXzJud3hEYUJPdzdpYjc1enhB?oc=5
-- **Source:** orfonline.org
-- **Published:** 2026-12-24T06:39:19+00:00
-
-## [A]Energy Marker :Gogeta * [E-130](Promotional Crad Pack "Energy Marker Pack 2nd Anniversary Edition") - SNKRDUNK
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHgyaXRoMW8xeTVIY3JwYTd1SVd1R3ptSS1YVlBmdjN2SnF1bmVQSkRDemRERWdobTBFSTZIelhkXzhNV2xhaTc4cVV6MGl6RnEzQzJSNUtEbzJWdVhNYlJYWjNhaGtyS1A4OW9QeEozYnpiQUI0NFpzTXNpa0wtcWZ2YjE?oc=5
-- **Source:** SNKRDUNK
-- **Published:** 2026-12-24T02:05:53+00:00
-
-## Deobi – Nakupenda Ft. Incredible jj - TrendyHipHop
-
-- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE9SQUJwcXp6VkJiRzEwTXhyZUp6VjVlQ3VvcG5IMHRTb081aUpCd1pHOGIyell3SWl5VUZ0MWhDRkktQjFsNndUc3ZTb21GUXdTT0NzQnpkSWdoeURlRkpBcV9LaHhyQVBfd2o0YmxvbGlOZDRDdTZsWQ?oc=5
-- **Source:** TrendyHipHop
-- **Published:** 2026-12-24T00:00:00+00:00
-
-## Impressive Growth Metrics Can Become a Fundraising Liability for Korean Startups - KoreaTechDesk
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQYjUyeUtaYVFvUmdZeVQ4VmVXWEloamQ5QmlOdmR6TDItUllDUURIYXkxNENGZlZxa2FHeWV0RV9Xa2RHNFdRWWRTcXRrRkYzbExwUWY3V2hjaHlzcmdYTkpPV0lnVkd5RnlOcGVWRVB5ZlVTdUVNTG8tNG1XdVFLRDNR?oc=5
-- **Source:** KoreaTechDesk
-- **Published:** 2026-12-23T23:00:00+00:00

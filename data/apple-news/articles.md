@@ -1,8 +1,74 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-27T10:58:19.450411+00:00 · 50 articles_
+_Last updated: 2026-12-27T17:50:24.611283+00:00 · 50 articles_
 
 ---
+
+## AT&T Pension Settlement: $113.5M, Paid Automatically - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1EteFRMNVgtQnRVZUpKUDVjU0NGU0ZUV01XclVLTW5OcjVFa1RteTdqWFQwaXhudTBrdXYzZWppQmlGdEl0R2JPblZmTFQwM2k4VXpRZ2ZfN19OYXM0bXphcDhVVzFsb3g3Ui1JRkN6X2gtc2tuVFdYc09BV2pSTWVoUC1ZZkRtajBLdXdUd0JfWjJ3UnhkSWdIc0dPMTBRV3QybzdHT1hqS0V5UkE?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-27T17:00:00+00:00
+
+## HealthEquity Data Breach Settlement Pays Up to $25, or Up to $2,500 for Losses - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWFWRjJnOTJrVHloZ1ZDMFdVX2htLW1SSWtKbGpiVlZXQmxsTFJXT3loaTVCaTdtY0JRM2lSZTNEU1doTFlsM1BoTExfTDBCNmRLV3VGaTNfN1pZNG5JaDRrX2lVbXpScXBTLThGWTVfQlprajhmTFd2Sy0yMkIzeUZDdFVhNDJWNTZpNEZTTktNWWxlbWEyenRR?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-27T16:50:00+00:00
+
+## Rotter’s $1M Washington Job Postings Settlement - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPeW5SM2VILTRkdTBTa0pWeElXOU1QNVVkYm1IdDluQ2dJYVJrOHMzNHo1bXJIejg0alBMSlpnUS1CSkx5TFdUak5iejFzWGxyeEp1QjdMOGcyb3NsSkR4eU5LU3RFOG5TdGZnMHVaQ0lobTRsTUp5Z2xsR1c2ZDFwZlowaTNFbWY5VFE4Mk9iSFpCcm81eXAxV0xPU05oT1JBV0ZVX25QMVRmUlBQdmI2MEZrRzgtQQ?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-27T16:35:00+00:00
+
+## Container Store California Settlement for Blind Shoppers - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEYxa2RhSEtYWnRNekR0Yy1GQWdKNmsxSWZNV0VYMk11TTNCbVQ1UVhBMk55bVBPUjVyTTQ0YWxJajFyaFpNdnctYXhndWZGUW1QMzFYV0xTT0hYOWNzTUhWck1fVVRuN1QwcmtLWTJRQk9oaFJjSFVQWnpDUXJGcmJwMUhDY01uSE1OWVpwbWxwVTZqVzFWek5CcGg4MzlRV3c3S2FJY0JrR01aVzJUcmNzQzdQTEhpaG5JTEwyTlk3NUtVaDdyLVJR?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-27T16:30:00+00:00
+
+## Star Peak (STPK) Stockholders Can Claim From a $5.25 Million Settlement Over the Stem SPAC Merger - openclassactions.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMklOZkI2RGpQVy1BNWtuZUxuS3JaT3BETk8zcjNQd2FJU25jZkdtbjdlVjJxUEY5Z3lUMFRlemIyQ2pOVjNGbkVqVnlFMWdwdHZvS1FmQ1ZJR254S0lhV2hXMkFSZlZMTXk3RXpyRFlfVVZYeE01cWVncFFmUHpEUzM2UlRmRF8tNXRiSmtvaTFFaFNINkZuSjNlNENodFd0YXFyU05rN0lLZw?oc=5
+- **Source:** openclassactions.com
+- **Published:** 2026-12-27T16:25:00+00:00
+
+## PlayDapp Price, PDA Price, Live Charts, and Marketcap - Coinbase Singapore - Coinbase
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOVUM0ZWpYTFhnUFdIWTNkcTBwLUU5NkoycUl1UmZ2NXpSSHEwdmZzNnNWZDllRWFWQWE1ZTlidEtCOHFRQ2diTUVHZW55cU9YNGcwQkQ2N2VyUG02S05DNERaWmhUMjE5eG1VRC03bWJ3YlVFdUFMRE1aRE1kY01fZTVManZrd1RiQXRNbXVScmlSRk9tYVJtOElWMW8wdw?oc=5
+- **Source:** Coinbase
+- **Published:** 2026-12-27T15:46:40+00:00
+
+## How often is Apple stock near its 52-week high for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3p5enZPNndUVkg4RXZhYUp5WF9XQlNVWDlVcVFXRmVLeHVSU1ZvcGRTbWVvdjc0ajdpVTJZQ0ZTMDl1ZmQ5WGVTazM3eVBTUF9mNE9QOGotSUhCamR1Xy1IaE5oMGYyM0hhU25LMVFCYk1KdXZWS2wyTlh0cThYYm12TDVBV05UWXBublg5QUQtQlphMEhzTmpZQQ?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-27T15:29:43+00:00
+
+## Apple Stock Into 2027: Can Memory Costs Stall AAPL’s Mag 7 Lead? - HK MoneyClub
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxQUXpKU1pxdzJzNzE3eXdEaF9sUkc5NXg4ek44N0JzbmVheVBfWkJfcXY0bFVzekRHcUFTZmZpSVU2V3VYZHdyd3RSN2tXYWhHY1ktOXVOc1BXWmVDVXpwcXVnaVd4NGZwRUl5ODRJMDlTQ29ZNmoxbi14eWRwR0NYNko5RGlFQmJmN3dqQjdmMXRtMmpOU0k0S2ZyTXF6NUR5UTFVWFV0aw?oc=5
+- **Source:** HK MoneyClub
+- **Published:** 2026-12-27T13:59:44+00:00
+
+## Apple's Next Earnings Cycle Could Surprise Wall Street (AAPL) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxOc09GVF80Rm8xamVQUlZSaXJNS3RsUW5uVHpoWmthX2xpYjNLRWZZekVOU3VDRE5VU2FHNUZoZEtOb0std3JHeVE3MnJPRjU5QTI5cmViYUc0RVZlN1pyR2ktNFNVZGtUQmpraWViRi1iQVhEeEtpSEtMcGJmdVJ1M19lc1JxRmlUUE9HVFRabmVvSC1Rd01Qa0hR?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-27T12:59:12+00:00
+
+## Apple Weekend Roundup: Stock Gains, AI Growth Plans and iPhone Security Warning - Apple (NASDAQ:AAPL) - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUpKdXgzdnEtRkNYTGNDT0Z0YzlEWkc1by00RkpUR3NpbmtpbWZHbVVQV3ZjRDRUa1dUdmhQY3BoSkR4ZlJlR0pSWXpwUnZuZnpoNDVlWG5OYnBRbF9vQjN3UnVwTmU1UHNBcm92M2xNOU11NWk5alBzMzBQZXZlRkxlbHZxeVo5YWxvU1VkVFZsUkhVS3lrYWVXRUJLcm9EX24tTkdLQjhfX1RkTnB0bmNuVQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-27T12:00:08+00:00
+
+## Apple Dominates the Magnificent Seven as Dan Ives Spots a Bigger AI Prize: This Week in Appleverse - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi7AFBVV95cUxQY2JWUkoxSG5nQnNvWlQ1QzFjSVBzNEtBZ2NianVaeDB3MENkUTdiUDZrUFlkWmJ0OGtZRWdPbVB2VURFTkJuT3VCcnhCT3oxdEFmTEQ3N0t6VGZzOVQwODNzUGJ5X2hNVnR5QjFudDBlaDZ0RzJBQnl1Q0pVa0lBREZwVFhqdm80T0F6VnNISVFjTnhIWHZ4eVV2Tll3WjdXQ3laZjl1SjhGanByQTA0YWxEREg5VGx4ajdNaVl0Q0diUXJPMEl3UnJneG11SXN0Q3RnNzNpVmN0dmlEaS1lbUJYYnlLaXN3eEFDZQ?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-27T12:00:08+00:00
 
 ## Why does Apple's number of shares keep falling for NASDAQ:AAPL by chanceuponatrade - TradingView
 
@@ -237,69 +303,3 @@ _Last updated: 2026-12-27T10:58:19.450411+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FUDFQenF3VGxzbElPQUNQOWFWdmw4VkhoVlY1b1gyRVRaa2Noem9BbzJWbkt2Yi1xS0pLdWVHYTdOakpJUG5ueERzRjFQc0ZFUGc?oc=5
 - **Source:** Yahoo Finance UK
 - **Published:** 2026-12-24T18:54:05+00:00
-
-## Apple Shares Edge Higher on Wall Street Amid Bullish Long-Term Outlook - 재경일보
-
-- **URL:** https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xT3BXTWRZWFp1bUZPcURZbDNUYWlxYkZXMHZHdFEwSzBIa0d1Sk5nN1RRc09qV3RqOExEbjRHWnBtcGxhYTc0NVJhUmc3Q0ZGZC1QbWJBWlRsVDg3NFpkWVFn?oc=5
-- **Source:** 재경일보
-- **Published:** 2026-12-24T18:34:00+00:00
-
-## Apple (NASDAQ: AAPL) Carries A Hidden $75-Per-Share AI Premium That Markets Have Yet To Price In, Analyst Says - Foreign Policy Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxOanFVNTZWdEd3Z3VfeGVEQWVBeGJvNGNSOURJMV9tcE1qT1JXNEdVMDFOV2RoWWVxdjNqM19QQVdpRVZPcDVySHlCXy16bkFWSmdjTWRNd1FpNEUtemw1MC1mR054eTEyYVRlODRhbXRlZmt2MHRqQTBFd0k0QW1jeFVMaWhHMjZPdzRJNVNjNjlKdVM5WGlpNzg3ekg4bmJrM0xrVFFqcEpKZEJ2OVV6UndmVTlJTUdEalFJX3dFNlgxYUVCZzYyNHlwclRFaXJwNDd4T1ZITUQyZTQxd1poaXZ0c0JNMzBwdmc?oc=5
-- **Source:** Foreign Policy Journal
-- **Published:** 2026-12-24T17:39:00+00:00
-
-## Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxOYksxR3NYYWdUNjFLNEdVUlEzbTVOSE04SVc5UG1tWkVIWk03YVVvRjd5bVR6VENMenFWekVLTzg4VFo4TnN3NWpkLWJCNTFBSU1nZmZNYVFmb0gyTGgzWXVtRm11cWZraXBIak1lVHpER2tHZ1lxUDBPN1JDVW9VVlRwa2d2aEVURThIclJkamdhMEgyTVBubk43SkdwUFdpaTNidHc4OXFfZURDaVp3X0I4bw?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-24T15:37:00+00:00
-
-## Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNE02YjJCejd4ZjBNSV9qTGJERjc3Zi02eXFQNlNmSlp3QUpka1R6RV93eC1JWFViS3R4QzMwWThYaFJLR2lPVG1hd3RmSXNCcFN1YnFQalU0aGUwMzZsMFk2WHpVbEs2STNrdjhnTnU2bEpxVWdYOHduRnkweXc3cmpydGtIaGhRUF9KX2wydjFHMHZzWFE1bnlnemE3N2MxMDNFQ0MxR0hjODRXazAxbnhnbl9wUEFtVlhGeEZUdENXbF9pYUowcm1UQmtwbHZHS0Z0bVVpN2N6VFFqS3lv?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-24T14:45:00+00:00
-
-## Dan Ives Says Google Is Turning Its AI Chips Into ‘Merchant Silicon.’ Nvidia Should Pay Attention - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFFWTAtOTVjb1owRmxMOEtHbDR0SHIwMkxhakc2SHpJMzl4NS1ia2psd0Y0RlctUGRWeXA0dzVGUE5WSE53TDhjZzFGNWFpRVdjTTM5MTNubXJWMERGOFE4UzBKNzBtRE5weVA1WHk4ZERtZkV2dmk0d2VfYWRBeHNfampsWmJyblRxSmpzSi1mc0hqVG5xZ0tlbTFHdw?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-24T14:19:26+00:00
-
-## Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees ‘Little To No Impact’ On Meta, Apple - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOUdEaFROT3E0SUJib0ZoV2Q3UVN3clpuOEpoVjhDUEVsZTZjRmRVdGI3b25sb3B5UXpSZHQtZlhnc1pUSUUwRDBqUGJ1MXI2LVVTVUM5SlUwX0NmanVCSHdwQm94VlBNY0ptU2VNRUpuZzEtNHZyOGIyRHh4MmRBeWs4djJEWkY1cWg1ODh0LWlaRDNuVWp5NW0tc1dPOXhzTm1fUTVvcFhZVTFWdEExUUNIVkt4U1VRMmFHRGJhTDI4TzVrMWVnMmxWWVJSVmpaMEtoS3VqdlhkNnBKbFU5LU5jM1BfZzFTRENpWXpHS09GTFVsTGtTTnZGR3M?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-24T13:27:56+00:00
-
-## What's Going On With CrowdStrike Stock Thursday? - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQOGR1MjM2bzNBbTdzQ1Y3U0lIbmtKbVpCMHVDdWZxZVlac0xESmFEMEhXNTZFWWJ2S0pwNW9oaU1RSVdUSDJHcDQ3OW5aejJhU3VPTXZBU05RVWgzNF90QlNqQXZaOF9OM2ozSEV3cFNzaWk0ZElDLXRwS1c5cUZSczZqX1dBZ09QNTBUS01rSUUxWV9ZTVpZWkRWMFQtY2RrbmpyQmo2S3hBN05rOGhMaXlSN3Z0VzNaT1o2ZWQtY0RLSmdl?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-24T13:19:43+00:00
-
-## What's Going On With Apple Stock Thursday? - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWh5S1V6dUFjWTNjejdraC1VLTFpbEJiaUFLU2ttaWJ5VTdibW93TGRHcl9pZy1VR0hBYzBja2hjSHRrTzM0SlV2d2t2LVJVQVdCRnh2UklKeGVyNzl0dGVhRVl2VXN6TWdmbW1HeEZPLXEyam9HVm1fYzJLdDl6RzBmNmM4T2tVS3FhVFRjYUZrRW1TUXhuOE5XWE50emY3WTY2eXJR?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-24T12:35:05+00:00
-
-## Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead - TipRanks
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGVQdFJXWHJfdEhmLWE3NXU1Rm9ydkt5ajJlNmJJZEdnUXB2T3B4WC1qNjJRbTVWb1dXMm1LdU5DRGN4Zlh4MXVpeXhfVGdwUXRoejdlNWZZXzVMUnBaa2wzS3RuaHFLNlpaNVN2WF8zOGxsT0J4ZDBBYmpsT01Zc2FjRGZWTjJFWjhoSm5XMXJXeU0?oc=5
-- **Source:** TipRanks
-- **Published:** 2026-12-24T12:04:46+00:00
-
-## Apple tipped to become first $6 trillion company by late August - Proactive financial news
-
-- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxPYzVDeGxIZ0NiYXByMXNpdnJKNmZvVTA3NndkTngxMnRlb3NnZWpqVkhnNExvb2lTMzlRNDJ1MlNSaVVWNmFHZDQ0SE9qZUY0LU91cDB2Si1TaEQ4dnZscTBzLWdsTVpkYnNRTDRaVFdhQVJTUFBWd181clc0RnZHTVlVNWNXYXhuSDhRbUtyT2cyaVdCckdIVEtHV1JsWG02Y1Iyc0c1X3VMSHoyaEJGdGxfejE1WEhLUHh2cmdoUXBWZ00zbktTZE9DdW1uUQ?oc=5
-- **Source:** Proactive financial news
-- **Published:** 2026-12-24T11:58:00+00:00
-
-## Apple stock: Citi flags agentic Siri as an AI growth driver - AD HOC NEWS
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3haaGhlSkVNNUN2Wl9HSVpUUm4xZGFRWjZCcEo4b2dBdkpzaTdqdW5uUF90d2ZmSzNTdmJudDlkY2wtaXgzdVV4U2ltbEZWUGpIUjUtTW1PRG1VSmtvckJfZlQ3N0hMdmtmMjZLRnVQemI0V1QwTS1xc3I2NTI2RVEtbGMybGpVcy1EY2xwWDRzVzRIUkVZdzFRYmpHMEpNbjl1bTBDdVZBc2dCLTE0VFlyc3Jzb2xZNGhRS1dR?oc=5
-- **Source:** AD HOC NEWS
-- **Published:** 2026-12-24T11:53:08+00:00
