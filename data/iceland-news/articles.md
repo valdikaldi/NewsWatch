@@ -1,8 +1,104 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-27T01:13:33.577875+00:00 · 50 articles_
+_Last updated: 2026-12-27T10:58:20.358107+00:00 · 50 articles_
 
 ---
+
+## Thailand reveals tariff concessions under EFTA trade deal - Thaiger
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0pBV0dGeHdELXBjWVFNaUtRLXlaVGNGYUpoaUg3dGtWRERjZXVpS0RPZ2lqU2tYbW1XSHVldHhjSmRZUTJCVXJwOHJFY0FYbGM4OHhodi1Ya1BnSFZwak1yZ3hRZzZhYzRTbEZjWXJMb2tZT01KS1VKM1R5RThpOWZfdmFvRkk?oc=5
+- **Source:** Thaiger
+- **Published:** 2026-12-27T10:35:17+00:00
+
+## How Losing My Son Led Me to Obsess Over Iceland’s Most Dangerous Volcano - Outside Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxQaHZ3MWExa2ZlMm9LVlU3aXhxekJRcmJMUDQyYldaRWtQcXR0NHRXVkdCNVJ2WTRxeWFXOWZjYVliT1Z0TEdJRm1kZV9HZm85UjYwcFBIcGYweTdmeFY4b09zOEtOMW5ZZlZ0UUZJN0tybWdRYnVIUnNkX0FwR25YMVF0LVpzYUZMS2NlY1VZNUlHdw?oc=5
+- **Source:** Outside Magazine
+- **Published:** 2026-12-27T10:07:45+00:00
+
+## Iceland - Financial Boom, Bust, Economy - Britannica
+
+- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE5rUFhZQVRhcExPT01XOGtNZ09IRUFudFd2Y0REaWRELVR5TnhLVGlLNGhGc0ppMDl6R1VLT0JmbVR3WUxOX3NxQ2FqVUFFT3RfN3VIbVNIZEZHVjlkaVB3aFlrQjcyNGpfWDhITmRvOFpjQQ?oc=5
+- **Source:** Britannica
+- **Published:** 2026-12-27T09:45:40+00:00
+
+## Weak mag. 2.1 earthquake - Iceland: 2.6 km ENE of Goðabunga on Sunday, Dec 27, 2026, at 09:02 am (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxPR3VMTXAxWUYtOWxBclNScVl4OExQT0V6cGE0dV9zZ3FaQmZ1OUl3Y053eS1rT3Z4V2hGNkRfNUdnbjNVMTktcHhWdVQ2THhFYmdfMjJmemlmTll0TTFCUHpiUTVjbFJ5VjRqTlFkcjRCV3hvRnc0MjhqamlEODNJdlhaMV9UZUJwYXd6RWU0TnFYaVdxMXZyamEyTTk0LXBpU3NzbVNUeGlpSGhaaEx5UVVadnhrcFNxUXpiZ1ozUQ?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-27T09:10:00+00:00
+
+## Hot springs, hot tubs and hygiene rules: Iceland’s bathing culture - The Guardian
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHNieHhfVXpSSzlHdzVRTE1nYWpZZklsZXByN1lhOHhqMGFQUjR1WkRmTUhoN3R3UzBkLTN5em5oU2YzN19wdnhOeVhlTVFwcmhiSUc5Sm9NM2tIQV9zRHdJQVV2czhwMGdHTUM5R08zUWc5WjlXMVZmdGlhLVNWNUowcERKNkFUUG1tejJRSGF4YXRFMVRETEp5cHAyWnNKZjEwY2Rxbw?oc=5
+- **Source:** The Guardian
+- **Published:** 2026-12-27T08:00:00+00:00
+
+## Europe Extends Its Carbon Border Mechanism to Norway and Iceland - EU Today
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ29UaGhzUWN1RElYbGNtblNabkJpeWlyM0hzQ3NRZkE2YTFSR0JXck9DS19kMUFaZDFqNGxNaDVyYW1EOTZQemcyMXBxS2NoVW45OXlyc1ExNWNjSWl4SmxoTHhyOVYyeGFWUEhpdWh5SEZ4Y3lHdGlES3ZCeDFyRg?oc=5
+- **Source:** EU Today
+- **Published:** 2026-12-27T07:45:00+00:00
+
+## Bláfjöll Ski Area Opens for the Winter Season - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQakhoRFRTaGdlMWRfOW91OUFIdDFUbG1JWVZ1NHFySHltUW5XaUozbWlJZzY0a0hwcDBVMXFBazRoUGt5c0k2SnprZUFiOGhmdHNQQUVILWNsbE92YkoxaV93ZFFSSnMtYzBCRWppb1I0a0k4MVAyNVRnWE9KdlQ0STZRclh5TkludDM3UURnOEU?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-27T07:00:00+00:00
+
+## Anand Mahindra's 2027 wish for Indians: Discover China, Switzerland, Brazil and Iceland without leaving In - The Economic Times
+
+- **URL:** https://news.google.com/rss/articles/CBMihwJBVV95cUxPbkxScS0xenN0V1VJN2w1MEJicmZsdzVicU14NXd0bk5ZU0dXVXg3OHk2dzFTY0pEZi0wWl9Tb1J0anRuMnRJbFFmU0cyZmp2TXJqbzJnN21fN2loMjMzcUN4ZWM3TGsxM2ZkOEhlWlF3b3hMUlJqajdoS3F6UEQ1Nk5fYlVlX0VYTUJ4V2dEX1Q1c052a2V3eVkzWmw1OGd2WkRCbGI5NWdMdXZqMU0wand0SFVrclpfaUJPWEhuR1hlbXJ4OVpyS29XejBFYkFJWmJlbC1POEZhU3FqRTFJMC14cGM5OFBDWk5UVjMyUWpCY29Nei1CMjZMZllpSThRc1pZM0JBVdIBjAJBVV95cUxNci1DMnVsWWVtamkxSlZwMlNXUTZqVWVIdndLc0loeFZVM29ZeUtFZWZwQWJOcmJFcWpVUFI3THRlN2VwcVhFY0NyZkZCa0ZvTFFKd2pORlVWTXZlSzV5bTYzTEZJSEcxS1VzanBHSjV4c0x3ZXIyenFxQ0NldXZsNmhWUTczZHZpaU5tOEtJLUM1Ry0wRUhaazhWUlhwOEpmQjdWZE5xekpMdkNIb3Rqc0xYcEdJTGZRaUl5ZkduYzhiT1RraFloLU9XVlZpUnZQWm01MFlDdEZQbVB1VGxQMktVWW5nSzJEcmVOQWVVRmlwdG8xX1VsVjQ4MG1SRTJ1YlRIT2I2am56U3hj?oc=5
+- **Source:** The Economic Times
+- **Published:** 2026-12-27T06:08:16+00:00
+
+## KR Reykjavik vs Valur Reykjavik on 28 Dec, 19:15 in Iceland Urvalsdeild | Football.com Nigeria Live Betting - Football.com
+
+- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxNV05kekJLcXBuaWJSU1d1aHE5WExqOVNRY3QtWmRJOWVNS0FEanVDbmZHS2JXa3JSUDRXZWJ3dmZjQU9LQTlTZ3ZqcFRKQWxULXdaRzdYbW5xQjNpc01ITUtBcUZpOFJKU2hOSVpvUnRIcHdkY2FPNVF6bGlBanZNVTBFM2hWUWZVWHR5aGp2LTRyWUtoUkFSaDZSYy1Qb19ULXRpbnM3VEsteDYybEhXbHpyVS0?oc=5
+- **Source:** Football.com
+- **Published:** 2026-12-27T05:16:56+00:00
+
+## Where to Catch the Northern Lights in 2027 - Esquire India
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDdUX1Vha1ZnVFh0UWZtMmNYcWNjeVNNRmtDaWU4VmFteDZEdDZfVW94S2taZGFYWkZydFJSYXhMRzBoVVN2QUFudi0yOGc1aGJwTVFpaUZ0dzBMWTNoa3hBakQtWXpHRHdaLTI5ZF90elZGRnVQX3RhVmRvM1ByN0YwXzZUMzY2T2V1NXBJN3BpdVc00gGiAUFVX3lxTE9IUnludG5BMVcwOWlyM0xMekE1Q2dLQW1vcE9RalpTRXFWY2tKOGphUkZGZ1NGX2hMUXBlQW44TUEzbHFJczEtTGdJbDNPc3lnU3dsckU0endnVlNWVk5MZGw4MXBEOElrbEdBVlV5TnptaHlfX1JzSW0yZG1GV2l3Y2NSTUw2eFFmNW9Tc1d5ZVRtTDI1RVJ3NUEzZVhmZXhqZw?oc=5
+- **Source:** Esquire India
+- **Published:** 2026-12-27T04:30:00+00:00
+
+## Gunnar Hilmar Kristinsson - Transfermarkt
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTFaTVh1UEExTzdqR0FYVEZmNTZuUDBNQ0cyZkxKb3Z0dFJra1BsejhadWltUHM1ZHdGb3VIZVZ2cjkxaEJ0NE84aVQxSC1NSDFZUGJEVWhOVDgwbVU3NkoxejVPTjExWUZZcmpmZE1oU0dGVndqTXY2MVlSbzBUeVBDZDQ0Q0RxZ0lFbFJtVlR0a2ZEeFJN?oc=5
+- **Source:** Transfermarkt
+- **Published:** 2026-12-27T04:28:44+00:00
+
+## Weak mag. 2.9 earthquake - Irminger Sea, 97 km southwest of Reykjavik, Capital Region, Iceland, on Sunday, Dec 27, 2026, at 03:19 am (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxPdFlRVjhyTXV1S1hWOExHbXhnQ1pnbmMtRl9Yb2tsZFpVbVdSM09QcFRoT2tpOEtwVXNPM1VrT3JDeldlbXJVWURnaTJoVWc5TTBSUkU3M2hKTWdLa1VTZHkxdGstQWNDWDRlNjVlMDREeWNJdUhJdDVQVkFBSklHZW9YRTc5M0tJS25NRjlONHgwRlBydi1JMzJsTFpMM3h6NllLNm82XzJjRnFZSHpqT2pMNERKNjM5aVNZdzYzWFpiQkFhNGJEazh3?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-27T03:35:14+00:00
+
+## Minor mag. 1.3 earthquake - Iceland: 14.5 km WSW of Vatnafjöll on Sunday, Dec 27, 2026, at 03:20 am (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSThkRlZrdEozOXZTMmZwclNNclROR2hsN0MwRldqTVR3X081RHBWYWFaWmJUS1R0TkVJY21YcVZHTjVxbnVTdVFlQWhwWHhLMFVGMmhFcWdmVDBDdDh5WUJ6bGlWYWtzdlpNTGVRUDE2blU0QWQyWnB2cnMxX0RYdmdQWmVEUS1FckU3SFU2YkswR2RCdGpiOUtFM25uX3A0Mko0dFU1U0I3cjRmMC1nbnZNUFZsNThJYnlDUFBua0JrTlk?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-27T03:29:00+00:00
+
+## What goes duty-free under the Thailand-EFTA deal from Jan 1 - Nation Thailand
+
+- **URL:** https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MakUxaWd2UUhrZ3hhQzdhN05MSFdieVRlZjJNenIxbVVFVVE3WnhHTWRNRkJDck5ZajhyQ0RGNHU5S09vRC1UX3dER1NNeGtPLV9keEUwcE54cVR2UTlmQjlRRTg?oc=5
+- **Source:** Nation Thailand
+- **Published:** 2026-12-27T02:55:00+00:00
+
+## Weak mag. 2.7 earthquake - Iceland: 12.7 km ENE of Eldeyjarboði on Sunday, Dec 27, 2026, at 01:21 am (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUtnNG8wTTdiQmJzY0d5QWNHb3VGVXBwVXhRbXgxUlZiYWwxbWlfS281UzliNkNZQ2JwOUhBOWdBVjBRNGtmSTRJakV1bFpzMzRUOWdRWUZSeU9pWDVCVGV4VDZUWnZoMWZ0cWhLZ2RQZHRJd0VQRGJ4bm9fYzRzZDdnWF80ZXlWQzl1WjZ3YkRnZGp4cTFjcUpENEZkSDRoTTFTUExzOTNQZzVxVlp5THZNUEdrd2dVMGw0SzZyQTFOclRQ?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-27T01:35:47+00:00
+
+## Weak mag. 2.7 earthquake - 11.1 km WSW of Geirfugladrangur on Sunday, Dec 27, 2026, at 01:21 am (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxQclFhdzhnd1o1YWVsdWJnREc3TXUxX1pyeF9Yd1IxT0M0QU85UEZUdmJ0YmxIVUd3SE1vVHdvWHdnVHNXd2F5S2EtM1Ixc2JGT1FlVlBiVVBRdHNET2ZaSTNvS0h5SmJyc2N2MGQ1alJTVllxOFQySDJ1NFlDams5Ykg4TXJnTkpCRmxUR0lydHlBaHFmYXFmcXBwS1kyOWRZdW16MmxTdHZQekhUUWdFU0IxeHQ1OV9WRF9fbDVmY1BLeXlKWFRiN1ZB?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-27T01:34:22+00:00
 
 ## Weak mag. 2.6 earthquake - Iceland: 12.5 km WSW of Geirfugladrangur on Saturday, Dec 26, 2026, at 11:59 pm (Reykjavik time) - Volcano Discovery
 
@@ -207,99 +303,3 @@ _Last updated: 2026-12-27T01:13:33.577875+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVRhR3Y2NmlMVzRrVW1BN2VGVk9naXNKcEZnV19LYWZMWEhaakpXdE5wWFRQRmx2ZkxOLUJ1SExtRFAtZEJobDBfRWFCZUlCTUJNQ1JEQ3kwSzhNUVpMTXFSX0ZWMWZ2YUJ2dFYyN3lmZjhENTlWLThkVXFTd0FJOUNpQ3hwTVZONWdUUXFadWh1UUlyQmpxV3pPVQ?oc=5
 - **Source:** Iceland Review
 - **Published:** 2026-12-25T13:00:43+00:00
-
-## Westman Islands Ferry Rerouted as Council Pushes for Reliable Winter Service - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOUG1QdURqMFZzb3g4NHo4MFdZOHlJd2NuRzJaWkdBa01oV0J3Nm13T0o5aEdBYnhzeXEtRktaY1QtNV9PVFBaTldwcFBFcm1HYTFhcjlZanZ1aWVBeFJSWng4UGk4OER2dVFlMDBNNzNHUldFbjRvTWZKU0NHVEJtN0lHN3JwSGVpSlB1U0tvZHZpMG1SWHY0Mlp6enRlUQ?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-25T12:00:00+00:00
-
-## Iceland Polar Bears: Petition Tops 18,000 as Shooting Accounts Conflict - Around Prague
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPOURSOXJSZ0M4dlc2dmVGdHZySmVpeHFzMHRYdXFZZmhnZFZFNkg2RGZETFd4QkZrcWR1dHpKakRmZlJrc3kzYlBFMkh5SGlxblJOMG02dDdfMGtQWWxfM2dyWjhvbHlJZzRreHI3eUFwd0ZIZmw1c1Y2N2RzVDh6bXcwUHlZcFJjVDJERlZVY0lGcGd5X0RHd0UwMWxZWmtlTW01d3d0WnlhVXRX?oc=5
-- **Source:** Around Prague
-- **Published:** 2026-12-25T11:54:33+00:00
-
-## What Is Iceland’s Christmas Book Flood? All About This Cosy Book-Gifting Tradition - Curly Tales
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHFvZFZ5Mk5xY1h3dFp3VTlWZ09ycGtlaW5MZzkzVkxWcVVSYjdNTWZZdkxhQzhlWWNzeFJvV1p1bjdNSTg0MmxPOXJKOUdUc1IzVTBycWswTWlvbElDU2ZmUEQ4VHlwRXJSMmw0dFdKancxQTdvcUh4MGpnTDdqNVZ3YVFudndDRzNaVlRKRVF2SjJKbFcwQjhFZ1VKUzBVMVZNVXE4ZF9NZldJVU1NV0w3aWN0S1XSAbwBQVVfeXFMTUVRVTBzRzBjNGRvbGJpTVgxWXFRSEdFa01lM3hfX24yVUZQdWItVkV5X1VROGJjT3ZRVEpaWGVOSWFzTkw4R2tPNXBRMU1yaUdYRUdabHBDY2p0Mm1Lc25vU01Qakh6TnppcUg2VmpVM0VWNnFUWk1NRjZxVkM4bHNUWXhNVXQxcDgzNG9pLXlUTlJEalFuNHUzWXZTWUV0bFdrbWpKV2J4NzVPWHRiRXpiOGlXbmJzWmJjcVQ?oc=5
-- **Source:** Curly Tales
-- **Published:** 2026-12-25T11:35:47+00:00
-
-## Spectacular Northern Lights draw tourists during dark Nordic winter - Financial Times
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxQUllVcXlNdml5aXZhQ3VnVmU2QnFydDRvVl9BYzBUWWc1NDdlMzRVdVNJaDBHZ2t0YlhmMFlqcG1YTTFzaThjR0tNNjA4amRuSWJXSzFyU0ZkdjFfVUxYLWFoc1FiTjZyS0gzWm9lanNtWURmalRyVFFFWDVUeEdFN3ZYbG0?oc=5
-- **Source:** Financial Times
-- **Published:** 2026-12-25T10:37:14+00:00
-
-## Kaldbaks-kot Cottages Húsavík | Cabins With Hot Tubs Near the Whale Capital - stupidDOPE
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTR6eEhoSmZxVmlOcEg0cVhjSUlPZGVGMkdTNkNuVlBCOUI1VnhyVjNkTHN0UUg2RHJHRG4xSXFYZHVjcjdxQ1JhNTNqRGR3RS1qUVByazdlUEZOVUd3eDcyYnNacHNqamZ6Q2VRSG5aRTN1aEpkN0FnX0hialgtWlBGMlhENUdCbWZZZWhJWXNySFNhVVJtY2ZOenZSZTJycVN5VlVhRzY2RHY5SWc?oc=5
-- **Source:** stupidDOPE
-- **Published:** 2026-12-25T10:28:41+00:00
-
-## Christmas Day Weather Warnings in Force Across Northern and Eastern Iceland - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQUlFrenRYZnI5N0dUTU1LQnhnYy0wcUItak9ieFlLaE0wWWFldzR4b0VDTS11VDlCQWxNbjdaUFNMSV9xcTJDTTNOV3g1T1gzeUp0OHNwRVM0Rl9MM0RYTE5ZdUE5dFYtWGdMUGQ0R1ZoV0I0enNFckFxNXFWbnd2dnlMYXAyVVQwaWp1MXlmSEdwOWlQUmc?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-25T07:00:00+00:00
-
-## Minor mag. 0.8 earthquake - Iceland: 0.4 km NNE of Hveradalir on Friday, Dec 25, 2026, at 06:25 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWkc1WU85VHRfZzRvZVlzRHpXLXlFcV9oSUh5b3NUdnB0ODBMcURfb2dZTUJ1ckxuMjVCckx1MHo0WmpkUlVTUW9vOFkzMk9qNWUtTGItel82NG1Mcm5ZeXpEZ2tPTWQ0U2pwdVV3OWRqc3FPSk9ON3dldW1Sb21ONjBhdG5KTWtPTVhZSmNzMjhidmRVRDdLVHltMnpYbUNXU0tmSkRKM2d1eFhEaFJMR2lDaV9uZEs0c2F2aEg0ME4?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-25T06:33:00+00:00
-
-## Húsavík Whale Watching | Season Restarts 1 March, Tours, Prices and Sighting Rates - stupidDOPE
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1pFV1RRRDdkeDl4LWJLSEQwbEtPM25rSzdUMjJMNWRvVG1tSlNTSUZuUWR0THlDeGU1T0VacU1vWU5sSzIyUURIaThjanpQdzJPLUE4bTFkVmtWSGZGRFRUSEgtb3pxTVJGTTVuSEFBbVJwcVUxOTE0WUtNRDdfb0xnZVBmZW44UGJhX0x5RzdVWDE1R3JiUGFnU3ZIb2xNM2FHMFpDUzhUajRfdmQ0WjE1NmZibmc?oc=5
-- **Source:** stupidDOPE
-- **Published:** 2026-12-25T06:13:14+00:00
-
-## Forest Lagoon Akureyri | Geothermal Pools in Vaðlaskógur Forest, Hours and Tickets - stupidDOPE
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNdWU1Z1dlNGdLbllFYkF0Uk4yRWVSeWU3SkR5OHBOZUkwMzRPekU1Y2t6N1dmWGJJM0tMYmh4R2JxQTZzOGRpODNhZHI5eUtXaFQxNU91Tk56cG81SFVQTVhCY0FiV3ludjFOTDJOYU1UME95T3ZfbTJfRU9HTmNvdV94aGJ2Zk0yT29vZjVmZXM2T196Q1p3cmo4N3JCVHBwRWFZZWtabndJTWFOR0E?oc=5
-- **Source:** stupidDOPE
-- **Published:** 2026-12-25T05:13:13+00:00
-
-## Minor mag. 1.1 earthquake - Iceland: 4.0 km NE of Reykjanestá on Friday, Dec 25, 2026, at 04:30 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHpIY2ZYQy1fdjlISHpLRXZHRUFOLWFCRWhXSGJMZFVZWU5YZGR6SnJZYlQ4T0FQaDhUNy1qb0dLN0N1dm5Ma2VBTHdZcC1iQlJoU0tWY2tzSDdFWHh1dGh2cHRHZjZWRDJnYTVhUG9LekMzaXpVWmRta2FuM2ZIWVFzZG80TGZQWFNxbGNKa1U3ejhjU1dpVTI1UFF1TTRfeHlSTndyUG1PVUtOM3ZVU2NQY1lrOF81X1J2V3NQZ2Y?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-25T04:37:00+00:00
-
-## Icelandair Akureyri-Tenerife Flights in Winter 2027/28 - KarloBag.eu
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUldaZzNlenE3R3NTcjlXUkMzVUc0NURKTTNscktzNEQ4QWlrd19BVkZ0SFhrb3J1Q2k2eDI0UFRueTN6blpRQm10NzJrOUY1M1hCaXN1LUp1a3VpdGFkcFVvNU5OX0Q1WFVrcmZmcERsVzdnWm42YjJYczhSaUw1NUVxZnJrd2p2SjNGbkhxRkxHVUVhOWVLeTBEN2M5NmppcEgyQWpDaEF4U1RjWEpxREtMY2l0ajV5?oc=5
-- **Source:** KarloBag.eu
-- **Published:** 2026-12-25T04:11:49+00:00
-
-## Minor mag. 0.0 earthquake - Iceland: 4.3 km W of Grindavík on Friday, Dec 25, 2026, at 02:21 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHJmMDN4cmVSM0FGa3ZmTHVOazVDZjh4ck5KYkY5RWV3bW5ZR1RJOUN4UjQ2d2pzSmxRZ3BlNnotbE9sVjZ1UW5SZEtLR0Y0elNsb0h4ZEVwLWxWWFhzMGJFU3JxTVpxTEJCUlJEam45aUlpTU1rSDdNX3JlRElCTzAwcURNYnZPVW50SVhxZ1l3dXNJSnh5MlZPZzMzU1V2YVllQS0xaTg0MjFCczRXcEZuTzUxZ1ZvVGRqaA?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-25T02:29:00+00:00
-
-## Minor mag. 0.6 earthquake - Iceland: 5.3 km WSW of Grindavík on Friday, Dec 25, 2026, at 02:15 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxQUzJpWTB3bHlaMnQ1Y09KRTJ0OHJ4ZG1UemcyYnY3OGt5Q0RsSmk3dDlEUERoSmFlNS10ZFJFVzZ1d2dUM3UwZ1EtM21XRnJGY2RldlVHRDlrOTRxMHZTekZFMzI2d25nSTc0dEtUcEtnR0JfaHZyd0hLcUs3cC1kOVZZVUpEOFEtcHRScXZtYlI4eGsyTXZoTlg5N3NwM3hRTkRMdTN4eV9fWTQ5WkI3ZlZiYm01cnZGYU1QaVB6UQ?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-25T02:25:00+00:00
-
-## Minor mag. 1.9 earthquake - 6.3 km W of Grindavík on Friday, Dec 25, 2026, at 02:10 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQTE4zc1JWZ3pucGVJeThtUTNyVDR3bm5fTldwX1lzTk5tVzVCQmpOcjFBNTh3Q3FlNURKMUNfNWJvRkJxN1QtNUoxUWFUbUV1MnRldzhjWE1YSVk0NTJPdjMtbFJaWVFBODd3bHk2Y0M1VXBiNjF0bWNsVnVKcDhwMFFXSVBYOEhKVjdSM1dMWXNtMENFUThiSklNbHdsSk16MFlfNVA4ZTFtVU8yd1E0bHU1OXpYTnNDcUt6OQ?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-25T02:20:27+00:00
-
-## 8 unique Christmas traditions from 8 countries: Ukraine decorates trees with spider webs; Iceland has 13 Sa... - Bhaskar English
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzdTZHRRR3ZfOG01SE5saWZtbnRyWnBmWm93QTRfNzlUbk1oUWNONXl2c01UZGptQjZwczFxSm5vcUhjcm5tQkFrcmtKdXRaOTZ0T19CVWJKRWh2V1lIR3IzMkRiQkNqdUlybnlkNnZkampaUUNhS0l6N2cwb0Mya3BJUkZ4V1duWl91TVhnVVQyeDlXQ3duRm91cUNHQkY4VUxJQWs2VmNQNHVvNW0tdWx6VGtyZGE4UGlZUnJnNWF6ZWfSAcgBQVVfeXFMUGhXU0FIUlctUkV5WTdTNHFDenRNSFB3RHlBRm4tZnRWS2NIVW9Eb09uRWlYOEgzNTJXcnN3Nzk4NV9NZUpTaTAwVG9lb000aDZQZVYzeHAtcmYyZzJQdDZoclhzeFNsSnQ2Y2RxVTRjUFp4TmNhOS1pZmRWbjMzSlJyTkU3dXplVVJaUzVHY2NqbjVCNzUzZlJUSktiRV9qS25FUnNfVjI4WjdrNDBIa0c2Z0kyaE93RGgyTkRVbE1DbzItbW94ZTQ?oc=5
-- **Source:** Bhaskar English
-- **Published:** 2026-12-25T00:47:19+00:00
-
-## Iceland Gale Warning: Ring Road Closure Risk on Dec. 25 - https://deeparrival.com/
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQWUJ2eXlKNkw5UTNKRXZSWm1lVFRTMnZpcm5DVXpkWkNhcnVoaHRsczFUODZOZ0J0aGZFUHBfZThlaklMZUF0RG16SU9jVHdWN280OUxHaFo4cGxHMVpROXZRbzZneTUwRFZYd0ZIbFpScHVUSmxKVG14aWQ5Yi1JTGQ3YmsxSldsVmJHS19uSmw0TzBLSDFEaGJ3?oc=5
-- **Source:** https://deeparrival.com/
-- **Published:** 2026-12-24T22:32:10+00:00

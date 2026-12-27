@@ -1,8 +1,26 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-27T01:13:32.610225+00:00 · 50 articles_
+_Last updated: 2026-12-27T10:58:19.450411+00:00 · 50 articles_
 
 ---
+
+## Why does Apple's number of shares keep falling for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2VpYWdDUXhsT25GVjhibndCZi1Rc2dRelBxTmdkZ0hnMm9tb1JpeEctRmw5ZUphb0FxTnVyV1dRdkNJSEdaYkhBNzBRXzNCdEg0Znc4Z0dpdk5hV2dzTnFnOWxTVXBfWlRFUGJtcXVQTHNBWjh3NVVnc2Y0QUtYcEwtbS1FY216bWRfSk15c2M1eFplVGZvdkxQVQ?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-27T07:30:06+00:00
+
+## Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know - The Indian Express
+
+- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y0gHjAUFVX3lxTE1nV1dTOTUwZm83MXd2YmhPdERaWmhVeDNQSmRQWngwdS1VWUlCUlVLS21HNzg2Wm04S0E1R2cyZDlCYVhkZURuS0JSUUlYSVV2TVpxczJ1QVpCeHk0SXJPa2FmRjNDS1Q3WXhUSjd0WjVaUzZBb21oZVRJay1OeVpGbGxfSEhxNmZPbzhYZ3R3X2ZXV3NaQU5wN3VGYW1JS2hjcDR1QUxGN1Q2WHcwY2tzZlp6YXgzQS0tclNmM0gxd3pOZUhFT0N0emdlSE1oOUtwWmNuTVNJUWQ5SldLV0xvdzlR?oc=5
+- **Source:** The Indian Express
+- **Published:** 2026-12-27T04:28:00+00:00
+
+## Nomura Value Fund Q3 2026 Commentary (DDVIX) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3JjdEJKZHVxNWlmTlNpSUpwNEg0SE91NmlxOWg4ZFZTWHRLTHU4WldzX21VaUNUdUpHcUVqRmExV25pQ0Z5RGFXajlWeVFtUkRhTWltVkxMY0pGRHFPZWNvM21fWFZ6dUNpakhKNE1RY2dzX1UxQW1iZFFrTjRXcmxoRnNLTWJhZG1xcDFJUm83cGwxMllEUDl6TXc?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-27T02:00:00+00:00
 
 ## Vanguard Mega Cap Growth ETF Ties 56.9% of Assets to Magnificent Seven - BigGo Finance
 
@@ -285,21 +303,3 @@ _Last updated: 2026-12-27T01:13:32.610225+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3haaGhlSkVNNUN2Wl9HSVpUUm4xZGFRWjZCcEo4b2dBdkpzaTdqdW5uUF90d2ZmSzNTdmJudDlkY2wtaXgzdVV4U2ltbEZWUGpIUjUtTW1PRG1VSmtvckJfZlQ3N0hMdmtmMjZLRnVQemI0V1QwTS1xc3I2NTI2RVEtbGMybGpVcy1EY2xwWDRzVzRIUkVZdzFRYmpHMEpNbjl1bTBDdVZBc2dCLTE0VFlyc3Jzb2xZNGhRS1dR?oc=5
 - **Source:** AD HOC NEWS
 - **Published:** 2026-12-24T11:53:08+00:00
-
-## Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance UK
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RekFrNTdjZWx5T0FxTHdGWE9RWlJEakdYdWtNRkJNOGdka3FSdkdwWEgzYUgtanJUb0llSVdZdW5QTE9Mb3pPUGI0LV9jcXpvRVE?oc=5
-- **Source:** Yahoo Finance UK
-- **Published:** 2026-12-24T11:22:15+00:00
-
-## iPhone’s status symbol fades in Korea as youths prefer practical choice; Samsung Galaxy looms - KED Global
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE96YnRmNHh3aXg0RXp1UzNOaG5KNDBKa2RIai0wa2pJbV9VcFlGX3Q4N3ItMG81U2FPVHgyd1hIanZLNmZKWjFkTzMyZWRaaTZSVGdTZHlUNkstblpmTWVic2tlc0o1R3llSmVsSU0wNWZSSHIzcGVQYnZjZWw?oc=5
-- **Source:** KED Global
-- **Published:** 2026-12-24T06:40:14+00:00
-
-## Apple vs. Meta Platforms: Which AI Stock Has the Edge Right Now? - The Globe and Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxOb3ZxQ0tmMXhXNFpWOUkyMncwSHpOTDI1THc3WDJvRWRicmZqUWlSUXdzckh4bHZpN0tzcjFmZVZSR1JvS3JoTlpzWDcxbVNNXzAzVjFxdUhLRTA1a0xKbEw5NjBJdFFUSzVtR3NkbVA0Q0oxQ2V2OVRtRm43Ui1YemM2SmxWeXhsSDZwVGtsQnI2WnQyQThVTEcwdUNKX1dVYU5EU0ZJUG5qU21EY01UUFdCSzR6WWxhUWFnX2FNeTBqTnZHMExlbUM5QXhucnZqRklMbEh6VDJfQ2FPbEZkaEl3?oc=5
-- **Source:** The Globe and Mail
-- **Published:** 2026-12-24T05:37:30+00:00

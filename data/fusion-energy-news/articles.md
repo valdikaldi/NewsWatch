@@ -1,8 +1,44 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-27T01:13:33.892882+00:00 · 50 articles_
+_Last updated: 2026-12-27T10:58:20.682904+00:00 · 50 articles_
 
 ---
+
+## From Verstappen to Norris – The F1 drivers' best side quests of 2026 - Formula 1
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxPSEdIVEh1cWtyVk0weHIwczJhT1RWeDV1ZUUxZzhENHY4VThDQm5OTnFFNGJ0Yk4zSm9KZjFRZU9UVkxUTkhUNXFIVzE0WHVLR0d3T0NiYkpJbzV5X1ByM2xDUXF1YVR6dEdoa0I2T255RTg3SGVDWnVWRjlsQmU5SEZycFBpZHdFN1RnMHJsRW1yUm02eTJBam1zWGhQLXNEVThiMmU4MzlaOXo3NVRfTWJOUDNsOGRTZ3JkeUVuOFI3VWlUTTlvNzE5NA?oc=5
+- **Source:** Formula 1
+- **Published:** 2026-12-27T09:48:00+00:00
+
+## Solana co-founder predicts no Fed pivot in 2027, maintains $1 trillion stablecoin forecast - Crypto News
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE1ITWFzaURDY0cwb01oT2dJTHIxSGJ0YUo3aC1IUmZCbXZhUXU3M2U4NWZ4NURKY0FmS3Z5UXRvbS1QQklrMXF2T29OajdvUXJqUlgxY1JFN1c2ZEhnSWpWeW1kV1MzY2Frb2J5R1llZnZzWjFYc09tRGJkYkZuZw?oc=5
+- **Source:** Crypto News
+- **Published:** 2026-12-27T09:47:52+00:00
+
+## European Unicorns Emerge Weekly as Defense and Energy Attract Big Money - 조선일보
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXZ3Xy0wLWQ2SVlkbjZNeGhmbEhYQXRoQl9VT2U3ZVFRVE1Hc1Zva2tTajFfU0VPaUZxbWxpMDRXQ1p1em1vTVFJbk5zdFdZaUhJaERzcENtR3RPbS1mdFREbThGNGZvLXFKWW9YeWxObXZzbmRGb3JEQkZ4QUxqMENQaE5pSzdo?oc=5
+- **Source:** 조선일보
+- **Published:** 2026-12-27T05:34:45+00:00
+
+## In Thailand, reggae finds harmony with Buddhist themes for a unique music fusion - El Dorado News-Times
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2ZydEJNdGg0SnVqNUllREowcmszOVFnOHpSdEdSRzdOSk1JdHU4ZVVZS1FFVDRLX2JUTjRDczZNNk9zT1BmallWZi14UGx6ci1XQUxQc2JTWnluMDZXMnpKX2V0ZTc1T0oxWjZ0UVlCb3BPbVNhNnBxVXlGNVBvTVpGOThyeFdzcDllSmM2SWMzTWlIc29JYw?oc=5
+- **Source:** El Dorado News-Times
+- **Published:** 2026-12-27T04:00:00+00:00
+
+## Beyond the Front Range: Two Teenagers, Four Gas Stops and a Frozen Camper - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNSXptT2JtdXdDalhKMFU1a2oxMTB0eFhxRzJHNW05NFpOTHQwNXZNZzlRYUVXQkxEWmxyRG9Rb3c0cHhhcV93Mmo3cm90VVVpOGl0MDN2cUZ1Sk8tTDllWHZ4ZHNYYlJfS254OGotajB6VWd1emh4YkRNeDdIZTUxRzR6RElCczJKcXdlMlBvVmlUUXdlTFdSaGlZRnlndzl6WWppcFVkQkdRV1J3bmdWcUstQQ?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-27T03:48:30+00:00
+
+## Broadband Laser Raises Absorption While Shifting Scattering at Kunwu - Bioengineer.org
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVNaOVRjV1ZpcGRVQWNxMGZnNkNjcG12RlJBcDhudjNyYlBNOVpfUzlxTDk5eWRCTU5tOVhON1pobDh3cW9tcE9ZUjc4aDFhaGFfeEZjTHdWd3VfdlpSRnduN21EbXRpN0Z0eENpNFM3WlBaMFE3dFVBY0R3SVVJR2xMX3QzMExWUnFhSnRPUFZPaHF5TjlPdg?oc=5
+- **Source:** Bioengineer.org
+- **Published:** 2026-12-27T01:33:54+00:00
 
 ## Where to Recycle Your Christmas Tree in Northern Colorado - North Forty News
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-27T01:13:33.892882+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQYjUyeUtaYVFvUmdZeVQ4VmVXWEloamQ5QmlOdmR6TDItUllDUURIYXkxNENGZlZxa2FHeWV0RV9Xa2RHNFdRWWRTcXRrRkYzbExwUWY3V2hjaHlzcmdYTkpPV0lnVkd5RnlOcGVWRVB5ZlVTdUVNTG8tNG1XdVFLRDNR?oc=5
 - **Source:** KoreaTechDesk
 - **Published:** 2026-12-23T23:00:00+00:00
-
-## Neutron Bytes 2026 Annual Report: Nuclear Energy Blog Insights - Neutron Bytes
-
-- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTFBFRXBDQkFKR2RpdEVHNkpndjZVcTJNWF9FakFPNUZTX21sNUpYcXE2QlQ1X0FaNFJuTXczejZ2a09QMjhuYlBlM0dwT19BZ0F1NWRKWDdZUnl6U3g1S2VUdURZOHdsVjRBOXBEZTdENV9VUkVVV3hZQg?oc=5
-- **Source:** Neutron Bytes
-- **Published:** 2026-12-23T22:45:18+00:00
-
-## 10 Ways to Celebrate Christmas Eve and Christmas Day in Northern Colorado - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0YtaWlobTB0am0xOWcwZkdBQVNrcURsWnZ4c0lqQTRQQVRUaTdZVXQ4THVoby1ZZHBmT2NOaUJTajBCS1NOSFJPYzVBVWR4Rm9qdURXZFhxZmlESVp3ZV92YWd4YUVfXzhHdnVjWjZVaVRyN0pfMnc5VlN1QTR2SzZIUDdSSDdHUTdhaEZKamljdzVZNWdIaGpEZERLTFBKT0E1RTlaRUI2R29Kb1RjMFViSzFuY1lPU21vVmljWDFadw?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-23T22:00:00+00:00
-
-## Truth Social Could Be Sold or Spun Off, and Trump Media Stock Is Down to a Record Low - AOL.com
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE5qVHA3bGFpRTNOMUc5SEk2bEM4VElvdlRDbFJjVXo2dlQ1bGViQkJIclIwMFFteUxzbFhKR3lrYnpIdVRCMFlkVFdGUXdsR0RVM1hoUWU0YUpTZTFOZGEtTmVOME5PSTZwNDVRUzNrWDBQOFUxMUpXRXdBRjI?oc=5
-- **Source:** AOL.com
-- **Published:** 2026-12-23T21:02:33+00:00
-
-## Who Pays When a Match Never Becomes a Hire? Lessons From Korea's Recruitment Market - KoreaTechDesk
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE1BcmZoNmVfYTBVLUJBX1FNSE5zZXMybTBoSkl2U0xITEx6eW5XMGQzYVJUbHZ5Q045N0RNbEs4eWZlTWJjdVI0cGlSajlsakJLVFB4VTNEckxpWVF5RnJaY0NJbW5LNUtWczFUM3pSSTNoUkhoSlhmci11Zw?oc=5
-- **Source:** KoreaTechDesk
-- **Published:** 2026-12-23T21:00:00+00:00
-
-## One Person Transported After Reported Explosion and Camper Fire in Loveland - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkdtMlJ1OHk2UHpOYnI4WEtqYnpTUDJvamFfRk94bUhNaUJHMHhhQk91Zm9DYl9PbmlBaVg1c29kbjRTcWI3SGVveEtEcU1wcXVfWXMwb3FLRW1Nb0wwNzk0Z084eGoySUZTZnFNT3pxdkJ6REFINnNweXR1QnB4UlZnS1VxNkZLbHc4X2NMUTZtUm5CNGVUbGdjQm82b3h0UGVud2dmOEdFeEVkV2ZKRkc0Zkw2M19R?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-23T20:59:41+00:00
-
-## Loveland Shelter-in-Place Lifted Following SWAT Arrest - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWxOR3BLdldmWTVvS01YSHNPZFY3RUNWVVJGT0t5X013OWZ0dTViU2MtcnhvZGpXSTBUMk5xamhrTU5wODk5RXYtZGV6NkpOelVGcmN0UzJBc29WWVJxSHYtWExGR2VGR1N4RWE1X3pJSExBUlh4bE1xODN2ZWFDVTEwM1gxTkNXSVhxYS1wbEhrcmZkUmEtb3AzZm54R2xMS2c?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-23T20:45:56+00:00
