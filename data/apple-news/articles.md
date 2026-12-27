@@ -1,8 +1,14 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-26T21:28:02.132911+00:00 · 50 articles_
+_Last updated: 2026-12-27T01:13:32.610225+00:00 · 50 articles_
 
 ---
+
+## Vanguard Mega Cap Growth ETF Ties 56.9% of Assets to Magnificent Seven - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE0wNGFMdG9OeTdqREU5M3kteVVwYTN5REFweENuamdkVHFERlNVTFhkX29sd3NxSXFkX3djbnpVYnRsc1BWWVVzbTdFTnhCalhSTC1tQkxTY25jVUtYRXN0WVZRVTlsdkUtWGhkRlF4Tlo0NlNYQ1E?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-26T23:05:00+00:00
 
 ## XRP Chart Set Against Apple's History Draws $1,002 Long-Term Target - BigGo Finance
 
@@ -297,9 +303,3 @@ _Last updated: 2026-12-26T21:28:02.132911+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxOb3ZxQ0tmMXhXNFpWOUkyMncwSHpOTDI1THc3WDJvRWRicmZqUWlSUXdzckh4bHZpN0tzcjFmZVZSR1JvS3JoTlpzWDcxbVNNXzAzVjFxdUhLRTA1a0xKbEw5NjBJdFFUSzVtR3NkbVA0Q0oxQ2V2OVRtRm43Ui1YemM2SmxWeXhsSDZwVGtsQnI2WnQyQThVTEcwdUNKX1dVYU5EU0ZJUG5qU21EY01UUFdCSzR6WWxhUWFnX2FNeTBqTnZHMExlbUM5QXhucnZqRklMbEh6VDJfQ2FPbEZkaEl3?oc=5
 - **Source:** The Globe and Mail
 - **Published:** 2026-12-24T05:37:30+00:00
-
-## AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMihwJBVV95cUxNNzYySnNJTlNxUTM1U09EOUlxdHJrVFVYd1h5U2ZQdjgzc0pUb2pJd3hvZ1h6cy1EcFdEc0pXcXFNUFBOQlMwQXZRb0RGTHpMU0JsMEJYZlJ0N0NsdUYyZVlMVzI2UldCNFV2djNVN3pkRXJoWG1mUll5T204UGZiZUE3cWNMcWZqcU4yQUdMUTE3MExnNGdaQ3A5cFJRdU5HWXctTnViVzVvdEVIQURxM1h4WWNhSnNGUXR1VDVJMDIwcEZDLXRsZm5nNDFfSE5SamItaUZKM3hOX1R5Q0hoVHVGSjdsTm10LURKaFJTenVCdGU2TmIzdV9GNl9nbC1oRmk3RkRjcw?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-24T05:22:00+00:00

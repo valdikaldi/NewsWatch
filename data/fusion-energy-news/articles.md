@@ -1,8 +1,14 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-26T21:28:05.126585+00:00 · 50 articles_
+_Last updated: 2026-12-27T01:13:33.892882+00:00 · 50 articles_
 
 ---
+
+## Where to Recycle Your Christmas Tree in Northern Colorado - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNQnVpaE81YXFqQ3dSSFdBUW5BNkc4SHRCbmNHSmNlTWt0Q05KLWM1Um9McGU2T2pIVXExVHROWVVwWndCWks2YzJqNVRWY1cwRWxXRFM2ejR6ODR3TU5tcmpiUlRrdnE1SU5IZjNlV0RzWWlDQVRDSjBNR3hvUzNLSTU1U2JXZXhqRzk0dTNVY2hiVDFlRjltRlF1ZEl4MGFK?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-26T23:00:00+00:00
 
 ## CSU Dining Hall Decision Draws Concerns From Students and Parents - North Forty News
 
@@ -297,9 +303,3 @@ _Last updated: 2026-12-26T21:28:05.126585+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWxOR3BLdldmWTVvS01YSHNPZFY3RUNWVVJGT0t5X013OWZ0dTViU2MtcnhvZGpXSTBUMk5xamhrTU5wODk5RXYtZGV6NkpOelVGcmN0UzJBc29WWVJxSHYtWExGR2VGR1N4RWE1X3pJSExBUlh4bE1xODN2ZWFDVTEwM1gxTkNXSVhxYS1wbEhrcmZkUmEtb3AzZm54R2xMS2c?oc=5
 - **Source:** North Forty News
 - **Published:** 2026-12-23T20:45:56+00:00
-
-## In transition: Commercializing fusion power - American Nuclear Society -- ANS
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3dTY0VMN3NiVW9laWFWNTFMX3RqQkIxR3RCYTFLTGNqTUFUQ1VUdW9MdER3NExTS01MWlpDRHF5QzdBLWt1M0NpWE9UNms2NkVabjFDUVR6WWFCaksybF9Oc3RyZUNMYTJEaVc0RG95MjVmNndmT2RvSTZ6UjVPa1R0YVR2TVdK?oc=5
-- **Source:** American Nuclear Society -- ANS
-- **Published:** 2026-12-23T20:30:24+00:00

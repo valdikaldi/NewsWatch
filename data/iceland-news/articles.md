@@ -1,8 +1,20 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-26T21:28:04.241726+00:00 · 50 articles_
+_Last updated: 2026-12-27T01:13:33.577875+00:00 · 50 articles_
 
 ---
+
+## Weak mag. 2.6 earthquake - Iceland: 12.5 km WSW of Geirfugladrangur on Saturday, Dec 26, 2026, at 11:59 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxQLXF4TWxwQ19UUl9uemFFaU1zZ180ckR3dWNISU56WUdtNnE0OUF1bDd1UDBiZGpWVmtIcHdfY25ta2IwZUdCNi03cThreTFkLUlJdlB2OUJKcVY3NFdXazdYT0lZbWQ3Z0JITXJ6TWEwSUJtaFJrMU9qWTh4ZVY5V2E0V0dXQV9zYk1hc0pkalpQZnZZYkNuY2xzVGlUaUpVY2o2SmdZNnJnN3lxcWFsRlo3NWstZEFCWFhXLXlYdmtZWkRTWkEyNnBB?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-27T00:09:41+00:00
+
+## DNEG Used Iceland Lava Scans to Ground Mordor’s Gloomy Season 3 Volcano - freeyork
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JUGlwNERhRklpVkY2SzVSaGtlUTBiQXJrNTlJWENWaU9BdFE5M2ttMHBJWGNTRDJaRmw2cW9BMW9zUWdiSk52TWotNjVNM0p3S3NUM0dBeVZwN1U?oc=5
+- **Source:** freeyork
+- **Published:** 2026-12-26T23:00:29+00:00
 
 ## The Best Hallmark Movies Set In Europe, Ranked By Reviews - The List
 
@@ -291,15 +303,3 @@ _Last updated: 2026-12-26T21:28:04.241726+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQWUJ2eXlKNkw5UTNKRXZSWm1lVFRTMnZpcm5DVXpkWkNhcnVoaHRsczFUODZOZ0J0aGZFUHBfZThlaklMZUF0RG16SU9jVHdWN280OUxHaFo4cGxHMVpROXZRbzZneTUwRFZYd0ZIbFpScHVUSmxKVG14aWQ5Yi1JTGQ3YmsxSldsVmJHS19uSmw0TzBLSDFEaGJ3?oc=5
 - **Source:** https://deeparrival.com/
 - **Published:** 2026-12-24T22:32:10+00:00
-
-## Iceland Offers 180-Day Residence Permit That Cannot Be Renewed - Legit.ng
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQllTMUgySEZSTGNfcFYwd0dMRUNGTnZXeUlBZU04dmdPa01kMnR1TW8zSmkwMF93czFhTFZJLVE3VHBHVFBmX2Nkb0xvMk84UEswdmJzcU1OZnVKdDRxYnZDblA5XzhuekxrYmxwNTlpNEdkdldORTFUVHM5UTBzcGw4OWo1WE40SGJB?oc=5
-- **Source:** Legit.ng
-- **Published:** 2026-12-24T22:14:42+00:00
-
-## Discover the film locations for Supergirl (2026), around the Cairngorms in the Scottish Highlands and in Iceland. - The Worldwide Guide To Movie Locations
-
-- **URL:** https://news.google.com/rss/articles/CBMiZkFVX3lxTE1USUEwakZRMEFZQ09IMEw1eFVfdVBtRUhDZ3dJaWhlNlUtelFfQ1B4OXN2UVhTY0V5SzJpSmNJNXB3UFVlZE1UZ3hwVmJ5ZVk3bzRkVXE3aWxkREhEQVpHWVdvMFV0Zw?oc=5
-- **Source:** The Worldwide Guide To Movie Locations
-- **Published:** 2026-12-24T21:12:05+00:00

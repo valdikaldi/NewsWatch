@@ -1,8 +1,128 @@
 # NewsWatch — Oil News
 
-_Last updated: 2026-12-26T21:28:06.195396+00:00 · 50 articles_
+_Last updated: 2026-12-27T01:13:34.371606+00:00 · 50 articles_
 
 ---
+
+## Opinion: Polar bear mothers and cubs shouldn’t pay for an oil gamble - Anchorage Daily News
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmZPcDBNejc0aVRlcnhNa0g3VkFPNExmVV9qb01NZ05PbTFMRmliUWJxZGNHLXlSOEZ0aGxEcEdxSi02ZXl0MG5LQ2N0UUV1cjg5YWRuM3ZSc0tpc2NLSlRTUDhYck9yTE1oZmVPa1NWaVV4a3dmb1JsSHVBWWMzQ196b3dEakYydUt6MVA3N1BDS0NwSmZTWDlBOUU3aEY2bFdYejRjelkzLTQ?oc=5
+- **Source:** Anchorage Daily News
+- **Published:** 2026-12-27T01:09:12+00:00
+
+## How Tantita secures oil assets with tech, partnerships - The Sun Nigeria
+
+- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE5SYjJfV1d4Rk91aE5MYzNkcTRRVl9nTzF0Tmx3RGZlamczLXJVTUY2MGNzM0ZYaUZNX1EyTlpheDlfUFphalh6SnBLaGI3QUtqX21fRjdtVjc0ZXRfMmp6Yk1JQVRFMnF1Y25NUE5Nd2h6UWQtTGcyanJVdUM?oc=5
+- **Source:** The Sun Nigeria
+- **Published:** 2026-12-27T00:55:55+00:00
+
+## Ed Hamburger, Founder of SLP and Hamburger’s Oil Pans, Dies at 86 - HOT ROD Network
+
+- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTE9xOXFlSkdJbXl4NEJ4R3Z1ZFppWGlHY0l5STctV0tnRHBzZkk0bzNKc0pZS3J0ZVc2cGk3S2VaTmtDYVp6OXVLZFgxdC16Z0VIYkJJMUx3eU01cHpLSWh3Q0NIbjdweXdqQklKRFROUkQ5UQ?oc=5
+- **Source:** HOT ROD Network
+- **Published:** 2026-12-27T00:51:30+00:00
+
+## Obituaries: Andreen; Brecheisen; Curkendall; Hagen; LaFountain - Oil City News
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVBFNVBBakI5S09fd3hEMEFaU3NFWjdBWlA1Ml9ObTlJR0t1aFViQlJIVjRvcVNFTkZjZTllblRUdzBhZDZmVUgyMWZZVU1JNFRSTXA2WlhpQ0JSOW1yQjA5S1EzQVlQaThnTmJWcG44b0JfWWVMeDJSWVJEWkhONVNJMnExQWFZcTdsVmdOb3RjVWpGRVREN0xjanlRWGV5Y3RV?oc=5
+- **Source:** Oil City News
+- **Published:** 2026-12-27T00:43:42+00:00
+
+## Bengals fans invade Lucas Oil Stadium for Colts game - Fort Worth Star-Telegram
+
+- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTFB6SFMxaE5OVzFZMmYyV3pib3VnXzhHWmt5aDYxVmlRQ2xURUhDa29JYW1XMDJBc3g0Q05zbzNLNDdzQ1VHcGdveUxPVUVtUnhjeUFHbnFVeWp4LUdHaDVIZEFmdk9peHltZlE?oc=5
+- **Source:** Fort Worth Star-Telegram
+- **Published:** 2026-12-27T00:24:00+00:00
+
+## Watch Nathan Sales reacts to Iran's threats against US AI and oil infrastructure - The Big Weekend Show - FOX One
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmtjLTMzeG9pUHRZV3J1cV9lVThDX09FNnk3WDA4LVhESFV4MTZEakwzMk92V0ExV0V4N1Zmd1VWVXlWaW9XVlctR3FuTmQ2RWhCd1RiLUp0bFoyZnk1cFhrdldXaXJaeFlXWjVHQVNMeXBXa3NzV1c5RzBpRE4tTnpVMzdkU2xtb1pzaG1Od2VNUFNzNnY5SlBmUm1EOXNBd08zZl9rTEpsbkhfQlYxMndGaXZBQmt2LUVYVmZkc0RHaWd6?oc=5
+- **Source:** FOX One
+- **Published:** 2026-12-27T00:08:09+00:00
+
+## Inside The U.S. Oil Play Unlocking Iraq's 12 Million Bpd Megafield Reset - Crude Oil Prices Today | OilPrice.com
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzBKdzZlbmNsOHAzUFUwa0VWYWJxM01CU0JrU1dKeVUxZzdmT3NqS1JRR3VoUjlkRXZCUGk2VjRwSlpDVTBIM0pqSUZQeHlYQ3hVNXdmRkRzNzRXWVh3VjhmbE1sQkR0Wkx3a05VRjdiZzBhWVNXWERCV3V5NjhkUVNpdEI5YWRhU0pWQVJ4SVp1V2p1X3JRcnFiVzJjUXBodTlFVEtteURweDBGa1djN05n0gG3AUFVX3lxTFAzWmp6QUZvVHlwTzJoa1duOURubmFuanltZzBqRWs2dFc3OTRXTVZ3dlhIYTAxTjB0Z05kaXJ2UXRnUlFmRUJfcnQ5Ml9rejlmZTNCaDZJb1YtbUZBTVptcnJ5R21pd0pkem85YWdMaEhlYThTNVgySWtISUpBQzVmT0d0VjM5X3Q5X3dBZy1TQVNKNzl5MlhSbm95RzRBbVBDa3YyZmR0SDl0dFBUS0xvb3BIMzNDZw?oc=5
+- **Source:** Crude Oil Prices Today | OilPrice.com
+- **Published:** 2026-12-27T00:00:00+00:00
+
+## See corgis race during halftime of the Colts vs Bengals NFL game - IndyStar
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMnQ1dzdHUlZxdXROVFdpNTFKMm5YNTh6cXI4TnpaMDZWckRnbHZTWTdaWHlqa0puYXFRUlRYU215V0RfRFotNzRkQ2JhVzZXYUdQaE1adloweWQ3NVJPSnd5TDNhZWtHSmxEZzd5SWJsNmJacFd6WWlUSm9za0xWT0hZUVJXd1JJQ2poT3RsSHBRWkdvaUZUMl9HaFpEQTVHYWs4R2RZVER3b0oySGJCbVMxUlJpemNraWpRNV9PRE5qb1ptYTRxUW5TcEhoODdQSFdvOUo0QQ?oc=5
+- **Source:** IndyStar
+- **Published:** 2026-12-26T23:34:00+00:00
+
+## Cincinnati Bengals fans invade Lucas Oil Stadium for Indianapolis Colts game - IndyStar
+
+- **URL:** https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY04xUmZzUWZ0WXV0ZzlSQVc2dHdjWXF1QmYyYTBnbnV4NkJNeGl3UWp0Q2hWNEhkc28xMUNJZDB5S2Z6eXdmc0xnaW8tWndsZzdOQnBHNjUzZnZQZUJFSlc4aXBYWTFkUDRPYU9PUzFTb3FlR1g4T29vYjJncHRjQ0pzOHZFRGxhcXlSNm5GcHhZeW1UbUgwQm9xRThsSUlXcnpZUlF0MVVuU2FHWDRRVlFNY2V3QW9aRUlYQlg1YXVOa05ZWFBHVHFqeGVmc2lzbVZUZENjeWd4MFJzSjJjdW1QVEc2OG5QZHFOdkNzUQ?oc=5
+- **Source:** IndyStar
+- **Published:** 2026-12-26T23:06:00+00:00
+
+## Spain Ends Olive Oil Season With Higher Stocks Despite Smaller Harvest - Olive Oil Times
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxOai00bjlJaUdKS00wLVBJczRQeFI1QkJzam8zOTVQWTZIUXVVdDJHTzhlNWRDalNJbVhqamRPa3NFT2ttSEJzSE5KckdmM2ZJbDFYWTg1OUFOVEZnZEEzTXc0SjY4S3Q5S0s3OV9IYWd1QXd3Z1NZRkFTRzRYUlRJTHRRUGNiQURBOHprRWY0TVhWUV9rQUVWTFEtcmlSX3FUUmJjaTQ4ZUQ4SUF4RWRIQWNJUERZNHBGcnc?oc=5
+- **Source:** Olive Oil Times
+- **Published:** 2026-12-26T22:45:00+00:00
+
+## Spain’s olive oil prices fall 15% in two weeks as farmers plan protests - CEO Magazyn
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFBEQjFiVkdlNjFJejY0Z3FaeDdnQXkzN3NhMktwd3B2X1dwTERKZ29taDVrQmRzUjQ2OTRvRkpKdmc1QXNHRnQ2Qk5zdGtETEpUWGNYNnplQzEzYThNUjRPM3NYdzJTdWlEZkE0NUFXdkg1VGdoc1E?oc=5
+- **Source:** CEO Magazyn
+- **Published:** 2026-12-26T22:36:39+00:00
+
+## U.S. Secretaries Offer Optimistic Statements on Iran Deal, Fuel Prices Drop - Nacionale
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxNOWRWSUp4Q29JRWdDeEJpRDJKcXU4eUN4Z3ZBM2VvVjRBejFtVXA0c2NPWmpfM1Z5R1daZ0JrZmY3c0RlY282UGotNWZVVUVobGw3ckRITDFMZUJ1WlF2Tk9uTG5xZHNNTHZSZ0VldXBBalNMTzhCNzVVSlBCcDR0UnU1UUFlNEJYUTJjRE1tNDQ4a2Qz?oc=5
+- **Source:** Nacionale
+- **Published:** 2026-12-26T22:33:54+00:00
+
+## DUBAI TO HOST THE BIGGEST INTERNATIONAL CONFERENCE & EXPO FOR OIL, GAS & PETROCHEMICALS - The National Law Review
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2ZYajdkUFpQdjVjLV9Ld015M1V6aFREVlBWcVFaN2dqaUpZZHZQak5TVGM4YnlzdlJncDdPdGU0Y3JXREdVMEstRGx6OEZWSVJ4OVRMMjBvQXhaM2luRFZMUUZoYmo3dTFtYmRrRjBsQVJnX0JzckVDRzRkMDdBaGZ4Y1FOcktVVmROT1NFeVAwZjlQUE05Q05fdURvWE9BNmJXY3lWUWZCbWU4bm9KYw?oc=5
+- **Source:** The National Law Review
+- **Published:** 2026-12-26T22:13:25+00:00
+
+## What percentage of the Lucas Oil Stadium crowd was rooting for the Bengals? - IndyStar
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxPMGg3dWp3aHMxNVNQV3hGcTl1UFhwNUEyTnBEVDdaa1hid2dVTkw3OGlaNzFHMng1OExlY0gtTVBMYks4Y3pubThrUTJsOFF5Q3czR2QwVWtrZTdfME1fbGNlZEtyX0ZVWWJsV2hUd0NfeVJGUElQY2k0YUpwWFdmTjVPelRmb2R1aEhFQXZ3SlAzVXI3WC1CcjIybk91Q2kxUmgyTXVVbF8xYjlOR1NCMUpEUmE0ZnhWam1Tb25zd01MaWJSNmhEdDVR?oc=5
+- **Source:** IndyStar
+- **Published:** 2026-12-26T22:11:00+00:00
+
+## What percentage of the Lucas Oil Stadium crowd was rooting for the Bengals? - Yahoo Sports
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPSU9yYzlpRTFXdzZkV0hNMkpNX1BmeG1jdjNQVjJySGtCc19VZGYyVVQwZVh3M2lVOE9PYlRBWERoT2hPNFJNVjE0a0JuZlcxbHJLOTNrR05sMjBpbVFVQVZheVBTb2dDQ2dRaDY3V21jVkh5aVAyOE54dnM0TUk2eDVGcHU2Ul9nbXR4SndUWUQ?oc=5
+- **Source:** Yahoo Sports
+- **Published:** 2026-12-26T22:07:24+00:00
+
+## Petroleum engineer Sarah Phillips reflects on her North Dakota oilfield years and advocacy for fossil fuels - WDAY Radio
+
+- **URL:** https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzVjUjNNYThMWmVyb0FHZGdTQWZ4ZGVWYUhSNWhsSVVOZGJPR2J6ekpkZFBBUGVIeF9nYUNNUWc5Vk5kdEMzVkVYczJ0YmVLVUZobmgwc1JTbEZFUVhwcXc1WF9fVV9sQ2pxZFdGZ013eExpMEJXa18tcEhlOXdpd0owa1dMRG53WVkyZkdtZkpKWXZNMmlvYjdiYzVSSkpKQzF2WkpBX2VpLWNPT2VKSzdZSDhsNlE2N2FvVFBITTB4VS1xeWZYSUhvOUd4UHRnWGVqWUdRZDN6YnFpQ3FkeTJ1RjRoM3hld3VoeA?oc=5
+- **Source:** WDAY Radio
+- **Published:** 2026-12-26T22:05:41+00:00
+
+## Gas prices fall across Saskatchewan as seasonal demand and oil markets shift - WestCentralOnline
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZHR0a1VPYmUzTlFaZFZEVHZmbDlsSTYwM2JNUXVsWGJDazhkMUJCU2IzVGw4OFNybmpfTG5NbkRkaGJUVU01S3I5eWJQWkVqbmxIX2Y5UEQzUjhpSzJjdnRPTHFFdWlBeGMwcWZNaUpWYkJ0MVI3WVV2OEJQSFl6bXRYZS1tTkNwNjN2dHJiMFlSNVp3WmZ2MS1FaEVtbXF1OXU4S05rQkFoQ1NsemxGeVFycnMzaXU1TVBF?oc=5
+- **Source:** WestCentralOnline
+- **Published:** 2026-12-26T22:02:53+00:00
+
+## How China's Electrostate Gamble Turned an Oil Crisis Into Leverage - Crude Oil Prices Today | OilPrice.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxOckdfVDFhN1hwQU01c2x2eEpLdE1WXzI5b1QtQ3NiWllPc0J2VHpEdmZ5SjdaQXpXUnVUNldCTDVUNWFKazkzQUQtZGVta3IyUkQxNF9sV3NVVE9SUHZwY0FYRWhzOUFWTF9WVkJpTjFiTERvNUpyV3hDZkdwN1RFWHhzTFRpY0gxUWJ2Q3BiSE90RkJFT0J0UHJJQVlNNVRIRktIY3FzSEEyejBLRHFyMXZBTdIBuAFBVV95cUxQNDBPS1FLamFVMm9DbXQ2THBhbXZlbV9QN0tSZjRKa1NJQUd4TVVEaW44T2d3Nk94Z2Nibl9lSUVuOVQtb09fbkRnaGpFbXk3UjZPVTdoM3ljSUcxNEMyUnZMX1o2VzJZNnNJS1VjUmFtWm1qQm5ESkZaVHQ5Z283TURaRmdaU08yR1lxZ1BDQUVhUjVCam1WNmRXTEMybWozUDc3SHBuSk14Q3RrT3hHSmkwZ29WbmY3?oc=5
+- **Source:** Crude Oil Prices Today | OilPrice.com
+- **Published:** 2026-12-26T22:00:00+00:00
+
+## Greek Olive Harvest Advances Unevenly as Growers and Millers Expect Output Below Forecasts - Olive Oil Times
+
+- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDhQeW41YTFOalZ6c1ZtVEg5RDBjNVU0ckNQUkJUa01tTGlhZ1NaNC1oVDNxQmJDV2hHenBiQ3lLUGFYV1drdF9tczdxMm9nY0xyX0tMdmhqcE5sdXdBYnhFQlJhS3hrenBzaFN5ZzJCd2t5RzU3U09ZTVJ5REh0WnN6UFVabTUxZ0FVUk8tSU9oSGpqTzVxRXN4ZE5hN2dFckVId1ZvN3IxYjFBZDl5dTRDbnJjZElXanc5R05kdlFSejVHVHZqUU1CbmNNYkQwSHNnWQ?oc=5
+- **Source:** Olive Oil Times
+- **Published:** 2026-12-26T22:00:00+00:00
+
+## EDITORIAL: Oil and gas key to Canada’s prosperity - Toronto Sun
+
+- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTdYZ1pVZjIteFBSaE1MaDRaRU1WTWxwRzBsNzhXS1ZpREg4cHlKM1dlMHpMVnBSQkZFSVppNWpodkdwa2c1VmtGb3ByX0lYRlJRMXVacWFqOGVuZGZxek5BeF80c3J2SUVLZ0RsV0NIckVYVTlYSVFneDNDUFpEX19VaGJjVnluV3c?oc=5
+- **Source:** Toronto Sun
+- **Published:** 2026-12-26T22:00:00+00:00
 
 ## Middle East LNG shipping recovers to 50% of precrisis level - Nikkei Asia
 
@@ -183,123 +303,3 @@ _Last updated: 2026-12-26T21:28:06.195396+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQVnNKdFhHaENUTl9JajlEQ0hVRVRZaGY1cmVOWEh4NUJJYW93d2pjU1cyWEhsdlhncDJwV05KaXVYSzFBV3R2S2REVWE2ejNnekdyWThZUXU0OXVERHd3bXdMVF9sWHBlVjlSUUtSbTlJQnViR3hQY0wwTm9hLVJMcDE4QWp3Tnc2ZTZwS3llRF95Uk1UX0EzZXJFV0t1cUdtNW9UU3VlM0l6NERZaHhSWFAyMmstd0xLNGlIWA?oc=5
 - **Source:** New York Post
 - **Published:** 2026-12-26T17:30:00+00:00
-
-## EU Packaging Relief Does Not Automatically Extend to Tunisian Exporters - Olive Oil Times
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3NTT2JjV05BNHdIUjN4dVpQb2k5c3k5aWFXam10WFJuZ0xUeDl5SnNGeGQyM1owMEZIWF90bXZwelhzRTNvNk1ybnJGWjdQdWtkMU85UmM0Y1ZWTDZjei13LTFwUTlNRl95ZVlHeUY3WWRUSW5hczZhRENlNHJRcDk0ZElWUTF1Nk1WRmNHdnU2T240MG5jZHNhVm9ac1B6UExhVFNwRFNXd2lwM09uYmJldmk?oc=5
-- **Source:** Olive Oil Times
-- **Published:** 2026-12-26T17:30:00+00:00
-
-## NOG sells some Delaware Basin assets, acquires others - Midland Reporter-Telegram
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVE3ZWRzWXM1Vng4Nm5PV29YMDhwaDZEVnFMMHNfN05hUXhhSVdTMjZ1N0RLejRPYW9FT2FTZXdmSE5Xa1ROVllhU0dLUVdsT1Z2ZW9fdTdQTndraVVKX2VqWHhNYjd0dkd6UUhWQ0tHQ1RJcXV3Umg4VXNuejA2cktRSU5sTS0wbUs3MFRwTDdtNzFwV0F6dTVqczEwdmdXTXIw?oc=5
-- **Source:** Midland Reporter-Telegram
-- **Published:** 2026-12-26T17:09:59+00:00
-
-## Railroad Commission wildcat drilling permits Dec. 11-18 - Midland Reporter-Telegram
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVA4cjRhZURKRkM1SzdGQ0JzLXp0bUF3cm5YVno1M3BCcFp6emlMdEs0RW5KZU5yMTFEWFdQQWJ1TWZkVFFkZ2kyY3lnNC1hU2VsaEQ5Nk1iMmdmemtDb1RpSmY1QUtlRGhsd1Z5b2R2UXVsMTdzeUxka2FYNndfZUJzSV8zaDlGdGM4MkZnOEM?oc=5
-- **Source:** Midland Reporter-Telegram
-- **Published:** 2026-12-26T17:09:59+00:00
-
-## Two posing as FDA officials arrested for extorting used cooking oil from hotels - The Times of India
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwJBVV95cUxNMGlnZ2NFaHFBMUltWlYxYVBLTGtTYmNvWHcxOGdYeG5SdzJsNkVSckFfX1N3b0FRYXRjVU40TXJWeno5bFpuVzlYV2pKTVZzT3RqVzZCSHU1VWZDcXJTRTdjd3FIdWpkTDM0bkw5V1pUMXRqakR6eW1oa2F0ZVJjd2szSEtkOG5SSUlpdW1hYmRjdDdmQ250b19HN2JzcnZpd0V2M3MwbEdHbXR0bkZlRWwxbHNsa0p5U2hRZHgxeEx5YTRlZ1ZHV0hDb3BucXZtMXNtaUIwQUotbVVhc0w3clpzMzhDbnJTSnNtWS1CcUY1cU5CR1FuajExMVpSbWV2VWlKZEpram9GNHpiWGhNYmJOYVdrWUxnZTVlalJiMnd4T1JlX0ZGNTEzaXhkaE1NblBQXzdnd1g5YjjSAfABQVVfeXFMUHA4MGNqSjhzWEZ2b2RIU01oVHhtcU1hVi0yN1h1ZEtsdzd0WVctYklqQUNyU2doYUEtS1pPNzRwYW8yS1g1NUIwRGVfRjdTNVFPWGpRVnlpd0JXWlBueDRXVzE4MGhPWDVqa0ttdHVxRy1TVnNEZHllWXR3anQ5bmlCcWV1Y2NzZkJBUGk5MzJoUEZPdjY4REF5Q3hVQ3JzSC1IeEhBZUdBcWZSZlMxZml2R0MzMzRWckFWOE5YMGN5bDJVQTdDaTRRVklDSnBZeDZuWUdXempNeXJUSVFrNDVZbUJHQUdEOWs3U0dhQllI?oc=5
-- **Source:** The Times of India
-- **Published:** 2026-12-26T17:09:00+00:00
-
-## Development Wells drilling permits Dec. 11-18 - Midland Reporter-Telegram
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxNcXZYNk5kREhxUDkxMzVfRGpoNTJzV2l0VDhJQzZkLWdGYnhWdTRXTG9HeWhyemNxQWpkM05sdGdhNlJZTXBQTFhqWDdncng5WWduand5Q3RxSzNuYllZNHIyaUVqQ0Iwd053Wjh5dXNHS3FBSGFaT0xrWDlhajduNnJLajNQdVJhTXNRbWZlZzM?oc=5
-- **Source:** Midland Reporter-Telegram
-- **Published:** 2026-12-26T17:06:46+00:00
-
-## Iran says oil tanker ablaze after sea mine collision in Hormuz - Al Jazeera
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlQ0S3o4VVhic0t0ZkhNY2g1WUpadHpNTFdqYXRTZFdTalVsLThuLWRDM2ZJQ3pURVFCREdfNS1PVGp1UUt3b1V4REJFZGtnZGIwY0NvdWFKWGFhemppQWk5WWVwSVNIZjlFUklHQ1lDaDhSRVB5S3NsVEd3LXNBbUlLWHcxQ2lIeURPdlNzQXVJSlFaRFl2cDVfVDZHeWlBYlFOY2g4NGUtOWprWE5FVUNLLTDSAboBQVVfeXFMTnRNVGVFekNZUXRHYWxQLTJFVDE2MFhaWER0cWJRQVhINzEyRWNqcTNrN25yeWxBcWVPWFdpUjVGd01VN3A1SWUwQUhsNVR4YkdDLTBpQUFkb0k5M1c4Tk14UnlXWFdnWXZzSWZIQktYV2lJY29RdHQwSlUyV1JGNV90TTBfa0Z2aVU4ajJFTUZKS3N4Wm5lZ05Bc0dyUmtvM3pQc3pOb2ZFQ2NYUkM4TWpXcFZNclFJM0Vn?oc=5
-- **Source:** Al Jazeera
-- **Published:** 2026-12-26T16:59:13+00:00
-
-## Kenya joins a burgeoning club of African oil producers - The Economist
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjdPalcteWVtSkhiNUJUdjBsSnNjalFsOVpEeDNVMFBKaFlzUGI5V1g4MnlSQnAydGJQNTEybUlBS1l1ZkpBLVcyTnZ0ckFHSWJ3Y1Q4YkZYZE9jeE1tRmZkZTNOUWhNZGcyRWUzX2JIMkNna2FKbnJvX1lGNEdTVzRMWGxZMkFxOUNrV2J2dWdnMWhoaGVFc0ZhNjBnSDFDcFpnVG1vVEJmck5rMWk5ZTdoa0E?oc=5
-- **Source:** The Economist
-- **Published:** 2026-12-26T16:37:33+00:00
-
-## Midland College Petroleum Professional Development Center courses - Midland Reporter-Telegram
-
-- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxNZU1uSkY4SWhNWTJnbkQ3OW1zOXROSzlIcnpKeWQ3aE9PTXFQbGJVZzlORmJZVTlsUGQ1dXdMQkFCNmMxWXdwX1ZheE1oZVdSMU52cld0czJHMG15dkNtR0F5S3FCYlc5UklWbllOeTZiVnduU3FCcjR2ZDQzeVFpRUVSNA?oc=5
-- **Source:** Midland Reporter-Telegram
-- **Published:** 2026-12-26T16:20:55+00:00
-
-## Petroleum Hall of Fame inductees announced - Midland Reporter-Telegram
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQVWk5TmhEZnh5UVZUaUJEOV9tSW5CVTcwRkoyZGxqd3J0ZmRfZWI3VG5mbXFPemVEQjVIRFVKc0tJV3pBUXVuOU1ER2FqM1pYeWV6eG1ZSlVZWS1nMWRTR0d3Mk1vTXo5MUJRLU9LLXJTWjBINUlpSlN3LWlKdjlvMlpyWktkdGxiZWRlei1KN1B3SzVMcVhfSg?oc=5
-- **Source:** Midland Reporter-Telegram
-- **Published:** 2026-12-26T16:19:36+00:00
-
-## $680B Fuel Bill of 2026: EU, China, India Pay While U.S. Gains - ClashReport
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxNNm5obkM5T2o3ZlBrRkVub1BXV01BN0F1dU5CUlNqTjZINVdYLTZUQkZGWmFIQmNzMTlCYm5KTVRuVnpXeEtkdzhfYkhGTHA5X29zamZBMkduLW5tTjVnVjFnSmpxdjVlemZpcFdWbWc4OHU3QS1YUUU2LTEweFU1Umo2VFFnM1J2UEpYaUZtRFhPMGp2R3VOdnFPOWp0bHJoOURQZnJNODFJV0hMTVFjMFpSYk9fOG5zYUNFNE5lVEpXa25M?oc=5
-- **Source:** ClashReport
-- **Published:** 2026-12-26T16:15:00+00:00
-
-## Matador spending spree is catalyst for growth - Midland Reporter-Telegram
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGZoQkV1NzQtVUNXNE1UOExxZnJpV2FtbXdCbjB0OWtYcVFDazRkY0lMU2pWek9xeUROOFN2WFBHZFRwSUJWLXVwWUdic3FnWVJqUFd5bF9TSGV2aHZhMlRmMFNHWG1WQ1RRaVlrRUpuZ3FPMV9jTUNMUnJMdDUxN29qT2c3M0ZhU3FEbXljanFlZE9JcjM0?oc=5
-- **Source:** Midland Reporter-Telegram
-- **Published:** 2026-12-26T16:09:58+00:00
-
-## Norway’s Oil Fund Lists $0 of US Stocks; It Had $1 Trillion - FourWeekMBA
-
-- **URL:** https://news.google.com/rss/articles/CBMia0FVX3lxTFBQVGJiOWgxck1OR2ozaERkb0VJNER2ek5qaWh5eTRRSlMzeDBUZ25NNnVjdEU0dU44MmZ4Q3NoOEhtX0NoRndvaFJSQTdqaXZIX2tVVWp2Szg1Nk9GWW1IZUk2ZVEyR0NlLWw0?oc=5
-- **Source:** FourWeekMBA
-- **Published:** 2026-12-26T16:01:03+00:00
-
-## Afghan Farmers Turn to Olives as Water Shortages Worsen - Olive Oil Times
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWw5bllRSDViSGVmOUM1NFQ0RGFHck52azVoeUJoZHVTM3ZaZDBJdE11NUpib0c0R0xuTXdac0w3M1RMeDZPdmdqekVEejg3UzZBUmNicUZ2RFdDemtTam9lZkVpR2c3RlF0TlpRZkQ5bGlzbk5HZzZUbHlEbVl1bGQ0MDVTZU1hTHRMSkI3U1Nxd0REc1hmbUdyZ2hRUThSaUgta09R?oc=5
-- **Source:** Olive Oil Times
-- **Published:** 2026-12-26T15:52:21+00:00
-
-## Spain Seeks More Time to Respond to Proposed U.S. Import Limits - Olive Oil Times
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzM1LTZ0eWJsaVhPdFMyUkNxNk5oRmZPcjlrSTFZYmxvZ2NTdHdObXQxbHRjNHRrVm5LNTNGSGUwb3QybEZiV1Z2b0xTU3B6TkRZTzNMUS1icnJzdHpvQ2YzdVEyWEhWdklPeElEanlRSW5lUjdsbTRLajhnZ2kzVjUtQ0R5SEpyaEhmV1hON3czQTEtb1IwZzZ0UmdrN3pvR0xDTFZpZ2JKTGg5?oc=5
-- **Source:** Olive Oil Times
-- **Published:** 2026-12-26T15:47:22+00:00
-
-## Iran’s Lavan Oil Refining proposes 1,150% capital increase worth $32mn - IntelliNews
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPcS1rOVJFeTZJV3JDVDUyTWRQbmFQMVpVOWpqRmMxX3pOYnhfU0VPX2N5UHgybnJPZEU1bkl3NzBFX09pdWhTcTdHcjdkWlB6THJheTRfRUhkUm9pektNdW1EaHZKQVlIQmtVUkRscnl1b2RtZW5zd1B0VFpRMnhIQWZ4bXZKTFowYVMxZUlYeEphX1RIYmwzYmFzVQ?oc=5
-- **Source:** IntelliNews
-- **Published:** 2026-12-26T15:42:28+00:00
-
-## How the end of the oil boom deflated Aberdeen’s housing market - The Times
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxPVXFGQjdtdS1WU3lubEhpV0JqMzIyb19KeGhmb0tsN19RNWk5YWNEamRuU3M2WDNLeFFGdlhJNlh2eHZKenRKaGs3TUdPMFhRZ1FteTA3bndtQkZMZlNUemIxTElDbEZKREhpMXpIajF6SnNtWHY5ODk1TnkwREdBNVdUci10Y242NExGcWlpNHhzUzdFT2Q1VlZwckI?oc=5
-- **Source:** The Times
-- **Published:** 2026-12-26T15:30:00+00:00
-
-## Video: Egyptian sailors return home following drone attack on oil tanker - Egypt Independent
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFBmQnFmTEFSVm1aOEdkaXVWcXRBMTMxRmdDbk1DN2Q5TTZHM0VOVmJHZWNiZHVlbTZJZnVpVlBmMlB5YUJfNnlkTngyMkN6ZnNZVERmN0MtQ0xsQ0ZKZlBzY2NsSjRKVmpxd0hRNVVHdnpLZGdKZnNiZHlUdHBEREVxX3FVbGpQQjVPXzdQbTRfXzVObmlobUtING0zVF9xc0wxWV9pVVg?oc=5
-- **Source:** Egypt Independent
-- **Published:** 2026-12-26T15:25:56+00:00
-
-## Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027? - The Motley Fool
-
-- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEdNc2w1TG5nYVZxOUlocFhVeWVPdkZDYURfMHVSeWphcWhDTzRtS0FKRWhhTGtPWFVjNGY4UVQtd0VLWGRDUUNUZEJtWlVCWG9zeU5kR2pPTDVzSzJ3Vnd5aFNLVFFXeEo4YVl6ZERmYldEdWpIaElOYnYzQy1QS2pkcFdrbld5Vk94S0NydThnUUpmakU5bVpmSkw1OW11cjFFRlBVaXNXZkdMSEZVbVo1aUxFV2hyd0Y5N1dkYjI5M1ZPdHR0Rw?oc=5
-- **Source:** The Motley Fool
-- **Published:** 2026-12-26T15:20:45+00:00
-
-## Plan to Relocate 94 Historic Olive Trees Divides Adelaide - Olive Oil Times
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ2ZsazVkT3ZBSzNoN2dTRVhqTC1BbEhRVnpqcUZVOUJKTVZxVkFUUVRBWXpyVEh0UmJ1amxTd1AyU3E4ekhYeFBzVUM0eHEwVmRaeEp1ZUw1MlI0UWM3RTBuNmxNVFR0YUdXNnllaV95MFN3MnB6NHJlTFR0M1JaWDhTSVhyenVITnVyQURqWmRhdFRkMlFpcUNfM1JDa2JuNzJZSnlR?oc=5
-- **Source:** Olive Oil Times
-- **Published:** 2026-12-26T15:11:40+00:00
-
-## Oil has dominated 2026 — and BP has had recipe for success - The Times
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQTjNUMTVjeE5wYTd3clM0STNKa1JpeWJmQXlQQ29xRUlWcHBXUVpmZFY4VmkxNjg2NTBKWjRkb3Z2QmRNeDNDSjNLQTVPQTdqMVQxMzk3dHQzVW9BSnFoQlBROUxiejFoY2FmOVpZaFc0SlN4QUZUZ2I3TUF0WWh3Yk10Tkt6LVJ0ZnB3UFBXRlhsY3FzUmFES3RlaW1vbVo2?oc=5
-- **Source:** The Times
-- **Published:** 2026-12-26T15:00:00+00:00
