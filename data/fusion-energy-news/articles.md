@@ -1,8 +1,62 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-28T12:50:45.604746+00:00 · 50 articles_
+_Last updated: 2026-12-28T23:40:25.318849+00:00 · 50 articles_
 
 ---
+
+## Trump Media slides to a new all-time low following nuclear fusion pivot - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxQamdXNGVmZGVJbHNETEcxeWhJakh5RVBPRktCTE9LM3dmOGNablJIN2c0eFFTY2hZYzBCcG4xRWRpX19DejFidEFxdWhxa0l4TXNHZkdyTWQ5SmdZWjJCWnFWdVN3c3k4M1hPWTBPcUo0aVk2bk95bF9rc1RSNEM2SW41UGphcjJMY2o3UnZRUlZ6aWM1bmRNNEhlYkZoQ1V4LUFYeU9HaEZ5c25ES09ZT3Y1R2g1T1VnNzhrXy1jZ0pKcXdMSWdONnJxbUdKcVk?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-28T18:46:59+00:00
+
+## Trump Media and Truth Social are getting into nuclear fusion. Why? - Mashable
+
+- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTFBrLV9jZW9lT1RnQ2F1RzdJVTZEc2dZZ0dFVlJfcGd1T3hqbUJyeXZfX2JxSkNVcm1UU01QSXI5LXVRdWFnX3lza2wzN3ZFdmpMSTE1R2NfQW41aFNLNkhQczRWc0xYZWtVMTNhWWFEek4?oc=5
+- **Source:** Mashable
+- **Published:** 2026-12-28T15:53:39+00:00
+
+## General Fusion advances 13%, resuming upswing (GFUZ) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVlVmbzVQSms0SXBHOExadjd6N0p4cjk0YUFGRlBPTEhSaUtudlVlMXMxcDhYOEx2Rzd3aHJvZjk5NElmM0praXM2dE0wUEdIT1VWeDl5OEpkdGFCenNCUWZfRzV2ckhPVFlDYWstSlVMMFIwMm9mUTFVRG9DX1VoWmdVLUdmRFNp?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-28T15:28:29+00:00
+
+## Fuelling IP: Building Britain’s Nuclear Supply Chain – Why IP Matters To The Companies Behind The Reactor - Legal 500
+
+- **URL:** https://news.google.com/rss/articles/CBMihwJBVV95cUxPNHBuei1IR2d0bXhDbkloTmp5ZEllVGRsVTRueUsyNDUzOHJ3dnNaR1NqRFdkNEF5bW5rMkpJSFdpV0dpU25oN3JxcWJ2dUQ5Yk1xOG4xYXMtSEQwbnZPeWhzMGNjdkhNT3Y3MGctSVFVMHFObWYzQUh6X3loQl9TREVVdjBfZUtXQmV1QXRRcl9kZm1oVXBlN2h5Vm1KQW0weXRUd2RmVno0SG56d25jckphdC1fS19mNXZfZUdmSnlFQlo2NHBxemV6Vmc3X3psT0V0UEFnY3FxOElqTkF1WkI2UlR6WU9sTlVfSzc4REFyTG82cmVJd3VxYlNUQzdTM3YxNXl2OA?oc=5
+- **Source:** Legal 500
+- **Published:** 2026-12-28T15:23:37+00:00
+
+## Aging Reactors, Worker Shortages Put Japan’s 2040 Nuclear Energy Target At Risk - Foreign Policy Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxNeEtLMVBYRGMzVWk5Szdia1hlZ2RrSXVtVjRCYVE1Mm5ucUo3Slc0SDZrcFdpbDZEUDF5U20xTzNsYlhkdXl4dThIMS1UZU5wSVNUWDU4ejJ2TVY4cE9zdU1aYW1Ec21Mclc2bkZfbVVNXzNKNXdNaHRfVjFod05VUGkyNzEzaFpJaTk2aTBId1lHOTlrdjJyOFZ2aDBodWFDSVF4RGgwVDAwa05BZ21hOUxpTUFZNUpxTll6OXZ3Rm9BV2NO?oc=5
+- **Source:** Foreign Policy Journal
+- **Published:** 2026-12-28T15:12:00+00:00
+
+## The next private US Moon mission will study lunar dust and bring a historical archive to the Moon - Cobb Courier
+
+- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXA2SlFMYVVyRVFDbUI0VlkyN2pQaUNsY1N3OTBLM1VQMkhZSERFNlgtNXQ5NXFMQ1JTQUdDa1RyZE91XzQzVEFyWjRGMHlzZE5OUXVlMUNJeE5jMTZCVzBRcXBHOFVXaXN5UnY1WjBubHlDTTNuQ0dPZERkRzlaaURrVmp4S3RiOVFuRDBlTW9zX1dxTElJTGUtTE5VeC1mNUk4X1ltbnNVOUlTX3AxME9YZXB5RVNieWdMLW1mMmZOUGJLejB2RG9lYzdUREF1bXc?oc=5
+- **Source:** Cobb Courier
+- **Published:** 2026-12-28T15:03:04+00:00
+
+## Continuum Powders to advance Argos toward production in 2027 after 2026 powder output gains - VoxelMatters
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxQalVaMGRqTW1OZWdVLVRMNlNWeHJxSHI0SzJ0UnR0dzJpMjNZXzlkYXdHbjZQMWZES3dFOVAtQXZ6ZFdabVd6M05COWEzeV9wSC1NOFdSZWEzRDZZOGQ2cG1NdHIwaWx4T210X3hoZVppcFRqMHpiY2dFTUhaeTU2ZWZFZmRlNml5WkV6b2dQZW5tV0VHSXNmSVZxaG12NnluNVJ4amNLTXJHOTNhRUxoQkQzdC13a3BHY2dJWTN30gHDAUFVX3lxTE9SR0p4RXFITmVMV05EU2VmcEktdGJEX1U1cGc3c25TM2ZOQ3ZiS3hmajlPUmpkX0ZmaWNiZGE5LXQtWm1oM2tPeVNDS1g2Uno1bzdsY2dSZG9zcEczNU5VeWZjQkpGdmFOSlB3bnZwSktNeHNHN0ZPNDAyc29CRUJSU05jZUlwTVZjdU12Slk3OXJqcWU4dDNQQnUxSHhKendWVWFnMVQzcHZPRS1MMDI2dVRMT0RodTIxZEdJVE5qZVMtZw?oc=5
+- **Source:** VoxelMatters
+- **Published:** 2026-12-28T15:00:56+00:00
+
+## Precixion and Purdue University sign metal 3D printing research agreement - VoxelMatters
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxNNjlOZVlXc19SekxqNWZsQnRJLVBHOTNXazJRcHZVTGI2TXJ0Q1pUNS1YajhOa2RnakJnMUpKaWUxREh1TlY2YjhYWl9nbHJkNTJMNU9UbzhZTGxwblE1dFBvbHBvM2RISFB3UEM4UkdFWC1fRXdUb1BmUnpNYTROVmd4VWFMR0NmZk1PQ2M5X2czLXFnRmR6OWFmbFNWUnU2THdhUzZB0gGrAUFVX3lxTFBJdjVpeVBUZ2xTZFh1RUhkanZDSWU3aWdkT05YM0daOWVrLVNabFhtVGtrWjRWOVlHWkhqWWNqOFNKeFBLcHNHNWtHanBiTzRGVU1hWEpXT201Wkw1elNhMzUzcTF4d1ZZeFFCNXdBdlNkZTEwU1pPSHFXTzJmRGZOQ2FnazJtU1NMejN4UzhZa05GS3NJRndWa3ZMdVA4TGdFdUh1Xzkxd2Nucw?oc=5
+- **Source:** VoxelMatters
+- **Published:** 2026-12-28T14:10:40+00:00
+
+## KAPSARC school of public policy building in Riyadh targets 130 percent energy generation - Mjengo Hub
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxPczZnTG9RSklPQUNOeWtMbUQ1QmNrLVpLdTcwUEZrVEhJSXB2WXNyb0JiaDJXcmJHM0t5VjBZc0NLQXVQbUNmallNQ3VxTFZYcllyRDJFRlQ1cjhOR0liZHBEYXYybU5RY05QV2M3bDljNFU5T2RFcGNxTEZwZnd0UlNzdHl6WnRoR3JfRUdjbGZneE5mLWxMTFlxdXVCWWdOS0VsM1FDdUlGS1RvUG5OR2JjY3RBM1RDRkVfQm1YQXJaMHNjYXc?oc=5
+- **Source:** Mjengo Hub
+- **Published:** 2026-12-28T13:56:38+00:00
 
 ## How YourNest is building an anti-hype deeptech portfolio around chips, energy and factories - Livemint
 
@@ -249,57 +303,3 @@ _Last updated: 2026-12-28T12:50:45.604746+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE1qQ2paZ1c2VFdxM2c0WGlpLUVza25aX2NhV1RjTXIyZHRtOFJhckxwbXEyUk9aa1dlQXBXem45eHNEMENJcTFUOXU3SUpYMWlwR2g3SVdybnpOREZET05CNkxNcWptdGNKcHJqaWJBR0xkSnFJZXpsTXB2cw?oc=5
 - **Source:** Gatestone Institute
 - **Published:** 2026-12-25T10:00:00+00:00
-
-## China's Top 10 Metal Printing Manufacturers Gain Recognition in the Industry - openPR.com
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVc5VEpoQ2Uta3MyQ1hjTUFTQzhQME5HRzBwdG8wUHBORjdRT1ZhN1NZWUx0NEZUWjNGSGw0eXJXNUpBc2VqWERWc1cydW1RY295REpUNnRYN1QwaDlNOVZSbzNZTzA2bEE3Xy16NU5xcjFobkdxQnhYTXZ5ckVfOHdHc1ZHWDFnZ2d5YXdUSEM2b2pXS0VHaHJqeHA?oc=5
-- **Source:** openPR.com
-- **Published:** 2026-12-25T07:54:07+00:00
-
-## Japan nuclear efforts stall amid reactor and workforce - NewzTodays
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNYUw5MVB4UEM0OVdGV0E2T2Z1c29XQmt3bXNpeGdERk9KS2NzcUV5Sm4xN0tXM2phNktDVjFmOW5MaWNEODlQMUlGb0plMnVrRndFNGVhTzUwXzlfd2lVVnJuX2V3Y0FQT1hrX3Bfcl9WUElsYUlkaUIwMHNYbDY2SVlTTzE0Q005b3ZyTFdpQzRQUQ?oc=5
-- **Source:** NewzTodays
-- **Published:** 2026-12-25T05:15:34+00:00
-
-## Cenovus Energy (TSX:CVE) Stock Still Looks Cheap Against Current Earnings - Simply Wall St
-
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxPbDNNc1NUUXFYOXc5YWItbF9xNDBUMlBsaFM2U0dBNlE0bnlIQ21FaU9KYThsaTRjVWlHTTN0SDhWLW9WckpiODlfc0cwemlBSV94enpTVVBkd19LOUZkVC1nS1VtN2dSZTRwTnBIbmctZnNoVUhSN2FxdHlGbWxVZjhrdU9ZZUZDMzRpclZGYXM2OTZnU2N0Q1VWdGREbklPRl9uZ2RTTk5nRnNRVkt1ZEdaOWQ2RUVRX3EzbGl2YW1mTFNuNEtHUnc1cE5GblnSAdQBQVVfeXFMTjVVYmNILUdUX1QwelAxN1h5OUw3WEFnRnF3TnpQVlBKc0ppUS0xeGdKNkUyX1J5WDR3YlNBSVlkTXh1TjlpQzBHYy02M2h2cFBIa0wxZEFYNVIxQ28wRk5OTzFHOGR1OHhJUFZFNURfSlFhX0g4M0NCaG9Zb0RhZUZzaTdkZzZQTWwtaURuRFFFVkpJMVZVRm45VHh6dTdFNlkzVXVBUmpiei1nVkFlLUdOZGJQaDR4RUdSUm9rR0M4MjRFakRTYzMxMDk5ZW9EWW53clc?oc=5
-- **Source:** Simply Wall St
-- **Published:** 2026-12-25T05:11:45+00:00
-
-## Top Central China City Sets Sights on Becoming a Global Core Hub - 36Kr
-
-- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsTW9ZNGR3UDBXSDZhMGNmY2VDcmdqTUtBdDhxSGszRVg3Q19WSV85WnVtWUNseXBQMlMyNUJtdWJSbGpjWFBDUWNJZzRxZjI2dXdv?oc=5
-- **Source:** 36Kr
-- **Published:** 2026-12-25T03:32:50+00:00
-
-## Human Bean Toy Drive Brings Holiday Cheer to Northern Colorado Families - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxOVE5jOVJUZGpNeDgyZ1o2UTNIYmdJNEpjMERQSG5lNmhiLTE3RjViMFlTTmJNQXZTdmtDaEVqWFFQX2lzRmc3TlJZYy1hVURTeVR0UkRPSXlSajRlaVluSXBWcThReHJacFpQdjNuLURydGdsTmE5RktQM1pVT3VHM0NKVHZTODEzTGxKXzhwU18zZzcyTkNOVVlXZHVVMEZ1ZDNvNm1Cdnd2bUtYcmhMbTZyZDBtRlhOUWMyX1hYZUNGeUZIbFE?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-24T22:00:00+00:00
-
-## Japan's Nuclear Comeback Is Running Out of Time - Crude Oil Prices Today | OilPrice.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0RXX2ZlazV2SnZRQ2VDQmNNajk1S3RwekVuOEJza2R4QkR4UnQ3bGFCM2lvcG03NndySGNONUZtLWRPQ2tiT3dtMHJCZFI1bUQ5NTk2NzdzWmhvYlVJbU1CQmpXN1NOVjJvc09JV3h2S2FnVHZPd1lsU2NlcWFMZTRNUEp3WFdYUDNGcVZLbnVTR2xfY1dlMTZHbUlxNlhocXR4MEJnMULSAa4BQVVfeXFMTmxKb3A5ZUFXRndzSzJoTUlBNm50MzIwWWxnV0tJNGwxa3BpbzhpLTFaT3JqeHZZeURUTXNSQzZ6WkYwSVdLT3loMzY3YTBUVmZuY0ZJM0djdjJFSHVIRWxPR1dHZF85OFBiNjV0eFNkRjFiT0VQalFNcHVSTDBEamdVQnFmNFZJSDh2T09JVmhsM1czNkF6N0haNG9kZklBSmNxVHhEZzBGYmVaa2lB?oc=5
-- **Source:** Crude Oil Prices Today | OilPrice.com
-- **Published:** 2026-12-24T20:00:00+00:00
-
-## 5 Ways to Connect With Older Loved Ones This Holiday Season - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxQektwZTA2UWZHMmlWYktrN0wyZFE1d0xWWml0U3BybVBhQmg0SFVhemV2ZnlNZXptV21pV0xfU3hsR1RMRVpiYXppTUgyeDJsdnJJOHR0cnFBNHBoQk9JUGloQlVRZi1sYWhRZGpKQUlCOER0UmV2Um5TWnE4Q1V1UjNjcEl0V2dhSjMtSFF0NWJPSW9VRGUwd0poVTVONF9yQmkycjJDblJHdjNqZUNreThocWNra1E?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-24T20:00:00+00:00
-
-## Repsol — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oR2hWa3Y4RXBrbC1IQXhBamFha1JHdmtLMUJDU1MzQmNHaTdvOVRvaUFoYVpROHhiNmpCc09KY0RnT2lQdXR5VW9Yd25Edw?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-24T19:41:22+00:00
-
-## The Top 10 Patents of 2026: Brain-Computer Interface Takes Top Spot Ahead of Space Transportation, Quantum Correction Inventions - IPWatchdog
-
-- **URL:** https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV2RMMExBeGdpRlVBeU1FcV9uQlZ1OGhUWXliWEdENlRFZEI4ZVdzcUY4WnM4ejkzemk3cWVKRWlNLXFfaElnSEE1NW9nVGF5TmhKUUtkeDM0cEVLNmZ4YV9WSzlXUmxLRTBWZ0psNEZocUgxZTVscGdsM1ZYbnhzM2dyUFY2NkNfZGI5ZHFxUl93V3pCSHU4U05TTjJoWXFBNUVvQVVEb3dXSHVYS2Z2akUxMHpsSHlONWx4YU5pczlxYTh4TVB4ang4WWNKZ1dmVHFnTm05TVU2RHhBQnJxcGcxVTdLU2l2aFA4U2Fn?oc=5
-- **Source:** IPWatchdog
-- **Published:** 2026-12-24T19:15:58+00:00
