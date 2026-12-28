@@ -1,8 +1,80 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-28T01:57:49.617804+00:00 · 50 articles_
+_Last updated: 2026-12-28T12:50:44.006063+00:00 · 50 articles_
 
 ---
+
+## Christmas sales surge on qcom platforms; Zepto up 70%, BigBasket 200% - Business Standard
+
+- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxOWDRVVXFFbVN2X05jcFdTVE5wWHUxc1Y0WmduNkljWk91ZDYzWDNPZ2szQkMxNVAwYUFHMnJPT3pfRjJtUktHTGg3Tk9jOU5mRklLTVBlN0pNRjZZUG42emlOMjVXenlQNFFCR0xabGhjQzdrNGJYME4xT1QwSkxKZE1LUV9YV3Y4cXZvT0Fib1dGMHM4UUd4dTlPZkluWENRZTZpSzU3eGJhSDFBbm5GU0JDaFYyNGdRMGdCTFpDenNyOGo2RHU2aHNUeDRmUdIB0wFBVV95cUxNTzlYMk1YTVM2MlpRanpCS3VNeHRHX0VJZFRvOW0zTC00di1uVjFZVzlJTm1IX2g2T2NIOUFkbGhoMDJGekVQUjFad19RVEJ1VVdnN045QlJQRFh5RXpiX3BUbkQ4VC14dWhqVlRibTNENUNYUjh3aEUyLXRScUxoYk9rYWNYbHB6N2Q5ZHk4MHhJTTdwemZHR09QcDg4aGxSUnhqMjNGOHpBNjBWbzkzdkN1cXgzQXdGSGxJeFdHVEYzUXEyYU4wbWl6UWp6TkNLeFhJ?oc=5
+- **Source:** Business Standard
+- **Published:** 2026-12-28T12:41:08+00:00
+
+## Panel urges FSSAI to set added sugar limits for children's packaged food - Business Standard
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVpYbURBQVhDT0daMjdkVjNLTm4xazBQa2drMURmRGY0cVpvOE9RNEt5SzNLMHpFNnFaZWQ3ZjJjMEN6SnBOOWh0QlVMdFdLSHU0dWZKWnlEb3d2bWFsa0ZMSFc5TkNtU19FY3hzVS15SEI3a3lUZGVjYUdJSHNKYndfT2tNa2lmTEZhdTNSWE83TElLSEFRbnB6Ul9vTnMtdVhqRVcxVi1qdGpsYTQtLWJ0YXktLWQ2TnlNUlJNOXMxOWVVaXBuNlhQTDJJMzdEaEtlNmQ1b9IB3AFBVV95cUxPUUtjVG1reDdndFdEYjlwMldLTVE1ME9PdGRyMC1kQUptNmJNQjc5STdTdGZOOTc5RWJJU25hVkdxU1Y5ZGY4MUlLS0lGeTJWdng0STNVLTdRSTRpV2xhbE9xc1g4V1NaWGdkelo5VmhvN0JHMFR6RUQzS0t6WmFkR21DRFA5Y29NLVlsX3BjeFowRVBjaGhDTk94MmI3TzY5NURIYW1taWlUVl9tcU9Uam5PTTlmTUJVdG9HUDhvclcwLVBEYlh4S29aZ18tQ3NuT3Y1UUtObkNGcE1a?oc=5
+- **Source:** Business Standard
+- **Published:** 2026-12-28T11:49:31+00:00
+
+## Indian realty PE investment falls 20% as domestic capital share hits 77% - Business Standard
+
+- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxQblFYVjhfX0MwYkZFVDJmc2xzdVJQVDFLQjVKajh2ak9mZUtHOWpudWVlUlJYSDFJWlRUVWJLOEFyUlJoc0QzRUU3Q3JTNzlUa1NSdlpxeXJQMUlsU0ZCWVNuYXl3Nng3TkRvMFRwbEF4QndId3BXa3lTTHFDeTRfc2ZFa2tlTktWMzJHd3h1SFdVQXBWelpHZE1QVlFyZURtNHBKNE5XX2poWC1ucnhwUnl0RHZ3Y2VkcXFtdHZhT0RFdTZPWXFJeldtUWlBSUlSSW5TUdIB2gFBVV95cUxPR1B4RkN0TDBYR1h4NDdabEJhS3VKNkhTZnFyWHVIYktodGxWRmdxeEJhZm9KS1lhemNhdVpJaDFfQ0dWSGJoZG1MN2NQVHEtNmQySnhQOFJUZFVqYVNEU0M2R2tvQ3pTMS1ZaFdpZGliYVFFakZCZVpJeWtzTXo1NFhSRkRjVVAzRnpJNndaaGtoUGJjUTVndFJEZDlNZmZSNUZLTmYwWkdUdksxamE5Sjg3RlBmVzNoRmhWSlhpbFdubExWUXdwMmtFVDMxMHhfZ3h0SHBpN3RfQQ?oc=5
+- **Source:** Business Standard
+- **Published:** 2026-12-28T11:13:51+00:00
+
+## Weekly Recap: Apple forecasts 7%–10% revenue growth and agrees to $8.5B Micron deal - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWHQxQXJ4aXNDZFBpYUhqS3dVLUxiTFBybVhhakpEdEJtVFR0VVFLMVFIR0t1LTQ4X1dtbm1TWm1pREVTMTVLOVFRMXVQeFAzaWVidF83eGViNEFFNUVkTGxySHFLUDBQLUVHclluZHNQLVZIWXBlRTRsZjRBWnV5THktWUZvNTJLcFY2NFpDbi1TWkJiTEVNeTFVcFROeDhERnc3TVJOWkFVaVpPdWYxUzVQcG1RV3Rjbkk3RWZNSWpsLWdYWGIySWNyaWN6SlhzZkpGNUtMNmk?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-28T11:00:00+00:00
+
+## India's housing sales rise in 2026 despite global turmoil: Anarock - Business Standard
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxONFlzU3FyWUxWeS1xR3ExcFJVREFscmdudzZYSVo0aUZzazBJZGJTNUJJU1FYWl8xQWRId2lEalZCVTFzZ21hWFJJRVNDZVFrWHAzd1c1NnJnMGhTeVlRNkZMTnB5UllOc2lXbWJxODRFWktzSnFjbnltaXZUVFVpcWtzZWthUEFIWUJPeXp0VVd2MWZXYzZOekY3YlZUdGZuWDg5aTJIM2kyWXBVTzFxSHhoNlAzVGhyUHkxMW5BN2drT3RzdHRpak9OSdIB0AFBVV95cUxPekl5cC1yT1NBRzJUZWg0MGxJME9IR2V5bFFlNFhPX3VTTXVhazFUR2E2Tm5mTWQwbEx0SEhXRUpTWHA2c3VoWjN2V0pMd1A4QmRueC1zS05QX0Utd2FCVVcyQnVqY1NCOFppaTR0RTZyRjVWRVRrOFdFWUtXajVNZktpOWRWZk1UQzdhZ1JmRVB1bThlNXZDUDh4NndLWENQUHFNUGtxU1JvaV9YcDJDWUNjRVduNlc0X2VrUTlaeDNiTDloUkRhSjc2c1NiWGpa?oc=5
+- **Source:** Business Standard
+- **Published:** 2026-12-28T10:05:21+00:00
+
+## NHIBF urges MoRTH to revise WPI linking factor, flags highway project risks - Business Standard
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxObnBxRHpma3F5TGVYMzlaMXRvTVNwOFk3M0x1bkJvWHhvV1J4VlJlQU5QbF92am9mdldTNWNOLUg2UExYRWtyaEdocW0wMWRMb193bW9DR2ZvcFd4Zk9HaFpXWmM2eElxbjBCcG10bEV5NUdiRE5sOHhsX2JRcF8waUs5dGR4MThLODh5WkZfVzlfaExhel84RlZFbGFjNFA4enk2WlZ6Y0FmNGhpdG5nN1QyVXZCSmFHeFgwaEFUTlNlUlA2MHNLZ3kzWmp2SC0x0gHWAUFVX3lxTE9zNmRicE1VX2lEZjZFaGRIQ1RvcmVPZjE2elNqTDBiTmZrSEphdnNPcHl0QUVjSGpGS3d1NmE4R3UyQmwtN2htZjBObEU0WVBsZUdxaHZ5QjVEV3U5THFsTkVTS1VQd0tjYmV5UEIzcDdwbElFaU5OUF9pcXcxVEwwbkpVa2dqZF8wOTVEOXhrM1Z2c1hqNUQzdnQ2bUpMWGo0c0k0UkdnT0h1cjA0Sm1FSUlTSVQxMUg1ZWpneDl1YlVjb2RlYlBobWJ1QVRlWlBnWEJJOUE?oc=5
+- **Source:** Business Standard
+- **Published:** 2026-12-28T10:01:01+00:00
+
+## AI Stocks Could Drive Most S&P 500 Earnings Growth Next Year - State Street SPDR S&P 500 ETF Trust (ARCA - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVhOQzJ0cmxjT18yQ05ac1NsX2ZKa2s3S3MxYkNHRzA3QW5vUURPOFRVQ2NpSzlKVkdEaHpZYnhHenNmRXpLTkg1dy10VkxFaFNERy0ycGN5MFVCaXRsYmtpZUl5aEVYbHlLdHZIWkIybnhXUUtRX2ZWWE9hZDJLS05KaEZiS0FLZjU1bkM0dzJkci1EZE9mX0psWXdVZmNuOUoxLVVzdVZDZDFfdkJEamxfLTJrYVNLcEstTWhLcWhvRy14Ync?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-28T08:16:04+00:00
+
+## Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound - Stocktwits
+
+- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQURmSURxeEViWHBROG1BRmxScU1QQUY0QzBmaTJpc1VYRWdlc1g2STIyby1wUEIzNS1rVnNyd0pfSzF2TE9sWUpWOTltdHItc0hHVF8yaEdNVGdTRnZzc2tnLW9haEhQdlR4elhzS2ZNbS1MU3hLWFc2dDRpRml3aDE4R1p2WlRkQkpjYVdQM0tOeUtwZlVWMDhTcXZDRXZSVWtodlllLU14TkJyWWtkdVBjSm5MM2FjbTJ2X2ppSmkxbTEzeVNCVGdGNkplQWNkMG1oNmM4eHN0RW51eXVRaEZlbENDWGpK?oc=5
+- **Source:** Stocktwits
+- **Published:** 2026-12-28T08:14:13+00:00
+
+## Tesla's Longtime Bear Tilson Turns Bullish, Calls Cybercab 'This Decade's iPhone' - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9NTGtxT3FrcUNmU2c1R29veUxzelI2ZlQwVl9mVWdMZjU1TVNWdlhBcVhCVGxrN3R5VXhQekFWdjZHZXp0QmtFUUVnYUc0Z3o4YTlEQzFBUzI5UUg2UUItc09ieEZMUWlOUVRpdVFwelFYX1lGdXc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-28T06:25:00+00:00
+
+## Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple - Nasdaq
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOQVhSeS1icEw2OGpJT3VBTndJRFdsVWExQl9zSTkzcUhnTm5pUmEwWWFaMGUtWHdKNmhKbU1CcU1xZmhkSmJ2MHAzeHNHRHZOdHpPUXNNVGVUTWF1Y2EyT1hvVmV5c3J0VC02Rk9BWGxzalM3MzY2ZUliZlpHWEhreFQtcEd6WjdJa2ZaV3dZaWFObV9feGJWeURaTlcwQWh2UUE0bWE3UmxTQTRlVzhSMTNqMFRpV1RDTjFjdA?oc=5
+- **Source:** Nasdaq
+- **Published:** 2026-12-28T06:09:00+00:00
+
+## ‘This Decade’s iPhone’: Longtime Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Says It Could Do to Uber What iPhone Did to BlackBerry - NewsBreak: Local News & Alerts
+
+- **URL:** https://news.google.com/rss/articles/CBMipwJBVV95cUxPSGYteWdZbHdJQWtwVGtxaG5MenFucHI4d1IxeGZxUmNJMERveFA5MnhhRGtFcGRrMDlzSUFMSHlIWTFpalhkN1NWSUg3VjY4TEljS09yUGtCZU5zbldydDZraGxyUS00Q2swRjJ3YWlTNTJFdHdTV09FZlBGck1vSUNLcDhGQ19ZRzZvb1ZERUx6b2pwc3R6Q2FyTHgtQ3dOZnV6MzN3LUdPWU9XTWNMeWtIRW44c093Q0trbS0yUkZKZzVhNnlXMkdqNUR6b1hBb2dXRC1WV2lKdGtOQ19RcXFEU0RzS19LZ0V2ajR0Qk4wc0E4NUxqZEhFaXlIcllzdEkzMEVSbjM1QkN4R1RJVGZ3eTh1U2dRYnBsaF9PdVZtRFBkc2pr?oc=5
+- **Source:** NewsBreak: Local News & Alerts
+- **Published:** 2026-12-28T05:55:09+00:00
+
+## Is Apple's profit turning into cash for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzFBTkxyQlJJcThOclprV1lLSVU3azYwOWw3UVk1VTlkekZfQUdFLUZZaks2ZUd2QlRfb2MyOEg4OW93YTJYZ3NEMzctWldiYnpKUGlnSDBxTjFySU4wZGtOREhCdFdKMzRJZHo2c2x2bC05Qjg1ZE5UaXBsUnhRVUN1X1pneXVsR3FyQw?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-28T02:32:00+00:00
 
 ## AT&T Pension Settlement: $113.5M, Paid Automatically - openclassactions.com
 
@@ -231,75 +303,3 @@ _Last updated: 2026-12-28T01:57:49.617804+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1A4WFl0NllmVENqQ1c2NzBtMkRhdmVCSXVIb0xNSFpvWVYySkZCSEVHV1NHN000M0NOT0E5UmloU2pCVmhkVTVVbEZkY1BORWRKYUNrZUtMbmdVMDJkeU81eTM0QzFuOVJ6X3VBek9wakJQUEVpeXlCZnNWMGxVVUxicEg0ajdZSE90WGg2ZDFITFRkZkp0NnZB?oc=5
 - **Source:** The Malaysian Reserve
 - **Published:** 2026-12-25T06:13:05+00:00
-
-## META_TITLE_QUOTE - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-25T04:25:34+00:00
-
-## Apple Heads for Fourth Straight Annual Gain! Yorkville Ives Sets $400 Price Target, Sees 17% Upside - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9JZHkxUmJpVTlVRGlsUlloa3pETUgycnduVzRIUUh3V2ZrdGwzMV9WRUp4cWkxaVRxVlJwbW1KWDYzZTZsT0ViMjhON2U4eXI1ZjVWSDhRQWhwbDRaVFR5M2xLV0ttN20zOC0zUGRTYXMyUWxLZnc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-25T02:55:00+00:00
-
-## Apple reveals the winners of the 2026 App Store Awards - Apple
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxPV25VcmRod1VMdVl6anBJTHZ3YUN0SGJGaE83d3JXS0o0YnJHRC1IRmxkUjhNYldEY2NrcWJHUm9XN1l2VHJDZGFtQXBOdnBBOVlkRzRPdkU5OFJkckhIVVZXTk5QOGJZRXpua1Baejc3X0xVb0VqdGxSQ3NqWVRSWGZodnZXaHlqTkI4QU14ZkRMTW1YbkhmQnBFR21Fdw?oc=5
-- **Source:** Apple
-- **Published:** 2026-12-25T02:19:29+00:00
-
-## Chinese podcast platform blocks Anthropic's 'aggressive' web crawlers, accusing it of double standards - SiliconANGLE
-
-- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUDZpVC1HTkRNVEdUZDhSMEdRU0gwdXItNlJHQW9LU19QUXpKbU9ac1ozb2FFUzI1cjliNGlfaENrYWMyRFlrUW1JTHBiYzJ2NW00NEFOcnFIYVVvd0tneHVBR0phLVVUNndSbHlMb0x2SV96Y0NqTXN3dVRfX2pFcGxtbUk1SWRFeXZpUjcwekhpYlhrSENvc19hdnh0MllzeG1QRnVnbUtCSzlnQXVwSlRUWnNwWnF2WENCMXo4bWFzS0VtX0RVaVFhZXF6QnVh?oc=5
-- **Source:** SiliconANGLE
-- **Published:** 2026-12-25T01:47:00+00:00
-
-## ‘Extremely Sophisticated Attack’: Apple Issues Warning as iPhone Users Targeted - Longbridge
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kcXF0SzZSV2lZdVFDdmV5enJjdThVcDdVdEpTSnFzRXNFcmlac1YteXZVZFBjZnJxOTdpdWQwNDRDclRjTzB1QkJocmNsdEdOeEE?oc=5
-- **Source:** Longbridge
-- **Published:** 2026-12-24T22:01:28+00:00
-
-## Apple can't read the faceprints. A judge says it holds them anyway - PPC Land
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzMwYUZheFB6QjZ1dHNkU3BSS1RzVmtKbG0tNjE4eE9xWE84NW5vSWFEaHVhclZQaGhIc3oyR3JDaHlFMzlWRnlaZ1VtQWF4SWpaeW05alVELXBiVGZkZVFiN1dyaTIxVWV6X2RTNUdsNnQwaXhYdVhqQk5tQjJhNm1mT1BydEE5cEE?oc=5
-- **Source:** PPC Land
-- **Published:** 2026-12-24T21:41:50+00:00
-
-## HP Inc. stock outperforms competitors on strong trading day - MarketWatch
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFJCSWxBdXpzWFZkT2N4RVZpczVJamZNT0lJN2pKWW9HX2h5cUZYSkI0VDdHZEpnZ1c3emstakJSM3N4WElkeVA5dGxpVEVhdnZhYXUyRGQ5cXNtTURhVVZ4TVp2cmk1dmFfV0s2N290ZFNPa2pZQVpKYkNUb2l0cTgwZHNLRXFLTk1MNjgwdl9YYm9oNDd2VEtHOWdkWlRrMDhONlZRV001OFAxZ3EwZ21JdHJvZ04tR0E?oc=5
-- **Source:** MarketWatch
-- **Published:** 2026-12-24T21:30:00+00:00
-
-## MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks? - Finviz
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd1B2MzVyRW1RN09qVHFkTS1HY2hSTjZ6WE4yNzN4RjJoUXBnc09Nd1VSajVuT2Rwa2pGb2VFNkRKQlhia1ljNldlTlRqZ0FZdTJYUEdzclVwWEhlc3JtbC12cXc4T0FzZTA4VnhZd0N3bXJzRlZZSUozNkc4SDJGdXZOVl9zOTNhSTZCZXFFOTVvclVIYzdZdW1xbzBtU19YWENkN2tfNmltMjA?oc=5
-- **Source:** Finviz
-- **Published:** 2026-12-24T20:39:15+00:00
-
-## Apple Reportedly Plans Camera-Equipped AirPods For 2027 - RTTNews
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQeG9KVjFRRmlBWkh1THZ6TkRFbm1HcGhpa243TGRWaURyQjV0dURrbEVUaURtclI0aUZ0WUU2YThTamJZM3liblI4eTlWd1lXbjRETE1ESlBIM2Q4N3pzYmM0dEx4cEtZa2NQMGl6TVRjMGxjbEJYajAxWDgzUzNBTEJpcGlpcm5aQ1ExdHVBUEF4cjdsdlo4?oc=5
-- **Source:** RTTNews
-- **Published:** 2026-12-24T20:36:00+00:00
-
-## Apple (NASDAQ:AAPL) Rules The Blue-Chip Giants With A Lead Nobody Else Can Match - Kalkine Media
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVhaY1Y2U0JSWG9jMXlOSTVhRkRhby0yeUxJalc2TVk4VGlrRU5xR1lxXzdWSzF6UEVyZHZQLXMtbmRQLVl3c0lmYWFjbUExdkRkM2dOeXR0YVpOM3FyamMxNlJDVE93YTBVRVpIa3FPaFdNUzNpOUhPcmVBLWNyQVE2NFJ5UTZDZDJIZlFPMDJZeFlOczFKbmJiOWU3N0FXbThwZ0daV0gxUDNQR3BfajBDVnZmMVluS3plZGJR?oc=5
-- **Source:** Kalkine Media
-- **Published:** 2026-12-24T19:42:00+00:00
-
-## Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History - Yahoo! Finance Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE52VmlnWW8wU2RIQTdZRHNkNlhzSXhpMHUwd29BNmZIV0x2R0pUYkN3SjhldXZIeW5xQTh6UkxienZKWHpwMExhaXZwYXZHM3dBUmc?oc=5
-- **Source:** Yahoo! Finance Canada
-- **Published:** 2026-12-24T19:15:05+00:00
-
-## Amazon.com, Inc. (AMZN) stock price, news, quote and history - Yahoo Finance UK
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FUDFQenF3VGxzbElPQUNQOWFWdmw4VkhoVlY1b1gyRVRaa2Noem9BbzJWbkt2Yi1xS0pLdWVHYTdOakpJUG5ueERzRjFQc0ZFUGc?oc=5
-- **Source:** Yahoo Finance UK
-- **Published:** 2026-12-24T18:54:05+00:00

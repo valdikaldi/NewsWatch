@@ -1,8 +1,44 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-28T01:57:50.802312+00:00 · 50 articles_
+_Last updated: 2026-12-28T12:50:45.604746+00:00 · 50 articles_
 
 ---
+
+## How YourNest is building an anti-hype deeptech portfolio around chips, energy and factories - Livemint
+
+- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaGpsOTR4VHNHQlF1Vmp4bElteS1QM1gwQ3F0S1RyamRJODRXcklwWEMwdWk4Yi1Ec0JPaXBuRUM0RERsTzlMR0dKal8zVERYbGh5Qjk3cE1Wa1Z4QTVMbEFhRHFYZkxUUXZQdDFJYXJ3bUx2c01XMkUtUFVza21ycllIRUpjYmtXeGdIVVlaNmRGajVEY3FVSkJIN3JITk41OGJUWHZwdzdrZ08yeVJKYlhiLTE4Snk2V0RoZU5uVE5lT3BEck15TmU3UmlGa05oQk41Znh0N3hudmxpUHfSAeMBQVVfeXFMUElpdE9pMk03OVpNRURRT2FMRG1CNUtCTVBmZGxLTklFdnJkUWFWdExmQ3cxZ2hnWjZmeUFybENEUkZxclg4OXkweU1wXzJSa182SDdNVXZmWlFCNkNVWlJqUE9fV1ZfMld1elRkMG1tUVJyWW41TmU3dzFOa3ZNaVBwN2t2ZTJ5aDJiQk8tMDR3QUlaZUFyRzNQbGVRT3hRcFpKRlM0aEhNTV9XVk4zejBzVnJJNncwMmkyajJlMEp2clFfWWFWckJ5TEtNRVNZOWRJdVRveEpaeEJPZ0V2MDVUWGM?oc=5
+- **Source:** Livemint
+- **Published:** 2026-12-28T11:47:50+00:00
+
+## China Achieves World First by Synchronising 10,621 Laser Beams - The Daily CPEC
+
+- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTFAxR2FxWUhWQUNkNjFaM1lraVctb2xqOE1oQWQ0UmtHT2FVejlrSmE1NXg5S3hNUDl6SmI2elNRb2JQcXpOVTNacVJGWFJGQVBQaG9xVVJfZ3dzWUlWTU04TzB0bGIzNlFrekFfVzlsTQ?oc=5
+- **Source:** The Daily CPEC
+- **Published:** 2026-12-28T11:06:36+00:00
+
+## Caracol has the key to agile manufacturing - VoxelMatters
+
+- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE5hZW1YM0VCNThvU3BzaUxZV0FKRGEzVEgzRjdxUWl3SUFhUU1hclhycUpXbmxPOEN3cVdJUHpTSWc0MG83NFpRUnBCWkMwaE5UX3pobzF2QklFZ01WVTZwbUo3R2I4NFNRRHhMYTQxT3VNUzV3R1ZLZTRGMHXSAYIBQVVfeXFMUFd2NnlPRHBEZ0N3Zkd5eUtBcTVCLUQ5Vm1tU2QzcWxISUt1OHFVZFlEWTdZcUVyd0cxOXZ1TldndUczTnp3QzZRM3QxdzJHTDFxZjhncUF1SUtGOUlVRmJBZ0NUTDdWWDBIbDZndEg3ZTZwRmlLaXRMSTVpX09QbHlMUQ?oc=5
+- **Source:** VoxelMatters
+- **Published:** 2026-12-28T09:30:57+00:00
+
+## Beyond the Front Range: Six Gas Stops and a Century on Route 66 - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGhzdVVHQ1ZGOUViYVhTZUJweHF0UjhuUE9tcEZPeTlYa2F4ZXo3aHkzSFlXMVg3aGU4c1dKQ1Njc2V0WG40cmN0cm1FVlpJNmVVUVFkeFNpSGQ0RGtGb1YtbVRHZzlEV1FfV2dpQWJoRTlVRFVnU0xIWUtISFNvSi1BUVZVeG9DelhHLU9iYTdHNUVDQzQ2Q2xWbE92OEVXZ25NOThmOTZQcUE?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-28T05:36:38+00:00
+
+## A-Share Midday Review | ChiNext Index Rises 0.48% in Morning Session; Optical Fiber and Industrial Mother Machines Active - Moomoo
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQZU1wSXV5dHVaNENLZV9nZDd6VC14dGN1UGNtajBlckd5LUpZdnVub1c2dGNJQ3plekJ2UFRmaDJFZ1Z2dlJ2ejZtdVVuc3ZkNTNVZ1hoT1J4UXctRkFpS01iRWdoUm5LMzFMbVNkeFNBTjdCVnVpZzZWdXgtTEh6ei1ycW1Sb2lsczFsdmpVTHVYZDVDMkF1Tg?oc=5
+- **Source:** Moomoo
+- **Published:** 2026-12-28T04:28:46+00:00
+
+## Nigeria LNG — Energy company - Energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFc040dUdtYWhwb3Y5NEtPbF9ESVJ1REZKWm9uRVBtRnh4LWRmSWdQS3JOaVV4SmJkX0Z3X0Z4WFpPZS1fVTB4Z3VQVHNmcmhPNDAzOF9uN0s?oc=5
+- **Source:** Energynews.pro
+- **Published:** 2026-12-28T03:36:03+00:00
 
 ## Start 2027 Outdoors With First Day Hikes in Northern Colorado - North Forty News
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-28T01:57:50.802312+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV2RMMExBeGdpRlVBeU1FcV9uQlZ1OGhUWXliWEdENlRFZEI4ZVdzcUY4WnM4ejkzemk3cWVKRWlNLXFfaElnSEE1NW9nVGF5TmhKUUtkeDM0cEVLNmZ4YV9WSzlXUmxLRTBWZ0psNEZocUgxZTVscGdsM1ZYbnhzM2dyUFY2NkNfZGI5ZHFxUl93V3pCSHU4U05TTjJoWXFBNUVvQVVEb3dXSHVYS2Z2akUxMHpsSHlONWx4YU5pczlxYTh4TVB4ang4WWNKZ1dmVHFnTm05TVU2RHhBQnJxcGcxVTdLU2l2aFA4U2Fn?oc=5
 - **Source:** IPWatchdog
 - **Published:** 2026-12-24T19:15:58+00:00
-
-## The Big Climate Stories You May Have Missed - The New York Times
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXRpeFNNUkxuU2NVLU51c2tZeUszM3lZYlAydjZ3TmZMQlFzUnJVMFROcXZRWmppYWdxblFBOWgwQ3BHblhCOEtQNWZZSkhpelVROHg4N0MzMkJyWE1mNVQ4U3lzZmVyNmtiS0JtZWJ0OHNTUlFDb0ZIaUZqT3c2ZFhwaEE4Y0k5S2pDSUxCUElvZjRqelE?oc=5
-- **Source:** The New York Times
-- **Published:** 2026-12-24T17:27:06+00:00
-
-## Trump Media board studying dumping money-losing Truth Social: report - Raw Story
-
-- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE9COTQtRDNaWlVVSVlaTklQNTFIazdlblEtRGFRLUdHZkhnOGMyQ19OWVE4eUFMd21mNDNGLXRXUE15XzUxNkhKdkItdkI5NGc4WDBqU1Byc2JFRWtldG05dmNlbFZKTFMxQ3fSAXxBVV95cUxQb3NIc1Ayc1dKNWpfOU9tQTJnemlTZUdZTjRGRWVuU3dhSHpCZDhKZWFFNXNTZzZvQnVtdjVyWFV6bFNxQkQzOXNrblRadndDcHhRSzNmWEVvOFNTZXp6WDZqeFZXTXBYcERSZXZsSl9PYjNfN3NKZGNFQkc5?oc=5
-- **Source:** Raw Story
-- **Published:** 2026-12-24T16:56:00+00:00
-
-## Elon Musk Just Said He’d Be ‘Disappointed’ if Solar Isn’t in Volume Production Within 12 Months. Here’s What It Means for a 65-Year-Old With $200,000 in Tesla - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOUnMxQkdHNFpaQ3ppVE9wYTBhWmZjNnREdWIwa2p1d19EZTBFVkx2eTFIUVZVbVJ5Q01uZW1kWlphWVYyS1lEMGxhbVpfNmhhLVdSZXAzQUhvWXgxNjVfdHlXMkgtMnFxcFNKdnZkcTdDa1UxdjFCWk16X0ppU2ViM2RicVM?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-24T14:51:33+00:00
-
-## Quantum Systems reaches $11bn valuation in Series D extension - VoxelMatters
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxNUy1vU1FFLWE3NmJhQUxBci1QUXZxUXdxNnAyS1BDcE83YkJkVm1FM1otWnNBRHhwY3FFdl9wcUpqUUtxU3doZXVwRlQwR25kTUdpV2h6N3FoZ29HeHZjamI0V1JWbHJodEZJN2czenBwa2FTY3NuaEpvbzhQOEFVb0ZGNmM0Q1Q2STl6ZnhJTjFCOUVa?oc=5
-- **Source:** VoxelMatters
-- **Published:** 2026-12-24T14:31:17+00:00
-
-## Chart Rundown: December 24 - Vox Markets
-
-- **URL:** https://news.google.com/rss/articles/CBMibkFVX3lxTE5MQVJ4cmtjYjJDUXdTNnpMNjR5cVVlcWlXaW1SNXg1elhHSVk5c0NyTmZ5ZGRnLWV1emNzNERGLS13SVg0VVB3b0tHNktRcFo0bWZzU1dURks0c1U2aGh0STZHbW9TRGE3ZWZOd1ZR?oc=5
-- **Source:** Vox Markets
-- **Published:** 2026-12-24T10:53:36+00:00
-
-## China’s NMPA Clears Lunbotinib for Advanced RET Fusion-Positive NSCLC - Securities.io
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQcjd4dGtKVHFoTjJ3SEVGYjRNMERFR3VDZjc1SkZqWnIzTVFSeXc5T3pJWGFnWTFlQlp4VzFwNFVNY2ZZMEQ1MkRUZXA1bHJZVnRJVGJrUXZXTnpzVnRqZEVXbTZwZldTUWNmcjVGbUFaeG1SdXJRZk9IUXhRTWttSXJaV1VyS1Etek9WUXFHSjFRZm1WclBnZ3NfWQ?oc=5
-- **Source:** Securities.io
-- **Published:** 2026-12-24T10:03:06+00:00
