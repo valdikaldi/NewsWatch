@@ -1,8 +1,44 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-27T21:56:10.598596+00:00 · 50 articles_
+_Last updated: 2026-12-28T01:57:50.482629+00:00 · 50 articles_
 
 ---
+
+## Skel stock raises buyback ceiling to ISK 650 million on December 21, 2026 - AD HOC NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxPVzRIR0wxR1dlTE5JcUdwZU0xSjMzc0lZVG9nTEpHQkxITHptRFoxWFEwblRsblRjSEpqVGxyLWNwcmVUeGpjdXNHWjdqZTM0bDBtdk9hNEpIZzZRSTViTHpDc0tJNjVyZzlDQkxpZFUwcURsZWVaSUpNeTB4dUM0Z0lyVGxYdDZZWXhGVDZ4ZHoxeHBXbUJkbGdjQU9tN09hdjNEMXdfZWNDaFhCRkVQLVRaVjFGSExtWkZfbXBrdnZxZ29semFPUDZIQQ?oc=5
+- **Source:** AD HOC NEWS
+- **Published:** 2026-12-28T00:57:26+00:00
+
+## Eik fasteignafélag stock: ISK 7bn bond listed on December 18, 2026 - AD HOC NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmx2LXNHbDhQOTBZbGg4S0NfNkYwVFRybE5xR3RGV05qX3BvaHk0OGoyaG1Ed0xqYjh1aGg0ZW5oMXpRaTFRMmliY0FRNnlObV91ZXNTSk03dEo0RDNYNHBsY1hLLTNFRV9YaDh5Ni0tb0ZZbDJSTWRZb3N6ZERoRVBBMG1aa2ZWSkNVZjg5UDY1Zml4azVGN0tuc1NEX1hYRDJpUFJjc2lGa3Fqbk8xU3NMQ2lIQWdXMVk2dDRCT24?oc=5
+- **Source:** AD HOC NEWS
+- **Published:** 2026-12-28T00:12:44+00:00
+
+## Minor mag. 1.1 earthquake - 5.3 km SW of Þrengsli on Sunday, Dec 27, 2026, at 10:57 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWGMxS2MxRFlqeG1iaHg2OEkwWUpvcldmS1U5dzRXb00tY0R6RWlFUzR6WGJmeU9FQUJXTVVIcUxvVVEtTmdHcUhBOG94LWhsRXNmRDZRX0dja3RDbGJvejVsdWdDOEUxTUpDZ2hTZjRQV2JPSE4tUEFLeF9GdDRKUHNPdDJvckpBcFNxNThlMzR3aFBEODlMNWdTamd6RVY2d1ZUbmN5X04zeGdTRUxlYjJUSmRSVHlfRTcw?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-27T23:27:11+00:00
+
+## South Earthquakes Today: Live Map & Past 24 Hours - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE5xRHN3RGRLaWFHZjRyREJBdjNkYzVqTGlmYjhZc2JBUTFUN0FScHd5OVRFZ2pieGw0MVpNR2M5V0VSVm9EeWo4ZElvenRXaF9nVndVYTN4NlE0WEdENExSVlZGbmtTUTJ2S190Z2NoVmJCNTNyYnRTVw?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-27T23:27:10+00:00
+
+## Weak mag. 2.3 earthquake - 3.0 km NW of Reykjanestá on Sunday, Dec 27, 2026, at 10:32 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMm1zSnl5bDZUYW1jaU02NWhxSzFDR2I4LTg2NmVBc0w3YlBXV29oWHNqbDRtakRmX2pCVHZDRUFIRi1VXzhyMkUxVm83Y1B2UXFqeDBBejg3QWhmTDMtMFVDRlhSOUQ1b2dHeXBjTnpTbnAxbWpCTjJlMEhIcExaWmNzaFlkM2p1UDk3cXAtTmktdmxnQ3NSdnNvTUpWam8tYTlZaDJ3aFZoR00yRmVlZmJMeDZaSEZFQ3ZtUzJEbjM?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-27T22:54:54+00:00
+
+## Iceland’s Coast Guard Looks Back on Its Centenary Year - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnRrQ0ktazJpVTZueW54QkgwTy04VzI4YmprSEY3UzgzajYyam9aall3Z1JKT0pDOElxcGZZZ2daaWViNHF5WENMcW5idm0zRFg4TGNhRVZhQ3E1SDhsM0ZiVksxc3B5dV8xNEpqMEt6cHJwVWdaajA0eWU5LU9jbGZfYlZIQ2Z2elBTRlV2VQ?oc=5
+- **Source:** Iceland Review
+- **Published:** 2026-12-27T22:35:00+00:00
 
 ## Iceland Eyes a Simpler, More Predictable Mortgage System - Iceland Review
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-27T21:56:10.598596+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQNGI3STFmNUN6UVZyWTdPcVhuVW5wajhxS0pmYmhiQ1JaYk9qQ2c5WlExdGVfMXY5VE1Vd1pYU0lyc2xwV1NBNndMQ2duNHJYNEZucUdiSGJpNVR0Um1wWFVYSlpwRWJEeHpsVGJzZFY1YjZBazRHcXhiSG13X1lEY21CamhoSXBNbFo3ak8zdkg4eWVPSmhtbE1nUDM?oc=5
 - **Source:** Iceland Review
 - **Published:** 2026-12-25T23:00:00+00:00
-
-## Iceland’s Electricity Grid Recovers After Christmas Eve Disruption - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTZOajgzTERhS1haRXNZdklHbG9UYXd5b25mcFFva2RCVmZ0WlFKVHZiYmZhWktJRklWNF9UT2YyaXNJcVFEUlFOdmlMd1YzRUNTanJMbl9kSlRycHItWFpKY25pellxemlPdnpjVmhmNU42b1hlVi1jS2daejlMREoySE8tR1Z6NDJ4ekZLWHRJWDFn?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-25T21:00:00+00:00
-
-## Christmas in Santa Monica | Nat Geo Photo of the Day - National Geographic
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxNZlVQWEMyRUhScElBODM0N3ZqVmE0dDFFQUlIVXhIWW0wdFBxWWkwdnNmQ1psTGRwZGE5MFdSMGU3S3hsMmFPUG5RTnFCQUdEX3BiSHJ0YmdSdEF0VHRyeDBFa0MxdDBHWVExUDloQ0o4TkFZZHRqcGZZUDN5a1JGNk1RQ1lSVXlWQzhZUldEa2Rqa2pfanBidEM0LUJVTThmWGJFTzl6cXMzVExo?oc=5
-- **Source:** National Geographic
-- **Published:** 2026-12-25T20:36:18+00:00
-
-## Iceland Proposes Clearer Rules for Carbon Storage Exploration - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxPdkVzUG5tM3g5b3lveDRXV1dIZVgzeU1pcWxldnpKdHRkUXBBQzdzNjJUWmR1X3d1RVk5aVNZT3RKbmt4c2Fxa3REVGVZQV8ybk9jcWEyeDlCa0U4aFMzMlViNmxSclhoVUowOU5vRTd2RnhFZm93ZVcwT25RbExaVjIzUloydkpKUXF0Mm9JdlRSUGc4SllMWjNoM0w?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-25T19:00:20+00:00
-
-## Dog owners book Christmas stays a year in advance - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEtWbnZpcGNYTU5kSTdnSkxtbVg3a2pvLVZQdzZwLXBRQmw4TFRPY1V3dHBJSU5rNmVWWS1PaU9MMmpQZU9kVG5IX09ad3lMNzVIM3E0ZEVXcEhIQ0M4WlRpcDdPUm5MZlpCbGdCS2VtRi1BWnpDdXNta0Y3b2FDeWpOcDNmNFFfb1ZuQWx5cEdpaUlBdzdoanAwVHJwTEtnRnpuQWhHSkViUWM0QTZ5QlNrRjZGQQ?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-25T18:20:00+00:00
-
-## Reykjavík Community Café Serves Record Christmas Eve Crowd - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNdUhBaU1QeHZtdG0zWWtiV1o5Zl9Iam15am05RzBaSjZueUlFT3ppY2pYR09fSExyd0cydGU2ZjU4Vmc3aHhZeFFJeWlKQjFZRmlTTkhYZ2htWmc1UkhJVk1EcFlNVUF4VFBCcmJyVEN3M0s0TEdNSmxTTThCa01VdDJoTF9KUDBRTFQxZE9oaw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-25T18:00:00+00:00
-
-## Takk Fyrir to Those Who Miss Christmas So Others Can Have One - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNSTZEeC1OZktoYjBDRjdCYUF4M3ZKSTRlVUNPeTJXRlNpV214c24xM21tTU1oNGpVcHQwUVFmYnNzRnIyb3JmOHJ0Z1FOcTlTVkRKbHZqbHFoRlVCb0k0QThzaXM5SFFnTmtHMVo2MmUtNW56Q0o3N3dHODlrb1dub3NTVk5udmE3WGNRLXJxbHI0Tk1ta3pxSU9PWQ?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-25T17:00:00+00:00
