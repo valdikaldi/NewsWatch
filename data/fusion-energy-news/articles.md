@@ -1,8 +1,104 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-29T12:02:55.659925+00:00 · 50 articles_
+_Last updated: 2026-12-29T21:04:37.516569+00:00 · 50 articles_
 
 ---
+
+## Texas wholesale power prices turn negative amid abundant wind and solar - Energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQVl9jcTBqQ2ZOdzFNX1p2cHVxbWQ5X2NwMGlGZTJGUlk3Wllubm5TNXNXczMwbXk4Z1Z5SUNJQ2lLT0NxdEtoMjFJT2xyTEJVZjVSQ1liMHdxeWtVWVpEMk5sNEJoMmxyRjFPaTdFMGJjdVpsa2lYV3pHRnBFVDB0X3V5T1ZfckFKN2pXblNmMVRxLXFxeENUN3h3?oc=5
+- **Source:** Energynews.pro
+- **Published:** 2026-12-29T20:37:06+00:00
+
+## TOP Ships estimates its net asset value at $479.8 million - Energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOMllubFZhSkdkWjlRVGNJdTdBSUJLUXRXNDdpSmlOY0IwYjhlcC1XTndRY09lUFN1aXZBZEd0aHJrVFRSRmpDMGdKUndoYk5fU1NZV01TUjRaV1VpRWFSUE1xZnEzdU8wU2RiUzlyblBZbHdHdjI2V2VoTVJsSlJld1B4ZDg?oc=5
+- **Source:** Energynews.pro
+- **Published:** 2026-12-29T20:05:32+00:00
+
+## Contemporary Amperex Technology Co. Limited — Energy company - Energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmRoQWpWZFpxZFV0T011XzBsdFZQZ2NaWkE1N3g4Mk1OalVOU2pqVHFjRjJKSDIzMjN0cWwzZ2hKbm1GeTU5Q0loUGlReFhDUkt0blNMYnJUQzVfVmtNRVNTQ2tHTUYzYy1uMF9oVEt1blVsQUZKUHY2ZE1Pby1MSTdn?oc=5
+- **Source:** Energynews.pro
+- **Published:** 2026-12-29T19:34:51+00:00
+
+## Donald Trump Owns 42% of Trump Media. Today It’s Falling 4% to a Record Low as Investors Question Its Nuclear Fusion Merger - The Globe and Mail
+
+- **URL:** https://news.google.com/rss/articles/CBMirAJBVV95cUxOb3Ywa1ZIVHpGcmlRUlpkSHlKeFRITHhnNnlKWDdJZm00X25Pd3MwZjVkZnQyQzBpX0hYQnlaeHp5N2hBdEVTSldUY3p2aDZsSVZEWkZUcGJWQ1hRQnE5TDktRTdIVHVsa0hYMHlrbWROZlF0RlNYTmxvNGlTa1Q3bHg4Mms5SDdUaERPNUcwQ3c4TFdmSXZJRUM1SHg2VWdxZUtyMVFDNWlTSDctdW9OdndDbkJDcG9kX1VVV2YxdUl4WkZxQXNjakR3ZGZBS0tNQ25GVWpKcXZkcnpTVlY1RU5VaEpUZXF5RjU5ZmdHTFdITXgyNVRiRmpfVHRMWE9wS0NqMlRMSTJhWEk0TkdFRENjQmZfU21sTFRRZUdXaHFJNTNYVk9LejBZM2c?oc=5
+- **Source:** The Globe and Mail
+- **Published:** 2026-12-29T19:24:17+00:00
+
+## Taxpayers should have final say in Burnham Yard deal for Broncos’ owners (Letters) - The Denver Post
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjBiU19yTll5VTEtTFB1M3h6OW1qS01hYk94T19fZ2VLUGNHdlF1eVQxY0VBUkR2eHFRQVpXTUxDSVBhd3Vzd2xNTm9ucWtZZmNqOVFwNWR2WTd2OWlHeEdhTnh2dlIyQ1JyMER3ME5sV08wSWlHSS1NMUpjd184OEt6ZjRIbWtqNkpfZmozV2xwR0wzZ2F0VGk5U1pkYnU2WUFRT2ZSWVhaTnpXV1lGQTFLMXJVajV6UlE?oc=5
+- **Source:** The Denver Post
+- **Published:** 2026-12-29T18:55:22+00:00
+
+## Webb captures the remarkable transformation of a dying star - Earth.com
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOVXlnQW1FSUVObmpCMHR4LWdjSW9vbG5jaGtuNUlwR0g3UE1mTHAtc3JqY0JTV2RkWEZNWm1IRWEzUXVRVTFLcmxaLW1PQmhRUl9jZU5ScGRmU3dENFpBVjUtTlFybEl2MXhVU3R0WEstYjJWUmZrWFZyODQ1VkNYNEZPVWF3UzY2aWQySHBHaTZxQQ?oc=5
+- **Source:** Earth.com
+- **Published:** 2026-12-29T17:40:13+00:00
+
+## Gas-Atomized Spherical Powder Market Growth by 2035 Supported by Additive Manufacturing and Electronics Demand - IndexBox
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxPejVTVnplS2xDUzZ2djNzb1NldWJLSnRSbUxJWmsxWklQcTVhd1JvaFVCcUY3UzRSLWpuZml1N19VMlFTWmFuLXFaYVprQ1B2R3NxaHhvR2UtMERLNUdvVTNGWWw5WlNsWTk4dU5VYnpxOEVmcV9TX3BDZTBWWjdmWWNWeTdDaG9IdG53WlRRenljN25oQkFETnVmdDc2czRBU1B3STB6d1dDNExOU1Q5RkJUWFRsQlhVSEgySGhNcmlfLVNlYk9oaW1oRHFSdHEzQkRlMVA1OA?oc=5
+- **Source:** IndexBox
+- **Published:** 2026-12-29T17:36:18+00:00
+
+## NovaFusionX achieves first plasma on its Nova-1 fusion device - Energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQNlU5cXFkWFJaUjcwUmJlNzQzMGd4YWk5TnVyMWNDTVZ0RkFubTd5Um5FSHZ3WU91NS02RDNJNTJILW85TWxLamNseG51b3JvVFRGNzhUZjJTTnM0bDE1MFpCMTA5Yjl1MWRvUFZ4blFvM1ZqRHJtaTRyMkZGV210Y2Z1MXNKLTZEUDBZRQ?oc=5
+- **Source:** Energynews.pro
+- **Published:** 2026-12-29T17:26:26+00:00
+
+## The year seemingly every climate story became a data center story - GeekWire
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQby1KZGRtYVNZY2lfMmJMZXlmVnJqaUlqNjNfYWtadXRuXzh4R1VnUEl2UHYycVJqX2w2cHl6MjJEa0JqSjY2dGVfN3NLLUtEZzVqVGc5NGp1MGtiNExGWHlzakdZVXZPVi1MLXhjdTNhYzJISWUxbDVoRXBBZEg5OEpjVEZSUTE5VEFoNHdiSUw4UW1RVTIzaXhRTEk?oc=5
+- **Source:** GeekWire
+- **Published:** 2026-12-29T16:02:00+00:00
+
+## First Plasma: Nova-1 Lights the First Spark of AI Energy - StreetInsider
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT2NjcU9zLThZWFJJTW43Qkg3NTNMakhZOXJaS2otdGgycWZ2ZGpyMmNaUDU4ZTRJVHR2cGNjZVBodVR6bVFNb0tJTm9wUlkyOW5yX09RUXpiMXgtMHN2SlVoMk8yT21xb2xUaXphV1FkWG9ZVDlfUHh1UVJiZFU5TEc3b3E1d19MVXZqMnRZMUd6NUh6a193QlpBZjFOT0J4MVNKZnlCTFp3bUNJc1o3RkpvdzJjTHFK?oc=5
+- **Source:** StreetInsider
+- **Published:** 2026-12-29T15:12:10+00:00
+
+## New year brings lower rates for Duke Energy Florida customers - Quantisnow
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXZoMkphT3J4eGE2OEI4TF8wMWhtT3hGR3lQeU1haUNBb2gtZWFyaHpMUG1xaVRlbVg1YWxRSHZSSEJnM1FoRmFrYzJ5TDI4eVpJemNaTWlUd2taY2swNlhyYlVncVhwaS1qUkRfZEdoMkZSZ0J4R1U3cVhDMUwtUGFTV3ZlV0lpajRuQjJYby1xNzZjbV92ay1qaXBVS1J5dHpkVGlpZw?oc=5
+- **Source:** Quantisnow
+- **Published:** 2026-12-29T15:10:05+00:00
+
+## (AmazingAnhui)CHINA-ANHUI-HEFEI-PLASMA DEVICE-SWORD (CN) - Big News Network.com
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEk3eHdvX3dXVW0wbERyOGk2QjJKeTFyZmszQk1ZV1M2MHRmXzNLQmZZcHBZRjBMZzBtY2hSNy16Nk0tc2RSS0ZqVFk3V3ZBaHktbi02eDNoUUhxQVlpcndEMzdNZ2dWdDNEZ0ZRbjJMRWpBWm02QmlUNkFzdlFoLW1XNDdhZzV5U25SVTVDdjJZWnpPcU9mLWhCUUNQeUE?oc=5
+- **Source:** Big News Network.com
+- **Published:** 2026-12-29T14:45:00+00:00
+
+## DISCMAM project cuts repair time by about 64% in laser DED demo - VoxelMatters
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWRRZzVrZTdzZFRYLS1mZXFzYWhTRDVBS0JDSXJBSHpEaHJwYWRsVHQxbUpEajUtZEVndG04eXJlLVBjWTlwLXdIcEo3MjJ2UVFvd1FvWnlHa1hON0V4c3pPa1h3T19iR1dzMU9xeTNGakl0T1BFM0t3MndQZGx6VzlzSU41VUM4eFVuVXdHcFRyZGEzT2ZV0gGcAUFVX3lxTE5Hb0pjMzJOYy0zZTc3RG1rdW5DdjRkMThWOTNLU3hnbHBsemVrQTdGYS02V1lkc1h0VHFCdzBRd2RuMl9fR2Y3MERZS0M1ejhOYUJnYTFKd2QxbWVZSDAyOS1Uek9wdFo5cm1sM0NTMWdDNWFtQi1Jd2pIWmhOTHZXRzhsOXl2TDBiRm5saVpSYWRPWnpWdk1fNFpBNQ?oc=5
+- **Source:** VoxelMatters
+- **Published:** 2026-12-29T14:31:50+00:00
+
+## Truth Social Appears to Be Running out of Cash - Futurism
+
+- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTFBBQ3VPVFp1ZGJLVEtuVmttRW1RZ3hDb1M0MDQwczlRZlN2c0g1bmJIWExIYXE0Z1VzdEdLVk9oQlZBLW0tOHFhMTdqRjFwOGl0WUp6OEtEQktOWXJObS1qUk8xdHNGeThoWG9kcmZFc3RnbWhDaW5r?oc=5
+- **Source:** Futurism
+- **Published:** 2026-12-29T13:32:21+00:00
+
+## Xinhua News | China's plasma device advances material testing for "artificial sun" - Xinhua
+
+- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE5iMzhxQTZaOTU0dmphQlAzbzJsY0FyY1hxUDFoZlpkTGU4a1ZSX1gtYl8zMV9ON2JnSlpaR3l6S3RnLXdXNzBBQ0xKRG50Z01sQ0JWeXY0R3ItRjlabnlwN2VVSXJ4ZUpZdjN5Uko2Vm45Z3RtdnBwcWh2bUs?oc=5
+- **Source:** Xinhua
+- **Published:** 2026-12-29T13:31:15+00:00
+
+## DJT Stock Closes at $1.88, Down 38% Since TAE Merger - FinanceFeeds
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmJHUWs3OFNnTnZ1cHgwMkRqSEt2elFsdUtYZkdTQ3hFN2MzMjBETUctY2pIU3FIUExXRjJLMTk2VFNrTUQ2LXh6Y2ZxNk1iQUQ0NmN6aDlhVUpVM2lkTEwzbnVPQjg5amxpLUJaSHRwUm9IREQwUW96SUNnLXdlUGZFRmttMnFLQTFtQ3V4R3FmZkR4ZE9oSzhDSWVkYnlR?oc=5
+- **Source:** FinanceFeeds
+- **Published:** 2026-12-29T12:15:00+00:00
 
 ## How Fusion-Energy Enthusiasm Powered General Fusion (NASDAQ:GFUZ) Higher on a Quiet Holiday Monday - kalkine.com
 
@@ -207,99 +303,3 @@ _Last updated: 2026-12-29T12:02:55.659925+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxONVNlQ1pnRkNxYXo5UmtobDFrZkVrcnZVLWlYdkloeHB6Wlp3QjQyZnpOVEVzSDg1V1ktQXRTVlhuY1E2bjE2LU56NDdSZVJUa2NaT0xiUE5hS3A0MVBYWUJMRlQ4aU14b1VkXzFjcjhPNTdJbkx5WFRITjRyS1dENFlWME9ZX3FLcFVoQ1hvYkVfc1FUbWtzSTgwR0ltRHF4ZjdaOVFqcHBqbWhYZUlOZU5qbU5YYm1tNXpnNEtCQQ?oc=5
 - **Source:** Mjengo Hub
 - **Published:** 2026-12-27T13:36:08+00:00
-
-## NSSF Twin Towers: Inside the design of Nairobi's proposed 60-storey skyscraper - Mjengo Hub
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQSHZWUzNkUWM3ZUpRMzRJbzBfbDFtMVc1ZUZMV3E5NVJTSVZhckpucUxyTG5HNkdHajNvbTVSSU1iMXJ3SVdTSWg1OXdNUUxBNW9Fbko2aVlSY3l0ZkFyM0dfVHR0b3NkeWpiYmRvb2JvaHg1UHF1ZEN4TVpzLS00R0JoOVZrNnZUWmMyTlZxOTJmcFE1cUtzZjhCaTlXMkNJTGZnSVNtOVhwekl0dXdPM1JwWE5udlhpN1pHTDNzNEphM2dG?oc=5
-- **Source:** Mjengo Hub
-- **Published:** 2026-12-27T13:36:08+00:00
-
-## Cold Fusion’s Revival Is About More Than Cheap Power - dukagjini.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE11VUFEU2RYOGJ3MkxTbmNBbnBTMU1RaVF1NDZxdzhrQ21qX3U5T2JuZUtRNzJlbUIzdmxDSXl5bE9EaUttZTYwMjI0YXZKVnZheUdDNmU2cy0yTVhUQVhnSTFuV19SV2hSOHFkUTRRQ2dvU005ZzhSMU9B?oc=5
-- **Source:** dukagjini.com
-- **Published:** 2026-12-27T11:43:23+00:00
-
-## The Dream of Cold Fusion Is Trying to Rise From the Dead - WIRED
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNeFRQQ3hqa3Q1MTBRMVZheXdCMGo1eGxpckl4eU1mQlFHenN6cGd0NkVicUU1SU4tYjEzX0xYOVVxNkx3QmM1Z3FzYk5jOW9vQW9iWFVfNlZMd05YbTd1ZUZ6MVZQWDdPcXU2UXhfc1NfcEMyMTZJM3V6NzFIcjFfSU9zN2U?oc=5
-- **Source:** WIRED
-- **Published:** 2026-12-27T11:30:00+00:00
-
-## From Verstappen to Norris – The F1 drivers' best side quests of 2026 - Formula 1
-
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxPSEdIVEh1cWtyVk0weHIwczJhT1RWeDV1ZUUxZzhENHY4VThDQm5OTnFFNGJ0Yk4zSm9KZjFRZU9UVkxUTkhUNXFIVzE0WHVLR0d3T0NiYkpJbzV5X1ByM2xDUXF1YVR6dEdoa0I2T255RTg3SGVDWnVWRjlsQmU5SEZycFBpZHdFN1RnMHJsRW1yUm02eTJBam1zWGhQLXNEVThiMmU4MzlaOXo3NVRfTWJOUDNsOGRTZ3JkeUVuOFI3VWlUTTlvNzE5NA?oc=5
-- **Source:** Formula 1
-- **Published:** 2026-12-27T09:48:00+00:00
-
-## Solana co-founder predicts no Fed pivot in 2027, maintains $1 trillion stablecoin forecast - Crypto News
-
-- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE1ITWFzaURDY0cwb01oT2dJTHIxSGJ0YUo3aC1IUmZCbXZhUXU3M2U4NWZ4NURKY0FmS3Z5UXRvbS1QQklrMXF2T29OajdvUXJqUlgxY1JFN1c2ZEhnSWpWeW1kV1MzY2Frb2J5R1llZnZzWjFYc09tRGJkYkZuZw?oc=5
-- **Source:** Crypto News
-- **Published:** 2026-12-27T09:47:52+00:00
-
-## European Unicorns Emerge Weekly as Defense and Energy Attract Big Money - 조선일보
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXZ3Xy0wLWQ2SVlkbjZNeGhmbEhYQXRoQl9VT2U3ZVFRVE1Hc1Zva2tTajFfU0VPaUZxbWxpMDRXQ1p1em1vTVFJbk5zdFdZaUhJaERzcENtR3RPbS1mdFREbThGNGZvLXFKWW9YeWxObXZzbmRGb3JEQkZ4QUxqMENQaE5pSzdo?oc=5
-- **Source:** 조선일보
-- **Published:** 2026-12-27T05:34:45+00:00
-
-## In Thailand, reggae finds harmony with Buddhist themes for a unique music fusion - El Dorado News-Times
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2ZydEJNdGg0SnVqNUllREowcmszOVFnOHpSdEdSRzdOSk1JdHU4ZVVZS1FFVDRLX2JUTjRDczZNNk9zT1BmallWZi14UGx6ci1XQUxQc2JTWnluMDZXMnpKX2V0ZTc1T0oxWjZ0UVlCb3BPbVNhNnBxVXlGNVBvTVpGOThyeFdzcDllSmM2SWMzTWlIc29JYw?oc=5
-- **Source:** El Dorado News-Times
-- **Published:** 2026-12-27T04:00:00+00:00
-
-## Beyond the Front Range: Two Teenagers, Four Gas Stops and a Frozen Camper - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxNSXptT2JtdXdDalhKMFU1a2oxMTB0eFhxRzJHNW05NFpOTHQwNXZNZzlRYUVXQkxEWmxyRG9Rb3c0cHhhcV93Mmo3cm90VVVpOGl0MDN2cUZ1Sk8tTDllWHZ4ZHNYYlJfS254OGotajB6VWd1emh4YkRNeDdIZTUxRzR6RElCczJKcXdlMlBvVmlUUXdlTFdSaGlZRnlndzl6WWppcFVkQkdRV1J3bmdWcUstQQ?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-27T03:48:30+00:00
-
-## Broadband Laser Raises Absorption While Shifting Scattering at Kunwu - Bioengineer.org
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVNaOVRjV1ZpcGRVQWNxMGZnNkNjcG12RlJBcDhudjNyYlBNOVpfUzlxTDk5eWRCTU5tOVhON1pobDh3cW9tcE9ZUjc4aDFhaGFfeEZjTHdWd3VfdlpSRnduN21EbXRpN0Z0eENpNFM3WlBaMFE3dFVBY0R3SVVJR2xMX3QzMExWUnFhSnRPUFZPaHF5TjlPdg?oc=5
-- **Source:** Bioengineer.org
-- **Published:** 2026-12-27T01:33:54+00:00
-
-## Where to Recycle Your Christmas Tree in Northern Colorado - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxNQnVpaE81YXFqQ3dSSFdBUW5BNkc4SHRCbmNHSmNlTWt0Q05KLWM1Um9McGU2T2pIVXExVHROWVVwWndCWks2YzJqNVRWY1cwRWxXRFM2ejR6ODR3TU5tcmpiUlRrdnE1SU5IZjNlV0RzWWlDQVRDSjBNR3hvUzNLSTU1U2JXZXhqRzk0dTNVY2hiVDFlRjltRlF1ZEl4MGFK?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-26T23:00:00+00:00
-
-## CSU Dining Hall Decision Draws Concerns From Students and Parents - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3RCNEVHbFFMd29KYjNBeVcxNGE4cHFYUndxd2J6dXJSNFdmMTg1Zko2R2FOaHpzbFZoQy1yNTMwTlZJcURmTlFtVXV2LVdnNmFnVXI0TVc5dzNsNC1HNWVvcFR6VEgzWEdqMXMxeFVZLTltVFl5ZzJ6Z2ZQSi1qV1M1QXRiXzRhWDExNWFoS2wxTWZ5YVpQYWNtS3o5ZlF5Z1RRZHBHTmNvWjVjYnMwS2ZCdTduNGZXTmFfUVJR?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-26T21:00:00+00:00
-
-## Northern Colorado Snowpack Trails Seasonal Norms Despite Holiday Snow - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQeldNd21uWEI4SThkZmREdkgtSjFJRS1WT21NeHQ3TldIM3VqeW5nRnNiUjRRN21MbV9QbWF6TGZsZzV4enhScm1xcUlld0tNWWVyQ1RGbTRfams1VVhtWUZMdEZLWWpPOFRVcW53WHpHZk9xbE80MzRMOVgtN2QtRktxV2kxcTZRNXgzNmVnSllXa2xaejdCQTYzSXEzdG5zVGc2bExMTzVha2Nqcmw4SA?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-26T19:00:00+00:00
-
-## Cool Video Explores the Real Science Behind How IRON MAN’s Arc Reactor Actually Works - GeekTyrant
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXpvaDNXMDl1NVZoOHhIWnBYbFdiWGhYaFl1aTcweDBaOEhyckxxU3NLME9EV21ST3NfOVNrVGphcHl2RWZkSlVGMk4wQW1XRjRpbzF6dmRRQzdnNGZxSkEwbjV1WXZCSlVXZnBfUnRpV04tT3Z6R0x2bGFqaFpXcV9fdnZoMnhGSlNDcEV6RVpzQ2VHSzRBVmNYZmJGMEdWZTdWbkxDVDJPRkk?oc=5
-- **Source:** GeekTyrant
-- **Published:** 2026-12-26T17:03:00+00:00
-
-## Avalanche Danger Remains Considerable Above Treeline Near Cameron Pass - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQdkljSVNaS0xMVFc0YldqWF9MVnlaclVHZDdaN3lFWXVZRkNpX0NuV0VLS3pvTV9qUUxjTnZkWk9DRmRrRkNXM1dFU0Fyc3FWNnZNZUhoOGhJVUZIV1hvNFc3RHBFZzRaZ2FicFZST3o4OFBIdHlncWdHdnR1elJ2eWQtQ0dlQnRuOElRUmFQZG5DQUw4dFQya09PMXRndlh6Y3VfeVVvcDBXeUxYMVVNS3Jn?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-26T17:00:00+00:00
-
-## Truth Social’s Daily Users Just Dropped to 261,000 – And Its Parent Company Made Only $3 Million Last Quarter. - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQUzdySDZpdHh5aWFyQ3gyS3BsUVVrVlktZWJkeHp3NG9CRldoT1VMUTFQUmpoUmt0NlRQelc2MWwyUE00LU5WVzJYR2xJUGhCZC0xRnRoYnRsWTVyQzl0eDZ2ZkxZM3Q1ZjZKWFk4VHFOY1NPck42TjFrUU5mX1M0cXRWX0tJaGVEU29WakhQRlFTb2NPbnpVLThPbzNmUQ?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2026-12-26T15:29:49+00:00
-
-## Greeley Man Sentenced to 10 Years After DUI Crash Into High School - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWNERFJnYU5OU3JUejROVFhMWjROZjYyeUw2YmNaYmhVR3hJTUZfd2M2bS1CUGNGYTItaXVvdHF3aWtXVkJUZlhZTW1GY0ViMms2ZlA2aXAtTFdfNE9jQk5DT2F3aWZQbnYydW1CX2RmRlhGSVhIWlNnN1QxZGZ3SVRMUTlja3pEbDNEcnpMSnZtS29oWjlZakk5QVNnVTVWTG1kWTZYUUxNelVl?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-26T15:25:44+00:00
