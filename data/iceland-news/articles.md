@@ -1,8 +1,32 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-29T21:04:37.168797+00:00 · 50 articles_
+_Last updated: 2026-12-30T02:28:38.825280+00:00 · 50 articles_
 
 ---
+
+## Reykjavík Hotel Prices in Winter 2027: The Median Night, the New Year’s Eve Spike and the January Drop - stupidDOPE
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxOdjBuNXdnSjNYTTRlSGlVbUpDRzNXT2tnWXpIMXNhckhWaEUzd09ubzRFM25KNXJ0b2JjMFJlMjN0OW9xTnB6anM0VllkbWZrdndqSzFGMEZlSjRLZV9aM0dQaEoyMXFLX1ZlZHB1RDZpMXNKOWxEWmhSN3JramY1RWJuV1YwVXZiT1h6TmJDdEItN3NHMHR3TVVqZC1QUVpqOVNlY0IwZ19MYlpqQmJ0S0tmRGtzZDBQRjZEQk9XZFVhTEpBRS02WWFhaw?oc=5
+- **Source:** stupidDOPE
+- **Published:** 2026-12-30T01:56:51+00:00
+
+## Golden Circle in Winter: Þingvellir, Geysir and Gullfoss in Five Hours of Daylight - stupidDOPE
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZjJjODFlQ0Y4M2xOZFJMSHJ6bjR2OTRuSXd0NzVxcnRpSS1aR0dfaEhiQ29Uc0IwVnJVMVEyc0RCa0E1bEdkck9CYUtqTW92SkR3NzB4QlJDa2ZodzBRZnJ2VjRZOHByaHZfRmg0M2NBejdBRlRiU0Z3ckttOTllRHBtN2dvRDZWSW9uaVlpOVlaVFFFMTFSRHdVbjFxQW5ieWF2U1dfUEhxT1ZvN3lPMl8wTnJBNHVFNm9JVjVuVVpCaEJSZG94QQ?oc=5
+- **Source:** stupidDOPE
+- **Published:** 2026-12-30T01:07:15+00:00
+
+## Minor mag. 0.4 earthquake - 4.8 km E of Keilir on Tuesday, Dec 29, 2026, at 08:54 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWdGUGh6Y0ctLUJKMDlfWW1DOFN3eDhXYkNBSVR0VUU5bGJTRkZiQXEtVm5nWnc0c3RuRnp3bnRRb0JuWUM0NkZydTFULUs5Sk4tNzNJZlFOb0xoYUFZdm5kWXR6QWNWVGxoaEJqN0dGczByRjMyaWQwcUtNWkh0SjdQdmFfTEQxMjZnT194VUxkSV9uQXYwbC1wbWFQRGxHcktXVjM5bFcxVHlSR0lLUG1EZlhMaWtZ?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2026-12-29T23:24:40+00:00
+
+## Keflavík - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jRmkyQVZ4V2ZXdy1yaE5NUWhBUVQ3TFVsZ0ZWZ01HbXF5U3R0NGI5dlBQN0hTWXBRN3NNSlFPT1NlenVNS0tsaFhPVi1qMWFkX1E?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-12-29T22:25:54+00:00
 
 ## IR Reykjavik vs Armann on 29 Dec, 19:15 in Iceland Urvalsdeild | Football.com Nigeria Live Betting - Football.com
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-29T21:04:37.168797+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbnJMazVDVkYtcllNbDYxQ3lXUURFclBmSWRyYVZvSDM1UDRhaWczRXdvVDU4eV9pVjc5VTdCWG5TZlA4N3BzdkNwZmI1ODdOQWRLVHZtakNORl9FZnBlU0xaeFg4OVJHeDNkZ3NTSnNNSFJEdDM3RnhobnkxTE9RVzZHV2lPeHZncnc0T3lPUXZmcngzWktuVFlsenl0UUhWUWdMODN4S25TaGNtWVJVcXB6NGdhSTBxeUVRV3prSXpvQmM?oc=5
 - **Source:** Volcano Discovery
 - **Published:** 2026-12-29T02:05:00+00:00
-
-## Minor mag. 1.2 earthquake - Iceland: 7.9 km N of Eldey on Tuesday, Dec 29, 2026, at 12:58 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOSkdfVWVBRWhRMTQzY2lla0xnM1M1dVZCcHBJWnMyZlJjdnlRUUU0dzNsMlFQYnZJVjZnWlZNdm5XX3FiZlgyTXFrcGtTWkJqUmc1UDY1ZUdjT2Y5Y2FsdjhTM19yUHBwbGFFZEI5R3VjQS1TMnpOZ3lqVEZFZWFsLUFROHk0V3FUT1l2M0x5MlFLelFjVnl5d2Jzb0E2ZTNTV1U3RjI1TjQ5aEdsNEtLbUoydDNhTE0?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-29T01:06:00+00:00
-
-## I'm flying to Toronto. Track my flight on Flightradar24 - Flightradar24
-
-- **URL:** https://news.google.com/rss/articles/CBMid0FVX3lxTE9WLVNjX01xWUtQS24yeDVQYVhGOFQ4ZlRDZDB1ZER1cWhqekd5MFBFNUxYVkkxWEtoVjNlTXRTSTBYU1UxNndzbWVVTDBrb3dqdkUwMnpieE1nU0ZOc29xQTQ5cnZpc2VMWjExd0M1MTJRUGRpS080?oc=5
-- **Source:** Flightradar24
-- **Published:** 2026-12-28T23:58:21+00:00
-
-## Arnarlax and Oddi plan Icelandic salmon processing expansion - Fish Farmer
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2ZMSTY5NVVGQWdHNlZUbFJ2Wmxac0t2eGhObFFIQ2pGcXo3bmh4SDN3NkhrTjlycUJrV2VUcnhDRGtRZ1RTQXo4RWhzVWl3c3kzZWU3REhSZl9NcFFhd09YQmdWYy1xTFFDZlN2OEstSWVDMnNKMDhYRnZxQklfU1d6VkZ5dm5zdnNtNEs1cVh6Wk03?oc=5
-- **Source:** Fish Farmer
-- **Published:** 2026-12-28T23:56:49+00:00
-
-## Minor mag. 0.1 earthquake - Iceland: 7.2 km SSW of Helgafell on Monday, Dec 28, 2026, at 11:42 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxNTlNOMGNUTU9fcUo1Z0NIZjJpZnRSS3BtZmZORGxqOU1tR3NrMXRqM01oUlczSHRxWGMwWDc4NG5TaVloMktyWWVMV2FuRmlEb3pFVl9MV0NKXzBkUHRTLWtINWlSUTNOekh3ajZQOTdsZW5qU0RiMU1kb0tRcXNIMDBmYXJBRndSZ1NVSTNCZWx5WEk0Nk1UQW5kNE9zc25RcVVCMUJPSGZXYXFBbkpaLWtpd0I0MUYweVZHRG9Rdw?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-28T23:50:00+00:00

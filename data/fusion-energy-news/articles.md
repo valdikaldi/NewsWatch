@@ -1,8 +1,50 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-29T21:04:37.516569+00:00 · 50 articles_
+_Last updated: 2026-12-30T02:28:40.086924+00:00 · 50 articles_
 
 ---
+
+## Exclusive: KDB to Create a Dedicated Loan for the 3 Major Mega-Projects, With 4 Trillion Won in Support - 매일경제
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EZ2R5TDBMcDlqZjJMdUxxa3NSSEpBc05IVS03azBMbzMwZU82UElNa0p2aTdKTjl6Q0h5VDMwd2xWMzZQWHo0X21xa0R3YUIwYnc?oc=5
+- **Source:** 매일경제
+- **Published:** 2026-12-30T02:14:32+00:00
+
+## China's SASAC Sets Out Regular Market-Stabilization Mechanism for Central SOEs; Tinci Materials and CATL Lock In 2.25 Million Tons of Electrolyte Supply - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFBKRmhERTNKdjNxX1Q5U0V4WlVQQXVBQkQzS0g3dmVHLVdNV1NlQjFEQzFkQWpxTG5RT2wzZklKYlZ2QVg0ZGpvTDJUejhXSlZWUFYwcEhaOWM1V0lmdDQ5dVRyd3FDTU16bmJOWnB3UUxkdGhtMVE?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-30T00:35:00+00:00
+
+## Denver firm, Colorado utility on first commercial laser fusion plant - Colorado Politics
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEJkOVJIYS1oQ2lZTWNnaWJ4OVN6cFRYWTBIWFQzZC1LVkhCNDd0dG0wd0Fuck85N251UXpGWnlsOTVrSFRTNXNwVURUNmV1ajlRNXIwcVRLRjJXNjdDU3JJc0NzLUZyVmI4YnRuM0g0WXVEdWdwRkZ2bTN5M3pqb2lzQldPbjNiaXU5R2VZOXFfTjVOQWIyVXNvTzdwRlVTYUJ6VmRpby10eG9yR2NGUVhR?oc=5
+- **Source:** Colorado Politics
+- **Published:** 2026-12-29T23:27:39+00:00
+
+## Judge Rules Trump Media's Service Offering 'Preferential' Access to President's Truth Social Posts Is Likely Unconstitutional - Variety Australia
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0k3V1VWa1I0VkJXSjQwN0pPOGRRMHM3RlE2anN6d0dXbndOT1J6a1JoSTdGaDFnenBIal81VmtnUnRMTU5GZHloeXhvRHc4cThfSW5tUTdqMTlRcHBDTTFUVkRvbXI1Q242cHBJb3lVM2lYc1diZEg3OU12SWkwLW0teDVOVFBZU0NoMWVuVGh5X2lqT2E4WE1WNFR1ZHhyUmxoRDhFNUFfN3BsOHRIN1p4NzI2NGlfYjFvUA?oc=5
+- **Source:** Variety Australia
+- **Published:** 2026-12-29T22:09:51+00:00
+
+## Oil crisis revives ethanol in Asia without guaranteeing its demand - Energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxPMVRUZnhrcWFzNkJreDI3QzRjb081SmNfbmJUbEhJbnpCZlpJMlZ3ajZBdDRkRHJNYzAzMFN2OVFnTTFNbHlhaGVuX1UyMUhzUzYxMUpZa0hjczI0Tmd3TWRUZjNUNTVUR0tvMUxRZjhzM0pna0sxeE54dnZHSHludXpHZWQ0aXVkU1JGUkhXV2ZaeE0?oc=5
+- **Source:** Energynews.pro
+- **Published:** 2026-12-29T22:06:42+00:00
+
+## Canadian Natural Resources — Energy company - Energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTFBablNwVC1xNmVpajE5Wm9nUnUtVGRYWjViRUk5NS1HOGZnYWRfcGpqTDA3dERJbzNVRVZ4ZE51T3pFMURrWnV6T1BXU3ZxeXBkQVAxbDMzU1pPY0RWU2pWQjlIRkZ0SjYt?oc=5
+- **Source:** Energynews.pro
+- **Published:** 2026-12-29T21:13:33+00:00
+
+## AI Data Centers From the Seas to the Stars - Brownstone Research
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2VIcmx5MGdtWEVnYzdNcjhfRkhtcnByNm82eWt5MjJOMzM3TUNWMG9SMDFjckZUTTNsRHpoejE3cmd0ZmticGgydWllQ3NaaWVoUXVUcTd4RGVvMXp6WnZIU0R2ZzNMNTIzYm1pVlNtcXpYdkY3NmhyTmk1TWYwT1pvZkxBVzNoamRkc0JNTkZuUEktZmVJ?oc=5
+- **Source:** Brownstone Research
+- **Published:** 2026-12-29T21:06:54+00:00
 
 ## Texas wholesale power prices turn negative amid abundant wind and solar - Energynews.pro
 
@@ -261,45 +303,3 @@ _Last updated: 2026-12-29T21:04:37.516569+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGhzdVVHQ1ZGOUViYVhTZUJweHF0UjhuUE9tcEZPeTlYa2F4ZXo3aHkzSFlXMVg3aGU4c1dKQ1Njc2V0WG40cmN0cm1FVlpJNmVVUVFkeFNpSGQ0RGtGb1YtbVRHZzlEV1FfV2dpQWJoRTlVRFVnU0xIWUtISFNvSi1BUVZVeG9DelhHLU9iYTdHNUVDQzQ2Q2xWbE92OEVXZ25NOThmOTZQcUE?oc=5
 - **Source:** North Forty News
 - **Published:** 2026-12-28T05:36:38+00:00
-
-## A-Share Midday Review | ChiNext Index Rises 0.48% in Morning Session; Optical Fiber and Industrial Mother Machines Active - Moomoo
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQZU1wSXV5dHVaNENLZV9nZDd6VC14dGN1UGNtajBlckd5LUpZdnVub1c2dGNJQ3plekJ2UFRmaDJFZ1Z2dlJ2ejZtdVVuc3ZkNTNVZ1hoT1J4UXctRkFpS01iRWdoUm5LMzFMbVNkeFNBTjdCVnVpZzZWdXgtTEh6ei1ycW1Sb2lsczFsdmpVTHVYZDVDMkF1Tg?oc=5
-- **Source:** Moomoo
-- **Published:** 2026-12-28T04:28:46+00:00
-
-## Nigeria LNG — Energy company - Energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFc040dUdtYWhwb3Y5NEtPbF9ESVJ1REZKWm9uRVBtRnh4LWRmSWdQS3JOaVV4SmJkX0Z3X0Z4WFpPZS1fVTB4Z3VQVHNmcmhPNDAzOF9uN0s?oc=5
-- **Source:** Energynews.pro
-- **Published:** 2026-12-28T03:36:03+00:00
-
-## Start 2027 Outdoors With First Day Hikes in Northern Colorado - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVBhVWJvMWxHZjAwemhENTNYdk5CbjVGSVR0YkVhTXkzT2NLNXEzTHJIalZoRDZmV0pNSWNCTElFeWNNdGxNcU95YWFiOGd6YU9TLTVWMTZiMEtpMV9xRURWVU9XaVBRYzAxMVZGRmRzRjNkeDBqTGdBaDlHUlBaMXVFZUhZamhsc1YtSXBWLTRUcEcwTk1pSVA5RnhOVTdmS0hmQTNyeThEZWlzZk9tNg?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-27T22:30:00+00:00
-
-## Can You Invest in Helion Energy in 2026? Details & Alternatives - The Motley Fool
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxNaS00aUFTNnhQdkhVLV9VcEN4cXB5UDFET01mRnRHOUZwVU1MajhJQ3ZGb2Z6YkRPbnZyWU13cTJib3BWN2RrQkRETUxwQ3U0RHdYRG5rc0NvS0Jjd0ZhOFJRZHptYXNXSGstZ1ZxbFlrVkJqVXpHTmFmbElPTDUxekxDd3hlWWZfWGh1UzJkVzlwOEE?oc=5
-- **Source:** The Motley Fool
-- **Published:** 2026-12-27T22:02:00+00:00
-
-## Metal Additive Manufacturing Printers Market in Australia: Size, Trends and Forecast to 2035 - IndexBox
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxQNVhFd0JLdUIwVTY4TDAwLTdGRzNlbDA1YlU2bkl2U1Vidm5xZ3dCZEY4RkhpUHc2aTQxMlRnTlZ6MHZfWi1xenNJdGJtNUI0aXZHUjRfM2ljWVB4TzRXUEhqRHBnU3VaUmI5bXo4RlhMU0JPYmtMQWw2YlgxaVJ4N2FSMXcxSThpNU44cmJFMUdZZ2M4S29aMVZPbUdGYWdDcUtUQ1kyakpXZGVJMFIyaEZGOUxsZWIzOW1jZXE2UU1sSmU2ZjBB?oc=5
-- **Source:** IndexBox
-- **Published:** 2026-12-27T17:40:07+00:00
-
-## Cold Is Also a Valuable Resource - 조선일보
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxQVUs2TU5obG45TXpFVncxRHh6MlJpbGJWUGpxNFBBY0s2ZjRubWlCT2VZdmpTSzR4WWJ2VE9xRE1xSlhBZjVGQzNrLUJGU04yV1dVY0hqN0NaNjdpQU15bHF1ZXkySzRndWFmaEpJd0YwbEVHUV83TEhzZWtXT2JKT2ktSTl2dVE?oc=5
-- **Source:** 조선일보
-- **Published:** 2026-12-27T15:07:21+00:00
-
-## China completes 582-tonne Superconducting magnet for next-generation fusion Reactor - Mjengo Hub
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxONVNlQ1pnRkNxYXo5UmtobDFrZkVrcnZVLWlYdkloeHB6Wlp3QjQyZnpOVEVzSDg1V1ktQXRTVlhuY1E2bjE2LU56NDdSZVJUa2NaT0xiUE5hS3A0MVBYWUJMRlQ4aU14b1VkXzFjcjhPNTdJbkx5WFRITjRyS1dENFlWME9ZX3FLcFVoQ1hvYkVfc1FUbWtzSTgwR0ltRHF4ZjdaOVFqcHBqbWhYZUlOZU5qbU5YYm1tNXpnNEtCQQ?oc=5
-- **Source:** Mjengo Hub
-- **Published:** 2026-12-27T13:36:08+00:00
