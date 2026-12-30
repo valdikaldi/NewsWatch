@@ -1,305 +1,305 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-12-30T11:36:17.312083+00:00 · 50 articles_
+_Last updated: 2026-12-30T23:34:26.460227+00:00 · 50 articles_
 
 ---
 
-## ETFs Are Net Sellers of Microsoft (MSFT) on Dec. 28 - GuruFocus
+## Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders - GuruFocus
 
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPUWMzb1VqczJxZGhQSWtJQnFIemd3NGZuODJmUmdlOVEwLTlYb2E1WjdDM3lXU2JoRWdscG5CaGV4Qmd1YkgwMU9zcTZPQ2dpZ0k1V3R2MzdPVDhHU2FfNTRoMkxxTng4Nldmb0lNcERGVzNsaHV5X2RoT2tybHZpcUx1QjRSRmRacE5ncXh1c3M?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMizgJBVV95cUxPSUVfZVA1M1gtZDNoN0J4X0liT1YzLVNCLWFIU3lmeXBJQ2wzbUd3SU1ZOGpQZ2dLY0ZyY1JNX3FFYVVuYU41TkxOTmluVEk5c01DaWN1ZHNMYk5ES3E0YXFuM2dWbnF4VWFhOG94XzFvUElXTDlsUFFLelQ1SUM2LVlqclBrdE5IdUNObjRoeWZTaThPM2wwOW5zMkczaTE1YmJZT0hieE51Zmt4NFBsazBnc0lBX1ZESWE5Zm91RklBclk1OWVYN0NKYm40elNBeGRLUmJSOFpORWJ5SEE0Wnh5R05ONWNFNFhKdE5BV29UWHZlb3RjTVBvRWtyWURYWjJ2eTBQR0ptRGlfa2xybXhpSVBvLW16UGJZdUJDVXFTM2w3N1hxUG4wMml4SzR5THk3ZGJFNXo0dWE0QkJ5T2NDbHo4Z01oQkltSkRn?oc=5
 - **Source:** GuruFocus
-- **Published:** 2026-12-30T11:27:53+00:00
+- **Published:** 2026-12-30T23:32:55+00:00
 
-## Microsoft (MSFT) Leaders Warn on AI Risks as $170B Spending Plan Tests Investors - TipRanks
+## Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up? - The Globe and Mail
 
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzMyVUNWeWljY3plU2lEel9LRDd3YnVCZ3UwdzQ1LVdMVDJVaXQyb2lTcXRwQlpBdmRlMGwwRTBkV3BHMGVyQjRDZ29PSWlVRUwzV0tYcHViaEFJaEJKT3d4OVdDMDRjVzBNU25pN0JOT2VRRjVRR2gydFhoUHBxMXdPRGlaNE9MdXhSbUs2d212VVk1aFVQOWJnY3ZqVHBreV9qWjdHc0FWSWc?oc=5
-- **Source:** TipRanks
-- **Published:** 2026-12-30T11:15:54+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTld6MVRiMW5KWF9NMENFYTg4d001Uk9CbzVQdlc2eGhIbXJWZkJPU1dNay00cTNPNDFuanpmRjVBR2Uzd1hTUVlJb19ucVZzNDN1VEExdmRGR2h6OWY0ZzFhMHZfNUZSSkhTSkF2cVN4SHEyYjN4ZVBPeDlpSmlka2lSWnE0d051WVpNV2g3Uk40ZnhUNjhzWGRwaHZOTHM4Skt0MWgtN2djVXhEYS12RjNIX1ZPRThuSlZSZVhocW9tdHMwOE5LN3pTMUVlTk0tM0pmU3VNa21pSllqTUNCaw?oc=5
+- **Source:** The Globe and Mail
+- **Published:** 2026-12-30T23:28:00+00:00
 
-## Microsoft, Palantir, Apple, CrowdStrike and Amazon are Dan Ives’ top tech picks for 2027 - TradingView
+## Microsoft’s Office boss calls AI-native rivals “toys” as Claude and ChatGPT come for Word and Excel, and says Office apps “don’t go anywhere” - Windows Latest
 
-- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVE1IbnB5bThKOU83aE5lTHczZXA4aWpnWkMyc0FzbTRSLTNjY2tPY294R0NpWFdtNVZxWHVZMklwVUI4QW9SekQtM3hmUDNodDZ0QVlVR3RBTk13N1J5WjdRZXNaVk4wNXdna1pKTy1GQnI0aTBuSUJtMUFEbEFBdVFEeTlMZEJJVnUzcUlYb0phMEdaRjBFSnVmYWFrMmMyc3BtWTNvYUhZWkZKOFkwYWFndVJ6UERweEdmVW1mRjJwTGlSdnMzOEpxNnBScnZobjZBRmdONXVQbXIxM2VzRA?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-30T11:10:41+00:00
+- **URL:** https://news.google.com/rss/articles/CBMihwJBVV95cUxQM281MS1fLVpQSG9XN0FCMFE0WDlPNDNyU21SOC1HSGE4TURpQjhFTm1YdUJ6LWt5SF9vaFRNT3Q2anlaNlhqTXVwMzhtRTJnOFBQRkxQS1JrMGhiVl81b082OFVyTmxHaXBYWXVfdUdRSUZJOXJ6enN5SGpHSWVzRm1fMHVScUF4dlJHR2NobHA5U3o5X2hiWS1KMzFLX0s0Tk16T2lVNThqWWk0TWJzM0VQRU91eFRRU21veUREZlItNndvbm5UODY0Nm9DclJBRjJ2UjdkTzZmbWNtRHpORUs3cUVRRE1PcVpZLWdBQ3Q3cTdzZEZyejhXRE5DVXBmLXVDeFdpaw?oc=5
+- **Source:** Windows Latest
+- **Published:** 2026-12-30T23:15:19+00:00
 
-## AI Will Run Entire Companies In 2027, Predicts Microsoft AI CEO Mustafa Suleyman - Exchange4Media
+## Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up? - The Motley Fool
 
-- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGtqVmV6QWtMclFDblNibzZna3g5SDV4UTc3eFV2a2t1S20taUxEUTl2Qk82VWMzWWF5dFdGR3FnQmlocW5Jb0kwaS0xS2NneTlNUWRTbFcwT2JOcGhnUkMwMFh1cm5uQUx4Y29xYUhzeFJGZlRNWmcyMjhtbEpZNVVNZHNJN28zOVAtZEF6NlIzQ05CakNrOEhSanozLUJyZGZrbHZMV3N0WDNKcThpaXdDTWVZUlNhUWltNzFZSTFxQ0pJdGhEZjBVaFlWT290azI0?oc=5
-- **Source:** Exchange4Media
-- **Published:** 2026-12-30T11:09:08+00:00
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnFwdGM3X19PWmhMaGZ5aTZPZkxYbGt2YnZFSy1vT2VSdDcyTUJLMmhHS1dRaDQxd200S3NLbXVJb3B1NHlfSnBfaER3VVBWOHlRbDkwc2pmMjdCektxWjZDM3MxUjYyaF9NbzVwZm8zV0luZGQzbTFoVU1OYnJUN0QxaDVRQkJrajJma3FRUG9ESnlmNXFxV2JBQWs2cnp1VS1uTEZ3MA?oc=5
+- **Source:** The Motley Fool
+- **Published:** 2026-12-30T23:00:02+00:00
 
-## Microsoft buyout offer to 60,000 employees and IBM’s ‘relocate or resign’ ultimatum: Thousands of tech wo - The Times of India
+## Microsoft AI chief's 2027 predictions read like science fiction - Mashable
 
-- **URL:** https://news.google.com/rss/articles/CBMi3gJBVV95cUxOZDFEcWNFZWlfWlRoM1dSbUR5WmZ0a29sRDlhcjVsYWY0Z280RmE1dG9vdWZzSFBGMXhJYWxURjhLQTdWcUotcW96dDJxQ1ctYXJKUUl1WGUydWJKcDZ3Mlp0QWlKQm8zSlJNd3NmT1hiVk5IbG1OanNPdk5WUGFTMzZWWFNudVByc2NDSGh3TWl5QkJQdEY0UWl2X3liZkNDNnA3UWQwdnhHMXNxVjBjZC1uU0xpdk1sdnU2ei1jT20zMDhCc01JbWZBOU5yUGVza1hsc2NScHJKaEF6bEtWSVpUTUZSREttU3Vqdi16ZGZtVTZQWHlaT3I3YnZ3ZmRPVU0zbnI4OUhSRHNkbjN3UmEzUFF0TVRILUx4dWh6VEtQUlk0aGRDdXhfYUM0UDBFZzg2WUFUMkM4MVZGQ2NJX0JTdjVVRGFRZDZlZ3dJejRuQ2NQbFNDT3cxdGxvQdIB4wJBVV95cUxNMlZueFJiM0tNTENJVjQyeDZoLUJENjJ6dUlHQ1JqUXdNeHRINjZkeWx5SklHV1d4TFFNUzFZeWpLeHotVERyd3pseV9WUEJQMEZ6VnlJUUNlV1I4RnJzTVNESGlsbmF4OGJ4MWRpak56QmlLTEFDNFBiM0JERHowTDdxbjBkRzRGX1g5Nkg5aGN3SzBHb3dJRGpWaXFxN2VSVUh6UElRNDNVeGNRc2JQWmI3OFVHbUdKMDB1VWVORWtTdHRkTmZKTFByTlE0cVZpZ1U0eDNmRnRDMjBCakM1NXBvTnNqSWtNOWxldUtUdExpNEZpX0daT1hBS1ZRLURxM2poOV9sc1JiazdUZDdYY25qV0tNTmlhN3FmYV96WHJTazRvNzFCOHJvSFp3dF83cHBlVmNWWUJ5SFd6OVAxZVhkUDZ0T19DU3dpLS1JM1poY1pVV043RnIwek02UWpOT01j?oc=5
-- **Source:** The Times of India
-- **Published:** 2026-12-30T11:07:00+00:00
-
-## Microsoft AI CEO says AI could surpass human intelligence by end of 2027 - Al Arabiya English
-
-- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXZDQTByblhfeGJvUm9MWExkQVJpMVlPSGlweEZ0Zml1ajlEVTJULWVGcTZBNzQ0UndPaE55LV9Vc2FMbWxZemVUeFVtN3Q2MThEWlpGMGlKQU9pYTQxUkdQcExNeWlweERSS0g3YlhvM2ZZWVFBRWtNMmY2SndwU2NKMzJ4a3hTTmJtOXdFaWtjcVltaVdzanVia3BUOXV1V0Y0bzB3Qmdod25xWlNRdVAzZ0hobU96ck1tNldyRXlMbXBTUkZsZWVVdHFWd9IB0wFBVV95cUxQbjZLT2dCdTdzV25KTUdkOGw1ZzlUcUtwU1hhWHVsbVRLazdfZnVjdmJYcmVlSW1OZ1FXREpHbDhNS1R5TmQ5dmo3LUFUbjc3enJQcGVtSmozR3BvLWV2MVFSeGU0a28zY3BYSnRKZFZ3dm1PcXMzNDdiWHc0U0p4aWNfZGxNY1A5ck9TVU8xWlBRbm14dDFLbU5GOGttcEIzX0FxMlR5RDBDZGxBNjhvWjA1MjR0ejJBRDEwWWRuSjhPYk1hU2xKWVpmeG5KVkhXSm1B?oc=5
-- **Source:** Al Arabiya English
-- **Published:** 2026-12-30T11:04:00+00:00
-
-## ‘Alien intelligence’ takeover by 2027? Microsoft AI chief predicts 15 things that can change life as we know it - WION
-
-- **URL:** https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbGY5dXdLc2VQMnVPLVRUVTB3TlBoSFl6UkRnS0ZVdzlOQWFyeVMtMUYxclNBZm5vRGRYdEV3M1hOV3gyZ2JoZ1MwUHRJdEc4OHNYaVZCQkE4bW1rcmR3Y2VWUVhpRlZXYUxTSFRZMzRmalBiZjlKTlY2REd1OUFjSXhGTzRmaFdDUEtOVFBydzNial84U3BQb0RUYWZmOHFDUUxpU0RtaVdoa3FiV21HRF9abzZ3NlIyTXNCLVBOSHJrbFc2Z0prMUM0RDI3WndwY1RPbHRGQVNFZXVnRGl4a0Rjc3FSamPSAewBQVVfeXFMTWFLT0U2T3c0bFNfS1pDWlhMTzhyOS0zVi1lMWs4bkEtV3ZiN0ZLMnhBMUQyWjJURV9OcV8yWGVyQy1ub2JIa3JlRm04SXZ0bVNYNlROeG1EX25rR2tTRUttZ2hZMTl2TXV3c0JTeHNQVnh5alViUUREVE5CZmt3a0dhWUxSMVpqRllGelFrZUFiYVA4Zi1SWFRiQ0NsRzRrdXpnNTJMampYQUgyS3VjTnR0Mmd3amlLUF9uNGJxbTBxWGlrQ1l6RTNFbzlNcjl1bFZBT2J3cEp1SFhpVW1CcnlHWTJNeUdiQk9xVk0?oc=5
-- **Source:** WION
-- **Published:** 2026-12-30T10:58:00+00:00
-
-## Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027 - Newsweek
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGQyMDJYbFpTS0JmbkpRN2M3UlVlTVhBaVlNYzVzRUZDaENyT0E2ZEJTOU0tRzdZLVpBSF9iSUhRNWpnaTE5YXpQSloxZlAzZ0hQbEpUWS1wVE1ZVjk4RFpKb1RkbWNaVUh3ZjZNa0luV1BXamdIVzJKV3R2MVNkcm9jMUQtQVZMckJYMWlNWmQ2T19uSDV4cWgzNA?oc=5
-- **Source:** Newsweek
-- **Published:** 2026-12-30T10:45:00+00:00
-
-## Microsoft AI chief warns of potential AI disaster in 2027, outlines 15 predictions - Free Press Kashmir
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYm0xN3pqQnBseDRfeGZnVzZBcTFBeDBpQkZIVlNVWGRoc2FHbGVtcmNQSmE2cTU0a2NXa1FTU3pCVl94RHFTOGR3UE1td2g1NjZhLTNDREIxQmpIbU1neXZRdWpfUU01R3FmeXBpN3h2Q1o2MmdqZ21LU0w2S1gtLWJRdjlhcWY4WWNDVDJPcTZLRmhHQkFqZHZmWVJMY3lKRTZfYkJYdDZldUVUQmVEcFFuN0t4WWFrd21IVy1tLVnSAcYBQVVfeXFMTjhoRWNvRU1URktPVWRsMlpsRkY0MUVuNXhEdXZoczVFQXdxSWVLVWl6RUN4U0RoczVVTC1zTlZqaTNmM2NORzhJR3ZaWVRCVnVWbEJLMG9MLVJjaXpWQ0g3ZnF5UmE0eHdhX3JvZGZYSGJwLXJfZ1g1WjJFZkJGVktvMXBCYW1sZG5jZFpyNTRJWTRFWTUtNnVvNDlYWVZHOW5yd3pNdnJoV2k4X1NLakRwUUNhZlBkSlVzTVFIeVFQdmxLMHlB?oc=5
-- **Source:** Free Press Kashmir
-- **Published:** 2026-12-30T10:30:20+00:00
-
-## Microsoft Warns iOS 27 iPhones Can Open Phishing Sites Despite Defender Blocks - CyberSecurityNews
-
-- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTE5IVGc1REZCUm42VTBqazBNU2VTZ1dyTHpkZHJxZXYzTE9VOXB4dGk3NmJ4Q0ZzUk1kQzFYUUcxZ1ZmSF9nWjE5SjNITDFvd1gwQnpSeTdIWFpYRlh0TDNzcmxQNlQ3QVZTMHVTWlc2c9IBdEFVX3lxTE51cHpXNkNOVFV1MGFHWERkOThUSjJvaXYzV0JOQU5XWThJZmc1a0tZcmJPdHhpSDdXcDBFRUhyZjBmcC1jblpDbG9QcjRMY0NGUUsyYm40R0NHNVdXUG1xUHRmNC1XX1Y1dEFtaGh4SmFLUEJh?oc=5
-- **Source:** CyberSecurityNews
-- **Published:** 2026-12-30T10:30:00+00:00
-
-## Superintelligence, 100K+ humanoid robots, and cyberattacks: 15 AI predictions for 2027 from Microsoft’s Suleyman - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOV0pGU2ZRM05WR2VyNEhaREZEQWNWY1p3VlUzNWMwMXZxaGxQY2pXVEFkOVhTYWRiUk9iME1qT3I3eXQ5N0gycjF1aVJFNVdwRjNLd08yWkJEWWxqSmt3TGlaZ1RtcUZtRmRWek52alMyZ19NLV9XSi1QcFRySkxEdS1QV0R3UmVNcENxdDBmQTlqME0?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-30T10:28:21+00:00
-
-## Microsoft SC26 Chicago-Azure HDv2 9 - ServeTheHome
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxOUTEySW9jUDlIdWwxMl9DekJPbVlBMmk5dzBlZXlXbzZWTHdtYzdoRWc0NXZiSW9leDBRRUtnZk12U0FUVlhEeTl0WGtnVThKMy1nUEFpNDVDSTVsaWxocjdPcXo3X2phT1ZtQVB0eGd3T21MWjI4aXhVTE9CS0tGNXVKZmhaWjZZcW42WkNZVkhuZzV3eWg4a0pUUE5Dc1U0Sk5zZURnc2k4bTBxRFNObndFZjV4Q2pZOVktNnhn?oc=5
-- **Source:** ServeTheHome
-- **Published:** 2026-12-30T10:25:36+00:00
-
-## How Far Could Microsoft Stock Fall Next Year? - Trefis
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTGJud3JWRGVfU0ZvenQwWnh0dUREMFlTWmoxOHFKZVMyaEtlQUJnMUhyelNzdm5IRWFWNnJ1ejdZZGtMRk40LW5kTmI5c2x5Zmhmazl4TW41NUhaa1lIRThnVk5wMlBRY1pSa3BwQTNCRlhLX0RmOFMycGJwWHFub2J1VVBlWjN2SzV6S25pZHJzYk41UmJZUHNCVmZlOE1adUZLSzVvSGw?oc=5
-- **Source:** Trefis
-- **Published:** 2026-12-30T10:15:20+00:00
-
-## Humanity faces its greatest challenge as superintelligence looms, warns Microsoft AI chief - The Express Tribune
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnlhbE5CSTh2eVZrMy1EQ3diUS1vUHNZd2hPLVA1eHRDRkNtTWpKWUtRNGdKME9BTWFQTnZxa1JqV3BTNmlnYk15OUNXRkRObGxYT1FTaTR4Q05IdjF4V0M4NUhjOFZEVkNnMDAwdEFadzBpME9oOWhROVdkNUUySDF0OGs1V0FjeXAxaEU3ZEFoLXpxRTdXTDF2RW9rV1l2VVBkZ0RaRzVJYVE1ZUppdVBDWFZPZ0xQR2p4Z3Y2MzJzdGhU?oc=5
-- **Source:** The Express Tribune
-- **Published:** 2026-12-30T10:01:25+00:00
-
-## Agents Running Inside Salesforce, Slack and Microsoft 365 Never Touch Your Gateway. Most Runtime Pitches Assume They Do. - LinkedIn
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1BVV0N6cVUtNDlRMVA2WF8xNUQ0cUZ2VmZpWVBiV2M3UHo5MTQ1RENtRHJoSU1HSXE4dzlkNmoybXZhTHM1MmQyZjJwdi1PdHRMd0NGTWdRQjlmM2dJNzJobi1OZWRzcXdid1hsenY0MGd5VGQ5N3BwUlVBOHR4cWhKZlBYSy1pV0szN1pB?oc=5
-- **Source:** LinkedIn
-- **Published:** 2026-12-30T10:00:33+00:00
-
-## Modified agreement approved with Microsoft, half of child-abuse couple dies by suicide - WyomingNews.com
-
-- **URL:** https://news.google.com/rss/articles/CBMijgJBVV95cUxNY2hUSi1jQ1FjUEJFVG1GcWFUNEVrMkhpUFBueDEzUXdJdmpvYVVMZjNpWF9ySWJoNUs1RjVTeUxtX2FBWFlpamtlbDR4SndHMVBKb0gydVN3MG9LQWdfZjRiVm5ZRDI0MDNkSjR4eFJBaF9FVkhlbkFfeTFfOGwyUnlRam9mSGpEVy1oVlNfRmhSS1VZaFM3WWZyTVdXX3JqczZhS2RIdG1sRlc3bU51LU10RVJXOW5nMHdEU0pFRDlBMXJLNUtkdVpZQjY5QkhnTDFQN1FheDJudGhvanJLd0pRV3JoVmloREJlSWlRSmpDMk5FbEVycV9RUTJhT1EzaktHbWtHUmdydU1IZHc?oc=5
-- **Source:** WyomingNews.com
-- **Published:** 2026-12-30T10:00:00+00:00
-
-## Give your New Year’s plans a place to grow with Microsoft Office 2024 Home for just $109.97 - Mashable
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPZk5KOXVLdHpWcC1OTUFtSzhlQy1nY2lsM2pFU19GS1VWckptNWRObVc3alo1dFlfbUdOVUpzTzNEVGFfNUtseDFVcFNqR21KeVdZaXczS0xxUDdmWEE0TDd4S1Z3cE9GMXQ5MmFkTnBYNURHR3lHRmRaQlZUS1RjbjVqOFc2Nmc5YVpLaE1nU3Izb08xamc?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNX081N1F6Mk9pQmlXSmcwXzVCM2czZThPTzFkT2hEVVprUGNMbU00X3N6ME9tOHJnV0RFNlhnRk8zRlY3bl9oVjV0WWxzQUtPeG5oS1U2d2x1YlJjY2ZKR1J6NElJMkgwc0lGd0tlTnRCcko4SWtOak1jOGh5X3NMWWpR?oc=5
 - **Source:** Mashable
-- **Published:** 2026-12-30T09:28:58+00:00
+- **Published:** 2026-12-30T22:52:30+00:00
 
-## Microsoft AI Chief Predicts Warns Agents Could Soon Alone Run Companies - Analytics India Magazine
+## Microsoft AI chief predicts serious loss-of-control incident in 2027 as agents become ‘smarter and more capable than any human’ and harder to turn off - Investor Junkie
 
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUjF2RWJqV1RuY2xyOF9GYjVVSnFFcGhIdlhQaURnX3dSYldsZmpubzNpTE5nb0pfNFJvajdnbjRiYThPbDJ0WWVzMWVnODh4TGkzWl9yMGdINjBWT2VDZ3dKeDllNmNVRXBHbjdya1Z1UjVvWVRtVW1sV054QjdTdzRBNXI4YlFQS0o1NUhyUHg3MVNjZ0xRbXR4M3NmUl9aSmNTSDNBZlBpSHpZdkx5UzNTMmRmc1c3VWppWlBRMGx0dw?oc=5
-- **Source:** Analytics India Magazine
-- **Published:** 2026-12-30T09:26:17+00:00
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQaGFCdDlrbXdpTXlDOUthVVpQYmdHemVYWXFGLWw2S05rS2h1aG1mbC1rMDE5SUxQRFRlNmIxQlNvakw0Ty0wa0pHTkEzZ2o2M1NNbFVJVnBoejFJN2xodjhvNUxSYThySG5tNnBGcVFUWnRsakxwVVJqbFZzY2hkelhsOFZXRFlzblN2QWNJcVEzdE0tQTBQZXJlTmJqaTZK?oc=5
+- **Source:** Investor Junkie
+- **Published:** 2026-12-30T22:27:17+00:00
 
-## Microsoft AI chief’s 2027 predictions: Self-sustaining agents rise, open-weight models lose ground - The Indian Express
+## Microsoft AI Chief Predicts Rogue AI Data-Center Incident and Infrastructure Cyberattack in 2027: 13 outlets compared - NewsCord
 
-- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFJmWkRxWEg1WGlCZVQtbm1vNzlsVkMyYXRuN1Q0OENOLVI4UGxHWlFZNVBmVmI0eGl2cUpMRkRnekNLX1VIQVBaM3piNFd5dnFoTVhMOWZGdEp3QU96NjVndVNXZkI1X3pqVkV0UzBDRDJuQVpndlJVOUFOdE94WWZMX0lDdW44aU1PeVgxbHlnUGdidjRkSkJHLUFnS1pqaVJkSjdCN1VfNGlYQkJmblJPSHQ0Z3Nwbm9FWHEzX2tVYTc3OGl3bkxMWDhXclY0YmfSAdgBQVVfeXFMUEFOcV9QVTM3QTgyc0xBZ3BhUHhsdHNpOFVuWmEtT0NWOWxMaDRrdVRiN2Q5SWRMclphcGhodl90dGppbHBOR1NfTXRpaVhiTVNkX0lBNjBCbk9sejlrSE9WeVZiOHJ4N0xGZnNKMFpudkFNX2tSX1RCYTQySzdya2Z3b3ZqcTRUMXdJc2NnNjBPTDR2dVlFWENXNXg0ZnJXdVktOGdnSE8zZlZUeGVGOVZDNmlPazdPMTkxTTNpZE5PNjJteEtncFB0amlBSERSWFYyOGtha2Ny?oc=5
-- **Source:** The Indian Express
-- **Published:** 2026-12-30T09:18:34+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3FlLS11ZkRnMHNrdXBCX1hBR2thMWMtcUNVQzE0R0Zmbi14NWQzSzRaWWU2UE1QWjQ3YWlWMl9sVFQ3VlRZeDVjcWQtSXV5MHN3TW5CaHlHQ1dHdEx6ZHJFZEM1QmJJY0pPckJ5WXozRUdici1QeWhPVnByb0pteUVOUHo4dDI0TG9DZzBBdUdobnJRcXRJdVpMWXVDZ0tqTHFtbmxyS3hMb1R0c0djbEhlRXlPM1RlbWYyclQySG1wYlRuaGc2NHJkRmltSjIwamFmdFNlZTFBUnhTR3RlTEMybl9xYTFLYXc?oc=5
+- **Source:** NewsCord
+- **Published:** 2026-12-30T22:20:49+00:00
 
-## How far could AI go in 2027? Microsoft AI CEO shares outlook - Business Standard
+## Microsoft Account and SIM-Swap Security: Lessons From an Unverified Takeover Report - Windows Forum
 
-- **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOWNiVnk1Wjh6WTg4MWxRUWo5SUZZS1ZpLTduTkEwU2lRWjVIUXp6NzBwNWhpbGF1YWFUVEFTdkFYS1NYbGl4ejluSURwdklDUkhTSWtUM2FadGszNlhfZDhDUVRWcTMzNk1fUDk2UldzNmtaR1pQRnZRc2ZBZmNqTW4tQXZPQkhnNjJWS1dNamJaeWtmZ253QktHZHdJNnh0RHYwX203b0dXNUJrci11TmkxTEhxVmhWUy0wM3VERDlSdDQ4VEZlc3hVR0N6TzJFYTJmTEdUS013YzVFTDlGRlhB0gHnAUFVX3lxTE1DZU91SjRtcGZtcEM1UG9vaVg5UFRTckdEOTh4S0NpalRRa2xYZGdLZVJVcnlOTV9nd1RjWk03LUlMTEh5bWZEcHpBeTNNS0dXYWVZa1ZYd0dGRmF4TElDeDJHSDNQcFNHbGZhZGo1b0NKUGo0MHhKU3Q1dUZFS0RUSEhFXzBKbDRpbm9ZejI3OXYteGctb08xVWFqMHJlVHBtV2xxZWVacm9icG44YXZ2ZktuZHNKVk1WRDFTNS1pdjZRWmJFU29KUk9FZ1ZkUjkxR0lYekpYUVFzWVc0RVlxZ2xpa19naw?oc=5
-- **Source:** Business Standard
-- **Published:** 2026-12-30T09:17:27+00:00
-
-## Video | US-Cuba Clash At UN | Microsoft's AI CEO's Big Warning | Arizona F-16 Collision | World Report - NDTV
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWlNY3k1V2NmX0tsRENqMUl2OEZwanpMT0RaU1VsOXprV0UwU3VDemw2dmlwMU9KdkhzNVlRRk1fbzNkOGllVFRTaVU3U3djcFJhZDRHYy1mVHJQOUVNM3ZRSkFNd0dOUTAxenV3WWJFQ2htUXpIay1rRU9nN0VhUWlYbEstc2hTUkZtaVVnUHJhZXZQTHpQUlUwVXVjU1E3aktMNTc1VUhFOWo2cFFpcDFXUVh0UkpMVzVNdjJCcUE?oc=5
-- **Source:** NDTV
-- **Published:** 2026-12-30T09:06:37+00:00
-
-## Start the year with a $34.97 Microsoft tool for untangling workflows - Mashable
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxQTV9JaDdNdWVtVHNjQnNUQXRVR1VhSkRWVzgwSU5lTDlxVmwxNWR3cUtDWkxYenVvOHJqWmJpU21wTXhVWWJMcjFVMDhpdUdHS1diRG1uX1dBNVkySXdkelo1SGVmOW5aVlZFU2pQekEyNk9JWXE3QzhkR3poQ0VWMEFCWmdndXI1a0dRRGluR25nbmxFbVVRMHhiWQ?oc=5
-- **Source:** Mashable
-- **Published:** 2026-12-30T09:01:53+00:00
-
-## A new Windows virus disguises itself as a Microsoft app to raid your Chrome passwords and credit cards - PiunikaWeb
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQQXBkeTB5bVFwNGFLSHNuR1JJVDA4aTJZUVFWMC1sdGVWSmx6eGszZnF4V3A0dnItMzNrVktmUVhOZzBJdVo3Q2MzU3hYVDRDcXVJVGJYdzlyYUJsMWtFRzRVdm94MGg1dGVueThBVldqajYtcHJJbmhwamlLY1NDTFVn?oc=5
-- **Source:** PiunikaWeb
-- **Published:** 2026-12-30T08:44:15+00:00
-
-## Microsoft AI CEO Mustafa Suleyman shares '15 predictions for AI in 2027', warns the year will see ‘AI dis - The Times of India
-
-- **URL:** https://news.google.com/rss/articles/CBMi9gJBVV95cUxPRlZGejRkUFBlRWdvNWFOUGFlTmk2TnEyUmhnOUJULUlUT3dndU5fem12NkoxTldDdVFWTUxCOHRiR1FuR080Q2wyVi14Ulh5OC1xeFlmQmtTQVVtSXJVSW5ma2RNMTVDMU13dDRPZzZ0b1QybjVRR0Y3MlR6TC1rODVybm5ZbXpRQXpqRHNFWWgtRUdybEtLY3VWcVZhQXFxYnN2V3lJRXFLb1Z0TUtocUFUaThFeWZqdGthQWlxVUJvZC1jandyMk1lbXE0ZnlqbUt2c0M1blA3eG9rZkc3VG5BVTJYY0poNGdqMkRPVTJMOWFza1dFQUpCVzVBWFNDenJsU2g4ZGU2Y1F5TTFhdUF4Z1NWVUJyWC1GYlNrdms3M2xlZDd4QVBnSkI5T243MHozeWdybnFseTlHQnVjRzg0T3BsaXg1T1Z5QkhmU21GWHBwRm5hVzkzNlhJYmlYY1JpM2RNVU5ENlJWcnVjY0tyMjA3QdIB-wJBVV95cUxOMzkyZDdvdXMybkszMnJjMlhzeFdab2VUTXdXQXVveFBtTE42djU1WlZwd3AyU2JFUllOT0JmVmxxc2ozaXhWS09xblZ3akdQOU9KZURKNXdxQjJwWDlwbTgyd0dWeXVqLWdUajRrc2NLYU1oSEN5VTVnOU54eDI0TnZOcXBDaGdyRDVDUVB2UFNleUdjNEFUZElXeENLLU44ak9LWThIOHBLNF9yMDZkbjNBZHctb2Etb1UzQmhpTHFuQWZ4dmZkZkRCRnNZTDdPQlNGVHk5M0lCS1VNWUVHWmY1Rm9XaHJDeTZsbnBkTWNIQ3FOV2YybHNwV1M5blIweXRIdWRnMVBRVV9XUU4ya3p2NU1kN3MtMWNfZlRGQl9jMXdUSVkyNF84Nk1lVWhjeGYwTmNHSWMyanZYVTBRNDJDbGxzUHpjRXIzbElpVmNzTzJ0VEc3aVNuYlp5cGtyc2V4RERoODlrdHFqSmQyNThJSmhfREVER3Bj?oc=5
-- **Source:** The Times of India
-- **Published:** 2026-12-30T08:34:00+00:00
-
-## Microsoft AI CEO Says Disaster Will Force AI Pause in 2027 - Microsoft (NASDAQ:MSFT) - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRXowUENWOXVGTkdVblVHRXhyVkNSSWZ2aWtPekhBS3lZR1pYcV8xQTFFVExsS01Rb3lCSERfTUtxTWk3NFJCbjlPeHV1cTBBclhtem01eGk3SlpYRklVb3pjUDZOYVNsTlBIS0pQbFdlWUlJMklxSzRWU0JjLWVhZUhldnNyZ0Z1a1ppVWpCdC16bXo0bUV2UHpTLXFqWXdyUnhRWGlBbVcyRFhmbDA4dy04c2ZaQUM3REhOWGNDRE1aZw?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-30T08:23:35+00:00
-
-## 2026 Outage Roundup: 45 Disruptions and the Microsoft Exchange Online Gateway Failure - Windows Forum
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxQMENxaFRDZG9qWXZXV1RHczVLZ0k5VE42MzJQZnAxQUVicUJpYW04ZkE3SkpTMHJWZllhWXdXMi1oV2xXV3hWMG9WWDlYNTdQS2V5VklYaWtNSWg2UHJ1V3FQMUg4c0RjMjRseE9wd1dpME41QTloNWhWaWVwMVVHQXlQa3FwcVh5dGZ3azVzMjREdkdMdHBhdHdWY0VnX0VjRU1nM0VWWi1oTnlwTjBnRDNDSGdfSTA2c2RpamIyVQ?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQeTBqbFJ3OWlGS2VCcVVHT3RBaU5UenBqSmFtVU5sS25ZMHpYZVF2NzJMcS1YVGpWUDZvb19hMTRHczhraXZCVEdPMC1MNDhLV1R3eEc5Z0hWaFBReXFtckFTcjlhNUhvZU9hZUVaczU2N3RmNGdvczBINlJLdEdmZ0V3T1BMenU5WkFvMmdqbVZhYkVLckFSNFp3a1l4Q1V1YnpxdDQ4R0l3Q1dvNjhzaU03d0luOGlCQTZjVA?oc=5
 - **Source:** Windows Forum
-- **Published:** 2026-12-30T08:14:42+00:00
+- **Published:** 2026-12-30T21:39:10+00:00
 
-## Microsoft 365 Tops 2026 Outage Ranking With 3.95 Million Reports; Gateway Failures Explained - Windows Forum
+## Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others - Yahoo Tech
 
-- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxONDVBdGVIYnN0am5hX2Z1MWJIbGtlOC1nWW9VSTR3Q05WZHZzaHBFUjh4NmJOZEFUM1pkUkZlTEpDU2pKdVRDMzRieUl0UFVhNy1wZ1FZNHdMcW12UUJHWVluRGREQTloVS0tMW1aOXVLRmFVaG91dmltYkRRMERLaDVSSHB3Szh3cjNmWmZJLVR5VlU0N3lHaUNDQjRqNEJHcGxRdV9rQlpORlo3QzZLNUF0d3dUMkFmZEt5Qm93cXB6NXRkWi1ueQ?oc=5
-- **Source:** Windows Forum
-- **Published:** 2026-12-30T08:14:41+00:00
-
-## Hackers Use Fake Microsoft Updates to Install Browser Malware That Steals Banking Passwords - CyberSecurityNews
-
-- **URL:** https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Lc2dJYjFMRFF1OEttNWVINDQ2N2xoVnRrbE5QTlN1bHdJV1lpVjRoTUg3VURuc21xMlVWeEZCbXlJS29oY3ByaEVyV0hPRVd6Y2trT2hGbktZenZ4V0ZudVZuTdIBaEFVX3lxTE1fQVVfWmFkWHpuWXFGTVZ1OElMRTVweU56cjJaNHpjM05fN1BVZmEyaVcwVkhxQkhOMWp4SHpwbHA3MU1uT2xLU2s3YTBEYXphT2J4Nnp6TnpvdGxHa1FjVV9tb1JYSlNM?oc=5
-- **Source:** CyberSecurityNews
-- **Published:** 2026-12-30T08:11:56+00:00
-
-## Microsoft: Still A Quality Growth Stock (MSFT) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQN01qbEljaElKXzEzRV9UWk1pYnhsT1dGM2ZQamZQeWJiX1I3eERXZHUwV09oYlJUSmNTMFdVbUVjUDJka1BtWUxBUVlid0ZFWE5qM1dKNWFiS05IWWpfT0pCNUE3V1NObElMQnZCR19jMzkzYUZjc3VyNGlzMGRlS0hUQVRDZw?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-30T08:10:30+00:00
-
-## Key facts: Microsoft forecasts Azure 49%–50% growth; about $170B 2026 capex; OpenAI owes $7.2B - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUl9oWk1NWDhmMGoyWVdYREx5WjJ6Nm5ic0cyd3ZjaE9YWVZ6R2ZrcnlHQ2dRbjl0a0pBQ3h5Q2c4ZGd6WkV2dzViR2NFS3R4Z2RJVDFXa0R2S0hPMXcyM2hzMUFvWWRvZmNmTTcxeDZoZFZhZ18xSV9oaFlzYkxYdmtydG1WVzlZbWQ5dkRvRlJsQThYU0dfUk9fd1VTdmZDZExxZDJjczJPeEMtSTNQYWNnbHpveHRUX3h0Sm5ORjc2YXlCQXhpOURqbXRGdHpVOVBLTGhYUHFnQ2NHOW5Vc2F1Yw?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-30T08:00:00+00:00
-
-## Uday Kotak Reacts To Microsoft AI CEO's 15 Predictions: 'Hope Human Has Enough Sense To Keep Final Levers Of Control' - NDTV Profit
-
-- **URL:** https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcVVFaEJ2ZzRKcGpLa2t6UFNnWjJHd2lndmhTcmdCTFozRk1yR1o5WWQwQk9acDdlamo1WWZVVG1mUGNJZHhST2FVMkNJb2VtXzZPZWVFcEFnaU1KNW1MVjNuOFI1TFdlSl9hN0pNVi15bmVRSnNYWkdGVFVTRnFNMDl6SHJCS2VMdlZKX1lENUdrRVdoOGJmTmZ3WnBIVV9ldFg2N3lqZERHeEwzQ2V1ck1rUTI2X2w0NW55UGs3VUJGbEtkcEN1Y3FUX0dsV1N2ZE1DT3FBVldXNkVCZGJqRFpBN1RFNC1xaWFZVGcxc0xMRmc?oc=5
-- **Source:** NDTV Profit
-- **Published:** 2026-12-30T07:43:05+00:00
-
-## ‘Arrival of a force completely unlike us’: Mustafa Suleyman says AI to surpass human intelligence by 202.. - ET Enterprise AI
-
-- **URL:** https://news.google.com/rss/articles/CBMihwJBVV95cUxOVDdEV01WdmxFbG5GUnkyV25wMVNrREVYZ2lfc3E5U3hCV3piaGx3cXdGSE9Hc3pIMmp2Um1jczV1QWlkQUt5eDZLb2d6U2JxWm42RUM0UmVYT2xfRDJBbTA3TC10Ym1yNzhVaThaT0lDWXB5ZFRmZ0MwcXlhOWp0S29SR2RSX0VHSm9Bb3ozNjVacldZeTNlNGczQVlJVmxHMVRZNTBsV1U2VFNEY0l1aXBDYU0wM3FMOHprY3hkWmlnd0QwTHNVQkVjYXV0VzY5Uzh4aWlkNUFhOEhoQ1ZvMjZFUkZVcWFXdzR0cnZkcENCcDFkTUhFZE4tZkM2aUgxSEpDNjNka9IBjAJBVV95cUxPZi1xdUZnODc1c3MwN29xN2o3ZUVTUFBycHlSZ1NwVGhQZHBXZFdqN1RVbFVOSnR1MHBEOVlpR1VpRXU2X3NMeWRhcjhhWjNFYmtyWkEtNmhQUkpLUVVnYk5HZ01TZm53OHYtMTRKVG1SUC1lYmFkOXlXeXZVZWlfQlJBZHcwcFpKeDJuUzc3R21sbnA3STBSSmdnUmkyTzJGTVRRNWFMX0NMeVVfbV80Y2Nndmk1X3lpN19uNE5zM2lGZGc4a1FzNDlobURsd1RUYTlMYUZNWnRfSTdIQVFwWDhsb1hfQ05WaW44R3hpMFlMMlkwZ2tZVjd4aEQzbW90QTh1RFFGTGFnWDZh?oc=5
-- **Source:** ET Enterprise AI
-- **Published:** 2026-12-30T07:41:15+00:00
-
-## Microsoft AI chief expects AI to eclipse human intelligence by 2027-end | Daily Sabah - Daily Sabah
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUhmSW5oOE9nN1M0ZDI0aENsUUdjY1VqNmo2N3JDeENmNmJLRTF5N0tJSzRvU1MyRXYtUGUxQ2Z3LXBhTGdZS2ZGaGRyS2pkeGVUZ1FBZzZfM2FXeXp4SXJNUEhrZ0pCZ294S1NZV0N1ZFhfaWVNX0RzRmc1eHQyX3ZsQU9ZOGRSRWNITVludklPalJVLXpTX21JRmhaWkUtVGhwYnQtZmM1LVphdmd0LWZ30gG3AUFVX3lxTE5jcXh4eXM3Z05mLXRBNGxFXzFtZEsxVmwyRzNPYVVGdklVWUhmRVBXbUJqcEhvTU4wY053UVpsNVlDSURiUjRNaTVHNnZfWVdaWEpSaWlxNmxJWWN3bXdBbFVNdll4VUNHRG1ZaDdudEVVVnZrcUw0N19TMk5qN3FLSTBNNGtuSExNcTFEQjQwbmZpMkpxcFBSY1YtTmFRd1BURkhLWWpwVGs1YjRjWVQ3TWxaQTFKUQ?oc=5
-- **Source:** Daily Sabah
-- **Published:** 2026-12-30T07:35:00+00:00
-
-## Microsoft AI CEO Mustafa Suleyman says ‘now is the time to prepare’ as he predicts job losses for 2027 - LADbible
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxNU0lITzNvbDNTU0o0TGRXQzlVRUY1Q0paNXhCdjZZcHNiOU9YWTlIVktTZlJ4WXlGZzBOclAxYTVmMkVZOXVPdkcwaGtmbE81ZGRkQld3TlFLQ3JxUzBiWDVUX21EZV9lX20yOFg4TmZ5ZnpXRGplcWxZX3REUUNvY2pSQ3M2amVTU196LUtmYVpCR3UwNjhPb2twU2RJSzJZZXc?oc=5
-- **Source:** LADbible
-- **Published:** 2026-12-30T07:30:42+00:00
-
-## Microsoft AI Chief Warns of Self-Sustaining AI Earning Money - 조선일보
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX29kT3ZiN0ZNbG1CU0pqZ01rZG5ldzViRGxaQVN6UWhGMUdrZ1hZQ0p4M0Z0eFk5ei14akl4YlR1TlZlWGZleHJseFdrUEpOYl9lbWZnY2ttMkgtUlRWTXJKVFJmMmFOdnpLNmlFTFdNek52LVhsbFBkR3ZyZ3EzbWxRWk1yOEp4?oc=5
-- **Source:** 조선일보
-- **Published:** 2026-12-30T07:25:41+00:00
-
-## Microsoft AI chief warns agents could earn their own money as automation threatens human jobs - CTech by Calcalist
-
-- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NeFd3NUxyUE1rc05hdjh1SHBJeG94QnAwVm5oRWtJeUk0alRmYkt4LVBvSTZYdEplMFdZVm1Zd0h0bkRqMTByRmJRVW93MzBhRjRXZTZITUZGbjNYUmN0LW1WMmFXNnM?oc=5
-- **Source:** CTech by Calcalist
-- **Published:** 2026-12-30T07:19:00+00:00
-
-## ‘Deeply shaken’: Microsoft AI chief Mustafa Suleyman says AI will outsmart any human by end of 2027 - The Economic Times
-
-- **URL:** https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLW5vSzhiazVHMGliMVdNVW1IZzE3dXVOeDVhcnQza1dKbXVhTGtuOHRyeldlRHJiNERSaDZaOU5OUlVwenA2RGVrTmtzb0U4SFVQRmlCeGpEd1Y4SnVJdWRBMWgzcUdCUEEtTXJfbWh1NllsY1N5aHlEcnptVjhUaEcteVRhQnV3Y2lTTWFKTEtRbFlUQzRReU5tLVQyWUVzQkFhbnNSNmRiYkZDWTB5akdmOTl2TXF5Tll4Wml2U3Y2bEt6el9zb2ROS0x1V1lOcTBNQkx3MkZybHpseUF5QlBHV3pWMjFBUkRvTjVaWU1wM1ZpX3R5N3dn0gH_AUFVX3lxTE5JR2ZTSm1JblJPT2h2SHhqOUU3RE04UHJsaHpZSVNXNDZsVERTMlBvNEhnNG91elVkT3I4bFNsWHZqMUZBNERieE80Z0JPdE8wZzFqVmcyNmQtV2F3TmRLZGtWbnQwbEdOWkZPQUVNS2RaLTI5LW0tcmhTSjl2X3JvTGg0WXBNNFZ1RW54TWVoM0o3UmxGZVBSZ1pyTDdYd1NwdHUtcFVpeXBLaElSeVF1QXZ2VE52aFBEUjJvMmlEUXJKMjBOUkx6MGIyRDdKUWlwQ19uX0gwRktGczRuRGE3S2R6dWRQUDhGQjJ4NERCaS1tcTcwcWw4akVSS0Z0cw?oc=5
-- **Source:** The Economic Times
-- **Published:** 2026-12-30T06:40:52+00:00
-
-## Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast - Stocktwits
-
-- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmhEblNDRHVGd2I1SkZ5SDZWUnR0aWVWeFFKaXRxZ1RRcUsyRjNxVjRtSGwtZ1lKV1QyMGRsdzNIQWFGaTVKQzBKVktaVU1ST3F2VFkycktkMHhFX292MWI0amc5c0gxUmJnb1kwellXQXVzSkJIUmtmTW02X0ZQeUxQaGppalZzM3lkdk1jdFY4Mk1zbVhlRF90WHpqR3NyeTZIRkh2bDdpclhHSGFXQVBsMXVtYXRHQXhzVkRIZVZhZ0Y3S09OdTNrbF9HY25uR1kzSnVHVHR3NGhnZGc?oc=5
-- **Source:** Stocktwits
-- **Published:** 2026-12-30T05:49:02+00:00
-
-## Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be? - BeInCrypto
-
-- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTE95blhvT2M3QVkwZ2ZIdHR2aU5EWVpTbHlwNTN1R09wSlgtYmtMbk9SRTAxVUdKdXFEaWhlZW51M0JDdXVEaUZIc0NhNjRpVVZ3cTB0eFh6TTZDYllNYTJnR1NkZzBoekRfcTRCQVowTQ?oc=5
-- **Source:** BeInCrypto
-- **Published:** 2026-12-30T05:27:54+00:00
-
-## AI's dangerous next phase: Microsoft's Mustafa Suleyman makes 15 predictions for 2027 - Business Today
-
-- **URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT3piVEVyb0ZYQW9iMjBVVGlNOGtFMlNucFUtOGN2eUdsS2U4VEZIWl9aWmt5UmxqQTBwWXZNRldPcGNuelVvRFlVVlQ1Y2laNE0temVwNl9EVjU5TllsNG9BVURiWXBsMlVTR2pZYWVJc3BOWmd5YTdDSmRMd0xacUs3V1h5ZTlaLXlDWVRucllwWktvay1ETnJwU2lNYjFNYXdTYVI1cnVrTjNQNmVGMmZsVmtUeWdFQndPSS1POUlabnhxRmY0QmVXTzIybDRldWlMWE1VQkU5bmloaTFYd0hxQnYxQdIB6wFBVV95cUxPM3FPZFBBcW1CSDdKQjJNWEpWUjlEWVdKOE1ZTkJSVlJvLTJjT2xKcENYcTJfNTdTRGVMRFVuYWozVThQYkQ0U09XYm9EZFA5WFFDTzlMRVk4X3EzbTJVejd5bXBsUm5SMkJnT1Q3X0JmTUVxT0wzNXZGYlVENUpMMTRiZG9wTWlLWnRPQU9WUllNUGlva20yYzBNWUpiakpEZXE3b0Y1a3Y3ZmVIQW52WG1TQ0N3eVpIc21KZlA3OXljS21qeDZFb0hjcVk4dmMtTnRWMXJBeGM0cUY5YXliNDI0WWpSZTdyZ1I0?oc=5
-- **Source:** Business Today
-- **Published:** 2026-12-30T05:23:15+00:00
-
-## Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node - ServeTheHome
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2FCUjdlMkwycXoyU2pSS2UtZU85NGxEVnMtM25fcWxZN3Y5bzlOckJUS2NuaFJhYnE5U25vcHg0cWdxQ0tONkhCZXgtRG1hN3Z6WU53VEZmX250QTNfUG43X05aVjhxc2pWNUZQelBIS1ctbkdQeGxBOU1SZ1Z5dDR5S0l1a2xNTUlrTW5n?oc=5
-- **Source:** ServeTheHome
-- **Published:** 2026-12-30T04:56:35+00:00
-
-## Microsoft Copilot in Brazil: Leão Estimates 30% Less Patent Drafting Time; Patrimar Stages Rollout - Windows Forum
-
-- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxQUXdVbWFxUUVxcEtVdXZNM3BhVmFrTkRndTdrM0JvU3RQOGx3S0ZUaVRGREhvb3Zpc2xZRlZZNU9XVTNkanJudnhPSkNSZ0RMWXlDcHFlX0NObDNyT0pBc2liODRoQVpFdVROR2Q1R3BEdWNiUUJMYllzNkxTU2RETGhJR2RmZVhBZ2dVQUF0VkljSENHUlQwNUZ3MVlRdmRTVWdYZVBmcDlRU0IwNXYydDVWdEhKU0ZBVi0wb01FTTdwclFEU083d1Y5NEFmUQ?oc=5
-- **Source:** Windows Forum
-- **Published:** 2026-12-30T03:53:09+00:00
-
-## Get lifetime licenses for Microsoft Office 2024 and Windows 11 Pro for $44 - Mashable
-
-- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOZlFkaTRvaGpBajBkNGZhcnNrRDBtVDhuMlVWWWM0QjVVRHdQZ0dYWEMzMG05MUl5MkZNOHVxWl9yR3VSSkI2Y3ktX0g0ZVQtWE9aT09ZUkZvbGxncUVPRDl4RkVqV29RLUJoeURHVDRERjVJa1R2QmQwRkx4a1lkb0FPU2hLcUNoeFMzODJuTEUyMUlFZHJlODRhT0RUZw?oc=5
-- **Source:** Mashable
-- **Published:** 2026-12-30T03:41:42+00:00
-
-## Microsoft AI chief warns AI could surpass humans by 2027 — NordoVista - Howl.Link
-
-- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTE81YXFla1BYRWtjbVJpRTZpTWdBT1RMeHNOMWF0d1B1ZTBJZmNLX0xyVWZ2ZWN4Q1d3Zjlr?oc=5
-- **Source:** Howl.Link
-- **Published:** 2026-12-30T03:39:08+00:00
-
-## Microsoft CEO Satya Nadella Questions AI’s Growing Influence, Stresses Need for Human Control: Here's Why - Mashable India
-
-- **URL:** https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbGt0VE1LcEg0a3h2TXh6UFFvcVZSWjJPcHdPSU5vUkpDLUVUX1ZqQWJHUHJPZnBmX1pqaENnaDBEWXRmZHhLRF9Id0F4TXBHWlkySnJkWm0tV25WUnF3QzRtdWljRjBrNlo2ejA0eVZpMVZuWXd6YWlCcExld19ZREdzc1pwYVZIS3Q1U1hIN01ZNzdxSFVvMWx4TVVKS1hHWUpTVFpCX2dDUGYtM2JVOENoVlp5dlBDUFN5R204VDEtci11OVJxNno3aHpfRGxxWXc?oc=5
-- **Source:** Mashable India
-- **Published:** 2026-12-30T03:21:31+00:00
-
-## From Microsoft to YouTube: 10 Biggest Internet Outages That Disrupted 2026 - Mashable India
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPYU1Zb1JCN2NFaTdqUDhoMXF5bnRMTURkNnhJR184djllUjlqOHZGQzBMS211YW5tc2hEZzZNeFVjZ1FMa1pseUZSSkZfdGRpeUs3OW15NFl6RkRLM0pZTHhuazkyYmNTcmJGU293dkpUMmxrS2s0a2NROXl0TjZKaXRqUk9ULVJpeFdPUmRINElsVzBDeERfeVVCVDdjQXQxekNtdzlYdjFQbFJxaHc?oc=5
-- **Source:** Mashable India
-- **Published:** 2026-12-30T02:59:37+00:00
-
-## Microsoft Store Not Working In Windows 11? Here's How To Fix It - Yahoo Tech
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWtVR3RJTWFTSFQwY0FiTjlUVEwyYkFWRVRxdEk5SExBb2JoNXZEdzV6eW9NZUpKWHE2cndfdThWaXdEX2hCRWR2ODdLLTFlV05maml3SXZvWjBHa0FxbnNDVnhHdXZRUktCamVQaUNBLWhXSUtOS2FpNjVVSFVYOWVQZlB5YUQxTEU0ZXJRU3otZm01cVhj?oc=5
+- **URL:** https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb29sLTdIdHBpTlpEU095blRnYkt4V0N5YzBsSlFrdnRjME5FWEQwY3dOaVpQU19jWFdDaUJMeXo4VFlRaG9od0hxbEdyQnR6N1NITmVQNVBrM0tOdTRxYWp2V0J1UkRWeWhJcnFQSU96M1lIYUFZanNDeWVoRVR5dHFRRmEwQ1Nlbk9NN2pqcTZlRHNYYnUzbFo0VzVGYUZUSU03TEk1UGE2QjU0SmhrS3VQNjZTWjR2dnBjSldORnpNOHBjcU4zUDkyTXQzcGZUeGd0Q1dQRDdfelY2LUNsZ3NRTE42d2NZQTZSdzhMUHRxMFRGWEJjZzJSZnQ?oc=5
 - **Source:** Yahoo Tech
-- **Published:** 2026-12-30T02:35:00+00:00
+- **Published:** 2026-12-30T21:38:14+00:00
 
-## Who Owns Steam? Valve, Not Microsoft, and It Is Private - Digital Boom
+## Microsoft AI chief predicts rogue AI incident, medical breakthroughs in 2027 - South China Morning Post
 
-- **URL:** https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lUW5PNGFaVjFiYU1oWjdJb1FfdVRPYWxYMXUxc3l2bDd2dUpsT29kLXRqQUc5Yzk3QUhNWGxYb2E2TnBTTnBvR2k5dHlwdzlNWG1XNVo5NXFOcW10TEE?oc=5
-- **Source:** Digital Boom
-- **Published:** 2026-12-30T02:30:00+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWTBLRG1XODhrTGVzVGhMTnJfUWtSLVNDXzVCODJwRTV4a2kwUkRXOUhYOWV2RXNZVXhreTVRbjNRT1NvWTFvOVFJbXZPSVU0R0V4c2JQWXV4SF9tY3A0UGpuTHMzT0ZNVEZzQXlwSXZBUE5zWWNEQjZkeFZKQV9GY3N3cl9vZDNlcDlfajRuTjdmVDFSVjRVZThZZnZrbVM0LUpNVVpHY2ZBZDNIT2xVUldkVG9QVGp2cksxU0pVNHltNUJjUUNuUEVLZ3J5X2FHUjVETDA2ejhfSnQ5QjlLVw?oc=5
+- **Source:** South China Morning Post
+- **Published:** 2026-12-30T21:38:10+00:00
 
-## Microsoft AI Chief Says Self-Funding AI Agents Should Be Banned Outright - bloomingbit
+## Microsoft Proposal - wyomingnewsnow.tv
 
-- **URL:** https://news.google.com/rss/articles/CBMiVEFVX3lxTE92THdIUFVhd2RNOWVkRnF1bFF4bXBwUUdTbG5HRkt1Q1BGZUg2RzM3QXhVNzB5NzNLaWljamlqTFppalhhMmlxcm1td2dIQUFReEk0eQ?oc=5
-- **Source:** bloomingbit
-- **Published:** 2026-12-30T02:07:30+00:00
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNVEkwdVdBLUhlU1V5MGxjYXY5TFNZSVZ5VzNnNnAxcW5JUjdNeEstUG9VUzVWWkQwMUVZclMtUWRBRDlTdEZHMUhUZVNIb25Pd2g2UTdxWGM0MG1Fc1pwZXpPU3BuRHNBVTRGeDlma3NJbTZ6SHZvZ3VPU2RoRlB3enByQU5hSzJHc2ZTOFNEVzFrMk5ibnVMalREOU8?oc=5
+- **Source:** wyomingnewsnow.tv
+- **Published:** 2026-12-30T21:36:00+00:00
 
-## Microsoft AI CEO Mustafa Suleyman calls for outright ban on self-sustaining AI agents - Crypto Briefing
+## City Council approves revised $35 million deal with Microsoft - wyomingnewsnow.tv
 
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNNUtjakZUaWxLQWdnVlRoc09TbVRhN2lUdHljNTdYdWRlblJuTEZWMHAzbzFfZ1NYVkZLT29DdEwtSF9IZzkzdlVhQjloM0NockdMajJxUzlSLXNyd19IMzlBa2tERlpCSWZob2lQV20zZXY2blA3eUI0bVNzTmYyTi1B?oc=5
-- **Source:** Crypto Briefing
-- **Published:** 2026-12-30T02:02:45+00:00
+- **URL:** https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMV9mM2ZFZU8xcFlCdnk5YXdaUnA4cmQyZ2pZR25pUFZKYnNFMV9aVFR2Nng3eXU4SUFSSlhXbjhqZDd5SjVoUW0xZXkxdVc0M0VOaXFoVXBRdFBrdmducEc2Z0ZrZFozampLRi1UZzhFQ2NfN0dySWN0X2QxYk9veHdpTmZlTTY4Z093c013NURaVXd2YWJLWUNYdkRFZHViM3AwQ1prUVNCdlc5dG8wNVNVcUh4NmktOWh5cTBzZ2U1WG8tMWpoaERnSjB0SndNQmVGM3FzUGlzN1QxbUFsWnlkUEw?oc=5
+- **Source:** wyomingnewsnow.tv
+- **Published:** 2026-12-30T21:33:00+00:00
+
+## The year in Microsoft: A $357B plunge, a wild rebound, political clashes and buyouts for thousands - GeekWire
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnhIWWVXbVl5X0dxOWcyTVM0ZnhBaHRyUkpjU08yRFpQUjFWVzhtdGpOb2pFc2dwMjFFRUk2STd3bklOZFpLaXRqNWlVM0pab2xEdXBlSDBQWmdhX201VFExcmxmZHNhQ3p6clR4Um9PR05OUVQ3Y1FWTFlVX1RSNXhRY2VBSDFJbWpSS3lfMmVOSDcyaFdQYTQ2VXRTbkRIeVdfNmJPNVpwTzFZVTFxUDlsOE92MjhWTldBRTFzUFRKaW8?oc=5
+- **Source:** GeekWire
+- **Published:** 2026-12-30T21:12:35+00:00
+
+## Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 By Reuters - Investing.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVAzTE1uQ2RraWxBaHEyS2dwVGs0TVNyc3NLeFlsOG9IaWx3MFg4M2ZWMjUtTUlxNmplaU5YTjFiM0VFXzhseTl2N0pQODItbnJEbFcwaWI5a1FXdGFmVmlPbGw0ZGs4LXBkbG9iZ3lNdEE2aTZtTmFEWWQ0MUxWc0FVdUloMV9Ed05zQVJScU9kWFBuV3A4QkctQU55UFBSTzV1aGY1ZElUSHZuVnM3TTl5a3JKWE4xMHVxemU1MUhHdW1iNkZzejMwRlk0bVFRR0pidw?oc=5
+- **Source:** Investing.com
+- **Published:** 2026-12-30T21:01:01+00:00
+
+## Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 - The Lufkin Daily News
+
+- **URL:** https://news.google.com/rss/articles/CBMijgJBVV95cUxPTmRHRmo3MVRkbms4Nk5DalVJNzRNRTNQZG5pc042MkxLM28zTWJQZ0Y0ZkFDYVJxcmFDeHJTbnI5YV95MGYxX09OQ1ByYkVCSUU3SFA2NzFPT05fd2Mwb01wY3M0dUdseHRCNzAwWmhOOHpLQWpIclM0SC1VcVh5VGZib2lFUVhOVWNCdmZ1WmM0LWFJeWVjZmpOMGVNQm15NHY1VlBvcVE4ZUVLVm9GMGpMNm56SHlTeWM2TE9HeEZQc3Njd2h5MXZEQmZfcGMzR1ZJdXBWZ2wtRGZfY05DRjdjSWRQOEpmY3Q4aTNIVjBDMU5UVkRPd0g3aWxwRGZsYVRmYXZ0UjlqU3hGZEE?oc=5
+- **Source:** The Lufkin Daily News
+- **Published:** 2026-12-30T20:53:17+00:00
+
+## Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxQazZ6RmR1Mk5SM3Bwd21EbGc1aWRiSE5ZeHBuR2xpZ2FtVF9RMHFEaWpVZEZKa3ZIbDl2T1RDUkNHeHlKdDFyZnplem9IUzVMM2FqNjVsSHhJUGhlQ3U0Q0hqenpPaGlSSllJSlhqclZJNzRrZnhMZlp4NV9qRE5DTUlDVkRXX2ZEUzBpbHluRTI1bUk1TDRnZXpnZmlVcUx0VXJwZE1GZnBJRTF3SV9MUVYxOWxVa1RHejB1QUs5cC02NmMxN25oa3RaQzFyaUx4RVNVOUxnZ2dvN2dRSVNKb2ZoLTBhQQ?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-30T20:48:11+00:00
+
+## Microsoft Chief Warns AI Could Develop Into ‘Alien Intelligence’ by End of 2027 - Howl.Link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPa3p2TklBNUUxNlBfUVJUUnhTeXJnNHFpSThBb2FfbDhzRVdhN0E2UUxDaUNqT1JLa3o4?oc=5
+- **Source:** Howl.Link
+- **Published:** 2026-12-30T20:38:15+00:00
+
+## Microsoft’s AI Monetization Push Is Gaining Momentum. Hedge Funds Are Taking Notice - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxPSzFUdF9YX0RQQWVidVJpaG55dmt4R2c2Z3NmM3RfdWtqc0VQdnlWYlFRMlo5NDFJOVZZVThpcXMzQURncFZWSlBlQTF1MzVrd1NWQ21pZE83ZWZDQlBzdUZZa2NKckhGRWJrNVkxbFdnSnNMODdHczJkaXRfQXNKQ2FwMU8ySXZQa0F4OVZMbFZ5d3JOa0RPampfSi1ONmJYY1QtVQ?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2026-12-30T20:22:11+00:00
+
+## Microsoft AI chief predicts cyberattack on critical infrastructure, rogue AI scare in 2027 - Geo News
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxPODFpQWZYR1U5UVRSbElndUFFcWlDcXdraGExVFlUSkNBdmdIZVU4QURuMXRIQnR1b0U3bFh2MUpoUFQ4OENKWGxKNldWR1ZjMmpqOTdXNDRRSzVvb2VObERWNUF1aWZtZlRfQ29LVmszSmFCT2pfY19mZUxsVVZDZ2JUdGREcFFiLXBjT1pVazRLOFdlSndaTlp6UlB3c1ktekVOemhrZUpZNVJmWkVfZE9lVWg1X3BsSjBUS0tmVQ?oc=5
+- **Source:** Geo News
+- **Published:** 2026-12-30T20:18:00+00:00
+
+## AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian
+
+- **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5
+- **Source:** The Guardian
+- **Published:** 2026-12-30T20:12:00+00:00
+
+## New year, new PC setup — get 2 Microsoft licenses for $45 - Mashable
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxQNmVWQUVZTVJlWE15WklFM1lRZTdHVzB0aXZpdjRJUFotdlBXRWtYQ21sOU41UGJpOU1HS0V5ajFKYWwyN2xnOU16TnhIYVoybGZsZVFhOGpSOHMyRzI0ZmFFYTJRTEx6eU83enAxUkNxek1WTzVkV0JMNDNmWEl6VWRISDdXejBDMWxHa0VabjhzMGxPdDZHYW9sYWhIQQ?oc=5
+- **Source:** Mashable
+- **Published:** 2026-12-30T20:11:38+00:00
+
+## Dan Ives: Microsoft is perhaps the most underestimated large cap name out there - CNBC
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNWFJjMDgwYjhiWVFVNXp6OVFLdDhPZUFUM3FtX1EyQkdLU0JRb3FDODlLb3N2WlNZb2doZFdfZ3AtdEhCVEdZNGowYk5GVjBKSlpCS2dMRU95X3phbzM3akR0bHNkYjhhRVNQcmZadFNXcEI2R183bjQ0WHI4bXd5RjJKdkpIX0FKc1Q1cHY4aVZTakVxclhoTTQ1TkpoY01YVHQ1VXZQUlRGbXRsUFJoOXljNGxzV0F3enVwcXV3?oc=5
+- **Source:** CNBC
+- **Published:** 2026-12-30T20:05:30+00:00
+
+## Microsoft’s AI Boss Just Shared a Grim Warning About What AI Could Bring in 2027 - Yahoo Tech
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2xCenVyQlh0TjBPV2RyUDI0emNMWkIxV1AwdEcyeXJPeld4aFJEaGR6dWdteG1EU3hkUEQzb3NmYWtpb0xlSUJZRThCZ2FWRmFLU3NLbUVNeHFBQjJlQ1NGSFZ0dHJ6b3I3WElTVHExTG1rUzFBOEdLeG1kSG9hWEZKa2pzZw?oc=5
+- **Source:** Yahoo Tech
+- **Published:** 2026-12-30T19:49:42+00:00
+
+## The full Office Suite with no monthly fee — Microsoft Office 2024 Pro Plus is $39.97 - Mashable
+
+- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTFAtRVBxSXM1a3htaHJrWERkNHdYeGxhTVJVNW5QaTdYbFQ3dWlaLXNPS09SRXk0WFd6XzVVVGtvM3VvNHEyek0yRkF1Nmg0bVpSSzd0QXZCczhuWG9Vbm5sMUJjcTNmLXRCb3JXbW1vWE13QXRRM3RBaFJFamk?oc=5
+- **Source:** Mashable
+- **Published:** 2026-12-30T19:41:30+00:00
+
+## Microsoft AI chief predicts major ‘loss of control’ event in 2027 - The Times
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEFJMUdmOXNjS0lvbjBJVGo0UWFrelhnQ1g1ZDk4M1V6a3o4NWZtTWFMTUpyNVFIVkJjR2lxZnVUY1lBUHJvQnNVaEFuclBuQXlDbkRiOWE4Rjl1c2pSV21hVWRZcjBLSVZuSGFqT0dkS0lxX19EdGFhX0o3b3UtQURua2lDbUhneGtfdElsbG1Jc3dBZGpGUVdmZ29ZeXpEQlVuRkhGRVcxQ2c?oc=5
+- **Source:** The Times
+- **Published:** 2026-12-30T19:32:24+00:00
+
+## Microsoft's three 20% drops since 2024: reading a drawdown for NASDAQ:MSFT by MeanStreetAnalytics - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX191MXBKeTBqT25wNGl5dmxGcWlXbzNISV9FcmpnWnpFZ0EyNjJ2eGtjYU90TlBtQ2E1cFk5SmdUNGJRbXRDdjZPcEVhVks5UXdseWt0cWtzN3ZlSEhWNkhGMGJETl9RYWUtb3haVlppcG5zUU9IZXpUcjYwT0J5VWRXd3F3eDdoMHBvdjZOSFhXeWhrb0J3UXFqRF9RM3lqTE1Sd0pmOGY?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-30T19:31:35+00:00
+
+## Microsoft exec lays out 2027 AI predictions - Fox Business
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lZWU1eVl4d05mdkp2UnpSVVZ3ckstbnBNLUZfWUtmYTVZUWJWYVZmZFFINjI0a1phRUwwYkZIakVyTlY4TXZpVXhqd01Zd3N2N2ZJZmhKcEw1a0k?oc=5
+- **Source:** Fox Business
+- **Published:** 2026-12-30T19:17:00+00:00
+
+## Microsoft support activated a genuine Windows 11 Pro copy with a piracy script, a user alleges - Windows Latest
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUDhQUlR5clFkbkc5TnNtUi1DVVNBY2MyZG9KTnpfMEtETWF5ZEl1d296WThYWFZGMUFUeTl6d3dpVUdWNTAyN3dCOXVidlNVX05lY0QxSHN0ZmRfOVROY1B0YkhZcWRyTGhJeGhJVEYyaXNZNVUtTk9KNXVDT2w1bl9ycWxnUGNQemFJUkthcnF0Q1VMZ3hYeVNnS001QTdIdU1zOV94OGlld2ZvdEVIckVvNTBKNFRTb285RDZ6TUs4Ty1NY19aTll2YkVHWjhw?oc=5
+- **Source:** Windows Latest
+- **Published:** 2026-12-30T19:09:41+00:00
+
+## Cheyenne City Council OKs 20-year Microsoft development agreement after revisions - Gillette News Record
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOeVlDLTJlM2NNdGRNTGNiSXNHT2J1dXNkQWlicGFfblRPTWJoUWJENGM3Sm5jcWhOM25IelNUNHJCZ3RiU2I5RTJpdjU1OTF6OXpqblZmZFI0YXV4c3B1eWZMdk9CcVMxSnlhMS1nekJmUk8yRG0yMkdnYjRzQzFpVFEtLVVQX2xOR3hnemZJdldvNTZvRGg2Y0tRSklIUQ?oc=5
+- **Source:** Gillette News Record
+- **Published:** 2026-12-30T19:00:00+00:00
+
+## Microsoft Copilot Camping Trip Test: Useful Ideas, Unreliable Food Tips and Budget - Windows Forum
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxOT0pIOXdyMmFLenc5ZVNINHF6cmlkMWZ1Y0xjN1VBUmo5Ymdpb3hwMzFXU3MtY20xYkFiSFkzUlVtQkQ5QmRSRDFXQWw0cVQ0dk1hMk1BMnhoTlpFUDUtRjcwOFpMbXY0TjRoSFZJTDZmSTY3S1pHNlpDVEQ5MnVLeVh6OFdzanVuaV9YSXE3QTZmWGlVR3VZNEo0RGxwdjlfc0s1SmdPZ0R0TVBLdG9XQ3VheWN3NEJPQmc?oc=5
+- **Source:** Windows Forum
+- **Published:** 2026-12-30T18:52:42+00:00
+
+## Microsoft warns of iOS 27 feature bypassing web protection - SC Media
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxONFZzRkxKWElfam16MEU4QWZVdWdZNGZPTHdVdzJnWGR2WlRNYkpqaFlQbDAwUy1qNGo1NWIzaG15UEtGb0dnRHJma0N6Wm5ZRVN3WmNRSGd0QlliczYxZXM4aFJ6c0d5emJGV3JickVrUUZ2RmZSNUdHOHROakRfdHdiQVdvTWExeFA3bDh3dTBUUQ?oc=5
+- **Source:** SC Media
+- **Published:** 2026-12-30T18:39:42+00:00
+
+## Tech executives offer competing visions of AI's future - The National
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxQMkNkY0t2dkY4bUl3NlVFenZXbjJ3R1d3MF9WZ01Ua1V5RmN2RGxmWXlWRTY0S0tVLWZHLXNtaGctUDdBSHRDcTY4X0gzc3RsaXZaa0J4Y01ZZzRXS2pYMXZ2SjVvRm9iN0g0cTV4c2FrNERpNURqMWc4SUFTSmNJMVJTY1lWWTFKN1BYaXQ2aEJVM3Q2a1ZjcDB2a1RTWkl2bzY0ZHl6Yw?oc=5
+- **Source:** The National
+- **Published:** 2026-12-30T18:17:14+00:00
+
+## 'It's Humanity vs. AI,' Microsoft's AI Chief Warns In Bleak Forecast - Gizmodo
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxONllWRDJnNVNZTFNiVnpPaDZVWjNDc2htUXB4VXNRRmJVeXFZSlNveDNFSjdWX1Y0MTVMZTJJNk5pQ193Sll6SXYtQWhqM2ZscmZLU09JSkVnOWkwUl9OUGt2LTcyMkppZVpkSXJ0NzF2SDZldmp3VmhNVkphTXRKajNZUjZ6LWVYUXZSX1NaS0R6WE5kdGdNQ1VTSi1ZZldwRHU5TnVsVmc?oc=5
+- **Source:** Gizmodo
+- **Published:** 2026-12-30T18:15:42+00:00
+
+## Microsoft AutoUpdate for Mac: Install Version 4.87 by January 31, 2027 to Keep Receiving Updates - Windows Forum
+
+- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlBodlRSYW1USVlkVzBDUVRmd25Gd3k1bUJIWDhEX01ONDZFdVNFeWNWeS1sekVmQXkwOGJPMTM3akp2a1gyckpFWjg0LXZ4RG5vQTFqdzJqcTRuaGd6cDhZMF8yYU96dWFDYS1BbmFHZjYzb3RaLXRWUkpweGF0Qk1VVExpREFOa2F3V0t5TGwwZjV5djBSZnV6WE9ZY1h1QW82V3BLWFVQckVjdHhDM2VKc2oxU3B1ZlJfWDB1ZmxrOFpEWTFreHZqU3Q?oc=5
+- **Source:** Windows Forum
+- **Published:** 2026-12-30T18:13:56+00:00
+
+## Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ - Barron's
+
+- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUk5JbFVmTUg1VWJ2QTl5R1lCRDNIdlhNQUFHdUN6Y2RWUDh3SDJhZllmZS0xVm9jRk9oNXpyYXhFRmRxNk9iQk9OT2dQZUVGLXdOUXk0V3NVS2o5cEVSNGZaUUtKcjcyQ1RmY0NRVTk3NU5ycDNoQ1AzMjhhRVk?oc=5
+- **Source:** Barron's
+- **Published:** 2026-12-30T18:09:00+00:00
+
+## Xbox & Microsoft Maintain Their Dominance Over Annual 'Most Covered' Gaming Companies List - Pure Xbox
+
+- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxNOGhoTkNzRnpvUHJTR3g2cjRIVnFUbUl0Snd5OFV3VFZhTFoydTFFYzU2YlZ0SlYwRk40d2dVTUptTWpIWktoZ3VYSDhhSDM5aXgxV1B2QzM3dXhOQ0JHVUtzdnR3ZkNmMDVJMWlmLTV2NElzOE5wS2tveS0yOVk3TVQ1S3FrNGZ6dFdBbTFaWWtnSjhpMFZ2dVFVVE51R252NWJ5SzdyY3Rja29pQ0VtUWV0Z2RudmNBWWhjX3hwSW4zcnp3TTZN?oc=5
+- **Source:** Pure Xbox
+- **Published:** 2026-12-30T18:06:00+00:00
+
+## Microsoft Copilot users have until December 31 to rescue old chats - Startup Fortune
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3RudXY5elhLTzBVZmY3Q1NDSWVibm5JNzF0eldzd2VDYmJwU2NVMlM3V0I5eUxkVEo0dGYydGI0SXRLUy1iTmVqRE9QSG4yckUyMU1iZzZJZTBxVmlZMllnNElncG5peW04cC0ybzBQYzRnNHpSTmNabnlSVy05dmt0T3NNYzIzMWY4MFdkLWVMTkRsaU5sOFd3?oc=5
+- **Source:** Startup Fortune
+- **Published:** 2026-12-30T17:59:22+00:00
+
+## Cryptocurrencies price prediction: Pi Network, Microsoft & Cryptos – American Wrap 30 December - FXStreet
+
+- **URL:** https://news.google.com/rss/articles/CBMi4gFBVV95cUxOakIzWF9USU93XzdBRFN0RDZSMVRRbHEtVVpWSTEzRnNwX1ZWQVZhV0JONS1DVkZlS2RYZGhXYllobjBCejI2TzFVeFkwSDlvamJJYktIUTJjaEpUYXhUYW1IM2dmU05VeXdwQUw3a09iZ3hXU0l6MklzWS1SN0ZZbU8ybUJyRTJBYXZMSDBueTU1b1o0S2ZtdjZ6V3pja25obUFmOWhQTHFUY1NEZkNwY3dDZzRpc1drQjZpaFBwUk1RblFZUV9Zbk5YVWttSnhZc1JyaHhZWVNmaVNKd2ZyQzF3?oc=5
+- **Source:** FXStreet
+- **Published:** 2026-12-30T17:44:51+00:00
+
+## Microsoft issues important warning for Office users on macOS with "major" impact - Neowin
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3Z6d0lVOVV6LUJNQ1hFU0VyY3BxYjZiZnhrZTdKbDNreU9Id3pFdm5saTBncFJVelhyNV9UM0pMS09raF9RVWRiMl9aUnE2WlpyNHNPMTZzdExrYTlVeGJWTEQzOGdDWnRIN3hOZzhkb3lQVnA2QTdKVlp5dHFrNHFxWUdBSkJxRGVoT2dsT3hTUEliNUFlYlBabVNRY3p0YlNaZ3NWRERSaU0?oc=5
+- **Source:** Neowin
+- **Published:** 2026-12-30T17:28:01+00:00
+
+## Microsoft AI CEO Mustafa Suleyman Publishes 15 Predictions for AI in 2027 - OODA Loop
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjZQM0JFTUtjdEtxUnltMFVDT09mN0dCbjFDWnFERWFQOWhBWlVhNWRIQlBvbHplS3ByRjJMZmlGcGQya2J0RjhHeDBXdkw4cWZPbXRIdjNpTmVDbHl1Umx1YUtnVEZpeXZYYU80R0tZLU9ibEVMWmZJSnN6V2E5NGZRRnJmbWRTOUx4Zi1rZFJxMjF1Q1hRTTRVWjJPQTVGYkpjMmxNMlBDVjZNZ01ZNUNHTQ?oc=5
+- **Source:** OODA Loop
+- **Published:** 2026-12-30T17:21:11+00:00
+
+## Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny? - Zacks Investment Research
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGVTU29RRGhkRU9DYkZxa3dnTEpJRXV5di1XN05RTERldXFabTZsQUE4T1BGX3gtSjlUd2EzYVZHVFFNSlQ2dnhFSVoxLWtTQmNUZVh4YnQxMHJreG9sRk5OYVFVTWNTMUlSS1hjb3RRdDNwTXUxSTdIMTc0VnB3ZjZURjZNVEdVU2VYeWp0SVRBM0V5QXlmQkxMUW9hY0hSa184RQ?oc=5
+- **Source:** Zacks Investment Research
+- **Published:** 2026-12-30T17:11:01+00:00
+
+## Today in Apple history: Microsoft hits the height of its ’90s power - Yahoo Tech
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxQS05vQXdJRldTYnJteTQ3QTdKMlBWOG1wRDNzWXNKVUVXODJBbHg2LTV0aGRTdWZxRmp6bDJtdHdURkV4bnRYbGlNUXVQMkc1MTc1ei1yaGJaVjRQRFM3YWpRaGVtNE1XenRjQjg3LVptd2ZRRkhJc1E0MUwzclpUOHZzUXg2TVpQaDcxRjVUOXZycG5SSFJ4eXZOc2VhdGFHaHFNRURR?oc=5
+- **Source:** Yahoo Tech
+- **Published:** 2026-12-30T16:39:40+00:00
+
+## Microsoft Options Price a 35% Swing as Delayed AI Capacity Clouds Azure Outlook - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE1vYjNHbXYzZ19ia2VBcDNoVGExRFg0TkozNG1DWW9Eejh3Y0cxUVprbjBfbFR6MmFsaVNoM1pOcklYODJfTWJNMmVFbmxTTm5Gb1dlRkt5cnZnRThsWnZHVndITG9ES3ZhVFQ0cEp0NkppX1RsR1E?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-30T16:35:00+00:00
+
+## CRN’s 2026 AI Startup List: Fireworks AI in Microsoft Foundry Lacks EU Data Boundary and FedRAMP Support - Windows Forum
+
+- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSFljLWtfcG45Umhsc0todHNFbkhlSVFYMWNDbTBaTUMxVV9EOFhGR04yYnNFcmhzT0hRNGZrdjlrTkYwcEhkSUFKd1l6Und5bExhWEYzLUZZY09WVjRfZnNMNXR6Wm5CakdvbFhDbjNKdWhWUzJQd2s4aHZ5ZEFWVzM5QTFYUFBWZGxxcUJpUFA4ZW9OR3BOeW9yUUYzb05XdlU5SVRmMUlnNkhCVkhVT0dwMzZ6dHo1b2xRY1RHZ0lFWDI2dUI0QjBJa1YzUWZZV1prdXZoVQ?oc=5
+- **Source:** Windows Forum
+- **Published:** 2026-12-30T16:32:13+00:00
+
+## Renewing Microsoft 365 Copilot for 2027? Here's What Its New Usage Reports Can Tell You - eWeek
+
+- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTFBKQXVJaXd6NlFkR21PZ3BlV2QzTnJhWWI3Szc0TVdXTjJvNkxTNVdYb2dqYlZqZG1fRzZnejJIOUdNamRKVWs0QW1ubjRzTzhIWFJIWDRQckd5T044SnRLdXV2aXdNM2tDNGtkODlRS1o?oc=5
+- **Source:** eWeek
+- **Published:** 2026-12-30T16:30:48+00:00
+
+## Microsoft 365 Copilot oversharing: finding and fixing SharePoint permissions before rollout - Security Boulevard
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdW9PSXc5Tk5Hck1qRU9uUkVCUnVLX2lKWmlicEMtcDQybGpBSUdUMmUySFRrV2xhU192MFcwWnpfb0FvQ3VUQnpVSHJPNHBNMDVaWE1VVlpGV1JiVERBaV9NNDFiNXV3Y00zcElLVmE2cFBiQjhiOE41Q19tSkc5eE1kci00Mk5TTkV0QzFHc0ZsWkIxU0sxalFjcU5uWlZWYXZKQXVIWjJ0Ry1zSW91QzZIMkJJRHlRd2ozRDAydHVvZjNVNW1OVQ?oc=5
+- **Source:** Security Boulevard
+- **Published:** 2026-12-30T16:27:53+00:00
+
+## Microsoft 365 Copilot Notice MC1593018 Changes Adoption Reporting Based on Graph-Grounded Chat - Windows Forum
+
+- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnZwb1l2TXVpcDFuOTFOUUxTdGt0Y2lTdjE3MS1vZFB1Y2NGajBNMFVZNW51T0FiT0xSU0U3b29kWk9tSnk0NlJabkZ6Nno0VkdINUZLTGNnUzVOOWxVRlUtSV9MVUZnZnNuWm9qM0R1ZHUwdERhVWhmdzVWcEFMeUhpbjFzWmpxRGs3bkZrcmVmaTFQY0lJRjNTX3h0b3dEODBwaWZVVjhkRTZuVW5jUFVWU0JoTUt2VmQ0SHZaQXJuMnVIM2QyVExFOW4?oc=5
+- **Source:** Windows Forum
+- **Published:** 2026-12-30T16:14:18+00:00
+
+## Microsoft AI chief warns of 'Alien' superintelligence by end of 2027: calls for guardrails - The News International
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX2VWZ0toYkRGOGZIdVhLblY0c1FiNlpNQ242NUJQWTFoeEdaZVFFcnNzRmt6ZTBpVlU0Uk5ENWtORldCVzBOVnBqSU1KdXhTZXJGd1dXcHU1T096TDdoMGFGTW5hUWNVVkRpaEtycURuWlFnWXJMMGM3MWtNOUhidndybTlfUnBQaUQ2UVlvN1ZGdzBWNnhkUDExYkdyY0Z0VWVHalZVYXZsZlVhOXlDMFl1TDliUGtvTnpYSXBQbmQ3NjUyOWRLYtIBxAFBVV95cUxNYmRmZG51aDVuMG14c1d3YjREczJlN0tONXZZREFhckpRVm9zdHY1OXVlQnJZYV9SekhfRDhoWEdTTXpjS056ZkF3Q0tXYmx6Z0hjY0NiZ1hhRGItdEYtSjdPbXZYT3Z3WkRMREF3Sml6RVVLZGlOQUN0OWJUT0VsVTZ4SHllZWQyYWxTYm01NXRCbmdCeV9Kb0F1OUZ5cVQzeUpUSk5GM2Y2RFJRV1g0dU9LYXFreC1RRWtWenkzazhtSjh5?oc=5
+- **Source:** The News International
+- **Published:** 2026-12-30T16:00:00+00:00
+
+## Microsoft 365 Notice MC1585902: Copilot Cowork Local Edge Browsing Defaults On January 21, 2027 - Windows Forum
+
+- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1I3ekpVZWprM1NhczBCVHJLd1B1ZDNjd1htUEFSaHp4QTFtSFpmb0ZjRzRzLUdrOE92UjBWYnh2OFNmSHBsSW5sRVI2c3ctal9FNFpYT19VdE9GYkFqa2g1UUExSnUxMzlnVHBzUmtrRHAtc1JuUWgtRTFWX3Q5Y2lVQkZMLXJ1TFQ1d2l5bmdiLXJRdWtsNlBBQ2V2V1JhTFRGNWpHcHV4bTkyT2VGWFl2anhxak5uWk9pdVJvZmpIemxtZjNub2Z1TQ?oc=5
+- **Source:** Windows Forum
+- **Published:** 2026-12-30T15:52:05+00:00
+
+## A Microsoft developer says engineering skills are 'largely useless now' - AOL.com
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWFUSXJWamM4OHpBcGVFSzZTaTlWbUhIYUhieE1CV2U2QlpnZ0poNTNmalh2cVdsR0NsMi1yLXZsUWt0Znh4NGtQdDFIcF9LZVRMSkFUQ3YyTzAtcmlkemJmVG5pUW8yNGdDVmQ2WXl4UDRkTUY0WFZKVlhFRnpHSE9DWUFocGJoVmhIVzN5OTA?oc=5
+- **Source:** AOL.com
+- **Published:** 2026-12-30T15:48:07+00:00
