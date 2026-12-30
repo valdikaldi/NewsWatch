@@ -1,8 +1,56 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-30T02:28:35.906628+00:00 · 50 articles_
+_Last updated: 2026-12-30T11:36:16.806036+00:00 · 50 articles_
 
 ---
+
+## Apple’s iPhone Duo Lead Times Plunge as Gene Munster Says Supply-Demand Nearing 'Equilibrium,' Predicts 2 - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMinAJBVV95cUxQeFFxTmZsZmtpVnJtWnlDVFNrNUo4OHNqOGRia213M2xSZ2F1Qmtod3ZwX1lDMkd0V1QzbGNNUFhLNUhvTW4zMUdCQkNXTHFsaUZvUWQ2SjFoa3d3X0FlMktLbk1JTzIzSnJqSnZHTzBTZW50YklaNndscndFWFdBOHkxaEw1c21iWDUwUkVHZG13eW51SXBOWHZFSFVDQ04xWU1mRVF3bVVMam5ZY2pyOHNBUDNVMlktMjRza3oyRFZEc05va3ZselNLTEZGU3l4aHN6bkJrTDAwSEF6clVJWGZJN3FpclFfUnVWNGZWVFZ0TXZwMWh0c3dIMzEyenVYWENTNHB2QUdXVFRXcy1nYnRtS1dIYUlLc1VMZQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-30T09:44:07+00:00
+
+## Apple’s iPhone Duo Lead Times Plunge as Gene Munster Says Supply-Demand Nearing 'Equilibrium,' Predicts 20 Million FY27 Sales, Beating Estimates - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMipgJBVV95cUxPd0NQVjhsUmxhRFNDUmRqMmlzUGZ6b1NEY0wwaUdtemZkbkx6R0FsUzFqWmQtYVBYMmN6T1ZkOTVfM1NkVzRYcnhqNnFpUHhDOWxUMnRlRm96dEZIR1JhTi0yVnN0SzhKWDZneUJNbVpqQUNXUzE3ZEZHZkwwUk5nclVka0ZqRUdNTGRYd3VMUkZSX01nRnVaUXBaYXlRUzczY1o3NDBibzlrdk5YWlljZlRlOVVXV09sQWpWckxRajVOZHh4UFcwVkVXX2lQakFtOGlhbUZTYnpnbXNrWG9GeWc0Z2txQVFnLXdwYlRZczk3Yi03eXNTdjZFSUlhTlB3cFhYS0RoRnY4V194UnYwcW1RWFpmWnpWWHdkQjBjRUQ3VjR0bnc?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-30T09:44:07+00:00
+
+## Can Apple Sustain Its Gross Margin Expansion Amid Rising Memory Costs? - The Globe and Mail
+
+- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbW90ejZXNkdwUUQ2LXJZSnFZWFhDZ1JtYjZ2akNoY2E5TzBGbGpnd2V6NncyUjlJcGg1cTI1am5pdmtHWmx5WVVUVXp3cC1IUHpxQXIxUlptQ3ZCUlNEelBTb2x0clV3bG53V19GR3UwVEN6SmxpNm1wQWR3dEl4RzI5UUxaZEVHUFcwZXhod25Uc2hXR0U3OHVOS3h4ZGxzTHJld0lLMXNIN1lESnVoeVJPRlFUQzZzeVpMOEVOem0tb2Z4aW1XUEswYlh6dnNCZ1UxRTdMMkl6T0s2ZFVFZ3d3ZG5VdGw3?oc=5
+- **Source:** The Globe and Mail
+- **Published:** 2026-12-30T07:41:15+00:00
+
+## ZAR/USD Oct 2027 Overview (RAV27) - Barron's
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmZpVi1CSmFmdmZoOTMzbEp4aDdFUnYyQVRrYzVaaVc5ZDlCa09YdjRHeFhENXNBS0dZcDJQbnh2RUhMRTJMQ1ZUMEFVTC1WWVpDelBPcUJxdnhZSE90UXZMZ1Z5NXRFQjBxZzR6RERCSzhKMlJqaHNmaWpqaG5mbnJDRnVKUQ?oc=5
+- **Source:** Barron's
+- **Published:** 2026-12-30T06:32:11+00:00
+
+## ‘I Don’t Need to Care About Nvidia’: Dan Niles Says He’s Avoiding Jensen Huang’s Chip Giant — Reveals Wha - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMigAJBVV95cUxPR3FLRk1tTWh1Z0I3RG5adUNXNWVobVdCVjBrcjgzVm5FVGlzVGlfR2FPaUVxWmw2aDRNbXZjZ2FuMmZXaHFMbVRiWXp2cTZvT1AxN2xpOVVCNm1NT0tKVVktcEZtcU8wSmFtbXM3emZrZDhvODlJR0ItMnZqcDRKUzdvODRGakhRamUtZV9fN3RIQXc0d0xXNVBpMURxcTc0QkZrYWNqMm9VSU5ZcjdLNFM3STdUbHlPNGxhTk0xbms1a2Qwa1VhY3hqelpsVEtaRno2QVpONnloYU5fbjZsaFNhemNoZUh2bllONF83dWExdGliQTlDbDVsbFQ5TVMy?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-30T06:17:57+00:00
+
+## What if Apple's three trend checks disagree for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPUk9DNF9xLVFOTGQ0UFM5Zk9HcVYtU0pxX0taMzVfT1BIMFZldTA1V2RTSDhUdFpyMVVnTS1SMEtadXlFS19ILU1GQUV6ZF92R2VjOEJ2bFhERzR2Y2tkcHNvYnlZQkRpSDJwRk4tOWlQTDZUTU5Sb0J3TlM0c2hFRjZEdkZETVhHUFZsV1VBa0xZUzI4NjZV?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-30T05:31:42+00:00
+
+## Apple xStock (AAPLx) - $343.26 - Bleap
+
+- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zQ3ptQ0t3UzdiTEllaXFySGZSMnQ0UWxGc2VRdURCLVVjTVlRX2I4TDBOSktKdjE0VnlVZDBkenlaX3liUDI2Mmw4WU9mWWFyMjRRYzh2ZGc3V25aa2JB?oc=5
+- **Source:** Bleap
+- **Published:** 2026-12-30T03:53:00+00:00
+
+## Micron Stock Slides Again Tuesday as CXMT Removed From Blacklist - scanx.trade
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxQMG1IMVg5WDJlUFNxUXh2NjZvTFNQUDVHQXV3YjRackZoaHlYRzROMzcxSDNiREZaMmpReHF1Vi1jVllQc0RPaC10NGRsOE44M2F3a0ZyZGxEbGJTOXFsVTROUEROUG5vbWs2RlhmelJjSHYyMXNiUXRfWkpnU3hHUUhzbTluMlE3cy14cEtHcUVqVXBsSFRXVEMxNVBzMGxCXzFfanJROEtxLTBKRXZqQkpjNA?oc=5
+- **Source:** scanx.trade
+- **Published:** 2026-12-30T03:05:33+00:00
 
 ## Apple (AAPL) Down 0.1%: GF Value $302.79 vs $343.40 - GuruFocus
 
@@ -255,51 +303,3 @@ _Last updated: 2026-12-30T02:28:35.906628+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTE3TS1yRXhwSmlvVTZnQ3hobTdaSWphQ2lBN2hqM1VTSVRlWWZsS1JGXzRaV2NSNm1mV2wwTlhrb1hYbHZtazUtOWxQWjQ0RlZQbFZ6ZUxDU2E0NUhFUWNqYmdmNzF4SkI0QkVUcjBhb1lvRWZheXIteldNdUh2TWNBUHB5aW5LZHc4bER0Zw?oc=5
 - **Source:** The Edge Malaysia
 - **Published:** 2026-12-28T22:08:36+00:00
-
-## Oregon Community Calendar: Dec. 31 - Jan. 10 - Oregon Observer
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNDRSM3J1eTNBS19nckJIbFNoLVpBcXJTX21kRVIwaXF5NzFBZjBBVExIYUM1Z25ucEpJV3JZbjYzd19JLTdxZ2JTNlVvMEFVdzdxZXFNbm1nQ1IwelJmZkFnRHRMRTdVOUpKX0FOX25DTDM4X0RQMEhuVXpLQ2pjdHcxZ2EtMlB2eldZbnYyMkhsTzhEZWdTZjhEMC1WaWdNRDFCRkhLNkFnUklGa1VOcU1WbkFrT1YzSkt1blF6OTA1dmc?oc=5
-- **Source:** Oregon Observer
-- **Published:** 2026-12-28T21:45:00+00:00
-
-## Apple wants Meta's lobbying files. Meta pleads the First Amendment - PPC Land
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxQZXFlaUNJOHhsRGh6RFh1blN1bHBLdVFaaXBqckxqMFFRN1dmUkhkTFpsVXdVMXpFUTNqOW9rejRNOXc2R2FrbXlCN3lKelBxRHdLS3F4UTVqSnhtSjJTWmtYV3ROVWpjSEhNX2hiN1ZweUZiTE9IRkFtTXN6WnUxNE1pUnNKMXR5UGc?oc=5
-- **Source:** PPC Land
-- **Published:** 2026-12-28T21:37:51+00:00
-
-## S&P 500 Bounces Off the Same Floor Twice: Can Santa Deliver a Breakout? - State Street SPDR S&P 500 ETF T - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMizgFBVV95cUxQMUxZVWM0bWZ0eVBLWnJVWmJjeWxhQTVRRThIdVVaTnphbFJSMk43ZHpMRXhPN1JnazNGTzRIbDhUa25wbGMwSEdPUlRBVWNrbFFPMTliTUtrWWVHZDFvSjJBb3ZmMm01NGxrX2t3aks4OHU2WjBhNkNTVnFjM1libkU2aVRYOVZwT2ZhTlEyVDNuTmplTXdSWmx1anJEaHV1VExQM0hWbzFZZ3RpcHRjNGpuN1N5OWV2R3B6VkN6X0haazJTQmMtRV9mQjh6dw?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-28T21:09:33+00:00
-
-## 23 girls compete for spot in 2027 Washington State Apple Blossom Festival royalty - The Wenatchee World
-
-- **URL:** https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeU5kUnN5VnNuOTlQMXFKOGNjc3RkeFdtOFVDRkhyRE9uVDFSYzVDaGZ2QktmM0d4cEdLeHl1alVuU2RNYWJBRnR1by1yY2lHZWlhZnl0YzdwTnRJLW9VcS0xcDhMVHFJNFNVUXhITzhKRVU5bUtmUGM3bjc4bnhaTUw3SmpjN25jWVJJUUthN29pYmZSZGh2SzB4ZjFxOWY0U0xWV09mRDZDNUNXcHVzSl9rajB2SktsSHdwcVFtWUY5YVgyaksweVgyaTQzSHdEZEg1c042dGFKMVlSVWc5QzctcGd6dktlbHRVc0UtdGtLWGMzcVFmWkxn?oc=5
-- **Source:** The Wenatchee World
-- **Published:** 2026-12-28T20:30:00+00:00
-
-## US removes CXMT from Pentagon's list of Chinese military companies, notice shows - Reuters
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5
-- **Source:** Reuters
-- **Published:** 2026-12-28T20:17:35+00:00
-
-## Judge orders OpenAI to give Apple trade secret documents by Jan. 4 - MLQ.ai
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxQSElFMVpSNXFwbmFLZVgwdlV2S3ZLWWs2LTQtcmtXRW02cHdqNHFjdWJWMjhfZFlUaHJpdEZFTm8zZTJYbEIwS1dhLW04NktFaUd6OHdxV1pBVHkxaFZDRXZrSFpBUk94dGdTaHgtazA4cTVTZmVlQUdLYjdmNmVJbmZybTdkSHhuekg3Qm54bw?oc=5
-- **Source:** MLQ.ai
-- **Published:** 2026-12-28T20:02:00+00:00
-
-## Nvidia's CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXRSRER4Zkw4QzR4MTB2aVNrR2pMU3JjVWtVMFA2UWd4Yy1INVZldjh6RlFBdGhiYjRFbkxIX2cxOXVQMzhaLXU5US1oZGQxQzZKYVRGeTZDbTZNcDFrUXd1bDNPYm1hcDY2WnU3VHl0RlZxUFJUZm8zMEpkamczbHZzQ0lrSGNCWDRRenpHZ2F1LW5YbnRUb0lXQmo?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-28T20:00:06+00:00
-
-## Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxQeWllc1VKZlFpOFk4WXRQWk9ScXhIM21XV1VGSzRGZzlGa21TYTc0VDZVWjNKNXVoa2VLeW5TN25UYkg2T01Bal93WTBOcWZXOEFvMWdRN0xWSG5PTXdxU2tYZjNoWWF5eEwtMjQzeE81TDRIWlB6aUZ2WEtNSGM0TDkzN19neDRLZTJmdkg4dUNab3ltbGFNQ3MwSmpMbXR0M3NmYWdsVmF6TXNHX1RsUFFRZ0lWeVFzZGdnOVJwVHFoY25LcVJWSHB3?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-28T19:46:40+00:00
