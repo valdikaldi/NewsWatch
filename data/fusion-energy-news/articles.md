@@ -1,8 +1,14 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-30T23:34:27.296330+00:00 · 50 articles_
+_Last updated: 2026-12-31T00:54:22.034636+00:00 · 50 articles_
 
 ---
+
+## State Supports 195 Jobs In Final 2026 Rounds Of Training Funds - Los Alamos Daily Post
+
+- **URL:** https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOFVIdlRvTnVrQW1QUDRLR05qb1ptbXMyeHE0em9xOTZlYVRPQ3RsYVFRYTVRbTYtZ3RGNUNJNkJMdEVtMlpzVEdNQ0ZPN3JXZXRwb1NSdEk0VlRDSHBHWDVXYmZGS3k1M2RYWmdDZ0t1NFBlTzByRUF1MloydHVmVW0wNHRMOFdXTTRVTk81bWxkTjVtTVFqTUM1R3dEUng4MjJRd19xLUlkc05TNEhNS3poRDN6UG1yY1lMejZGQ1RyUXNzcThwdGNLS2xpYjJ3dWJqUElVTlN3bzlMRTVaUXNkdk51dEw0ZXRJNnBCZVhvc3Q4cVhr?oc=5
+- **Source:** Los Alamos Daily Post
+- **Published:** 2026-12-31T00:06:00+00:00
 
 ## Advancing our Mission through Academic Excellence - University of Rochester
 
@@ -297,9 +303,3 @@ _Last updated: 2026-12-30T23:34:27.296330+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxPejVTVnplS2xDUzZ2djNzb1NldWJLSnRSbUxJWmsxWklQcTVhd1JvaFVCcUY3UzRSLWpuZml1N19VMlFTWmFuLXFaYVprQ1B2R3NxaHhvR2UtMERLNUdvVTNGWWw5WlNsWTk4dU5VYnpxOEVmcV9TX3BDZTBWWjdmWWNWeTdDaG9IdG53WlRRenljN25oQkFETnVmdDc2czRBU1B3STB6d1dDNExOU1Q5RkJUWFRsQlhVSEgySGhNcmlfLVNlYk9oaW1oRHFSdHEzQkRlMVA1OA?oc=5
 - **Source:** IndexBox
 - **Published:** 2026-12-29T17:36:18+00:00
-
-## NovaFusionX achieves first plasma on its Nova-1 fusion device - Energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQNlU5cXFkWFJaUjcwUmJlNzQzMGd4YWk5TnVyMWNDTVZ0RkFubTd5Um5FSHZ3WU91NS02RDNJNTJILW85TWxLamNseG51b3JvVFRGNzhUZjJTTnM0bDE1MFpCMTA5Yjl1MWRvUFZ4blFvM1ZqRHJtaTRyMkZGV210Y2Z1MXNKLTZEUDBZRQ?oc=5
-- **Source:** Energynews.pro
-- **Published:** 2026-12-29T17:26:26+00:00

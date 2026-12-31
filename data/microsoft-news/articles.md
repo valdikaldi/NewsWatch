@@ -1,8 +1,38 @@
 # NewsWatch — Microsoft News
 
-_Last updated: 2026-12-30T23:34:26.460227+00:00 · 50 articles_
+_Last updated: 2026-12-31T00:54:21.256049+00:00 · 50 articles_
 
 ---
+
+## The $1130 Steam Machine flopped, giving Sony and Microsoft a reason to raise console prices. - GameGPU
+
+- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbmhyZjRSZWZxdEp4SC1OQVlPcWd2T3lUUUZsVm5RYm82OGdMYWY2ay16ZmZyaUI4bHpJTFIxZG5xcDVFR2VwV01kVkF2UkVaenhjTjBsM3JTVTVxZEdKMmoxMGRGRUtNRFNYa0dIdjc5NDkxZ3lzOHoxRkFMNWc2dmlnc1dISTkxajJGWW9XTW5icHZSeG50U29uSlpsT2h2TXBhYjNFdGFiaVpSc3N2WllYUllQa1RKTWpDSmo4WG5xYy11TmVkRWMxNUFkZmtTX1lGcnBn?oc=5
+- **Source:** GameGPU
+- **Published:** 2026-12-31T00:23:02+00:00
+
+## Microsoft CEO sounds the alarm after AI agents stole millions of records - TechRadar
+
+- **URL:** https://news.google.com/rss/articles/CBMijgNBVV95cUxQTzZIM0pQbGJzVzZ0N29IN3lpdVQxTFl4MFdYcmVxRlI0VkQ0X0xOM0VUZFZSNWE1M3BrYVl0aDdqcS1qMEQzVVRWbU1OVkFVb3Iwamg4ellJS0t1UHg5cFBiOVA3VjB0MG03NGwxRS1rcXZiNmNWQzFHQl9waktGWWZGOGJJb2tRNDliLUNmbGY5dG5OajEyT3g3SElUdk1VRXVscUxJN2VVZHdwQ2dXa1BrOGtWS1BsU2lPc0x3Q3poeXpCY1dDY3B0SXFRcFdWcnlubE1GUGltWWlQM1RZZ1VJdVBsN2hqN1VFUFNWQllGZlVjV2ZMN3o1TW55S3k4SHNCekZaY051X0JzNVM3ek1yUlVxSkQ1VzVOZDJfdGwtaE4ySHhRSl9VaVZ2LVBXbWx3S1NDbEU2eUhZNjJkUlBtMHNEU1E2S2JNcE1hdWdhTTNJdW9SVDNRdlEtNjdVV0dwcjd6ZmZKMkkybUFkWUdhRlpMOF90bVFyLVZNeUFZMUdrRktsRWVqTGNyUQ?oc=5
+- **Source:** TechRadar
+- **Published:** 2026-12-31T00:21:57+00:00
+
+## "If you could improve only one thing, what would you pick?" Microsoft asks Windows 11 users, after bringing back the movable taskbar - Windows Latest
+
+- **URL:** https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVjVpX01EMHNQTURqSlItZ19BTjIyLUcxQVl1TnRVNFg0WTJMenY2NlV0VlllWjlpODdUZnl1YXN5UGFzdDhvMzlvdzN0cUYxcnZ3b2JhdXR2aWZCQkpXQzllZ3M4UHhObVFvRkhTcGJla2ZhSko1SDNjVENGNzI5MVRTV1ZlQ194NHpWRjdnaVM2dV9UQlc3UHoyRURPd3pqZ0lGWlpoQTMxMlhMX0UxcXFYb05KS0ZkQm1mUVFlY3FpOUtqUFh6V3JKZERtSmdmQ2g3clA4RENKUFVGaWdFTHc1X0t3RWhuMVNmV2Y1WjRlb18ycjdRT0hNXy1zUQ?oc=5
+- **Source:** Windows Latest
+- **Published:** 2026-12-31T00:00:24+00:00
+
+## New year, no subscriptions: Get Microsoft Office for life for only $25 - Mashable
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXI4akdUWUJXX3BVdnZIWWc5eWhjV290YlFwSWd5Wjl0SXdRQThuN0IwSnl5MU5HUkJSRTBvMjBRWFlVQzJ1b1JnZTdIODVwSnk0X2tIQjFFZ1NLQ1ZxXzVrUkstbGtJc3lGQ2tzd0RxSVluTGpDbzgyZXJQYVRibGQ0YWF1ekNqVElNQzBnN2lKMjNsOXB3U1RnM3I?oc=5
+- **Source:** Mashable
+- **Published:** 2026-12-30T23:39:54+00:00
+
+## 2027 PS5 Game Lineup Includes Four Microsoft-Owned Titles, From Fable to Spyro - Windows Forum
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPbWloX0pmaFktWGptaEtUQnd2NDJ0M1c3T0dpVUhmcURFc0VoMno2WDVKYzlVSXRKNmlNbHRfdTlXb1JEQi1JZlZZZ2hRNlk2VkR5RTJLWjB5UUtRUVR6aWZUZ1lKRU5WQnpnMG1FclFGTGtXZ0ZfQzVienJGZnBHR1M4aDJTQUotQ0N1dmswX25pbXZHMFRpVFB0d3Q3b2k4XzBsZmdRTXpFeFVEa2xnWVVFa0tKQQ?oc=5
+- **Source:** Windows Forum
+- **Published:** 2026-12-30T23:37:26+00:00
 
 ## Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders - GuruFocus
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-30T23:34:26.460227+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTFBKQXVJaXd6NlFkR21PZ3BlV2QzTnJhWWI3Szc0TVdXTjJvNkxTNVdYb2dqYlZqZG1fRzZnejJIOUdNamRKVWs0QW1ubjRzTzhIWFJIWDRQckd5T044SnRLdXV2aXdNM2tDNGtkODlRS1o?oc=5
 - **Source:** eWeek
 - **Published:** 2026-12-30T16:30:48+00:00
-
-## Microsoft 365 Copilot oversharing: finding and fixing SharePoint permissions before rollout - Security Boulevard
-
-- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdW9PSXc5Tk5Hck1qRU9uUkVCUnVLX2lKWmlicEMtcDQybGpBSUdUMmUySFRrV2xhU192MFcwWnpfb0FvQ3VUQnpVSHJPNHBNMDVaWE1VVlpGV1JiVERBaV9NNDFiNXV3Y00zcElLVmE2cFBiQjhiOE41Q19tSkc5eE1kci00Mk5TTkV0QzFHc0ZsWkIxU0sxalFjcU5uWlZWYXZKQXVIWjJ0Ry1zSW91QzZIMkJJRHlRd2ozRDAydHVvZjNVNW1OVQ?oc=5
-- **Source:** Security Boulevard
-- **Published:** 2026-12-30T16:27:53+00:00
-
-## Microsoft 365 Copilot Notice MC1593018 Changes Adoption Reporting Based on Graph-Grounded Chat - Windows Forum
-
-- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnZwb1l2TXVpcDFuOTFOUUxTdGt0Y2lTdjE3MS1vZFB1Y2NGajBNMFVZNW51T0FiT0xSU0U3b29kWk9tSnk0NlJabkZ6Nno0VkdINUZLTGNnUzVOOWxVRlUtSV9MVUZnZnNuWm9qM0R1ZHUwdERhVWhmdzVWcEFMeUhpbjFzWmpxRGs3bkZrcmVmaTFQY0lJRjNTX3h0b3dEODBwaWZVVjhkRTZuVW5jUFVWU0JoTUt2VmQ0SHZaQXJuMnVIM2QyVExFOW4?oc=5
-- **Source:** Windows Forum
-- **Published:** 2026-12-30T16:14:18+00:00
-
-## Microsoft AI chief warns of 'Alien' superintelligence by end of 2027: calls for guardrails - The News International
-
-- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX2VWZ0toYkRGOGZIdVhLblY0c1FiNlpNQ242NUJQWTFoeEdaZVFFcnNzRmt6ZTBpVlU0Uk5ENWtORldCVzBOVnBqSU1KdXhTZXJGd1dXcHU1T096TDdoMGFGTW5hUWNVVkRpaEtycURuWlFnWXJMMGM3MWtNOUhidndybTlfUnBQaUQ2UVlvN1ZGdzBWNnhkUDExYkdyY0Z0VWVHalZVYXZsZlVhOXlDMFl1TDliUGtvTnpYSXBQbmQ3NjUyOWRLYtIBxAFBVV95cUxNYmRmZG51aDVuMG14c1d3YjREczJlN0tONXZZREFhckpRVm9zdHY1OXVlQnJZYV9SekhfRDhoWEdTTXpjS056ZkF3Q0tXYmx6Z0hjY0NiZ1hhRGItdEYtSjdPbXZYT3Z3WkRMREF3Sml6RVVLZGlOQUN0OWJUT0VsVTZ4SHllZWQyYWxTYm01NXRCbmdCeV9Kb0F1OUZ5cVQzeUpUSk5GM2Y2RFJRV1g0dU9LYXFreC1RRWtWenkzazhtSjh5?oc=5
-- **Source:** The News International
-- **Published:** 2026-12-30T16:00:00+00:00
-
-## Microsoft 365 Notice MC1585902: Copilot Cowork Local Edge Browsing Defaults On January 21, 2027 - Windows Forum
-
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1I3ekpVZWprM1NhczBCVHJLd1B1ZDNjd1htUEFSaHp4QTFtSFpmb0ZjRzRzLUdrOE92UjBWYnh2OFNmSHBsSW5sRVI2c3ctal9FNFpYT19VdE9GYkFqa2g1UUExSnUxMzlnVHBzUmtrRHAtc1JuUWgtRTFWX3Q5Y2lVQkZMLXJ1TFQ1d2l5bmdiLXJRdWtsNlBBQ2V2V1JhTFRGNWpHcHV4bTkyT2VGWFl2anhxak5uWk9pdVJvZmpIemxtZjNub2Z1TQ?oc=5
-- **Source:** Windows Forum
-- **Published:** 2026-12-30T15:52:05+00:00
-
-## A Microsoft developer says engineering skills are 'largely useless now' - AOL.com
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWFUSXJWamM4OHpBcGVFSzZTaTlWbUhIYUhieE1CV2U2QlpnZ0poNTNmalh2cVdsR0NsMi1yLXZsUWt0Znh4NGtQdDFIcF9LZVRMSkFUQ3YyTzAtcmlkemJmVG5pUW8yNGdDVmQ2WXl4UDRkTUY0WFZKVlhFRnpHSE9DWUFocGJoVmhIVzN5OTA?oc=5
-- **Source:** AOL.com
-- **Published:** 2026-12-30T15:48:07+00:00

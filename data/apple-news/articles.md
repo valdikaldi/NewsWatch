@@ -1,8 +1,32 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-30T23:34:26.021963+00:00 · 50 articles_
+_Last updated: 2026-12-31T00:54:20.752637+00:00 · 50 articles_
 
 ---
+
+## Apple (NASDAQ:AAPL) Stock: Insider Jennifer Newstead Sells 2,480 Shares - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxONml5YWxvSldYSVRMbXhNOHAzU282ai10dTdYdkxTUTFOTXloTFZIa3hWY1ZtY2RhcTMwamdfaWE4Mk1wX1FsY3VTcXE2VFZyWHVCSXZCbWoyZFBPbVI2Mzc4RlUySkQ2a2FVaHBXQUI2R2g0R3ZIU2ZuV3NPX1B3YzhPRGJsZ1h0NFdsakxoellBUjFXNE9PMFZkcDlZMWVZUVg2cDJueW82bTZlME9ZSmpYLTRWV0J5Yk1KVkpORzRrVF9JeEE1Qw?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-31T00:19:19+00:00
+
+## Form 4 Apple Inc: Jennifer Newstead (SVP, GC and Government Affairs) For: 29 December By Investing.com - Investing.com South Africa
+
+- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR0hFTldScjVyQ2taX1pjek13MVAwbm1BNGlDeU1tVkYtYm93UUtTYmx2UDhUSE1UeXdkS25tcFBvZFFGdXp2OC1PSjRrcTNBRThScjZjdXMyTXpDWm1tZkRFZktjOERZV29sOHlzRkJOZ2ZlaTVMVDdXbEN5anpUWk55YVc4YndNUS1pNFNZcEZZbGx1LXZXc19ZNVRmdUZmQmROQ1lETHpOV2djOFV1VUFTZUtobzhQUm51dXRtWmZPdF9ldmM5RFhRV1RHeXRGZGtMamYwbEE?oc=5
+- **Source:** Investing.com South Africa
+- **Published:** 2026-12-31T00:06:11+00:00
+
+## Apple general counsel sells $853,715 in company stock By Investing.com - Investing.com India
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQSEhjQkctWk9GNHQ2Z2doWFNOa3M4aVNUTGRGMGJXQktwMm1DZGVOaUtsbDRSajVPR3ROa1htR3o3cWw3cUFkMC1idjBNandQYmY2S1RGMVRSa0dLRWdDZEFET1RyMUxjR0lMOEhLRWNSek1TeUEzUjR2emc3NW45TUhRTEZUTm1GX3pRS3d4cXJ2ZEphWDFLd0RlNmZ1QVp3V3RyNVJPdExMQWxiU2l4UGdB?oc=5
+- **Source:** Investing.com India
+- **Published:** 2026-12-30T23:57:33+00:00
+
+## Jennifer Newstead Sells 2,480 Apple Shares at $344.24 - kalkine.com
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2F3ZUMxTXpHdC1KU1BLZVd5R24zb0E0Ym9IOGhIRWpkeFRIekFqNk9ELVh6Nkl2QkxmSk8tOGlGd1E5d2ktdUtqbWtoRFBWOFBTY1hHblUtWmFLWkxuXzg3Q2lIbmJQQlJRUS1xYkxvQTUxMjdCRlB3MndVaGx0Q1ZzRmlaTlhjWTdTZXZwOG5KaTg?oc=5
+- **Source:** kalkine.com
+- **Published:** 2026-12-30T23:36:17+00:00
 
 ## Form 4 Apple Inc. For: Dec 29 Filed by: Newstead Jennifer - StreetInsider
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-30T23:34:26.021963+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxORWdmZUg1Z2lSNGc3RmNJb1FoVW96dEIxUVZKNzg5Y0RyVnNQYlhhd2REdy1HSnRYX3NxR0wzMHJWb2dZY1pUaGRqOHlGV3dxSlQzelY3SWo4ejZ1NUNyZVBUa25VR0hqUFRtMXN0STlsbXlVd05YcjFaVGt3SHZSdGNmcGgtb0VFMFV6NVQtTFE0YVhvSVh6Y1NiMW5XNldGR1VsUw?oc=5
 - **Source:** TradingView
 - **Published:** 2026-12-29T15:29:45+00:00
-
-## Apple stock: Judge orders review of App Store documents - AD HOC NEWS
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaW1wNlBobFRWaTA0dWZGaHp1Qm1jOE1ldkgyMnVhRGZORTVxRHhqejl3Qkk1b0tsZU92WjlIT0psTDZwUXQ1UjFCbVRIMVBheUItZ1dvNllxdHJibnV4TVhqY3ZwN1lQdFBLTERMRUpYb3lDRkVKeHZWYkNoeVJjS3Izb1lTSUpaLUtoQ0F5aEtZRUdSYXJlNDRzWmtoUXo2SV8yOHRjZ0d5X0tkNm9SX0JKeG4yei11?oc=5
-- **Source:** AD HOC NEWS
-- **Published:** 2026-12-29T14:58:56+00:00
-
-## Apple stock consolidates while buyers defend $344.19 support - Traders Union
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxOaFRnU0ktbzk2VWRWLTRoeVZKbFdyYW5nU0V6Z096RlBvSk53R0tVVXBsaVYzRjI3NThlTko1UjNVcUdoNXlXOWJpWEJudmd2bVliMnZLNGhrdlZsYnBMU0U4dWVGdXh3elpBQmozclZORWZqRXBwaUNoc0FDZWhHNGd6MFRHR2hsdDZ4UnlQd1I?oc=5
-- **Source:** Traders Union
-- **Published:** 2026-12-29T14:47:44+00:00
-
-## Cleaning Out Your Portfolio for 2027? These 3 Stocks Deserve a Closer Look - NewsBreak: Local News & Alerts
-
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxQdE9haFlaclVHSnpQSmxMT2VSb0JhcnRLa2ItanJoSncwVGNpZ3ZocjF0dXQ1b2ZBOXh3VHFLZU9DX29JNmVQNm1NVXpOWl9paUxVUk5ObHVYbWNJMEJYeVZ0aTJNSmg3Y0hVSzRMQUJuN2c4VGlWMm5Wc1lKRnRGaTRicEhJZm9ITVp6Qk5hTXZFMjRtalFvZHNKeTMyTG45Uk9WVmlMempNWDczTXFRMm5jcU9ZbnowdWNIdFp2dmY1c1FIdG15aUFNYnVxYTQ?oc=5
-- **Source:** NewsBreak: Local News & Alerts
-- **Published:** 2026-12-29T14:26:44+00:00
-
-## Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside—Stop Calling Both "Safe" AI Plays - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHY0OEVmNkFhSHBmaWpXVTV2ZnpuMnFsNXZjejBCVGRCSUNXbzNrVXU2WlQybjEyRkExSWcwMVdINHRjYTg4U3BqOUwwcGFjczVqbmlKbEx6b3NnckZyaWMzMGY1dTE2ZWVoaTRybDF6S3BnWHBNa2lLTjJpdzZsMmtGZGZ4cFp4X1BNU21BbDZtbTN4akgzUHdNMm5aeElkN3lQdmRqaElwdkdhWjZVNmYwWDBWbTN5XzVoZUdlQmx6SEJS?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-29T13:59:00+00:00

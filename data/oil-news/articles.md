@@ -1,8 +1,38 @@
 # NewsWatch — Oil News
 
-_Last updated: 2026-12-30T23:34:27.780975+00:00 · 50 articles_
+_Last updated: 2026-12-31T00:54:22.560905+00:00 · 50 articles_
 
 ---
+
+## California’s oil comeback is a reminder that Gavin Newsom’s energy agenda failed - New York Post
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcmNGWVd3N1RUUTlOQV83QzZEMjdHMjdwa2l5UzNOMGxZeHZLZ2tYMFpzME1TTFVmSVVadkFOVUlFNGVBZW50SE5rSktJdVZBQ2dVMzVBSkxnaXgzZUsxSWMxb2VkR1pxQU93ZXA0MkF3b2RNZU95cE91cTFUVkowU3RKdUtlVmZMeGt3NmY0UjlMR0djdmRjZlhrYzg4Mkd5NVN0UnhUc0g3VGVRWjRXeHJwanVqTDVV?oc=5
+- **Source:** New York Post
+- **Published:** 2026-12-31T00:45:00+00:00
+
+## Crude oil tanker explosions force emergency evacuations northeast of Bryan, officials say - KHOU
+
+- **URL:** https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVmc2allTR3hfNlBKT3dNMlk0SVo1U1JmYmlRSFlHeUU5dDhXVS1DZG9fbmxqd2NJWUZ1SW1EZGNQNXhsQjdXaGlWTWVpMkZHQm80U094VjlETlZJeFNiRGtoUmh6WTl4azdtYk03bVVlWWNuZjAzb3hlSmczTlNkY0FOY1pYRFBkaE5nTnc5cVlmWVBrcUpHWjZBTW80UDVZRXNZbi1sQ091QkRCdU5LTGlvazVDRllzMDE1Y3ltZlhzbzU0cWNFS3UtQ1lwTDhqa05wYUNXNGtFbGVYM0w1YUNORkRPQTZjUUhma0owdjk3SDhjSlhONzlaZw?oc=5
+- **Source:** KHOU
+- **Published:** 2026-12-31T00:06:24+00:00
+
+## How Exxon and Chevron Could Rewrite Iraq's Oil Future - Crude Oil Prices Today | OilPrice.com
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNQy1QcE96Q0JpSldQc1h4aGFsaGFFTTQ4dWViUDA0cXVlU1E1a1JZTmgtT18wcnhEQ2IzdjdtQTVrSGg4Q3N4MUE3TmQ1MzZlcGFMZVVySk50TGxpMkZYYlFuNjBmOXU5RzFtcGVlaVZUVEZvTHNSMFUzWlJaZlJXQzU2ZFZXZ2hmck43akNIM3B6OFVoVEpyLWdEVdIBoAFBVV95cUxOXzhoVVB2aE9aZ1E2d0tLZDQwQklrTUI1Zk8tRGtjTG4yWFlBbC1JM0JnckFYOU5mOU9zT3JyNXVJUTVWYm1Wc3JjWndDT2FaY19aWEVTbklwOEs2SGRKYkw5YXo5cHI5OFZiQjdSeXl0ZGNJTkdqVWpTZ0p3TEVITVFXVjU5aHBteS14aUJ3MnQyUkM2dlBJQW45VTdxWFZT?oc=5
+- **Source:** Crude Oil Prices Today | OilPrice.com
+- **Published:** 2026-12-31T00:00:00+00:00
+
+## PetroChina launches megawatt-scale pilot project to produce green hydrogen from oil and gas wastewater - Hydrogen Insight
+
+- **URL:** https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa18tX0JTRktLVU12X1FxZkVCang4a3lRQWtVTHRLZU4yZ2JoM0ZSNG1BZElxdWQ1eWV5bEE2Z3QwQjI4eVBUd3ctWmtuYzhjdnRXN3N2RmN2VzVRM2h5VGMxUjkyaTZoSlZGMXNCd0xwclJaS3VKckRrSENzNTRVSzhUM3o2VXNjTFJzNlQ0TjEySGxKbmNNeHNmbHF4VXhFZk5oUWJXM28wSjZVcG94YzF1cktSTVNVSkdac3VsRU9FT0dvWHpvQ3Bfc3picW9jQkVDZUZVMmVfdWJJVm5MeGNDQjRJdEF5NVNSRDZR?oc=5
+- **Source:** Hydrogen Insight
+- **Published:** 2026-12-31T00:00:00+00:00
+
+## Oil falls 3% on Dec 30 as US crude stocks rise unexpectedly - Nation Thailand
+
+- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE05TElRZ0p6NTZLMXlJUUswWlZMQmNJTW42Y2RZTmhWVTUwUE5udnE2VXI4aG43WmNQdlRQX2t4UjROT1o5c195TzFSNmZwd0U0a1JYLWxGUHhhUmpBSUVr?oc=5
+- **Source:** Nation Thailand
+- **Published:** 2026-12-30T23:59:00+00:00
 
 ## Oil Market Braces for 2027 Surplus After a Year Beset by Crises - Bloomberg
 
@@ -273,33 +303,3 @@ _Last updated: 2026-12-30T23:34:27.780975+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxPQi1HbVh2UXhTM3FSaURHWnBqN1dKTVJwUXFlWm9rZ1RZMHFMRjgxYWpFQnhaZmVXa0htTWhjWTJOaUFQQ1Y1b3MxcEIzaDc2THRoOEdCc1o2U0NfaWlYazJJZk9LRml5b1Jab2R6aWc4dnhfZUNzV0JrZ0VJMUJfVndleHEyeGlhVXp4Rl9NVWNvTzhmeHN1T2Vva2NlblFf0gGmAUFVX3lxTFB3OXk5U3VQYWxuQUhKWkJZYW5KUlZJOU5JdlRJVFc4MTZaSzJudUZXQk1ibG9CaVdXVTR0b2JnUWNXaXJPeS14UERNZDBTakRjNFF1Zi10NTJIM0xkdU05ZndpQXByX01lWjRQN2o3bjJZeFMxSUVhMGNuNklQTnl1LXBUQkJUMGItUC1yVUhzbWdkbENndmJ1bjNhY3hXZU1tTEsyWXc?oc=5
 - **Source:** Al Jazeera
 - **Published:** 2026-12-30T19:12:05+00:00
-
-## 5 Chefs Agree, These Are the Best Olive Oils You Can Buy - Allrecipes
-
-- **URL:** https://news.google.com/rss/articles/CBMibEFVX3lxTE9ldURPOVlTdElKaFpKOGQyUUhaZUFGUkpYMjhpNDRlRktUSy1RRzlCMnZFS0RYNXRwSDdhUkNlSEhkR0g3VUJuTnNBTUVLNnhIZGtOaVlFaDBCN3J3MU42QWppM0ZYcDhCZEdTaQ?oc=5
-- **Source:** Allrecipes
-- **Published:** 2026-12-30T19:00:00+00:00
-
-## Petrobras surpasses expectations at Mero - Oil & Gas Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmxfT0tDU2xpWXRBZm9zdjItOVZPYW11WWk0MWFwVUIzVHF4MTM0TGR2S2l2RU1HOTkwNkFOM3BaSWdSQm1zT202ZUlKeUI5Zk9iN0FOMmJILWFwMVVTR1IxVU9RNGtIN01QTlNqdWxXZTAtbmdUTFVWV3JtbldwYjd6blJKOXZTSWhZWUxTUl9JcUlnb0dHbXhn?oc=5
-- **Source:** Oil & Gas Journal
-- **Published:** 2026-12-30T18:57:34+00:00
-
-## Why Japanese Drivers Change Their Oil Every 5,000 km: The Secret to Engine Longevity - www.unian.info
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGFuTGQyY2pJMjdHN3dRWUl5TWZVNDVnQUdSS2VqamxWajAxNjFrUkJEWVBPT2h0WDBSQ3RIVHhSVWdmNkVWNHJHaWE5WG82dTZ2WnVFN3pHSkcwbHVZZWtpekp3OXJQalpWYzl5ZnZNcTFsdTc4YzhJZ0szQVdPMGRTalg3TVFNTmwzTmpNM3hLa2t3VGhvLWVyOERoNlRGV25udQ?oc=5
-- **Source:** www.unian.info
-- **Published:** 2026-12-30T18:41:00+00:00
-
-## Shafaq News..IRGC reports fire on oil tanker east of Hormuz - شفق نيوز
-
-- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE9Zc21FVEdJSmhiV1pIMldyOUROZTFySlRTakxPM2VkM3lQbjNtX1YtT0dpcjN6WW1oZUI2RkZQcWRHbXYyZHNnaXdwd0NVemZGSjFjMXVtOWY2YnVQV0xuaGVzb1RPakhmMW5oZWQ1ZlJMazR3MzhfdmtLVFpyMWc?oc=5
-- **Source:** شفق نيوز
-- **Published:** 2026-12-30T18:39:17+00:00
-
-## US Baker Hughes Oil Rig Count (Dec/30) 477 (Prev. 477) - Newsquawk
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxNTjFlYWYxTHRDcnhXdVhleWp5WWVLbHdpeTAyLVVyXzdqUUFlQnJBa2lTcTBicXlTSk1BSGlKaDBfdEhhZkRZS0VTSTVoNldBWnZkZlFIOHVQay1EM0lVWGwwcm4xblFjTmxMS2YtYUt4MTBRanN1V1duTDJoRjBfOG1GTlFvenBhN1NKWQ?oc=5
-- **Source:** Newsquawk
-- **Published:** 2026-12-30T18:20:00+00:00
