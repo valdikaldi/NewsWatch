@@ -1,8 +1,80 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-31T00:54:20.752637+00:00 · 50 articles_
+_Last updated: 2026-12-31T11:57:44.004064+00:00 · 50 articles_
 
 ---
+
+## From AI companions to smart home robots: Devices that could shape 2027 - Business Standard
+
+- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaWhEal82RjRtLUpuc1o3UDNhOEF4OVZzQlBnclVZOE0yaHRrSmNtb2wtbjdWbkswZE5mblBNdy1EdU5RVjhhMy1yUXZ6bUs3bFBqUnlQRFM5N2x0VkxJa0UzdTdoNVM5RmEwMDZ3c1U5X2xQMENhbGxQeWRTVF93dWozTEl4akViQmxsd3pBRlg0dnUwQ1JJLUZ2Z1c4T3NXT3NsVHBsZnNmaHVLQVBHVTJ4R1JDb0RZVkliZ21sVGlUUEg2NUdRLXdKczVRb0NHT3pManh0YzIycGF10gHiAUFVX3lxTE5HOGpYOWpBR0VzcFFNbDRDbVZjbTdwVlRfakllazVmalcwSHFYWUJZd21WckVZX05oZWdTak5EQ0ttZUk0d2tBYnVkQUphY2pPYlRpNzhSWG55RTRRYzRUNElZZEhMbWU2OVA4MDV3cHNhTzY4VmRyRkQ4ZWd6MHJfRVljcDFudFZhZWVCLUFuLVNQN0pITXZjUnpnMTVaREtJNWtMY3pkVzB3eHhiMkRCcGFYNzhiVHpGaTdoSUJVMWZhaHUwV0Zqd1hYdUJJSjFXd0ktZzBtNUVOQnY3U3MwRnc?oc=5
+- **Source:** Business Standard
+- **Published:** 2026-12-31T10:40:47+00:00
+
+## How much of Apple's year comes from its ten best days for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2V4ekFHa1lVdWlxN2lhcjltZmoyTHA3QWNXZnJ5ZGtzNV9SYm96MEtFUmxUeUw3SkkxV1V6UG9Rejl4UWdqNFZDYklwQjNZSVZRNFFaMTdTRk5EUHU5YjVjdVJlT2tFZkFJSjJxVko2VnUzUnJLdDRxdXFlQzM0XzBhT2kzeUZfQnJ0dTJyaVBoZWk5bzdTNkh2NVNDd2ZIYTY2cw?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-31T10:30:28+00:00
+
+## E-Mini Dow Dec 2027 Overview (YMZ27) - Barron's
+
+- **URL:** https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5ZnFja0RhcmV0UFl1Y011Y05mREd6amlxOEd1T2JLLTZkeWxrUFc3VUJZaW1MNm9BSThSRmxLb2lqeU15NERZZ2lwT3RXREJMcld5UGVjcU1uaWRKOWc?oc=5
+- **Source:** Barron's
+- **Published:** 2026-12-31T09:29:41+00:00
+
+## Apple Insider Sold Shares Worth $853,715, According to a Recent SEC Filing - www.marketscreener.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2NyclBEQllHWFZQYlFmM1h0bVRMNWNNQVFyNzBGZWdpaW9jY3hNTjg5Tkh1X2I0Q3RiNlVTLVBiNHNscy1VcDF5REFxWDhxTHhOWV82VkZPdWd2RWpZR01RcHQ0U0FPV05sQm13VU9JVDdHNVhQZXBBM3VXWUMweDI4SkF6Yl8wVElRWGFiQnZGd3dUNzZOaER6WnVpSVpSM1ZlaGlxaFZBb0FoMTZjNGloMXdOa1FPbUhpVzRMblVxdFk?oc=5
+- **Source:** www.marketscreener.com
+- **Published:** 2026-12-31T09:01:08+00:00
+
+## Apple Inc. (AAPL) - What Are Analysts Saying About This Stock? - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOano3ME56VE5yZy1HS29VcHYwSVBCdndySmtZOXRwR1hpeTdFckZqcFNJSkxaMEZSN2otbW0yb2Z0cl92VW1uMnZkNTNiMTV2a1NYeU83bGJHdXJGd2YxaVNJZHcydk5jZVhkV3BmYy1pdmZZTHJpU0d3YVFvQ0xWRjFGRmlQamV4dmhXeEg0VmlUYlR2aG9BcDQ4dzUyNDU5V3BiRXdyQVpOZTVkTlBJTGR1ZFhmMzRTWkg4Zg?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-31T07:34:17+00:00
+
+## Apple (NASDAQ:AAPL) Stock Sale Revealed by Sen. John Boozman - MarketBeat
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNa3NIaG5JUXdwZmZnMHR5cGxUQkNUMFJWU2JZRG5MbHRCRkNmeUp6Q21wUnVUQmlpQlNBZEFEWlFJYUZISGxmYXJ5X2xabWhnQ1UtU3d0MU5yaklnU0Ztd3JQU3NMdDktTHNMX0JOeVVjMExJMWx5RWViNmdLSHdlSndKUU9uSDM1ZTBoZDgxUm1SV1NmRnZaZlAwZ2N5a3BSV3NlSnY2SUZxMjdoS2FWWEg1QlBqMHJsSVBleQ?oc=5
+- **Source:** MarketBeat
+- **Published:** 2026-12-31T07:14:14+00:00
+
+## Dan Ives Top Stock Picks for 2027: Microsoft, Amazon and Apple Lead His AI Bets, Palantir and CrowdStrike - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMiigJBVV95cUxPbk9ZaVVFMy0yX1NKMGNaZVNYZHZGdUdWaEZVVUQ1S1hVdHFIekxVWHpJVWJ4MktrUk0zSkJzWjByS1R4WlE0dUZRNTJJS1d4ME91SEZ2UmduUlVDYlRJWlRmd2tvdWNCbnlEbjZVTUFxeFFuWnN2SlpQSmFMUGxTZWZYakplMWI5LTRGdEFXTGhMQloyVlVudHhsMnVDUGZNcmRmX1ZpU19lSG5vam91UnhQakNveGZJTFJqVGNvUEpJTjlYaE5VNG1Ec2Q5NF9LWHQ0MEhhRXhsTmhLdlhLcHJabFVVMXplclpnaW5CeTc2M25RcmI5MVA2ODZvYVBGZ0hZUzVQZGt2dw?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-31T07:13:24+00:00
+
+## Dan Ives Top Stock Picks for 2027: Microsoft, Amazon and Apple Lead His AI Bets, Palantir and CrowdStrike Also Make the List - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMijAJBVV95cUxQZHp1cGRJQlVBMy1zN3lPUDBJX01IUzRsOWdsYm1hMnhqVFJKS0oyQlhfdU5Xdnc4MUs0Z3BZUWdhN1c4dXp4UXUyZ2FIRDg2RXlLR0tCbGlpVkN1UjlPV283SzVWTzdJaVBTY0wyWlFPbjdxVWt1YnpJZkNwNmkza21qUzdzYk50RHBuV25iU05KeldPUzkxc1l0TzkwX2ticzNCX3NjdUw1eTZsUVZnN2tvdDBaNkU2SUVra21FS3RCaW1reUFheWE2bXJVcE5RRlNLWldPbkE2SjJzbDZENTUzcndjNUUwSnZBSUNsalN3bGVaTnp4ZEtSNlRGLVQxSVAwNWdBY21naTU2?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-31T07:13:00+00:00
+
+## Why 96% of S&P 500 annual reports now mention AI - https://streamlinefeed.co.ke/
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNVnJfbmlQR1dsRXNFbGFZNnIwUlh2QlloSko0Y3ZJdjFEd2xURV9DbkxXeW8yU3ZGWjRZWFpPeXNaZk5sVXRpQXBTOEdtV1lPVkFJS3ZpOHZjSjE1Ul9naV8tc25ZeDNDa2RWWTl4Z3VyRFMzUGRDdFZ2VDZXaVdjTDFCVUY2cVdtVmlneHRzMA?oc=5
+- **Source:** https://streamlinefeed.co.ke/
+- **Published:** 2026-12-31T06:50:02+00:00
+
+## Why does Apple's chart look different on a log scale for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNanVCdXdTbnlLMEg3ZEdwaTF4UmVGOHM3M3NaX0VDTkhKRUl6ajFXMk85dUx0dmZha29LUmtzTzZVLTFKWkRINW5tY3U4QUI5WnpNWTlkY2JYd1YwVTgxT1VHeER0dHBxVVY5b05uUExqdFg5T3ZXZURxaTRvZXhvZ21Tb0FKRVdDdzQ2UWNsTVl5RFl3TlNLT2pjNHRraXlxNnVz?oc=5
+- **Source:** TradingView
+- **Published:** 2026-12-31T05:30:24+00:00
+
+## Apple Accepts Samsung Electronics' 30% Mobile DRAM Price Hike Next Yr; SK Hynix Also Plans Price Increase: Wire - AASTOCKS.com
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxORDNKVUZJejNWYzNPbmgtejVvVlhmc1BMaWFqcVFGeTNWY3E1QWxYYkplck05S1phZHlkZEp6d3ZyQU45MjNkLW9IeWlDN3dEdkFja1lBTWF5aXpWY0NSZmRDR3AzR3lBeTdrUjMtV1BQeUVrb2Z6NGItQ1N6cUVGMVpMSGE?oc=5
+- **Source:** AASTOCKS.com
+- **Published:** 2026-12-31T02:58:00+00:00
+
+## Apple (AAPL) SVP Jennifer Newstead Sells 2,480 Shares - GuruFocus
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxOV0phRXM3b2U2NmZMdVplRlU3MG90c053dDdKQjlpajRJY2thcFludm05bDV6MExpX2FhTk1oTDhMcWtPSTlUdDJMeXN3eUVfVEVmdkZOWDZKc3ZPYzRSSWNIcnJhX1l2eUVhdFRSb1hwLVlJOWdhU3RGN1dDVHc0RW9PX2hYSUJURlFKSmpnNEVwUjg?oc=5
+- **Source:** GuruFocus
+- **Published:** 2026-12-31T02:23:25+00:00
 
 ## Apple (NASDAQ:AAPL) Stock: Insider Jennifer Newstead Sells 2,480 Shares - MarketBeat
 
@@ -231,75 +303,3 @@ _Last updated: 2026-12-31T00:54:20.752637+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHVFdlNMMGNCUTNaclpoREptRFVqWE14YkpETGkyTkFKYXMtVDlqUTRSRXk4SzQ2YjZMSzJONjJlU0tQZG1xVjQ4QnpNMlpyd1JVNXdob09ka3hPemR0R3F3Z3FYb002STlxaG0zTDVnQVJPSHN3ajlNWmJQU1RUR3p2d2tlVzhaU1E?oc=5
 - **Source:** MLQ.ai
 - **Published:** 2026-12-30T00:19:12+00:00
-
-## HPQ Owners Should Watch Profit Per Share, Not P/E - Trefis
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxOcUp1dTA5aVNYcHV3Q0FrZ0Nndm1PdlVfeHRnSEFWbHctUGNXMnVJTkNuQVVlbEN3SzVCcU9qSzRfTy1YeVFWMGFOaV8tZ1JlQk45aHhzZUExT3NwQVZOUFhQM3ZQMjl2LU1ENDlCeDNBeWtyRzZiRnhFVV80QlFxUGlTVm1aazFTQnhMWWo5cHFBZXRPQ1owT25heGtGOGFGYWJhd2VVOVFxS3Bm?oc=5
-- **Source:** Trefis
-- **Published:** 2026-12-29T23:23:10+00:00
-
-## Mizuho's 2027 Tech Playbook: Bloom Energy Is the Top Pick, Nvidia and Apple Face Early-Year Pressure - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE54Z2gtSWZuOHdWV3dLeElvN0UxTjQ2bGU0bURFanJSRnJtbDNtdG90NTNKQ3N5VnpsSmk4alNnanJsbnlaVmRMT0VES2NWNHF5N2FXeGluUmVQS01lbUdyVHFyZk1LY1hHQnQ3b2pGYTRvTG50V3c?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-29T22:25:00+00:00
-
-## Tim Cook Was Told He'd Be 'a Fool' to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMi0wJBVV95cUxPVnRsSnZ2MHp6UDE3X0duX2xCMjFUMDdsTlIza19uU19CcUdpWkh4SVVvLTZoOVYzeHZkampDR0dFeUR4U19kTWZGZnBibFVMSEhGOFdnay1yYms0VW9keFJ5UWx2eXItZU1qRmdHNUZiS3l4azNMQkhPejNMZUlUWUdodXl3YjRIUUdMMWp5cE5GS2VKOEhSTlRCeTVwWXpWSnlNSzRhdzBSOFF0WjRYWmt0dEViVVI1NmNkVXNZOE1iUmpDdktfTTBfVVE5N0ExMGo0cE5IamxFUXNnb2c5ZDJmQkxwTnlJSlBWREwybzk0SHA2bHgzOGJRWmhfWkRUX2RUUUJUclNjRi10U3J5OE9OeFhMYjZSTGxnYUZzbjhXczFGWGVKRUE5M1o4cnFNRWpoWjloZDZLV3NJUHk0eUYwZEQtdHRjd1M0dzJ5cUFLa1E?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-29T22:23:00+00:00
-
-## Adobe Inc. stock underperforms Tuesday when compared to competitors - MarketWatch
-
-- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdFpRUGRvQ1VMSHQyUE9JSmhpWXpTd0FxQ3NCczZqaEt4WXQ1dXI1emZXc250OXh1eUhOZDNCOUJUaTRYVDdFNFNkclliV1Z3bG9kSFUzQzNKaTVYd3BxcHl0ODJkelJuZXFZWkpLckpQaUVNenFYSFEwbi01dGl4ekpKVkFtSWV0UHJGLThZd09pS3VzZzZBN1dnQ1lGNnR5bXRGNGNRY0tCeUpUeXZPWDd3OUFCT3gxYXRHazUxck9ZektlenZRWDBXdW4ya3RTSXRsNWpXc3VVd1Zm?oc=5
-- **Source:** MarketWatch
-- **Published:** 2026-12-29T21:44:00+00:00
-
-## Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance UK
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RekFrNTdjZWx5T0FxTHdGWE9RWlJEakdYdWtNRkJNOGdka3FSdkdwWEgzYUgtanJUb0llSVdZdW5QTE9Mb3pPUGI0LV9jcXpvRVE?oc=5
-- **Source:** Yahoo Finance UK
-- **Published:** 2026-12-29T21:28:12+00:00
-
-## Why Yorkville Ives Is Still Bullish on Apple Stock for 2027 - Barchart.com
-
-- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3RQRlJycnJrNS03X1lXdDFyWEhrMjZFVmh2YXBlLS1kZ21mRmYzUktqa2RJMEtxT2d2Vnc1U01FVkkwZG9GQmZJaWc5cTRnaVRtRUFoRWx2Y1p3c3ZXZE9OcDQtd3BEbFhYZUZ0d3pPTGVIVGZiZWFtSzNHUHV4dWU0NUc0UjZDRUxyZ291MVQ5NG5DRHpMRWRZM2hia3V0WXpZdG1R?oc=5
-- **Source:** Barchart.com
-- **Published:** 2026-12-29T21:14:08+00:00
-
-## Jay Woods Makes His 2027 Magnificent Seven Stock Picks Including the One to ‘Avoid Volatility’ - Tesla (N - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMihgJBVV95cUxORWhJZnZrejRkclNOcU85SVZPUW9DS1dhTl8zNHhESUJSUXhqcXg0QVA0dUZrS2hud3VmMkRjX3UzY0tqN0pmTDdZZlVDWkpyajI1Rkowd1hNVWxxWWhraXRnTTlROE1wa2gzYzl6RDBQQWlnN3hySjIzNGRSVlJPdDVJTnQ0YklQeEMzNkxkS2JzblZIVVk2aEtROEJGWTFiRVY0VFY0VXBHenR5c0gzZ1R2SGZGR0pRSUZrWjdycG81aV84VGhjR0pnWXZjaVhpYkVfLWc3U3h5QjRJbTRWS08zZFQ4ZjVVUVdoV1JxRThkMG03U3ZMeElxQ01saUFoYVM3dXZ3?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-29T19:41:41+00:00
-
-## What's Going On With Apple Stock? - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOTDFnM3dIUTZIeTRDeWJhZWZQY2FGZ3B1N3lHZGl5V0hoLUlKQUczeFJ5N25DWi1NTGZ5bnF3cjFtdWlFRUNhWU5tUTVkUW91dzE3RWxSb2JaQXRGOWdPcHlmTV9HTFJxaF9XZEJ0cTE1dlhvb2ZzZHRTNDVtMERJMnZhZ0tBQ25QcndvLWJTanRlcFU1WjZ3?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-29T19:28:29+00:00
-
-## Micron Technology Inc Stock (MU) Moved Down by 4.50% on Dec 29: Key Drivers Unveiled - TradingKey
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEpjRFZFd0VPTGhoa2c3WUhvSUdYbHBDazQ5RWJadkdhd185QndYc3VRNnhFUGhkRVczYkhmeEI0dEdnODVLaG55RjE3c04tVS1COW5PVXNJdktwNzhwTXdZZnpDOVlBVkhEWVdPTUxWSUU4RHZjRzlsUmlpb01yb3JyRXBRRmF5?oc=5
-- **Source:** TradingKey
-- **Published:** 2026-12-29T19:15:19+00:00
-
-## Apple (NASDAQ:AAPL) Briefly Tops A Landmark Valuation As Spending Restraint Pays - Kalkine Media
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxONnRic1RJUm1GQzVha0ZBdHJzX2lCd2pacDVFWllQWEF5RTExc2hSRE51LXBhTzVsWGdvOFhBaTUzRDZfamkzNm9XZ0hycm1mdk1jYXNOWW0xZ3g0aFh0Mm9GS2x2VzFYZ1FSRkktNHlRRXM1QWpwRldVd1dDUUY0RHgxVzlKR2VOMXU3MWhaNHp3N3ljeFcxZ0lXb3BRYU5HaWhtZ1Y3aEwybXlObmFwT1V5aEZ0ZWhfMEJtZFR3?oc=5
-- **Source:** Kalkine Media
-- **Published:** 2026-12-29T18:27:00+00:00
-
-## Rep. Lucy McBath Adds To Apple Position Again, Buying Up To $50,000 - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMnMtNlVVdGhPS1Jzcm1jY3Z3WGVkV2t1Y3dxZEF5bjJJN0xDY3Bwd2tpS0tVZ1Y5eTMwcFdQTWczWWhiOWVnY2kyWFhPX0JiZDhzdUJLbVhxSVc1elkxZ05wN0RTVG5JVVFYbU1rUUt6b2ZrWk5pSkpYaEhNQzFkb3RHWF9UZFNkNmZtZUJoeXBQdUdrWDdkeUEyakM4SjQydktwUERSNGxiR1BWd2xOVkljd29iV2ht?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-29T16:45:19+00:00
-
-## How much does Apple stock usually move after earnings for NASDAQ:AAPL by chanceuponatrade - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxORWdmZUg1Z2lSNGc3RmNJb1FoVW96dEIxUVZKNzg5Y0RyVnNQYlhhd2REdy1HSnRYX3NxR0wzMHJWb2dZY1pUaGRqOHlGV3dxSlQzelY3SWo4ejZ1NUNyZVBUa25VR0hqUFRtMXN0STlsbXlVd05YcjFaVGt3SHZSdGNmcGgtb0VFMFV6NVQtTFE0YVhvSVh6Y1NiMW5XNldGR1VsUw?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-29T15:29:45+00:00

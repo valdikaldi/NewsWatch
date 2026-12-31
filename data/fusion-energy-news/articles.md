@@ -1,8 +1,104 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-31T00:54:22.034636+00:00 · 50 articles_
+_Last updated: 2026-12-31T11:57:50.107705+00:00 · 50 articles_
 
 ---
+
+## Baba Vanga's 2027 Predictions: Mysterious Disease, Rise Of 'Superhumans', Gold Prices To Surge; What Else Did She Foresee? - The Daily Jagran
+
+- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0ZCdDNRWHVJczJCOEVpMmwyZXNBQzVoaHpKMVpYSXNITXZYZjdFV2hocVpNN2h3MFV6d0szYXAxYTFPT05HYldOMEFoSG9scmdrUnVyVUhkYlBuR3FST1FMaW84ZWVMVGZwQmRTNUxFaFVqTzZBR1BtVmVTQXI0a0c4bzVVdU42MzV6UlFzTk91NHBEN1VuZmd6THJWc1h6S0lXSnkwMTc2OVlGczFjYm5adGlQczRHTnNOenktVGvSAccBQVVfeXFMTnRjcmlna251dUluaE85T0J0RjBSU1BUYjZwYXpNajBuUkYzUm52bFVab3hXUXBRVkJpVTFVRExtU1RoWlB1a0g3NkFYeEdwc19laGRwMHVNTEpfSVRBamMzQ0pITFdVTXRMNzJlaGM2ZDViNFFSbGdXNHFXbDJ0ems5SUMwZ05tM1hIb0N1aEZINnl2cjhRNUhGaENQLXFOd25HdlpYbFlXeWl6ZXVQNWVXWExyR2MyVHdiOFlSaEZUTVV5MmJ0bw?oc=5
+- **Source:** The Daily Jagran
+- **Published:** 2026-12-31T11:01:00+00:00
+
+## Decades-old semiconductor glows nearly 20% brighter after soft doping - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFQ4R29SLTExcVB2QnExWnkzdFcyUEJ0ak9QUEkybFVVV19tWXpxb2NHNzU4X1duNVhpbDQ4NmlmVWVyTmd4SGN4RncyNHo5V0tERWdFWkNoMmlkekFYV1hodzI4M0pENXJUbXF0eElMX3E0UUo0am0xS2xPNGJBMHVSaVhvdw?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-31T10:56:00+00:00
+
+## Megaprojects Under Construction Around World in 2027 - Newsweek
+
+- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTFBtamtDMXhINHpNVzhFb1RaT0Zsb09TN3Z3Wi1PVmpmREt0YTVvWF9QLVZ0TDhfSjQ4cjRFTlB4clJ5S1ZYZU5nY3NKMXFHejkweEMyX3l3UHhIZEFrSHRaREVsdjVWYXlkdXBIcFhuM0dlUQ?oc=5
+- **Source:** Newsweek
+- **Published:** 2026-12-31T10:00:00+00:00
+
+## Xiamen launches multi-venue New Year 2027 celebrations to attract global visitors - Mjengo Hub
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkNsSTNERmZsZVFya3NSZGVQa2Y4Tzk2c1J5dzBsclpnUG5mM3Exc2dhTE40ZDZGaWI0cjUzeUd5RnQ4S3hueks0RHZLeE1sWTE5OUlUc2VRVVp4MWFUczg1QVFxakxYNEstdmE5YjlUc1g0Yzk0aTNmZ3dtV0xtcS1kRlQzQXc1YTVZVXBLS2ZYeWlNZU5WY1IzekxsUW1fVGpVbmZqN3JjUG5ZakVzV21wZHo4MlktYmlQaA?oc=5
+- **Source:** Mjengo Hub
+- **Published:** 2026-12-31T09:20:34+00:00
+
+## ENEOS — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiTEFVX3lxTE12emozM2xac1h4ZjY4WkVQUndEdU9uMkhaeFBqeVgxRGNaVEVZZngzYVRlX3ZpRktQeU1TQ0NNZkVzN0N4bjhGaWpjc0U?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-31T09:09:40+00:00
+
+## Baba Vanga's 2027 Predictions: Superhumans, Mysterious Disease And Gold Price Surge - NDTV
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVdLSWZkR3lRaG56MFBydko2SkdITC1oUlVqR2t4RVNzUkNlT01xTHcwTEQ2ZENiYU9Ldld3Z2ZTajhUbkZONnpVbGszV3MtZXNSS0NrS1RoRVVyOHNiYW5GMUtQQk9QQUxKdURLTTNaVEE2M0ZpQkFPdHlXYkduQkRVaXBQeTBzTVFsX25KTTE2c0IwcVg3Y2ROSzdydFdpTmVRWUl2ZDRxYkw0ajNvVUxBcElmbWtjWXc?oc=5
+- **Source:** NDTV
+- **Published:** 2026-12-31T08:24:49+00:00
+
+## China Launches USD6 Billion Second Phase of National SME Development Fund - Yicai Global
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN215UGJwU0dYbzAzU1AwOXRsZWZzYzI2Q1RlSnY2R1BhVFItV3ZRZVlFVS02UDF0RVJKWU9ybjRNTUxCTG5hNG5Idk9VbTJCcDY0dGpveGNmWEVwekFwVjNieUtpVDE0RkE4cGFOS2E1YnBMMmpYMThUM0VycDRmV0dQajlKbG14dGVGX0ltdGFiaG5jdFVpUWdzSTVuR0FkM2RYMjM2RFZjUQ?oc=5
+- **Source:** Yicai Global
+- **Published:** 2026-12-31T08:03:08+00:00
+
+## Free Live Jazz and Art Welcome 2027 in Estes Park - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQeWpWZWhWWG16a1hOeDg5MFZ1czJDNUlST1NWYXRqSmRlVVJ2MENfUlBYcEVBNHoxLXF4YkF6UVFIV3UtVzNOQXZxRGZjaEh2QlBDc0RmS0JYcm9wR2c5WkljVS1tejV3Z1RVanlHVm1nUnNMY0R4TWh0MDl0dXNHLWpFLUlqMGhqLXRmNEZlYnVSQVdLV2hrY0ZoS0Eyb1ZsNFE?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-31T06:45:36+00:00
+
+## Poudre Express Schedule Changes Coming Jan. 28 - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQSllpSVFNSDdpWGFUVDFjRlhqTEN2cVhrbU5Ta19sZVFaODYwWVZ1c3Y5M28zNHdCcTRxLTF6cmhaN3g2TGgyUS13SU1LZHo5UHdqV0VJZnR6WXJCcVB5cGVpS3BBakRCdHNHUUNTTnU1ZlpBMDA0Y0xqUmpMdmVGU0ZZVHlnbnFXajVpSEg0azM?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-31T06:41:22+00:00
+
+## Fort Collins Seeks Public Input on Parking License Plate Readers - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTXVTNkJBZFF6MldUeUk3c3N6UWR1Mmg5TG5MRHVMVTVpV3FEN1hrdWowQmdhQ2VtbmtiU3pDTVViNjd5czYtcWF5WnlYMDlpMDR1NTFTcnVFMkZLYkV3UnY0akNtUW5UU2pGMTI5a1JQczI1ZGxWTXhfNmZySEk2c0tFTUpfR3EwdGVyQ1BQU01nZVFRRFI2V2V0ZVhNc2pTVkdMLVZmUTR4QQ?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-31T06:33:16+00:00
+
+## Johnstown Middle School Maintenance Building Fire Under Investigation - North Forty News
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHBGQmp1Z3lPMGNrQkcwbGJqM1JuZDJUX2wwMm5jdEEtOGVsQkM2dzRFZTYtOWQyVkhCZ0d6anl2TWZxbzdhZkotemY2d0NMRlRScU9EYUdBRmV1SEh5TUx0Z3BoWmpjM25oc3FXWGdWMlJQSW5VRmN1a3NrbUFRZVpMczc5SjN6Z2xocWZGUlAtd29tSjA4dUt3VExXcjNDMl84bkFlYUVWRDdIV2pSQQ?oc=5
+- **Source:** North Forty News
+- **Published:** 2026-12-31T06:28:51+00:00
+
+## China Achieves Tenfold Increase in Plasma Device Performance for ‘Artificial Sun’ Research - WE News English
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWtqYzFsX0xfZ2RsTXZVQU9zN1hCcS1rZlllVXJvb08taE9VRjNQb3ZTeXhUZnVKa0hZWTlSc05ZZEtjOVF1OTJvN1JvdnVwN2puSVZ4S2l6bTA1N3VJaHNRQ29UMzZxLU5waWR6NHE0Zno0cy1XQzVMSTFaX18yX3pTQ2gxOS1hTHV2M21scjhQWFdaOU1WRWVxMWVaR2NNazdYNTZpWjd4eS1lQkwtLUFGSlZvZw?oc=5
+- **Source:** WE News English
+- **Published:** 2026-12-31T05:15:52+00:00
+
+## KDB to expand financing for chip and AI projects - 매일경제
+
+- **URL:** https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VMm96UklQYWF5cU8tRk1mYXV0VmxsWWJWV210T0FMYkh2VUJfaTBxR01kTEhtNGdxSGRPdWxLZTk3ZEU1c2dhUl94YzdndjVHdWpTS0wxMA?oc=5
+- **Source:** 매일경제
+- **Published:** 2026-12-31T01:59:54+00:00
+
+## Why 2027 is shaping out to be a pivotal year in so many ways - The World from PRX
+
+- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVFjMjVnWTI0b0xlOExkUDhfYkhDQzFuTmxsUHZpLU1Fb3lBU1M5OGFndE5qV1ZIRmo0UEwwUGRZVXVsMFZZcS1vYVR5bFF3U0tSSUhoalhNdTJBMTNxbnIyU3NMOWUwdmFrQVRPRENHcHY3eXJDR1FVdGpoZVJuMU9CNzd2YTlENTZXLTVuWWN2RGJqdUFoc2h5S196OXkzUmc?oc=5
+- **Source:** The World from PRX
+- **Published:** 2026-12-31T01:41:53+00:00
+
+## NRG Energy - Energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaR3VRU1lLUnhfVzFmaU42c181RE9GQVJJLWt6MEpNakJrZlFfdTh6NVhESHc2bGJ0c3hlVDdqdGU4WDNRRlZVc08yWUFRRUZZZmdR?oc=5
+- **Source:** Energynews.pro
+- **Published:** 2026-12-31T01:24:12+00:00
+
+## Review Maps Copper’s Strength and Conductivity Trade-Off - Bioengineer.org
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2dXZVd1d1QwMmdXSjhjQjJ0SUZKZktwWnZSV0lKYlBsVGEteklMUXRTNWtkd2RSMHlvX041bnNmNGVkbDF0NGpMRVpMOGNFQlh0eUt4aVNYSlREOUJ6eURuVmo5VTFtdXppbVYtUXl6eHE0ckZmZTJ0YXFEVHdseHhEMi1aNWs?oc=5
+- **Source:** Bioengineer.org
+- **Published:** 2026-12-31T01:21:55+00:00
 
 ## State Supports 195 Jobs In Final 2026 Rounds Of Training Funds - Los Alamos Daily Post
 
@@ -207,99 +303,3 @@ _Last updated: 2026-12-31T00:54:22.034636+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMGRUdTRhRnZjRUFqSGFxRy1tOVNVQ3pvREtPbzBsZkh3TXZJZURQRF9vb2hwX3JFb3NLb1h2TGRJcUFqYmQ3dk04djRwMEI2Z2cxM1hPb3RVanl6NHNlTmFRWTBOSzFQY05fSmZndE9uV2dNTl9lNzNXQjRROU51UEVvV2t2cnZYSFpiX05FTmY0RlBsQ0EzYW9JcTZQYjI3NV9VQVhrSVlKdDFrNWk1ZF80NC1tTkdWdVRuQnpwTHBKSTlYckVlOFhWTEIxRU1Wdkl2c0JJSWpCczhVUTZUZ0lwb1RiSkM3RnZ6QTVuemlha3dNTGxnODg0TjlyeUlKTGM0WFlRVlpJVlZiVURseDZyeE5PVklCTmZsUlZsWV9NYXBsbDBlOGRHbw?oc=5
 - **Source:** The Globe and Mail
 - **Published:** 2026-12-30T05:25:15+00:00
-
-## Greeley Utility Bills Set to Rise $4.49 a Month in 2027 - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOVW1GajNzTGtseGlBOGFBcVA3Q05GLXJxUnBuRUxBYXlaZDg4Q0R0alQ4VjE0MVFYYmo3dDh1QWxObDhXWDlzOGJKSlpkLUFqNERfS2YzZ0k5cHNkeDROTVRKeFNiRWkteDdGbEVYN3dvUl9iOVE0YXlUQUtFdWEtR19EUnNLTGxTekFsb1NaRUtOOS12d1VLYlk5djU?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-30T04:36:10+00:00
-
-## Enagas — Energy company - Energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE1naGYtMi1XM01oQXlOa2tFRjlJV2VjellXSHNickxjaEZJWEdOZDdXZ20waFNxbnJYVnRWRUJIRmhZbGd0UkpzN3hmWXJRdw?oc=5
-- **Source:** Energynews.pro
-- **Published:** 2026-12-30T02:46:51+00:00
-
-## Exclusive: KDB to Create a Dedicated Loan for the 3 Major Mega-Projects, With 4 Trillion Won in Support - 매일경제
-
-- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EZ2R5TDBMcDlqZjJMdUxxa3NSSEpBc05IVS03azBMbzMwZU82UElNa0p2aTdKTjl6Q0h5VDMwd2xWMzZQWHo0X21xa0R3YUIwYnc?oc=5
-- **Source:** 매일경제
-- **Published:** 2026-12-30T02:14:32+00:00
-
-## China's SASAC Sets Out Regular Market-Stabilization Mechanism for Central SOEs; Tinci Materials and CATL Lock In 2.25 Million Tons of Electrolyte Supply - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFBKRmhERTNKdjNxX1Q5U0V4WlVQQXVBQkQzS0g3dmVHLVdNV1NlQjFEQzFkQWpxTG5RT2wzZklKYlZ2QVg0ZGpvTDJUejhXSlZWUFYwcEhaOWM1V0lmdDQ5dVRyd3FDTU16bmJOWnB3UUxkdGhtMVE?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-30T00:35:00+00:00
-
-## Denver firm, Colorado utility on first commercial laser fusion plant - Colorado Politics
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEJkOVJIYS1oQ2lZTWNnaWJ4OVN6cFRYWTBIWFQzZC1LVkhCNDd0dG0wd0Fuck85N251UXpGWnlsOTVrSFRTNXNwVURUNmV1ajlRNXIwcVRLRjJXNjdDU3JJc0NzLUZyVmI4YnRuM0g0WXVEdWdwRkZ2bTN5M3pqb2lzQldPbjNiaXU5R2VZOXFfTjVOQWIyVXNvTzdwRlVTYUJ6VmRpby10eG9yR2NGUVhR?oc=5
-- **Source:** Colorado Politics
-- **Published:** 2026-12-29T23:27:39+00:00
-
-## Judge Rules Trump Media's Service Offering 'Preferential' Access to President's Truth Social Posts Is Likely Unconstitutional - Variety Australia
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0k3V1VWa1I0VkJXSjQwN0pPOGRRMHM3RlE2anN6d0dXbndOT1J6a1JoSTdGaDFnenBIal81VmtnUnRMTU5GZHloeXhvRHc4cThfSW5tUTdqMTlRcHBDTTFUVkRvbXI1Q242cHBJb3lVM2lYc1diZEg3OU12SWkwLW0teDVOVFBZU0NoMWVuVGh5X2lqT2E4WE1WNFR1ZHhyUmxoRDhFNUFfN3BsOHRIN1p4NzI2NGlfYjFvUA?oc=5
-- **Source:** Variety Australia
-- **Published:** 2026-12-29T22:09:51+00:00
-
-## Oil crisis revives ethanol in Asia without guaranteeing its demand - Energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxPMVRUZnhrcWFzNkJreDI3QzRjb081SmNfbmJUbEhJbnpCZlpJMlZ3ajZBdDRkRHJNYzAzMFN2OVFnTTFNbHlhaGVuX1UyMUhzUzYxMUpZa0hjczI0Tmd3TWRUZjNUNTVUR0tvMUxRZjhzM0pna0sxeE54dnZHSHludXpHZWQ0aXVkU1JGUkhXV2ZaeE0?oc=5
-- **Source:** Energynews.pro
-- **Published:** 2026-12-29T22:06:42+00:00
-
-## Canadian Natural Resources — Energy company - Energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTFBablNwVC1xNmVpajE5Wm9nUnUtVGRYWjViRUk5NS1HOGZnYWRfcGpqTDA3dERJbzNVRVZ4ZE51T3pFMURrWnV6T1BXU3ZxeXBkQVAxbDMzU1pPY0RWU2pWQjlIRkZ0SjYt?oc=5
-- **Source:** Energynews.pro
-- **Published:** 2026-12-29T21:13:33+00:00
-
-## AI Data Centers From the Seas to the Stars - Brownstone Research
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2VIcmx5MGdtWEVnYzdNcjhfRkhtcnByNm82eWt5MjJOMzM3TUNWMG9SMDFjckZUTTNsRHpoejE3cmd0ZmticGgydWllQ3NaaWVoUXVUcTd4RGVvMXp6WnZIU0R2ZzNMNTIzYm1pVlNtcXpYdkY3NmhyTmk1TWYwT1pvZkxBVzNoamRkc0JNTkZuUEktZmVJ?oc=5
-- **Source:** Brownstone Research
-- **Published:** 2026-12-29T21:06:54+00:00
-
-## Texas wholesale power prices turn negative amid abundant wind and solar - Energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQVl9jcTBqQ2ZOdzFNX1p2cHVxbWQ5X2NwMGlGZTJGUlk3Wllubm5TNXNXczMwbXk4Z1Z5SUNJQ2lLT0NxdEtoMjFJT2xyTEJVZjVSQ1liMHdxeWtVWVpEMk5sNEJoMmxyRjFPaTdFMGJjdVpsa2lYV3pHRnBFVDB0X3V5T1ZfckFKN2pXblNmMVRxLXFxeENUN3h3?oc=5
-- **Source:** Energynews.pro
-- **Published:** 2026-12-29T20:37:06+00:00
-
-## TOP Ships estimates its net asset value at $479.8 million - Energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxOMllubFZhSkdkWjlRVGNJdTdBSUJLUXRXNDdpSmlOY0IwYjhlcC1XTndRY09lUFN1aXZBZEd0aHJrVFRSRmpDMGdKUndoYk5fU1NZV01TUjRaV1VpRWFSUE1xZnEzdU8wU2RiUzlyblBZbHdHdjI2V2VoTVJsSlJld1B4ZDg?oc=5
-- **Source:** Energynews.pro
-- **Published:** 2026-12-29T20:05:32+00:00
-
-## Contemporary Amperex Technology Co. Limited — Energy company - Energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmRoQWpWZFpxZFV0T011XzBsdFZQZ2NaWkE1N3g4Mk1OalVOU2pqVHFjRjJKSDIzMjN0cWwzZ2hKbm1GeTU5Q0loUGlReFhDUkt0blNMYnJUQzVfVmtNRVNTQ2tHTUYzYy1uMF9oVEt1blVsQUZKUHY2ZE1Pby1MSTdn?oc=5
-- **Source:** Energynews.pro
-- **Published:** 2026-12-29T19:34:51+00:00
-
-## Donald Trump Owns 42% of Trump Media. Today It’s Falling 4% to a Record Low as Investors Question Its Nuclear Fusion Merger - The Globe and Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMirAJBVV95cUxOb3Ywa1ZIVHpGcmlRUlpkSHlKeFRITHhnNnlKWDdJZm00X25Pd3MwZjVkZnQyQzBpX0hYQnlaeHp5N2hBdEVTSldUY3p2aDZsSVZEWkZUcGJWQ1hRQnE5TDktRTdIVHVsa0hYMHlrbWROZlF0RlNYTmxvNGlTa1Q3bHg4Mms5SDdUaERPNUcwQ3c4TFdmSXZJRUM1SHg2VWdxZUtyMVFDNWlTSDctdW9OdndDbkJDcG9kX1VVV2YxdUl4WkZxQXNjakR3ZGZBS0tNQ25GVWpKcXZkcnpTVlY1RU5VaEpUZXF5RjU5ZmdHTFdITXgyNVRiRmpfVHRMWE9wS0NqMlRMSTJhWEk0TkdFRENjQmZfU21sTFRRZUdXaHFJNTNYVk9LejBZM2c?oc=5
-- **Source:** The Globe and Mail
-- **Published:** 2026-12-29T19:24:17+00:00
-
-## Taxpayers should have final say in Burnham Yard deal for Broncos’ owners (Letters) - The Denver Post
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjBiU19yTll5VTEtTFB1M3h6OW1qS01hYk94T19fZ2VLUGNHdlF1eVQxY0VBUkR2eHFRQVpXTUxDSVBhd3Vzd2xNTm9ucWtZZmNqOVFwNWR2WTd2OWlHeEdhTnh2dlIyQ1JyMER3ME5sV08wSWlHSS1NMUpjd184OEt6ZjRIbWtqNkpfZmozV2xwR0wzZ2F0VGk5U1pkYnU2WUFRT2ZSWVhaTnpXV1lGQTFLMXJVajV6UlE?oc=5
-- **Source:** The Denver Post
-- **Published:** 2026-12-29T18:55:22+00:00
-
-## Webb captures the remarkable transformation of a dying star - Earth.com
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxOVXlnQW1FSUVObmpCMHR4LWdjSW9vbG5jaGtuNUlwR0g3UE1mTHAtc3JqY0JTV2RkWEZNWm1IRWEzUXVRVTFLcmxaLW1PQmhRUl9jZU5ScGRmU3dENFpBVjUtTlFybEl2MXhVU3R0WEstYjJWUmZrWFZyODQ1VkNYNEZPVWF3UzY2aWQySHBHaTZxQQ?oc=5
-- **Source:** Earth.com
-- **Published:** 2026-12-29T17:40:13+00:00
-
-## Gas-Atomized Spherical Powder Market Growth by 2035 Supported by Additive Manufacturing and Electronics Demand - IndexBox
-
-- **URL:** https://news.google.com/rss/articles/CBMi1wFBVV95cUxPejVTVnplS2xDUzZ2djNzb1NldWJLSnRSbUxJWmsxWklQcTVhd1JvaFVCcUY3UzRSLWpuZml1N19VMlFTWmFuLXFaYVprQ1B2R3NxaHhvR2UtMERLNUdvVTNGWWw5WlNsWTk4dU5VYnpxOEVmcV9TX3BDZTBWWjdmWWNWeTdDaG9IdG53WlRRenljN25oQkFETnVmdDc2czRBU1B3STB6d1dDNExOU1Q5RkJUWFRsQlhVSEgySGhNcmlfLVNlYk9oaW1oRHFSdHEzQkRlMVA1OA?oc=5
-- **Source:** IndexBox
-- **Published:** 2026-12-29T17:36:18+00:00
