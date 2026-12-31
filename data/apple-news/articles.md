@@ -1,8 +1,86 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-31T11:57:44.004064+00:00 · 50 articles_
+_Last updated: 2026-12-31T19:44:09.421340+00:00 · 50 articles_
 
 ---
+
+## Apple Is Paying Up for Memory Chips. Here’s Why Its Services Business Matters More Than Ever. - Barchart.com
+
+- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxNS0p3Wm9BS295RlBjTWJieWREdkhlX1V5WURmVDNzanIyb1NPa1dDbWQ1bU5ycUFPYkxuVXlpajNWNUdEaXlybUM0MGFFZFJBdmpkQ1RtZHpSVXM4MjZ5MEhLdl9rU2hBQU5YVVNFc0Mxd1U2cmdBRS1iSmlTUnJTWDRrdGVWTFBLaVlrMWExNGhXWHVEUG45NUY3Q0dMbXpiUmhpTk5qVWZKbkk2eXZYMGxReTU4X2ZrVVp0dkFlWllVZzdYTXJtSUJ5WmpWMDA?oc=5
+- **Source:** Barchart.com
+- **Published:** 2026-12-31T19:27:18+00:00
+
+## Apple Shares Slip as Researchers Warn of 'd0wnp0ur' iOS Exploit Affecting Up to 350 Million iPhones - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE1qS0RPcUxEMVRDWldiTmlSV3d5TjM0T1FuaUhlaHBQYUw3LW43YjJMU2FsbFlNZEpiQjRtZnJBamlaTWN1Uk93SWIzdHp0a3pGb3hSdGlQaDBORHJUMGQzWnlwRDJzdUdOVVJ6RkIxbWxmZi1Xb0E?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-31T18:25:00+00:00
+
+## Microsoft Stock Is Set to End 2026 Lower: What's Going On? - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0htNkNUQnZTTlRIckZqaWYtTTI3SFRWRThJMnlDal9DNUlSTk1pY1NVSkd1bHE4WU1Fd2luMnVnMFQ3MGNVTGg5N2xCVllOeDgwUEF5Q3BTQ1lsYUVlRWpiczFtWHAtc2U0Wkl6RGx6YW9rOGZ0Wm5NOHpHN2JzMVhVS2IwdkRMNXplTWdfeVpSVTBoblZVdDlzU1VHV3pOOURmY0dyb09PZzNITklVeDh5ZnhERXM?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-31T17:56:43+00:00
+
+## AAPL: Apple defined, key history, primary product lineup - 9to5Mac
+
+- **URL:** https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YT25nRDV2WDBrbkJNcGEtUTVaMXUwRUZiQjFPWURPanYxM0RaRE9yblZHZFJMbmpWT2FmaXhCanlyWFNwM2ZF?oc=5
+- **Source:** 9to5Mac
+- **Published:** 2026-12-31T17:08:05+00:00
+
+## Hackers race to develop Apple iPhone exploit that could affect millions of devices: report (AAPL) - Seeking Alpha
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPbXlyWjJZSnV1SGhnNmdUNV8wR0xvQUgzak5NRWd2bHFXMjllelpJbmdzY2VuMFZaZkRrbW9lb0JZZUt6Q0lza1FNa3o1X0xja254MGQ3OE5ZZHF3SGsyM29MYVZPclc0cTdnbWNwbno2eENfbktkaEZMQ3UwQVdqUElHcm9fRzA2SklUOFgtWTV1cVpOdV9UZnFwODlKOEc4NzJtR2hBdHlMUklRdnptcEU5SkNnemhMVTFCb0NR?oc=5
+- **Source:** Seeking Alpha
+- **Published:** 2026-12-31T15:48:03+00:00
+
+## AAPL: Apple Faces 2027 Test to Deliver on Siri AI Promises - GuruFocus
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWdLMTAzdXZOaFZ2MnZCcTdyUlk1OXFzUHdES05hVnk1UlpFTURKREJ1Yi1Ock9BTUpCODJkandxcUFuRGxmUHZjRzFjY3VKU0VDeXdJZng3Mng3Vm9GemN2Rm1BZk80QXg0Y2pDQmwzWE5qZ2lpem1rTmtQRTVaVEVldVd0ZXp6dEZ6dExaQlJwYmlKNjNJQURLcFM?oc=5
+- **Source:** GuruFocus
+- **Published:** 2026-12-31T15:47:53+00:00
+
+## All Three Major U.S. Stock Indexes Open Lower; Crypto-Related Stocks Buck the Trend, Airline Shares Weaken - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE1vWGlYWFRacVVRWFdObjc0TGtjYl9EdzhDNVN3WGV1eDctUE5jT1I2OThDNnZwcjhIN3lBbE0wNks3ZTF4MXZLcEItcTJ6ZXBTczVvc2ZLS3Q1V2J2b2EzOHJZVE1feVlwZXNpSjYyVHlhTnViZWc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-31T15:25:00+00:00
+
+## The Mac in 2026: Apple’s Biggest Changes From Neo to PROLED XDR - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE41MmphN1FLQ0JLZDl5bmZGeFRPbUNKN3FMLWJ1LUFaTURaandiY3VEMjNYNVhjRk42YW8tdzYyekhmUkhxSjZzVk1keHBRR2R2VDUzN0lheHhsWkVzMEFv0gFkQVVfeXFMUGMzVTVxSmpjeWhPZXFxNkJ1S1Z3TW1CT3hiUWY5bnFPYTNzN3FVcWRqeTN4cjB6c0ZPa3pqVmFTNkNDVDNQM3lmM3gyWnYxYVpwblhiaWVaeVg3QVpvQWV2eEFNeg?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-31T15:18:49+00:00
+
+## Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say - www.marketscreener.com
+
+- **URL:** https://news.google.com/rss/articles/CBMitwJBVV95cUxQaldfTHJOYWMzT1M4eHpnRGJCUkhocmxuaUJPT3ExckRkNklpN0pjcXRmSXJqYjdFVFVMbGVuZ25KNy1HRVV5dWp4WDltUHRwR0g0aTFUX1Z2NmJiTmg0RWl4SGQwNWpQTTAxTERFOVNkVjU4Z2l3ZTBXZEZSMWZqT2dhb1RFbzBaOXFWY0xzWGFwWGhBejhsSk9yczJ0MjBNMF9JZkpmY3RpWnBWNFBRTjdYNVFEaVp0OGpWa1BudzVIcnVWU29GWUlKTDlDVXBtaTgxUnVldm96YWVRaXN5Tl9OWnNsZDdPNU1qaTNuZFpJc0FlYlAtQWN4X081YXIyclVtZGJHTFlZT1VYc1VPWlI5Q0lleU1ZMUd6T2pEWUI4UndSVktlZkluRGFMVHJ5S1lfbXg1OA?oc=5
+- **Source:** www.marketscreener.com
+- **Published:** 2026-12-31T15:01:16+00:00
+
+## What's Going On With Apple Stock on Thursday? - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPam9vNjZxUnpVUHdTM24xLWxnUGotY1lpVjVUdzlLbWpydXVCYThMeU1PWmVwSnZ5MHR3M0dNSFl0LWFXQm9YUEo1MHNjV3JNWHh2b043cGdNRC1sR2NQcGszdU1RaUYyVm11d0I1ejRDYXZGQXQzSVo2OTBMS2NweExOcUpNU2hucEJ3eC1SU3hISWt6UHVDaUU3ZGhaZDN0aTVFeUlPYw?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-31T14:57:52+00:00
+
+## Apple stock outlook: Range-bound trading likely with downside risk as sellers maintain control - Traders Union
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ1VhSHhzMGxqSWlRZmNJclhfSkZkYkFmbDVJMjNQVFM5MEVMd3gtTVhhS2plendpUm5CRUpXLXpuMnhWbFhONjdNT1JvRGZKLTlHSUFTb3R5c1hMd0FUWGNzcW9PVXZzbXNpOVM0b294QVFYMXIxbGtSZ3BISU5ZcTNaTF9QeGQ5d2VpWW4zVEI?oc=5
+- **Source:** Traders Union
+- **Published:** 2026-12-31T14:41:48+00:00
+
+## What's Going on With Micron Technology Stock on Thursday? - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnpVY25XZkhyNy1kam9sdnFuN3NWaFFCZ1ROSE9pV0dMenQ0dTh4aU9UODQ2aE1GUDhia0FGNi1wSFpWc055dXBKb2N0eGduUm5seUFKN1RDckh0R2o4a3dYbVZwa21UbFBiWDgwSktlZERTdnJSOVB0ZGRKbnlQZ2RCWk1RS0J5U3VSeXpRN1NaY0M1VVMzWDFaYXFSRU9LVjJCZ2ZSNGMwdDMtUjBhQXJpcE9HR0k?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-31T13:58:10+00:00
+
+## Apple General Counsel Sells Another 2,480 Shares, Cashing Out $853,700 - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE0xNUt3RXI0dEdNRHBFd28xVkdFUDBSSEw3eEt5WUZ4Y2dZaGt3UElRZUFQOXNIVUJrN1RoWUs1TGlmbnNJWXNxRmZGUHpBR0hsTkF4d2xUQjZLV2g1ZWI2QjVRLTBUa0tLdkxOM1FWQ0NfLS00NGc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2026-12-31T12:05:00+00:00
 
 ## From AI companions to smart home robots: Devices that could shape 2027 - Business Standard
 
@@ -225,81 +303,3 @@ _Last updated: 2026-12-31T11:57:44.004064+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTR1aHZzZnFKTmVyX2FxY3FmeUktTF9leEczVkV0U1VMaV91dDRsZV9rUVNrV2dCRHc3VE5VRnFaRnNaOHVIR3BmcWMzbFZkVmwxdzlTZkt4MTFGWFJoRWhkZG9EMXFwNUltLWdCaFE1MEZEQXExRmtfOUZERE1lb1dZVEdZbWdCWGtVNVltM2dRdmVxSjZr?oc=5
 - **Source:** TradingView
 - **Published:** 2026-12-30T13:29:54+00:00
-
-## Mac Fonts Not Working? Try These Simple Font Book Fixes - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FZnZwQUVzX0xFaVh4c3poQ0hkdHhhdUpGRHFIeGRkUklsN2YzUUlHanJhTEdIQ0FBamZydmt3TkZUMzRUR1FseldMZXYyYnY0dVR0aV94OTdDVnYx0gFiQVVfeXFMTkllYUYtZVZmM2xqc25uaXpCRDVwaVVxZDJqSVZSelkwbXhXcFg3LW9LRnFtS1N4dXNyX2NMTFhybkpVV25NTkJfdHAxWFFscEFBZGxMT1BPVHRfRnRLdkhiZnc?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-30T13:07:31+00:00
-
-## Apple stock: Gene Munster sees 20 million iPhone Duo sales in 2027 - AD HOC NEWS
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxOY1FqUmZYRm1UaEFkdDVkdm13WGJQZ1h2SnM3T0JneGFKWmF0RnpxTDNEZUlRSlVOcFlKdjRIUDZEM0IySkN4ckx2R2tuZlFQVDlsYnZYY1NxTzhvcE5jSE1kM2xpM0syQWxrZXBWM2dUcjB1cE9sVWRpbHdGek92Z0VZbWVJMUJYLUdyUS1vRF9ZelVSUVZxZGFrZEVsWWZZcGhQemIwXzY4bzF3R25pRGtWWm1OQkVUMFM3ZmJLZG1Qdk9GUUVr?oc=5
-- **Source:** AD HOC NEWS
-- **Published:** 2026-12-30T11:42:51+00:00
-
-## Apple (NASDAQ:AAPL) Eases on the Dow as Its Epic Games Fight Returns to Court - Kalkine Media
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUhud3VhUnVEWG43QXFqUUxxNlM2dmRtanVyS0RqQzMtZXpwSXN2TVczVzdXbGtkbzRhcFY4S1NwZU9LUHJiYzNPZGhORko5UktQZ2tmNDZCclZwd2wySzhnRGFzSUE4cmg3bjVTdlR3cWtwclo1eklBTVlWdVNzUHNMZGFuZlFNOWp6TzhjdzlKQndFNHBidHROSHdKMUEwMzgyZkdpbm9OeWlOaUZYLVlqdF9aVWFlMUE?oc=5
-- **Source:** Kalkine Media
-- **Published:** 2026-12-30T11:39:00+00:00
-
-## Apple’s iPhone Duo Lead Times Plunge as Gene Munster Says Supply-Demand Nearing 'Equilibrium,' Predicts 2 - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMinAJBVV95cUxQeFFxTmZsZmtpVnJtWnlDVFNrNUo4OHNqOGRia213M2xSZ2F1Qmtod3ZwX1lDMkd0V1QzbGNNUFhLNUhvTW4zMUdCQkNXTHFsaUZvUWQ2SjFoa3d3X0FlMktLbk1JTzIzSnJqSnZHTzBTZW50YklaNndscndFWFdBOHkxaEw1c21iWDUwUkVHZG13eW51SXBOWHZFSFVDQ04xWU1mRVF3bVVMam5ZY2pyOHNBUDNVMlktMjRza3oyRFZEc05va3ZselNLTEZGU3l4aHN6bkJrTDAwSEF6clVJWGZJN3FpclFfUnVWNGZWVFZ0TXZwMWh0c3dIMzEyenVYWENTNHB2QUdXVFRXcy1nYnRtS1dIYUlLc1VMZQ?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-30T09:44:07+00:00
-
-## Apple’s iPhone Duo Lead Times Plunge as Gene Munster Says Supply-Demand Nearing 'Equilibrium,' Predicts 20 Million FY27 Sales, Beating Estimates - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMipgJBVV95cUxPd0NQVjhsUmxhRFNDUmRqMmlzUGZ6b1NEY0wwaUdtemZkbkx6R0FsUzFqWmQtYVBYMmN6T1ZkOTVfM1NkVzRYcnhqNnFpUHhDOWxUMnRlRm96dEZIR1JhTi0yVnN0SzhKWDZneUJNbVpqQUNXUzE3ZEZHZkwwUk5nclVka0ZqRUdNTGRYd3VMUkZSX01nRnVaUXBaYXlRUzczY1o3NDBibzlrdk5YWlljZlRlOVVXV09sQWpWckxRajVOZHh4UFcwVkVXX2lQakFtOGlhbUZTYnpnbXNrWG9GeWc0Z2txQVFnLXdwYlRZczk3Yi03eXNTdjZFSUlhTlB3cFhYS0RoRnY4V194UnYwcW1RWFpmWnpWWHdkQjBjRUQ3VjR0bnc?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-30T09:44:07+00:00
-
-## Can Apple Sustain Its Gross Margin Expansion Amid Rising Memory Costs? - The Globe and Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbW90ejZXNkdwUUQ2LXJZSnFZWFhDZ1JtYjZ2akNoY2E5TzBGbGpnd2V6NncyUjlJcGg1cTI1am5pdmtHWmx5WVVUVXp3cC1IUHpxQXIxUlptQ3ZCUlNEelBTb2x0clV3bG53V19GR3UwVEN6SmxpNm1wQWR3dEl4RzI5UUxaZEVHUFcwZXhod25Uc2hXR0U3OHVOS3h4ZGxzTHJld0lLMXNIN1lESnVoeVJPRlFUQzZzeVpMOEVOem0tb2Z4aW1XUEswYlh6dnNCZ1UxRTdMMkl6T0s2ZFVFZ3d3ZG5VdGw3?oc=5
-- **Source:** The Globe and Mail
-- **Published:** 2026-12-30T07:41:15+00:00
-
-## ZAR/USD Oct 2027 Overview (RAV27) - Barron's
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmZpVi1CSmFmdmZoOTMzbEp4aDdFUnYyQVRrYzVaaVc5ZDlCa09YdjRHeFhENXNBS0dZcDJQbnh2RUhMRTJMQ1ZUMEFVTC1WWVpDelBPcUJxdnhZSE90UXZMZ1Z5NXRFQjBxZzR6RERCSzhKMlJqaHNmaWpqaG5mbnJDRnVKUQ?oc=5
-- **Source:** Barron's
-- **Published:** 2026-12-30T06:32:11+00:00
-
-## ‘I Don’t Need to Care About Nvidia’: Dan Niles Says He’s Avoiding Jensen Huang’s Chip Giant — Reveals Wha - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMigAJBVV95cUxPR3FLRk1tTWh1Z0I3RG5adUNXNWVobVdCVjBrcjgzVm5FVGlzVGlfR2FPaUVxWmw2aDRNbXZjZ2FuMmZXaHFMbVRiWXp2cTZvT1AxN2xpOVVCNm1NT0tKVVktcEZtcU8wSmFtbXM3emZrZDhvODlJR0ItMnZqcDRKUzdvODRGakhRamUtZV9fN3RIQXc0d0xXNVBpMURxcTc0QkZrYWNqMm9VSU5ZcjdLNFM3STdUbHlPNGxhTk0xbms1a2Qwa1VhY3hqelpsVEtaRno2QVpONnloYU5fbjZsaFNhemNoZUh2bllONF83dWExdGliQTlDbDVsbFQ5TVMy?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-30T06:17:57+00:00
-
-## What if Apple's three trend checks disagree for NASDAQ:AAPL by chanceuponatrade - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPUk9DNF9xLVFOTGQ0UFM5Zk9HcVYtU0pxX0taMzVfT1BIMFZldTA1V2RTSDhUdFpyMVVnTS1SMEtadXlFS19ILU1GQUV6ZF92R2VjOEJ2bFhERzR2Y2tkcHNvYnlZQkRpSDJwRk4tOWlQTDZUTU5Sb0J3TlM0c2hFRjZEdkZETVhHUFZsV1VBa0xZUzI4NjZV?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-30T05:31:42+00:00
-
-## Apple xStock (AAPLx) - $343.26 - Bleap
-
-- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zQ3ptQ0t3UzdiTEllaXFySGZSMnQ0UWxGc2VRdURCLVVjTVlRX2I4TDBOSktKdjE0VnlVZDBkenlaX3liUDI2Mmw4WU9mWWFyMjRRYzh2ZGc3V25aa2JB?oc=5
-- **Source:** Bleap
-- **Published:** 2026-12-30T03:53:00+00:00
-
-## Micron Stock Slides Again Tuesday as CXMT Removed From Blacklist - scanx.trade
-
-- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxQMG1IMVg5WDJlUFNxUXh2NjZvTFNQUDVHQXV3YjRackZoaHlYRzROMzcxSDNiREZaMmpReHF1Vi1jVllQc0RPaC10NGRsOE44M2F3a0ZyZGxEbGJTOXFsVTROUEROUG5vbWs2RlhmelJjSHYyMXNiUXRfWkpnU3hHUUhzbTluMlE3cy14cEtHcUVqVXBsSFRXVEMxNVBzMGxCXzFfanJROEtxLTBKRXZqQkpjNA?oc=5
-- **Source:** scanx.trade
-- **Published:** 2026-12-30T03:05:33+00:00
-
-## Apple (AAPL) Down 0.1%: GF Value $302.79 vs $343.40 - GuruFocus
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdEZmTTlSNkhZSWhJR0lleGR0TVNnMjBFSU1qVDZ6VF9kRmN3bThSRzN1ZE53NloxOEhuaFNNUjBvYU9tdGMzanFNWkJlcm1FaXhtTHNBa3p5YkVKYUt0c29mT0Q0LXFJSUhkdkhKeGFKWFlueFdVSEJpc25RUm10X0lrNFVpb29y?oc=5
-- **Source:** GuruFocus
-- **Published:** 2026-12-30T00:33:01+00:00
-
-## Dutch court rules Apple's malware warning on Rave app unlawful - MLQ.ai
-
-- **URL:** https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHVFdlNMMGNCUTNaclpoREptRFVqWE14YkpETGkyTkFKYXMtVDlqUTRSRXk4SzQ2YjZMSzJONjJlU0tQZG1xVjQ4QnpNMlpyd1JVNXdob09ka3hPemR0R3F3Z3FYb002STlxaG0zTDVnQVJPSHN3ajlNWmJQU1RUR3p2d2tlVzhaU1E?oc=5
-- **Source:** MLQ.ai
-- **Published:** 2026-12-30T00:19:12+00:00

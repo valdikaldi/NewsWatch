@@ -1,8 +1,146 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-31T11:57:50.107705+00:00 · 50 articles_
+_Last updated: 2026-12-31T19:44:10.731738+00:00 · 50 articles_
 
 ---
+
+## Alibaba-backed Nova Fusion raises $350M, makes first plasma - Dealroom
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2p4YUtjd19ZR2pXZkVMc0lYeXBMenRSRkxHOFViUURSc2Y4RE50S0ZvcVo3SjN4SUZBZHB0V3p5SkhIZ3luV29lNlVFcGQ2aGZucTVNT1NIMlQtMzJaMGZzR0oxWjR3emI4M1ItbVRvZEdDTUp5cFNuTUdrdENnajhZelJodXR2YmVxZ3NYU2JaZmRlaUE?oc=5
+- **Source:** Dealroom
+- **Published:** 2026-12-31T19:09:48+00:00
+
+## Bangchak Corporation — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SdTBxS04zZ0dBTmpHYW0tVW90UGpHQm5INi1NS1R2b0Fsa0ZlUl9wd0RzclRDYzVzVjZ6NW9rcWVsUHAybFpOMGVEQURoYmV6Z0cyWHRpNE5td0h6N0hESQ?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-31T19:02:17+00:00
+
+## Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get DJT Stock Back to $2? - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMigAJBVV95cUxQNDAwbUxfb0Jzc0NiU3dvWWU1TlJHZnRBMFdiV0lWWmhlOUhtZzdsWVhyRUFhMWthUUpqb2dVNGFOUFFjNXkzRERPZWxNeXhMeG4yc1RnZjhuWWxMUE1yWm56NFhuTGlQUWRXZFRKWU1nQUFKdVA5aUdGX0M0U1Q0YVgxUXlycDdvVV9OYzJGRXBHRHYxd1VuMTNmQ1BfZHVSVkN3Nm04d2tWdkp0cWx4YnFZZDlQdWdwbTFKMklkS1dyUkFrZ3lmcnJ0cFJnMVR3LVB2TVlwbjNWSHFENVozYW9LMnBZWVQweUIwb0piNDVXRThHVlhxVXNleDV0akJ0?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-31T18:55:00+00:00
+
+## What's in store for the former Oscar Mayer plant in 2027? - Wisconsin State Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxORmZBbjhsbzRBUXlNRVhxeHc3WkE5VEZ1YlpoUzF1dWFPX01JSy0zcS04eFVhMFFCeF9YMndDcHkxaW1EcHpYZy0zMGYtb0JNNkZVT3AxTWdqY1RsbGJjQlVXbm4zS2JRTDhoWVUwaHVPWDlIWjRHbXlIN3p3elpaNzludnlWMm1ieGVzSEdiTHFhMGlfZXVJaWRncC1GTXJLaVZCWm51UQ?oc=5
+- **Source:** Wisconsin State Journal
+- **Published:** 2026-12-31T18:30:00+00:00
+
+## Top 7 must-read nuclear energy stories of 2026 - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNSFNNZzNCZUFLMUhkcDE5UVNkdjdYamkyZ01aZmxTdm8xOVRWa242eXVVenA1NkUwMDRSMlEyS2RlOUZfcVk3bE9aaEVOOVlQMnlNWUNvajBWb3VaRlY5dktNRkNNVVF4M1I2TWZOMS1FelB4c2VGRGlCTHFLcl8zOFJfUzk?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-31T17:30:00+00:00
+
+## Nuclear energy boom: AI power demands fuel a new generation of billion-dollar startups - Digital Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUNvVTNQYmQtcXEzcG1WQXBQTGZyNkJ4cUJxbzRSRkVqRFppRkJ4aUZ6d0JmRlYwQ3Q2VFdyeEJTS0E3U3hTUzBIcjU2bnZWMTlOd1FuaWE1S2h0NnFHcDZqWGtDTk5rZ0hYdmtIT3FuQkJQUWtfcDdnVllEYzg2cXBTWk01NHJqaFJENG1OekFERTJFci13VEdlYk84RjcxMlJEZGdrY08ybzFveElEc2s0clF5V1h0My13dk9FVHFiMUU?oc=5
+- **Source:** Digital Journal
+- **Published:** 2026-12-31T17:29:00+00:00
+
+## SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot - 24/7 Wall St.
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEo3b1FxQlk5NmVTcUFPZVRNd2J5anVZNUtlWk9QYk5uTjhnMnRsTGdEU2hsMzRfdDAyRzlmaU1SNVVWMm85Y1dRSEl4Wk5FdGJiVDZQdlNYeHVpbnkxZ0Y3X2FDWGhMTTRlUDVxT2FRVXRHRC1fZGNGc1hvX0pHNXdtUHh0akp0U1V4UFJEV3hiWnhyaTZPSDRIbUNPcVlWdnphT2w3Sm9oYW8?oc=5
+- **Source:** 24/7 Wall St.
+- **Published:** 2026-12-31T16:57:00+00:00
+
+## Trump Media Stock Plummets to New Low - Political Wire
+
+- **URL:** https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVBUekIwMXYzdUx1R1cwSFJBSjF3aTZJRi11emh1OFk5VW1Cb2xZNG5YdlU3OW96M3k1YWxVOFBKOUlFTzdsbERneWJPWjV0T0UtLUs3TTB5UDVtT3oxZC1YNUN6SDdwZ25XSnd4ZmpvOVc3UnQ1SjZ1X3FwUVozRQ?oc=5
+- **Source:** Political Wire
+- **Published:** 2026-12-31T16:55:10+00:00
+
+## MIT Uses AI to Screen Defect Patterns for Fusion Magnets - The Defiant
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUlwRW5TWmI4NDdxOUpHZGtiQmo1YkJSWk5Icm9RSy1MTDRJN0lCUGM3NXhFYmU0V21UZ08yOVg4VFdmT0doZTlsTy10X19IVXF6UVBwbXMtckphVVctOC1WajF0U3QzN3lRWVJieHZINVBYdjBvR1hUMi1kRkdia3d4Ri1hcjd3UlFTaWk5ODVuVDVYakZ0Ml9RWXRPZ1E?oc=5
+- **Source:** The Defiant
+- **Published:** 2026-12-31T16:37:24+00:00
+
+## MIT researchers use AI to design defects for better superconducting magnets - Superpower Daily
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEVsTk9zN2p3bTdjN2FXRWZyOTRqQmdvSG0zcVlSYUhCYWFtM3h5dWd1V3BLN0d2UF9YUnhqX182Z3loZzl1SUg5RGtwVVpmbHhiRUJZbW5PMmRNMUZnS2RIOTV6TW5kM3FGbkhjbXgyUHJoUmZhT0NLRFpFaEpTZDl1WXFuQzJsazlzVDlvd0xva09lQWNOQTZCU3ROelItVV9ZWWk5cGZSclpKYXc?oc=5
+- **Source:** Superpower Daily
+- **Published:** 2026-12-31T16:33:26+00:00
+
+## Fusion startups redesign reactors to cut costs and speed construction - NewsBytes
+
+- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNRDZYSDROUDkzdGtqcXRITUNVUVZOckczTWNNakQ1bXNfa2kxdUI4R1dSdUg2VFg1R01KS3VwUmRYazhVdEJFeVN6RUU0Mlo3NWI5RXRreUw4VUVwbmp0TFR3N2VXZ1EyUTlNd1hLRkVLOV96SmdBd0hHbHR1cmpXS0d5U3lKTk04bVBNNW1XS1NIeW4yRWRJNWd2T09JZnNXM0xITkFnZXBCODhKTXNTaFZSX2tpYU0?oc=5
+- **Source:** NewsBytes
+- **Published:** 2026-12-31T16:27:34+00:00
+
+## The next wave of fusion power startups promise to do it cheaper and faster - TechCrunch
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFE3UnhvYVZZZEswbENRbHk0NFdMQkJGSFJMMXFiczdsMFJrNzdNTlFtMDJhY0JvSjRJSUJVR0N2YnlIRnRDSGc0QkdIOWNBa1lXd1JXdDFEUkptSl9IMy04VmZpcU9POE9rWG1nMmNnSlJBaXh5dG9NdEQzSktzREUwMHlLRHZoVmFXR0RMMUd2a25KVDhoY0tPTGdWWTdFb0FnWWs0NGZ3blFYSkE?oc=5
+- **Source:** TechCrunch
+- **Published:** 2026-12-31T16:10:00+00:00
+
+## AI-powered approach could unlock more powerful magnets for fusion energy - MIT News
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU9fR3hfQTEwcWFCXzNucmhsQzFBNFg0XzdqMVdwdnBHUjZOTjhuSjBWRTR6OFY0VmZ1NzBRY3ljX19COGdCdmhBTlpoblFtS1NHWVc5b0UtVmhHdFhqcGtfNXpaUEZfMF9xRlJ5S3pxQURXbXFiYmlEMHZvTDc3U0thZHlrdVpySXdGdUhwZ3hyWmFaejBpc1FYQTA2MVlh?oc=5
+- **Source:** MIT News
+- **Published:** 2026-12-31T16:00:00+00:00
+
+## PetroChina — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uc29LV0IyX0hJbDFZd3ZiRlpfaUVPR1BlSllMQ0JTSkVWaTVpVDY0Vy1oNWY3Y1d4cnk5VzhEanNnRktxejRodDN2M1Z6NHVIbTRz?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-31T15:55:22+00:00
+
+## At least 65 dead in avalanche in India-occupied Kashmir amid worst snowfall in decades - Pakistan Today
+
+- **URL:** https://news.google.com/rss/articles/CBMiygFBVV95cUxOaVVTb0Uyd09kNmFDT3VMeURFN2hSeG9NOEhXZGQ0d0JkTF9xSmNpNml2Y2pMYXltdWdRUFh5cDlPei0ybTdyMU54Vkh4RkhFWVh4R0U2aUNJOFB6MDg2R2xkY1JOSHJsVXFVZWRIVzVhWEQyY1RUbnVfZkx0Ulo3Qm5uaFZTMkR0SkxlcW9ieWo3MVlyY2p6Z2NJTTMxTE9mdlZ6UWtZcENPR0xBaHRaYmlZczVfMG5RVDRoY2lHTUFvQjM5Z3M2YUFR?oc=5
+- **Source:** Pakistan Today
+- **Published:** 2026-12-31T15:54:32+00:00
+
+## Hasina's son contradicts himself on Indian media over mother's ouster - Pakistan Today
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWx6RjFKcEExRGZ6XzVBVkRaZVR2Z1Y1VEJPZzNJaTlmMkFPMFY3emdrSWhaZmhkTmZVT2dUNW5OeUFJRFlVUDZhNjFfb1N0aUVCM0tvNUNBQTlMcG5PSzJmZ3hCQ0NoOGYxeE9RT0xuV1dMTE5lY09lTDExX3UydVJjQXQ2aF9sdXRrcm94eWdqenVfbTBsR3JVMzRqdHo0bnZ4NHo3aGNOZjVnWnRuSg?oc=5
+- **Source:** Pakistan Today
+- **Published:** 2026-12-31T15:34:34+00:00
+
+## NASA opens SBIR funding call for large aerospace AM components - VoxelMatters
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWRTN2xfQzU3Z1BSc3JUd3doR0tHTU1QVUFTWktHVGdtamtKSXhvN1ZHZXpRblMwZTlwQW9OREkwanF3VTBHY1NRRnZfNS1rSXZXNEdPRDlYX2NYYVFFUGZGV2FxOHptQTVGUGNldDJpN204ejRYclFhNFN3WThLbWRUbGg0Q0RnN0FJbTZBcGRNT0Y5bnRB0gGcAUFVX3lxTE53MlY2RHR1TDAxbU1RdlV1QnZjSGFjY043NTFqQ3U3QkNIRHU4SGRpcmdyQ3Z1T2xKR1BEMjV4NGkwV0w3MWM1Y1IwcnBSaU5ESElrQk9UOFluRk5QMVNrbUptMGdfbm9VZFllZTFsbE9YREJ5LU12dm13Vl9SY0IwajBqd1l3NlZLUFFyellhWWtBeFZtTFJ4Q1gzbQ?oc=5
+- **Source:** VoxelMatters
+- **Published:** 2026-12-31T14:33:45+00:00
+
+## Baba Vanga's Predictions 2027: Could humans develop extraordinary powers in 2027? The bizarre prediction a - The Economic Times
+
+- **URL:** https://news.google.com/rss/articles/CBMitAJBVV95cUxPZ3otNzJtTHViSzV1aXR0LVNJbmRJRmNsMEFkTGhmMTBoa2E4cUUzSDJlcHVMWUJTM0M2eEkzZjBQTVNBWEJhVTBKa0tzSkhBRlhXSlhQTVltd2lYXzMwNGUzaVRrSXhPTmhVMzJHTGRBN3JoTjdnZ2RNbDVuMm01LWNjcUI4UmxLdGFnWVFKanRIekxOcnNJMUNRMnUtS3lCMXItRlZHdUYtd1RZUFEzMUlkRWdXbXY5U0s2aHRGc3J5emNVVUs3RVlmdlJjb21WSVZ2cmRPdGMyczY5SzBadk9NMnNYUXBlVzBJMGVvUFl0YWFCbW12bkpHaHZKYS05VTBUUHJKQW9PbzdjNV9nd2Q5cmxITUdNVGJLb05EM0F4UmdJMUdnc1FTc2txa0xPTG5JX9IBugJBVV95cUxOYndUeXBsbzJKdzh1NkttaEdUS0JJM1BReTEwd291dU1kdEtLTkhIWmxVTGd5VkFCNDhqc09mc1FUd1o5V1dTN1ZJYUhVRGYwOEtSQUo0WEpGX2RXOUxlN0tadnJPT2dhY3FtZEpSUTdMN0cwRWxkbUw4aUhVMmlGRmQ2ZjZqM2tTdDB4eXlNMnE1MDdmWTlFUW91Z0RKOTNnR1BOcFQ5UGFnVTB1bEx6YjhESThERFdGZnFXWFJKQlRNdGFSbU81TkRQR2diZVZSZkVRTXBZZzRTWFlRX0pYODM0MWZBVFF1TEtiYUpxNnBPSWZjaEJSNVRFdlEyYXYxVFkzUXVydS1UMTlLV1g4TUVrQnRoOEZBcWxQNDVFVmZvb0dVYVhyaDRhNGtRTlRBQVhKR2prc1RSQQ?oc=5
+- **Source:** The Economic Times
+- **Published:** 2026-12-31T13:52:14+00:00
+
+## China launches second phase of national SME development fund - 巴士的報
+
+- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjdaYnAzVmcwdlM3LVVBV1Q0N2twMlBnYVU3WnFVVzd5cjlCUjBzNWFrOXNfRWFGVnloSkpjX3VWN2RIQkpBckVSWDJLZm5PQzh0YUMwYlY2eTFMZFEyaHAySFE1b081cTBNa1htSlJNUk5fX0QyVHFVdnNQdnplU0dzQ1N6S0JQb1dxRUJzd1NWN0xFN3pPREFRSEl3ME83ZTNxRXJaYm5Fd2t0eHFZQ0JB?oc=5
+- **Source:** 巴士的報
+- **Published:** 2026-12-31T13:26:00+00:00
+
+## Chinese Scientists Boost Particle Flow Tenfold in SWORD Device Simulating Fusion Reactor Conditions - Inkorr
+
+- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxPZHFtcXYwY3JwWU5mVTlFYVl4ZktrRDYzWEVmMkwzTkdPOFVLSC0ycWNkbUxfYnRUa2tMdDJqamp0LU5oZ1VGREEybmlrU3ZOYWVMSDBVLXpqSXg2NkVMVkxKUjN4YnR0UkFlMUVKSEpvTEdLWFRUV0sxMzc2b0ZqR1k2Z3o1SmV6WVZQQXE4Z0s2ZnNzLUVZdUtoeHFkOFNyX2pvb0pxVG5FNW1pcnJ4M3lmb1RKWHRDVzlDWk5IdVpLamRPa1hZNU8zcG84ckXSAdQBQVVfeXFMUFNWWl9XY1BXOEJWVG96QzZLRlNBdVNudUJIdnliVnAzY1RvRUQ3M3J4aEhNcWJOUFFaMXpFdzd4STA1eWpIV1BON25DeThQZzVVM1l4Ny1hSlhBVm1hbGVkNl9hZmRUSUxFQjRpRUF4X0xJRjdSU1hDWktXaFhNaDJsQTJMRjBsdjhwTmlQM1FGc3hBV2g3RU5kMk03TmktMXBuXzRuVzZXSmY1dHlTbjlXNmdJSDVnU0otSXdGOTlpUHJHTmhnLUhTM2pIUG5zQ1U2VGY?oc=5
+- **Source:** Inkorr
+- **Published:** 2026-12-31T13:21:00+00:00
+
+## Investing in Commonwealth Fusion Systems | How to Buy Pre-IPO Shares - Securities.io
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQRnRZQ1U1NU9RaThLTVVlS21oTTladWlUY1hVNXRFN1dFYlJ1MUNvUFEtRWJGQmxrV1dGOEIzcjZuMzhFWUdiQWFqb0RrMkJvN1hwekJWSmJQSXV2UUd0V1liVWkwQmx3aGZVMDYxeFdPTUJJWEoxNjh0b0NtWUQyVzFhR1MzNkE5NGtIZk11SEdmT2dDUUVXQw?oc=5
+- **Source:** Securities.io
+- **Published:** 2026-12-31T13:00:00+00:00
+
+## China’s Geely denies nuclear EV job hunt, blames viral ad on invalid listing - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTk82ZFBMVXRldXhYVDQzbFR2ZktJaVd2ZTRXYWpKb2JMNUowQjlyamxVSnBjQ2dOTjVack1ZUDNYZXlPZ1ZILXk0NzFpTVNFVzFESl9fRTFXVVZadnVGclJ6WWg4bE94VFVndkQ1V1o3bVBkUnI3LVJBTTZtZk9rcjdTbHJ0OEFqeUtn?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-31T12:12:00+00:00
+
+## China Energy and CNNC sign new strategic pact without announced project - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQdGp1YWw0QXRhTTFrNVNvZ3dZSzhHQ1ZkVFltZjA2VjRzaFBydE9DWWxvb1dpN0JMOF96UWpiY1YtLUdHZkU2MTJHeFJGOThYQk41MVFyRU41ejY4Q3ZkUWR4dXFadGViVkhYVElYWlZpUm5MZ2hGdFdZNV84bWhabXNhTzc2T0dOXy15Nmxmc2JLNzRndTRrdFhR?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-31T12:00:45+00:00
 
 ## Baba Vanga's 2027 Predictions: Mysterious Disease, Rise Of 'Superhumans', Gold Prices To Surge; What Else Did She Foresee? - The Daily Jagran
 
@@ -165,141 +303,3 @@ _Last updated: 2026-12-31T11:57:50.107705+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNM09FMTI1ak91YVJjWGhRZlpyRGhkdmhCNnpfdWxEQk5ZcTZzMFByVXRhXzRQSXpxWVViYlhGdG1DZVotOHBhNTlzdDYtZ3lUbzJVakM0bGUzWE1XYTNkV25BUzBKbzAtRkRwa3c0ajFSQ3J2d0xxUFFhMDZDczlDdEd1QnJTZW9md18xV1VXaFpjOWF4cFhCSzRjbFZfMFRlX0pZRFlBNU9TY1BJWkE?oc=5
 - **Source:** Pakistan Today
 - **Published:** 2026-12-30T16:39:40+00:00
-
-## Trump Media Stock Slides After Fusion Merger Amid Cash Strain - BeritaJejaring.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE9McmlCSlAxYjFqNUlOdWhMQ29vcF9nX1NremlNcEMzZEU3eHNYd0FueTIyR0NjWk9SemVGQ2p6NEFoTDFqb0x1Y2RYaVRVem44enVxU3FvTkZybEhXalM5Sm05akZIVGdfMkRMZjdtdld1UDlxUjd5NER3?oc=5
-- **Source:** BeritaJejaring.co.id
-- **Published:** 2026-12-30T16:34:56+00:00
-
-## Trump Media Stock Hits Record Low After Fusion Merger - cwibc.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTE44alpiLVJKZmp5RGY3R3FjOVlQa2Vxd2VMLUtFVHp6dks3Z2JORGhkNEtYdl9hb1NZM29vMk9wWmtaUjFjMXNFN1BDa2RWZ2hqSVl3VjQwR3Byc1g4Z3pLUjZWQ2FxWG14Z1E?oc=5
-- **Source:** cwibc.co.id
-- **Published:** 2026-12-30T16:28:20+00:00
-
-## Trump Media Stock Is Sliding 8% Today and Has Lost 87% This Year. Could DJT Become a Sub-$1 Stock in 2027? - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZGRqbndsTHFxUkJLa045d0FiTnRxaU9CSTVkZEthUjkxVUEweURKY1lxOWlVUGNfcjNiZHF6eXNFLVBuQkpCRmpzNzV5U3Y1YUI3OTlpYjZHMjdPTDhlMHI5RndJSnNwTGRDVGg0TUg1dzRTSmNNblg4RHU2SFJKekZ4QWtsczFLNnF4MHlPRnRwMUdpMXc2S2g2bHZjVmZ0QVVXVXo5QV9KMno2ZEtPcmxYVnN6WTNhbHVlOW9CdGZxa1BMaGFwSGFVRXRYUzctM2gwQzQ2WnctWHhCOWc?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2026-12-30T16:05:00+00:00
-
-## NATO vows to 'stay ahead' of Russia's alleged nuclear plans in space - Pakistan Today
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxPYV9nQUVudEVueVJwTDk4NlZpd0tGQzlldDNZY2J3X3FDbzRQUFh0NkxWcG9nMnAya2VIQlA1N2owOGE4bklVWGtfRkNiMEJ4RjBYMWtneDBTZUpmaFBHcXRSX3hhaTY0OHlKVmo4OWQxZG9ndkR5bTJWTFhtUEo5OHlNMzdFYmw3REFwdUdzM3dGSHdpYXVwNDB4a0FNMG81T3BmWU1Kdnl6czJSenc?oc=5
-- **Source:** Pakistan Today
-- **Published:** 2026-12-30T15:55:32+00:00
-
-## China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWRsc0syT3F4MGNxLU1QNW5ObFV5eDc1aUp2eXdvdlZZaU5HX05wU1M4bFlZdERfOTRhaVB1MVhSajFLX1RfbmlWMTNqem9DQUdLeW9kU2NOekpmbzJpUzk0bG5YclloMmF4QlVjbXl0eXg5Smc3cnhnXzBGRU9oUEZxcmdzRUNPOGxJ?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-30T15:54:00+00:00
-
-## Fan gallery: Sheffield Wednesday 5-0 Stags - Mansfield Town FC
-
-- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxOc0NVS1NmS1FkR2tmZmVDMG5ZN2lkSjQ4Y3BUQmJ5LVltY3NlcDV4d2NWMDg2eFJmVGdIVDBaMU5QaDQxelExd1pvaTBQNFZnZlZRcnUzZzdEQ3ZJSjhzT2JIejlGTnNOLWpKXzBlbDZJaFlRbGNReWlUbkFFQnJNMjlNb29GS3kydkxWeWNKa21fVnluM1Z1V2ZFVQ?oc=5
-- **Source:** Mansfield Town FC
-- **Published:** 2026-12-30T15:19:33+00:00
-
-## Evers reflects on his environmental record over two terms as governor - Green Bay Press-Gazette
-
-- **URL:** https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTWdNS2RlU0FjQnFWTXkwUWFzT205VEFiUHN5MXg1eVpYek5nU29mTGV4cDZFTHZJOWNaZVJEeFJCVXIyOV9Idng1RWxUSWVxZmtoaTMwc194bm9GeTRQVE94cS1GUVVFOXBBUkxvUlZIMHZWSUVLT1NwOG5CRk1tcmhSZGlBSWhSUXc3cFpac2haelRrc0YwYTF4S3R6QWlibFdyWmJnQXlscTVETG1JeHZZY2ItZVU2UlU0dDVnNFpjc25QNzNvSGJkWVE4RThXbWs4cENtSktfeV9FeXI0VDdJTXc2b3FXbjVOYm05bnlzV3ZkTDhhbFl3?oc=5
-- **Source:** Green Bay Press-Gazette
-- **Published:** 2026-12-30T15:18:00+00:00
-
-## Genesis Mission Enters Year 2: What Industry Should Watch Next - ExecutiveBiz
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOaEpUYVlQUjU4Z3U4TU9mQWxXZ2VJbzhWWmJ5dnRHREtTQWM2Y3NPU2FwTGdCRGFHalVQckx1UFJSNUJGV0NfcS1WR0hwSHNWTHpYYzRxUHk4dUlreHdLR3JCbkNDb3FwcWFNbjROeVd1bTBFZnNTUVFzSjFnc25VcWczSUFySFM2RXQ3c3V3?oc=5
-- **Source:** ExecutiveBiz
-- **Published:** 2026-12-30T14:30:54+00:00
-
-## Chinese firm achieves First Plasma on Nova-1 nuclear fusion prototype - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5IcGtrUWxDc2tQcmJoNWpQbXNMNTNrVEl2RzlOWkhnUlB2eF9xaEVDNmo5NExkNE83aWRLSlNHdDNyOFEtUjVIcVBxcDk4MGpnRW9uWEc3bW5tbWphM1I1R3EtOWU2cGRJa0s1c3V6LXdhSm9icVkxYlVB?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-30T14:05:00+00:00
-
-## US-built battery material completes more than 640 charging cycles - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQYlJXZ01yUHlXZEVESENmVmdlV2g1TDBFOFE2NEh6bldWQnJxY3BNX19QcXRERVA2eHlJdl8tX2NkUG5HMEZfTl9WendBSnJmWEhaN1BDS0ZjN0FZNGd6azQwaGc2Y0tSOGc2a2xURXdNTnEzaFZ2N2hmUXN2UjNBVU1HUm9sZw?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-30T14:00:00+00:00
-
-## Can Suncor's Lower Breakeven Strengthen Its Earnings Resilience? - cnhinews.com
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxNMXZWTGd3aTBoSlBoLWlyYUpPcnA1VWk5LVItS1RrZEF3dFgzTmZ0dEwzeWtueC0wMUEwNzVqZU9SU2RpVG45VjZoZ3BOUTBVbXdtRUR2eDJxZERKSHNMMy1MdXRSNVdVWFFxWGdzcDN0MGRyUnpTTlhsbkplbWtDWnRWWC1VQQ?oc=5
-- **Source:** cnhinews.com
-- **Published:** 2026-12-30T13:50:00+00:00
-
-## Back for More on New Zealand’s North Island - Siteline Santa Barbara
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE1DV2M1MEtOWTJkdjlvZVJVNm4zYi11ZjZaT0poa3FGSTJydUdXY0I4aEZoTUM5bmFybWUxTjZfTUtHR3cycG5qWUVsdXFRYTNHTS02LTU5RlJrRFRxdkJ5clRxRkwxTFdPZHNVZGZ3SWJPU2UxV2ZPVW1R?oc=5
-- **Source:** Siteline Santa Barbara
-- **Published:** 2026-12-30T13:21:50+00:00
-
-## China Fusion Startup Reports First Plasma; Founder Says Helium-3 Fuel Supply Is Unproven - Tech Times
-
-- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanJRQW1jcmo3SzkyRU9wSjdCUUgyZ1R5R1AyV2duYnltNVhFUWZSdFZJZUo5c3l4V05LaURpVGJzRGFwa1FnOURCNWNLMnJyN015WERibmRxbVpOSFlpQW9rUUxYSjBIa01LeElIZkJlLS1fODlwSkNPN2lUYzJwSkg1aEg5Nm83c29hT2ZTdXRZZ016ekJuTWFDT3RZaFBueXU1WnZEMXdqaDhiU0NjMklXWmFwU25STlhXSUdKME9OOU9fQ0tDSHF2VDNqeXk1WVM1Z3VR?oc=5
-- **Source:** Tech Times
-- **Published:** 2026-12-30T12:45:29+00:00
-
-## Daqo New Energy — Energy company - Energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PY1l5ZW44Wkc4dlNrYjVnNFY5VXUyNkJWSl9LaVA1NVFvemhYNFRYZ2p0LTR3LWxfSGJJOVdaYUVBdHVmdHBwbWswaFVOLVcyQ0h1em0tYkJlZw?oc=5
-- **Source:** Energynews.pro
-- **Published:** 2026-12-30T09:24:22+00:00
-
-## First Plasma: Nova-1 FRC-SMR Lights the First Spark of AI Energy - Press Release Hub
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxOemJtNVc1LTZfOHF4SjVxWldjUHVxTVJSSG5xejN5YXBTR1ZTRGJ0ZDFhTDhUREplT0F4RWNPaEFjWlFURkZkSFN0T05rVjZveEZlb18yRW80bC1lUUs3Sy1jdWFMLWEzVnZYQ1R4X1A0Q3hSQjQ0VnpWVVRlcThzeXVZaC0yQ1lTb3FqZnBNWEZQSUJkc09YOUdqT1NkYlBUVWpIRVZTOVhxU25kNUs5XzZYYm5UZw?oc=5
-- **Source:** Press Release Hub
-- **Published:** 2026-12-30T08:22:40+00:00
-
-## First Plasma: Nova-1 FRC-SMR Lights the First Spark of AI Energy - PR Newswire UK
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxQZU1YNUc2WUNoTFV2WHpuRUt2VHZvLW9pMkpEVXZXN1k0bm94elB2MmN1RldKcGRYRzVwNXZHVVpTX1BnemcxZ0E4WXJJU1BGdy1LNDlLVncwWWNYbzEzci1jOG9xZEdFYXJPNnBRQ1RwcjNESzRBeE1Sa2xPZVF1Sml5cnE1b0VrdXFqV1RkeDFqU0hCMFY5NlFvVFJtSXZOM2g0ODZxaEZuN3VvbURFTUdHMnppeHhvYnJfRk5R?oc=5
-- **Source:** PR Newswire UK
-- **Published:** 2026-12-30T08:18:00+00:00
-
-## China's fusion material tester gets a 10x boost - Xinhua
-
-- **URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE9iaXFQekJVeTNTTW95NXlOcGJSLU5XbER4VEpXclpLN0lYZkZjMk90VW43c29FREpLeVFSdDYzcmRhejU0TFFwV3NYbU81RXp0d2tTeEx2NzFKUGhGNzY3M2JzeDhkekVDV1RLdS1KRnFCeURxZ29Rby10MlU?oc=5
-- **Source:** Xinhua
-- **Published:** 2026-12-30T07:17:17+00:00
-
-## 2026: The year in review - Lancashire Telegraph
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmhReVFpdXZwOGRKOGlEbkR1NFUtbHVyTGEzc0x5SHFMa0c4cFE5ZXI4MzhtOG1IZS1aSGk4NEktZEZiMXhwQXd5Z3I0eGswb216RXY3aUI5TE5RbW9SSzlzVzA5NGdhSXlsYURaYWQxUGhnRXo5MVhQOVdaQk5xT21aY2Y?oc=5
-- **Source:** Lancashire Telegraph
-- **Published:** 2026-12-30T06:41:50+00:00
-
-## Additive manufacturing technology trends 2026: what they mean for 2027 - 3D Adept
-
-- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE1oX19ncFB1YzM3dzR0bjVSekYtZDk5S04xQXZLV0RnQ1RYZG5pTlZSYkJyOWt5Q0psbEdUS0lNMGRLZlJ3WC1NR3luU2otSXBQTVlmLVNxaVhmdzItNkl5T3ZIbUg1SEhLOUsyNmMwN0d4UDdZaVhDZUNJYw?oc=5
-- **Source:** 3D Adept
-- **Published:** 2026-12-30T06:30:04+00:00
-
-## Poudre River Irregulars Ring In New Year’s Eve With Afternoon Jazz - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmdIX3E2VktsLTZFa2JLZE5ma3Q4VkRrc0xwY0p2b1dtVnA0YzZXbUhMZmg1N08xSllmbTZSRGtCSlhNNkw3SmpKc2pULWotdEI4eFF0YVJmRGlLanFxTlE5RDRuRDlEZ2N4Wm12VENkNjkzMFowanpQWnZfcGpOV2dSSldYTzkzdDExUEdaUGJtWDNHSmg4c05faG1XejhKTlNTRGkzUmM3VGVaa0RaQ0NKRHNRaGs?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-30T06:00:00+00:00
-
-## Beyond the Front Range: Hollywood Stars, Driverless Cars and a Familiar Fear - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNMm5VMXJzcGMxM1BXT2Qzang5c3NfTHpiUUhza3I5aDVZLU8tdnpoR1FyYklWNmdZN1BkYjNhNDlscDdaa3pRNzYzUzBrMjhHc1JZbF9JZ09zUGQ5cWNiQll3MFNrYWF3N0Roazc2MUNWX3dlenFJUkh3d2dGWWtHRkZZd3VvT21fNXhTeUU1MTBxY0s2cGJyLXUyMUtDbU8wdE9tMHloQzZYLWVhdmJVc3N4ZV85OWs?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-30T05:55:28+00:00
-
-## Rocky Mountain National Park Plans Winter Pile Burning - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOYlJ1N3I2SExKV1pqT0x1aE53eGNrY2Mtei0tWVoxeW1maDBibE9zUUlZa2RZWW0xZVdlR29HLWZwVjU1N3hySlRmaUR6dFR1UElBMUdPVFM2dFRwMDR3QjY5eHFmQVhDWGVrQXZKMzBUazJWRnpiSmtKbjU2S1o2ZGxMbUZoa2dMelphUWxrbHpjNmVnM2JXeGpSd2Q?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-30T05:30:00+00:00
-
-## Donald Trump Owns 42% of Trump Media. Today It’s Falling 4% to a Record Low as Investors Question Its Nuclear Fusion Merger - The Globe and Mail
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMGRUdTRhRnZjRUFqSGFxRy1tOVNVQ3pvREtPbzBsZkh3TXZJZURQRF9vb2hwX3JFb3NLb1h2TGRJcUFqYmQ3dk04djRwMEI2Z2cxM1hPb3RVanl6NHNlTmFRWTBOSzFQY05fSmZndE9uV2dNTl9lNzNXQjRROU51UEVvV2t2cnZYSFpiX05FTmY0RlBsQ0EzYW9JcTZQYjI3NV9VQVhrSVlKdDFrNWk1ZF80NC1tTkdWdVRuQnpwTHBKSTlYckVlOFhWTEIxRU1Wdkl2c0JJSWpCczhVUTZUZ0lwb1RiSkM3RnZ6QTVuemlha3dNTGxnODg0TjlyeUlKTGM0WFlRVlpJVlZiVURseDZyeE5PVklCTmZsUlZsWV9NYXBsbDBlOGRHbw?oc=5
-- **Source:** The Globe and Mail
-- **Published:** 2026-12-30T05:25:15+00:00
