@@ -1,8 +1,74 @@
 # NewsWatch — Apple News
 
-_Last updated: 2027-01-01T01:13:37.734719+00:00 · 50 articles_
+_Last updated: 2027-01-01T12:14:30.687908+00:00 · 50 articles_
 
 ---
+
+## Apple stock enters 2027 with California age checks - AD HOC NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUdibG5mTlZ2TmRzVlc1LXRXMWMwQk44VGppTF9OWHNjWjVjZEZUSUF3WldraWxIU1RpX1RKUGdUcVFOblRadi14LW1JbnNJMGJkS0ZIVWxQYmxPcU9EU0hGb0wyQlBQV3BsTWJoYzRteVA3cU5rU2tHQ2tQcDVLUndCZXZSUVI2WUFrZUlTQ3pJRnhHeFJFUUt4bm15eHlwemZ4NUtJYkZOYlM0YTlFV0VSTQ?oc=5
+- **Source:** AD HOC NEWS
+- **Published:** 2027-01-01T11:44:51+00:00
+
+## Does Apple stock beat the S&P 500 every year for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFN4eWF5MDZwd0FmWmN2bF9ESnJXd3JzTndqNHJ3eHBKeHF5ZDJMaHptdVozNUpCLTlqY1ROaW9IdU9tM2YyMjBDaGdFX01VaEh0MXRWU0JxZzFQek1RSHREUmliVjU1c09UQnFIUWRXY3B0V1NCd1ZwamRNMW9PYXFFQ0pXS05WT0tMb0k1NVBLNmJnWlJhYg?oc=5
+- **Source:** TradingView
+- **Published:** 2027-01-01T10:30:50+00:00
+
+## Dan Niles Picks Apple, Alphabet, Amazon and Meta for 2027 While Warning of a Brutal First Quarter - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE95eG44ZF9mOE81cXNuTnF4dUhGaGRRMkxZRFFULTVWb3A1ck84cjNGZGZyaVdpUzZUVkEzWDFDZWZsRk1EbnFibGpKaUZjenZROVhTLTNZaGtrVkc2eHVNLUVVdllWa0VIa0NXdVg2MnJPX3dDcHc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2027-01-01T10:05:00+00:00
+
+## META_TITLE_QUOTE - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2027-01-01T09:28:14+00:00
+
+## AAPL Stock Quote Price and Forecast - CNN
+
+- **URL:** https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5
+- **Source:** CNN
+- **Published:** 2027-01-01T09:15:05+00:00
+
+## Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1 - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEZSMnh6bTVZNzd5VVd5TjVXWWl6d21ocHpvUEhqbE13bzlUUTVpSTJ1bVFJUE1nQXR0TjB5NGZDUHlUSkp6ZmoxTGdUSm9RZDJKMEZyUzA1aWc3LTd3SHlyNEtZMG81bER3cmotLXI2c2hyWHAwTTZoaUg0WFd4UFFKTlNoaWJuN2pXZzV3RFpPVU5MSHBjamNSeGN2NmxycG0zVmN2TXVJRHJ3?oc=5
+- **Source:** Benzinga
+- **Published:** 2027-01-01T06:57:50+00:00
+
+## Further Review: Apple Inc. - TelegraphHerald.com
+
+- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWIyVzgzQ2VSSlhIM3VLWTV1YngtbHBRd0JoN2paMHhtOGp6YmdZMG1aSnpKMGRvNGphUkZfeGpHZGwwVHdWUkhEVkp1Tjl3T0hOTGpjcHowSVhfZ2lRWE5LWFBsM0Z6YWpSYmQwSlJzTXlBaUNpODAwNXMzWS1zMVNaSHlYZVZpeUtDWTZpMXZPNHMwLUE?oc=5
+- **Source:** TelegraphHerald.com
+- **Published:** 2027-01-01T06:30:00+00:00
+
+## Did Apple's stock split make shareholders richer for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOTm5MdWd0cVltaHNGZXRoUjN1ejFyYmRVRU1jclVpNW5jZU1kelVJamJxSXBsaTJ0M0F5MVpoUVZoQ0FQaFBVU1JGSUswbWM2Vzlsd1poWE8tREpYSU5ydXh2OUItUVE4TXl4eEpMNnptWXU1TGJkMHNRQTF5d1BtdTIyMVM5c0dJeHI1RkQ4bm1YSm0ybkZfZlVScDA4QQ?oc=5
+- **Source:** TradingView
+- **Published:** 2027-01-01T05:30:14+00:00
+
+## AAPL Stock Gains Overnight: Analyst Doubles iPhone Duo Revenue Forecast And Says Apple Is ‘Likely To Outperform’ Next Week - Stocktwits
+
+- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdVcxeE05X3pHYmRSOXhHdDdPdTJKLWpBeWhJbl9ZaEpTZDRReGhXdGFHdVd6MmthdUgtRWI0V2FTalpPbzlSNmxZbjJoRkp2MXpjRmxWQmc0bHZWZVIwQTQ3UDJSaU1zX2o2bkI4T1VXaV9UbWpBakphTGZzeHBLRDRxTk1RSy11NHhWOWFwVUZjOGZxSGhHejJWYnU3WGJBXzIxMnRGQnRUNlNheEF3R3ppRjhCaV9uXzVFN1d5TjZLSzU0dmZWTXlBVFVLT185LTgzN0Vn?oc=5
+- **Source:** Stocktwits
+- **Published:** 2027-01-01T04:42:22+00:00
+
+## META_TITLE_QUOTE - Yahoo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xUkhVQWwwajZlWkxJNzUyWVB3bWZoazBrbGVaS0RlMjRaVVdBaGtOajVZYmU3cXlGZUkwUjVWbk5hU04wN1hjYUU2UGM4Zw?oc=5
+- **Source:** Yahoo Finance
+- **Published:** 2027-01-01T01:54:39+00:00
+
+## Wall Street opens in red amid renewed tensions in the Middle East; NASDAQ 100, Dow Jones and S&P head for gains in 2026 - Dailyhunt
+
+- **URL:** https://news.google.com/rss/articles/CBMiowJBVV95cUxQcVNabmpMMEl0RVo2c2dIbGtWbF9oc212NkR6Q0Z0NGluaS0xd0F6X0tRanBMcjNlcy1GSm53VmM2SlFNRUtmY3pheENFd0JXS1VFUG56dWpyRVRwSVJmUzhqcERGTC1TcjBsckpwYVAwLTBiX1MtME9EVHpuZkYxUHF0RVZPRmFxX0NWbGhZdUxoSVc4UjlVOHlZZUJwSGhRckd0YjJZNHZSVExBY1hwTFpfcHdLeFJsVjMxand2di03bTN4dEJfVjVibGxMak9MT3RrZUQ0TXZYdTd3M1hIY05uc0tnUzBXR1Nzc1FGT0xpQzNFNVJCU1dsOUI4bnNSZkJEZW5oTURwQ1FjTTZlcmt5WkJzdGpNTjB3TjZjWUZGREU?oc=5
+- **Source:** Dailyhunt
+- **Published:** 2027-01-01T01:15:36+00:00
 
 ## Form 4 Apple Inc For: 31 December - Investing.com South Africa
 
@@ -237,69 +303,3 @@ _Last updated: 2027-01-01T01:13:37.734719+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxQcmQ5dVZadHlqSEgxeWJlcmNNTXlvT2NsQjQzY3FnalVpVGJiNzRnSkpkTTlyMzR5dmk0N2Zwa244UjhUY2puX21GZnZQYkJyd0dGVEpNS0pNMmRzMFYwcjJubHhycjJoSDdnaHFNNzJwSnB5V0JpS2gya1BPR19QTFRiNA?oc=5
 - **Source:** Quantisnow
 - **Published:** 2026-12-30T21:35:51+00:00
-
-## Statements Made While Fighting Follow Your Patent (Words Matter, Part 4) - JD Supra
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3ZpZTNOUnd4UGtfaXJsUE15Tzgzb0NHaDFyYS1IeDhOd3VYdFF3Z0ZzQXRWLWxFOTQ2UzA3Z09KVnFuNWRkX0NsaFJEUFN0QkZZV3lPME9xVXkwaXkxaTJGUEg3SVl3bnFiWjA1eWNPM0tKRlhQbEwxV0NoRnVZb3RyT2pSVjQ?oc=5
-- **Source:** JD Supra
-- **Published:** 2026-12-30T21:20:03+00:00
-
-## US stock markets open mixed ahead of FOMC minutes; Apple and Alphabet shares in focus - Dailyhunt
-
-- **URL:** https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR3RKMm9GZkJFU3NvVXl6TE5xYWwzUEJSTUF0SDhhWVFfYXRhbmthMG9uT0pYQndPSDVSTUtpNTh5TVEyREpVNFZIUTRfUXd4Sm40azhsdzRMR1U2cXBXUFB3UEVvblJ6WFNCTkpHZXJhUm5EcU5BS2k2RFJUeG9ZWHBtTE5KYTcyMTJTNFBUTVpvcFE5VUdNQ0pURlFzMHR0azFIQXpwNElzd2M3UnlZOHQwRW9KM2FILTJ3VkVpYUJJVHJ1SkNYdkdySnh4UDNVdXBOZ1YwTlhrNjZIMU81X0NSdE50bm5VTFZaaXZBNHkwdERzajRuag?oc=5
-- **Source:** Dailyhunt
-- **Published:** 2026-12-30T21:13:25+00:00
-
-## Apple Said to Accept 30% Mobile DRAM Price Hike From Samsung as AI Demand Tightens Supply - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE16ekpjR3ZPRUxLNlJ4LW13X1R0T0d3TGNNY29mdVQ1WU1QY2k5b2dhclQxQXdxZmYwdVoxbmxQQ3VEQ1RmbVVsRWtWQUJlRFpTc3F5cEdEOFpNdFZXbmtWWE1wZTk2MGozTlBiUGQ4SXFDYWNoWHc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-30T21:05:00+00:00
-
-## Micron Stock Slips for 8th Straight Day: What's Going On? - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQa0lLRFF6V2s4cU1sdkd0VHBkcEN4TFV1YU1jUDVBcXdqZGYtZDVoWTJwZUdKRGp0aDdsOXoyQWtXMWJOYXdnNHlsbXBMcEpCMnJqSm15QTg3akh1WXZYNmNjYmpHeFpVSDFIQk16N2c3T19nZFU0Yjdwb1RpT1FBbGh6Yk9MUHhFdTVNMTJGNHVZeXFPRzhCWFFJcjdDN0V3ODJzd3Vncnc2RzNseFJWc3RncE94dw?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-30T19:45:04+00:00
-
-## Kevin O’Leary Imagines Steve Jobs Pitching iPhone on ‘Shark Tank’: ‘You Think I’m Letting Him Walk Out Without a Royalty Deal?’ - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMijAJBVV95cUxNTUVrMDk4azhRWGRUQTFKNWlPUEZadWl0ZWNkbHZrS1JkQnotWExwdzZheUpmX3R6aGZralpNMzVRLUZhYmFaU0p6ZmlsSnJqVXdlUmx2bVprRm1ELWt1ZHdYZFVVMXNIMnN1alF6TWJMeFlzamFYMWQ2cnVlTXQ1N2J6S1F3Q3lUeXIyaldSRGRQbzBKTzg3T0dFVTNlT0drYlZWYW9vZ0xtQ3hpMEhWbjdwa3pNRmFzVTVadTdfUzhYRHZMT1ZRMV9yd2JBV0RENHVJelE2elFYcE9HN1Bmd2FhSF96eXlEMGR6SUhhTHo5VzZPZkNBQ3ZyVXdOUEx3SXVxN0gzS2pxdk9D?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-30T18:44:28+00:00
-
-## Apple stock leads Mag 7 this year, but $345 level stands in the way - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjVVbmRtQU1SUjJXRzRxSlYtMVRja2xCZkVkMzJWNEhkbU1QZjJ2dVdmQjE3TkJ0WVcwX09Xc1VVbjNKeC04SnotemlIQkthNkRIY1RPYzFOLW1SakdCck1mTkE5MDdjcE9IMGUxQkpRSDR0MnZrX0NiUU5QUnpuNEItU19SM2xMUXlCZ0lwS3VUeE1OZENPSDRxZ0l0eUVoX2lGUTVVYUcyV2dhdVdueXJmekJRTlZVdmdFVEl3REhqOGdPZEdN?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-30T17:28:12+00:00
-
-## Form 4 Alphabet Inc Class C For: 30 December By Investing.com - Investing.com Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0M1bU0yS2FCVW1hUzhkY2dRZWNScW1uTFRKcmVRZkhfZWlrZnVFSl8zc0FVR0tsbDhYMEI5OGUtblFCbm9wdFlwZUlwSWI5c0FhdFo3ZVd3NWdXZktvOVhEN1kxbjFxTXp3RlVUVFR0dFJxM3JmS2JodGh1aGVPWVdkV3hiX0VEUF9RbkRoNFdDWGUyWkZQNGpQQTZrNlpqZkZzZEQydw?oc=5
-- **Source:** Investing.com Canada
-- **Published:** 2026-12-30T16:03:40+00:00
-
-## Goldman Sachs Commodity Index Mar 2027 Overview (GIH27) - Barron's
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxQai1tMW1mb1NtcVZyeW1PWnE5S3dBUUtCQ0V6QVM1UE5CMVdFc0xkSFBGNUpwVHVRQTJnUjBmMmxycmFZV0xFaVNGZHBSOEJmRWRBNElOc3U1aFBjSWF3SGR6R3dKai1tYVJMTGYzV2hhemlmOUxhQzdoMnhReXo1S0twQndzZw?oc=5
-- **Source:** Barron's
-- **Published:** 2026-12-30T16:01:37+00:00
-
-## Apple iPhone Pair Sales Projected at 10 Million, Memory Costs Reviewed - rswebsols
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0xWT2dNeWhTMVZSX3FQS3hEMy11cWp3YmJUU2NFU2RuM1U4bkZlRVJMOEVNWVNaa1ZBcVY1Yk1MRUFVQll6dGxDdE9jS2tYRjBnX25Wdm5jU3BIZVpQNG9HZDNVRnVXdmVLb1FEVWR5M0x4a1Y5ckpHa3g2UWhMLWpHUzd4a0ZGMnhLU1JzcjMzc0RMSUhKQ2g4MjNKNXdjTWdNZHk4ZXhKVWc?oc=5
-- **Source:** rswebsols
-- **Published:** 2026-12-30T16:00:00+00:00
-
-## Apple Inc. (AAPL.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
-
-- **URL:** https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YR1E3LUpBZG9mc0hrWUZlbFpSMEFaaktjU0NVYjJEYlhnNVBNLUdYU1QwVkZHVEZCT05MWi1vNXVoQXQ3Tm9CejRjYV81QU5ueDktNEd3?oc=5
-- **Source:** Yahoo! Finance Canada
-- **Published:** 2026-12-30T15:40:41+00:00
-
-## How many weeks in a row does Apple stock usually rise for NASDAQ:AAPL by chanceuponatrade - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQZTF5R1R0SkxzMVNGTmFNSThJa3BuRG1JX1RaMWl2YlZsQWVWa2dfZldfZHlZQ3dCNkZBTWRDa213dlJ4bGRLc1VhbGhqOWdTLXNpRjNBQXNfSHZDRjFmOUl5NU5LS0xiejBFMm8tcVBPanlqRjF2UExhbV9hVERnSWRMSC1XdEl1S094WUhWWmxTWkNiM1d0TE1hZEFaUnBsV21sOQ?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-30T15:29:53+00:00

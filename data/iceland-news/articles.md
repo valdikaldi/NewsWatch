@@ -1,8 +1,62 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2027-01-01T01:13:38.800494+00:00 · 50 articles_
+_Last updated: 2027-01-01T12:14:32.948919+00:00 · 50 articles_
 
 ---
+
+## Coast Guard Rescuer Named RÚV’s Person of the Year - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQczNfMnpDS0Rfcm1Sb0lqSTVzSHRuRWJISmRFb256ajVWcG1Udmd1THNLOWd5emlmTTRkalF6ejNFS1VaRzF2Wno1cXpfZWRQc0RlcU5Tc3VxUVYwdHVhVmVlZHVvcUx6N25Db0JlcU82blI1RVp0NXdzclBvSV9BeDRVUkZpUVlybWxyeEs2QWVERGgtWVRBMG5Sd08?oc=5
+- **Source:** Iceland Review
+- **Published:** 2027-01-01T11:45:00+00:00
+
+## Luton Town: Hatters sign Iceland winger Oskar Borgporsson - BBC
+
+- **URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5R0ZRWUExZUtIbVNHTUE1dWt4U1hFX2ZVNGJCdmM0SGhLWTNuZEF3bTF5djVndUM4SEt4MXROU3FPNDFTY2J1cmFINDBZNWN4d1hsVXpkdk11OG5KcjJOTzBzQlRzNEtx?oc=5
+- **Source:** BBC
+- **Published:** 2027-01-01T10:37:04+00:00
+
+## Exact New Year's Day 2027 supermarket opening hours - Aldi, Lidl, Tesco, Asda, Morrisons, Sainsbury - Wales Online
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmpyaDVZTUQtMTFaUTktYVZRdk1tNGVaU2s1d3FKNmt4Q1MzSDhvLWFTdERPc1BybzE2X2dhMlo5bFVaUXYwY2NwUVlGTWNScnQ3aTZjZ2hrWC1QR0pRYnBPMkYzejNRQXkwQlh4WGxmeDFiQi05UU0xcC01Wm9MLUtB0gGHAUFVX3lxTE85dFp1UzBhWHJjc1YtNXNlOG9oMk5FRl9QU0E3T205X0o0T2NiMjc3TFlLSVd6QVpDNGF5TTR4eWZNUFNWZk5TWnpPR04wanhQeDhuTFVUMFNQcVI0T0IzSmttVWMwQ3k1ZG9kUGh2Ujg0T2cyTzZnZnNVeGh6S21JT3A1MC1tRQ?oc=5
+- **Source:** Wales Online
+- **Published:** 2027-01-01T09:21:52+00:00
+
+## New Year's Day 2027 supermarket opening times at Tesco, Asda, Morrisons, Sainsbury, Aldi and more - The Mirror
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5WeVQ4S2RMTGZacjJya3RXVDR4Q0Y1N3VkOW1OeWZYSmJBVTIyS1dLMkxHeThUZUstZldOTl81Tk4zY3hhOHJCeVU1cFdHVU5iZjNHdHJxeTBBdHZreThBTEgtdUpxMjJWMlVpNHN0Y09hSmx6RFhFVWR30gF_QVVfeXFMUGt1NHkwS09BRExIZjdGNWNLam5KcmY3ODlmY2pEc1BpeGRqZS1KYVdiZDhHTGh2eWlZcC1rZHZoaTd5c2xYWmxtRzgxbVJ2UmNScnhiOGRkdXVmME5YNGZSX0xyWWhxSW1XcF84bmZzU0JsZ0V3Ni02OU9OekNIUQ?oc=5
+- **Source:** The Mirror
+- **Published:** 2027-01-01T07:04:00+00:00
+
+## Iceland’s Prime Minister Puts Lower Inflation at Heart of 2027 Agenda - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxOUFIwQ1lxUkNyX0ZWZldvSXdhQkxwQ2toakN5dkxGcHRaLVBxMHJSclJ0V19fZ2NDUXQ3bVpEeGp4b3lqWEx0M011ZG5WN21rNXc1Tno2YU96clpOSlJfbVRuSHMyYkxSMEx5TzdvS0hINlFrN1ZyN0o3R1o4ZGo3R0dDOS04MFZ4OERiVEhFaFk4SmhPTmtORTdHZEFNZw?oc=5
+- **Source:** Iceland Review
+- **Published:** 2027-01-01T07:00:00+00:00
+
+## The National Gallery of Iceland receives Ice and Fire by Búadóttir - Foro3D
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxQblhYRW9IT1hycTBWOG1VaGZ6TXlYeXhXM0tTX2l1NkV2dlFlcjJIS3l4QzgwTmU2SmtkaUZHSWZMWm9NZTZmTkIzU1BBSE1CVkhfMXM3Q1R3cE9UWXlFNHdEZEhnekNPbmZiMlB1VEVibXJ2ZTdPeEtYc0VfWG5vM3pKX09XckxDaE93QlBibWxQd3lIaW5KSjFfNXZzNmtGNW9lUDkzaw?oc=5
+- **Source:** Foro3D
+- **Published:** 2027-01-01T05:23:50+00:00
+
+## THAT'S WHY MUM'S GONE TO ICELAND | Western Morning News - newspaper - Magzter
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQZHljR1JTT05BTUk0VFgtRFRQSE9wa2g3Q0NtZklZMGZtZUNoMS1YLVViaVd4QmlNZW5VLWZWNjB2MG12ZFFsWU9oQWdTdHdOOU56VU1ZajZjQ0lGd3lmZWVscDJ0OVJab1htN0JwNnRXUGtPY2V2aW9vVGpWbHZVZEJaeGV5UmdrQ3cxTTJiamEyaS1kTGZyWQ?oc=5
+- **Source:** Magzter
+- **Published:** 2027-01-01T04:31:56+00:00
+
+## India Revises Customs Duty and Cess Rates on 10,129 Tariff Entries for Imports from Iceland - TaxGuru
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPTlFTQkdhU0hXZUVVTGg3WmtWYjZNcWJPSUJJTHpWcHQ2WG4yeVBvRkREMDhManMwYzZYRXJ5Ym9kN1doOTBIMEdpeTVlZ19TZXAyMUtKS3Nnc19yOEZmNGFabUR2OTFWNWFmcTdtYmh2c0JWRWtQRF9DRkdvREFtOHpfZFRjaXVINm92NDlSeUEwT29QSjFzd0NmN3R4N3VlWHZ6RE8zRWl0WVNoemRWMg?oc=5
+- **Source:** TaxGuru
+- **Published:** 2027-01-01T04:04:39+00:00
+
+## Hotel Budir on Snaefellsnes: The 49 Room Hotel Alone in a Lava Field Beside 1 Black Church - stupidDOPE
+
+- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxQV3k4VWtuaDdLRFJ4OWtHY3FJNl96MnZaYkd3SVYtNUxNMUN4TGN1M1RheHIxWlBSZjNGaU0xWWtOQ0cxX0pBZW84YnhGdkJqZFlMUmpqcmxLcmIzekRVZ0tOakN5NUl2c192dFA3SjYxV1FwZzBqUW5HbF9IckN2ZUpkVG4yT08zZGwzcDdNMVZjMFJxbi1meWNGTk90TDZoeXd1QmI1Q0lrMkJJWXlKTFphWERPejNBQjFFTGhB?oc=5
+- **Source:** stupidDOPE
+- **Published:** 2027-01-01T02:42:17+00:00
 
 ## Happy New Year 2027! - Iceland Monitor
 
@@ -249,57 +303,3 @@ _Last updated: 2027-01-01T01:13:38.800494+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2ZNeV9ZZWpFa21DdEJWZnppZWUycVpJLV80ZkhxRmxjMG5BYmJzWlVDcXFzbEhDREllaWVGY1lVcHhkMlI2ME9zRDFHWHhoQWJ1TV9rX1d5ODZ0SGVTek1nV2JQajRJZ1UtYVoxckFWOGgzR3oxRmRpM3pCT1lraEhXeTbSAYoBQVVfeXFMUGt2a0ZQclJHUTI5T1FfUkRrM0syeFJPUVRValBWTUNZTXR0alFhYVkzLUZIa0xkZm16VGpzVGd2ZmV0NlRRQWJTc3oxeVQ1aHMxQWtSb3U4RmFlRGlpLUFzaTRFMWlnYXJNQl9FMFVTUDhmUHdQOXRIWlotaThyakNiN2pIR1FVSVR3?oc=5
 - **Source:** Devon Live
 - **Published:** 2026-12-31T06:02:46+00:00
-
-## Dagur Sigurdsson finishes sixth in Iceland coaching vote - KarloBag.eu
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmhSWjhKNVo2NWotejdOWThwSEMzZlVybFkwdzN2OTZKY21UTThYTFBYZFBKTm93OU83NS02aWRFMmNqaFl0RnVIQ1huVm9rclJfOWV2OVJDdFlYbUV5WldaZXdhRDd4SXptb3BBT3ZydXdZMXcwaWdfVVN1ZFZTNG4zdE1EbjctTlh4YjdET3FBS1Z2UFNPZUtrdjA3Z3JxSk0zTXZkdFZRN28tZEFURjFidElCbTNT?oc=5
-- **Source:** KarloBag.eu
-- **Published:** 2026-12-31T05:28:25+00:00
-
-## Iceland worker in Devon sacked after confronting boss over 'sexual relationship with teen colleague' - Devon Live
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDlZSklmTEJzQmR0NkdBN25aZDN6a2JBR0N3TGdIVlQ0RWhnOTRLSWgtOEVaNDlHNVF6YUNXRHg5dkhldHduV1VzSHV4SmFXZ21LVHNiOURDeGs4TmI1ZlEzdlhBNG5hUWdmWVJfSDlnQmVEWHdtZFh2UExUV3ZFaDJ6aHlYWVB6X01LN9IBkgFBVV95cUxNVnZmUFM2aGV3LU9seng1NDIyM0E5RTNaZUJwYWtIdXhXVnFUZWhGTVJkTWphVUdHRVhjWWs1dWx0UVlqVmZTQlhhMU1jWnNvZVpmOFpSTDI4UFZzUHJjSWNlQUltOS1kR0ZmdEdvOGtkOU5NTTBObXlrZVVfTktLUER2bXEyV2xWV1g0RHF3VWxKdw?oc=5
-- **Source:** Devon Live
-- **Published:** 2026-12-31T04:52:15+00:00
-
-## THAT'S WHY MUM'S GONE TO ICELAND | Western Mail - newspaper - Magzter
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmNOWnVtOVJBSFc3WnJsYTktYk9fdG50cTBBTXhjX2p3LTVvUkJSN3BNQmJNWUxtVWgyd21mTXdzNzN2RVlRTGZsVkRTYkF1OHZxZEtyTkdxeDFuN1FWYmdROFR6T1ZhMVlqQmhPTkc3ZGNWMjFoMi1PZWFlRXJKVm93c0MxZjB3UmZPd2FB?oc=5
-- **Source:** Magzter
-- **Published:** 2026-12-31T04:29:52+00:00
-
-## China expects ties with Iceland to scale new heights - Myanmar International TV
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmZQYTFYeFJIYTlyXzhCY0hSWUhHM1Q1TVNfeEh3YjQ4dDBDOFU4anVMMXYtUUZ1VktKMWttdDVldEpRZFFsQUJhYWtGYW5nS0hOVmhRc1U5QzBIZFp6VkU1dGVCbXVscjJWLUxoM3pWcUJXT09DVkdtUFAyMTlsekpn?oc=5
-- **Source:** Myanmar International TV
-- **Published:** 2026-12-31T04:23:14+00:00
-
-## Minor mag. 0.7 earthquake - Iceland: 7.2 km ENE of Keilir on Thursday, Dec 31, 2026, at 02:13 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEI4Q1luREl3NUpUakxYdXBwNkZqOXBKeVdwSmFUUW0tNE8zdFhnY3hReGttZWl4c0E2THNQRXlDTnhKWVViWUJhWklnek10V004WjlZQzZvRi1Nb3A1bFFneTNfZGJicU5sMTFPRnRlYkwwNVdzTENyU1MwVTZjUTlRajdNaGs3QURFVzZ2MktFbUtIWlpDSV9rZEk0Rm1QVE94M2N5cmlvc2RlUTB4MjAxS0hyY0g1UDhv?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-31T02:17:00+00:00
-
-## Forecasts | Icelandic Meteorological Office - Veðurstofa Íslands
-
-- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzUG5pVVFwTlZQN2p4RkUxSDBxUE85VWRXLUdHNVg2Uld2eUxBNUkwRGcxNmxpY1gySDhrS3JYZU1mQWF0LW55a0lmSQ?oc=5
-- **Source:** Veðurstofa Íslands
-- **Published:** 2026-12-30T21:31:06+00:00
-
-## Weak mag. 2.3 earthquake - Iceland: 23.5 km N of Grímsey on Wednesday, Dec 30, 2026, at 08:02 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaVlMOTBLakNYTVVwTXJLOHU1VkI1OUN6U1dOUW5jNjhScXZDSlZCVmwyLXhzd0JCV0NJdUdIT2JuZFZqWmxZelBBQkhodW9JSUd4dEF5YzhkQU8xY0RxSzIwWDJpNlZUQVpDTHg4QmJ3LXNiQW0xblJJTm15MXU5YW9neFZiQ29QbzdISjBoTDdBM2xkOTc4RHloVUZ6YTVEcmMzUVRlbjltem5IdXFva09JOW1wMzN6eWdj?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-30T20:10:00+00:00
-
-## Reykjavík Housing Deal Targets 110 Homes for First-Time Buyers - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQbW1CWHFYNUZaZk1fVlpaQnppOWl5eF9VcXVpdTI5LThQU1Q2MjJ1ZmtCV3RaYldPMF9KSmVEenE3clJmOWMxY3BGNHRYN24tRXlXUzRleTFIcjRqTENHRWlaOE1Ydmp0dGVHbHlTSW94SWlUekZKS1hQOHZXUkNNVHktN21pZHNJaHFaemtPVlFwQ3M?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-30T19:00:48+00:00
-
-## Iceland’s Air Atlanta to charter for DSV Air Services - ch-aviation
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFlGdE5SZUVTMURiZUt3ZGxSbTZjX0gtNHdRNEdUTmJxRExRV1FmaVNqVHA4NzJWbE9rRVJXTkptQkxTRFU2SGp1T3haNmtSUVVmbkxnQXl6WFpuMkxxa0VsRTNLWVBmRGJJeENrWWNMTy1SZEU0Q0dMZ0lBM3lVdnZwTkxVNUsxQmhhWTVsZjBCSEpmX1Ew?oc=5
-- **Source:** ch-aviation
-- **Published:** 2026-12-30T18:15:09+00:00

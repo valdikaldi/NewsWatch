@@ -1,8 +1,62 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2027-01-01T01:13:39.275938+00:00 · 50 articles_
+_Last updated: 2027-01-01T12:14:33.909483+00:00 · 50 articles_
 
 ---
+
+## 3M — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FSFh6YklQWVNkZGxVS0R6TlNEX2ZVSjFTRkQ4MFhqT0ZQVkY4ZjZael9ReWp5MlFPYmZrRDN6MUhJT25LSm5vUg?oc=5
+- **Source:** energynews.pro
+- **Published:** 2027-01-01T11:16:19+00:00
+
+## Baba Vanga's 2027 predictions: Superhumans, gold surge and Putin's exit - What the 1996-deceased mystic foresaw - Dailyhunt
+
+- **URL:** https://news.google.com/rss/articles/CBMipgJBVV95cUxNSUUwLXdORGQ5WE4yVTd5dm1xN1NFajB1UmNFRUdKaV9uWG1QUWdObDVKQVVwVV9VS0lXOEg1LTZtQzdlRjZDdlpFZmprZnFxZk82RFcwOXBXM3E5ZVFuMEJrTkV6RWl6U2tHUlpUZEZQX2pJUk1aSHk3MFZRRDh3Q0FseUNxUzFlUjVfdFlwbG8tRFBxV1JRbnpPV0FSaW5pSV94Wlg5VVdVMXFSMWNGYjRsdUZuMUdKdlZuYVFYXy1iRUsxSGd4ZWM1bHdLalh4UkU5bFdmWjZKbjlCdE9McTQ3UzFyVnY4ZlBCZndOcFppLUZOa0pRWkNyX0NMTjVwSjdnVHp5WmR0SlFzakRIWHk3Umxhc19DU0plRUlnSUExWHhqNWc?oc=5
+- **Source:** Dailyhunt
+- **Published:** 2027-01-01T09:41:38+00:00
+
+## A Tiny Nuclear Start-up Ignites India's Giant Thorium Dream - NDTV
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzY4SS1VTlhIYlliRlJPQ2pxWUVjZXJnczB4dWZ4WTFEanQwWHRjTzZ6QWFQNFZXSHdkVjlMa2x5Y0dWQWFBUFJBU2ZzaXg2TU90NzZjUC1CbUFwVjN4Wm8yZUZRcTJXY1VSV0J6SlJGbGtRNk1VRmFpVUZrSkFRVVFNdGhkRnk4b3I5ZUF4cy1admctNTFuU2xFVUNud2xqWFV2X25wT3fSAagBQVVfeXFMTjc2OEktVU5YSGJZYkZST0NqcVlFY2VyZ3MweHVmeFkxRGp0MFh0Y082ekFhUDRWV0h3ZFY5TGtseWNHVkFhQVBSQVNmc2l4Nk1PdDc2Y1AtQm1BcFYzeFpvMmVGUXEyV2NVUldCekpSRmxrUTZNVUZhaVVGa0pBUVVRTXRoZEZ5OG9yOWVBeHMtWnZnLTUxblNsRVVDbndsalhVdl9ucE93?oc=5
+- **Source:** NDTV
+- **Published:** 2027-01-01T06:15:39+00:00
+
+## Baba Vanga’s 2027 Predictions: Mysterious Disease, Superhumans, Gold Price Surge And Global Crisis - PUNE PULSE
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWEVMTVY0VTB0N0YtWEJMdXNzTWE3VHlCeElFbl9OeHY2Mk9BOGgyNVVUZFVWMUJ6djNueENpdVFZLUpKSmdqZ25VRWltMGdvdkxZUnJ0U29YWTR2UjdTMmJ0UTkwMUhlYXJ3eFV6a0Z2RFhycThiUzg1dEtkTm5tLWg2WEJNMUc1VnBqZF9WQUFqeXUtSmhObVExUmd5SmVTRFM5X2U1QnJLeE5pZmU0anMtUTNOd1RJN0Nj?oc=5
+- **Source:** PUNE PULSE
+- **Published:** 2027-01-01T05:03:59+00:00
+
+## Pertamina — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ROXA0Vk80WDJTdk9BcXFUMEJhaENKREJlTllmcFNTNFFTV2FFT0FoXzFhMndWRXdGN2Nib0xUbGxmTFYwZ1dfM21oemp2cm1FRFE?oc=5
+- **Source:** energynews.pro
+- **Published:** 2027-01-01T03:54:28+00:00
+
+## Superconducting magnets get 15-fold boost through new method - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3JOTGJJcUJkaFo2a1BGNlV4X1lpNTF3c3dlUDByd0dVRElXdV9xam4xMHlKcFJULTdtQmxfUDdEWlBpVFJEOVBaY3M4NTFvVHNvMjRBV1lLeVB1UXgtWTM5SHZIa3pzZmRWRjBET0Z1a0p6WEpBa19hcldjMHZrQnYtR1JiazQ1QXVoWUpZcGVSN3lQUFk1cl9VUVBJOFFkVWlrSWJR?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2027-01-01T03:51:00+00:00
+
+## 10 Game-Changing Technologies to Anticipate in 2027: Fusion Power, Robotaxis, Gene Editing and Robot Surgeons - International Business Times Australia
+
+- **URL:** https://news.google.com/rss/articles/CBMie0FVX3lxTE9SeTBKd3N3eG5lR2g5QnRWUlRrbVNfaXh1T3pQWWRIVXhpdmNpNE9HRG9XT1dON3hVSEdGVEdLcUs1ZTRPckZKUng3S3FzbGItU2pFbmxTenc5NEF6WTJJU2dGaTZaOTFqa0dkMXJYRFp3d2o4a0xmX0cxbw?oc=5
+- **Source:** International Business Times Australia
+- **Published:** 2027-01-01T03:22:33+00:00
+
+## Nebius Increases Debt Raise Plan To $5B: Neocloud Operator Reportedly Bids For Decart AI Buyout Eyed by Anthropic - Stocktwits
+
+- **URL:** https://news.google.com/rss/articles/CBMihwJBVV95cUxNMW8wUWpWQVpJX0hvak5QR2FFdXhvazZmT3BzaENkSm1jMHlzbElBamk4ZGVqMXFSd0FrZF9UNEpyQXduOWJZLXFsemJkYlhVX2hBYWx2LVlsYWFweWlwanZVOTVyc2pDalNjMEhNaHk5U1lTY24zcjRzeERraGQxbldnZW5oZTlMN3dqWWVVYzlDQzNReDNXV3JUN1FiQlRzeERmNlJFUjJ2eG5aM3FtcU14ekJLS2pVRGhGQnhlYzR1QnN3UVk1SHhKM0JQZGx1M1JYQ2JXbWFQWTdqSk1MRllZcnJ2N0RlS2c4YWZrTjhaYzJJY2E3c3NmLWRuOEhtTWFZcnVMUQ?oc=5
+- **Source:** Stocktwits
+- **Published:** 2027-01-01T02:17:53+00:00
+
+## Fluor — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SRkx6Qm1TSktpSnNEa3FLUzFwTzFQZExBTHhSaEotajY3dEQxcDh1aHVoRWZVUkFYMEVxbl9wZm8zRnFrSEVNU3d2RmE?oc=5
+- **Source:** energynews.pro
+- **Published:** 2027-01-01T01:54:02+00:00
 
 ## Trump Media (NASDAQ: DJT) Approaches Dangerous $1 Nasdaq Threshold After 87% Collapse In 2026 - Foreign Policy Journal
 
@@ -249,57 +303,3 @@ _Last updated: 2027-01-01T01:13:39.275938+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVFjMjVnWTI0b0xlOExkUDhfYkhDQzFuTmxsUHZpLU1Fb3lBU1M5OGFndE5qV1ZIRmo0UEwwUGRZVXVsMFZZcS1vYVR5bFF3U0tSSUhoalhNdTJBMTNxbnIyU3NMOWUwdmFrQVRPRENHcHY3eXJDR1FVdGpoZVJuMU9CNzd2YTlENTZXLTVuWWN2RGJqdUFoc2h5S196OXkzUmc?oc=5
 - **Source:** The World from PRX
 - **Published:** 2026-12-31T01:41:53+00:00
-
-## NRG Energy - Energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaR3VRU1lLUnhfVzFmaU42c181RE9GQVJJLWt6MEpNakJrZlFfdTh6NVhESHc2bGJ0c3hlVDdqdGU4WDNRRlZVc08yWUFRRUZZZmdR?oc=5
-- **Source:** Energynews.pro
-- **Published:** 2026-12-31T01:24:12+00:00
-
-## Review Maps Copper’s Strength and Conductivity Trade-Off - Bioengineer.org
-
-- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2dXZVd1d1QwMmdXSjhjQjJ0SUZKZktwWnZSV0lKYlBsVGEteklMUXRTNWtkd2RSMHlvX041bnNmNGVkbDF0NGpMRVpMOGNFQlh0eUt4aVNYSlREOUJ6eURuVmo5VTFtdXppbVYtUXl6eHE0ckZmZTJ0YXFEVHdseHhEMi1aNWs?oc=5
-- **Source:** Bioengineer.org
-- **Published:** 2026-12-31T01:21:55+00:00
-
-## State Supports 195 Jobs In Final 2026 Rounds Of Training Funds - Los Alamos Daily Post
-
-- **URL:** https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOFVIdlRvTnVrQW1QUDRLR05qb1ptbXMyeHE0em9xOTZlYVRPQ3RsYVFRYTVRbTYtZ3RGNUNJNkJMdEVtMlpzVEdNQ0ZPN3JXZXRwb1NSdEk0VlRDSHBHWDVXYmZGS3k1M2RYWmdDZ0t1NFBlTzByRUF1MloydHVmVW0wNHRMOFdXTTRVTk81bWxkTjVtTVFqTUM1R3dEUng4MjJRd19xLUlkc05TNEhNS3poRDN6UG1yY1lMejZGQ1RyUXNzcThwdGNLS2xpYjJ3dWJqUElVTlN3bzlMRTVaUXNkdk51dEw0ZXRJNnBCZVhvc3Q4cVhr?oc=5
-- **Source:** Los Alamos Daily Post
-- **Published:** 2026-12-31T00:06:00+00:00
-
-## Advancing our Mission through Academic Excellence - University of Rochester
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPbVdQTGhfSUE3blFNd215WHNvMjQ2QmlzSmlLRTlqY3RxVmk4bTVwbWgwa2h1MFlhNXVxSnVNYUFaYlFzQll4bzkzMV9sMThpVUVKMmhZalhyUzJrdFEtaGlLZW8xcWQ3aXlINF90UURIMHk2U00yUnUyTEdNbTdjQmloS1BaTURxWmpfa0oxdC0?oc=5
-- **Source:** University of Rochester
-- **Published:** 2026-12-30T22:59:27+00:00
-
-## As the 2027 Engineering Validation Test Looms for Fusion Devices, China A-Share Fusion Concept Stocks See Orders Arrive First - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9wektzenM5QjJYbmVsUUhtYzFyTFRwQ3RseUlOelBXRkZabVBvSU81SHlSZ3lncWNzUmhueTRvV1RtNDlJQVhNLWRsMzczcFhHY25RN01YVXB4WHZRd29wdHJiYW5TXy1xN3d0RHF2eTZqcFV2TUE?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-30T22:25:00+00:00
-
-## China boosts fusion energy research with tenfold increase in plasma testing power - Pakistan Today
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSUo0UjBiMzJhOGFPTFFjaWhwOW9yWlhsaDA4STVURl9Xd3ZabEF4WjFjNXZDa0FHeWxIMkhkR1FWRkE0V1JPRTE2YmtXNW9jM3ZzcHFtQWNmWnRQY0lvdVo1QWpZbVRheTFQVVRvbHJ5LXgyakEzb1ZfTFBaZk9NNEZYVndDcFQ5QW9xMzBIUk1GeW01Q1hOblN0YnpKSGVSMzBsZGxKZE41cGNJTFRJalF4Y0xZbThmc0RWS2V6a2ZyLU0?oc=5
-- **Source:** Pakistan Today
-- **Published:** 2026-12-30T20:30:36+00:00
-
-## Hydrogen Stocks To Consider - December 30th - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWpkckt5eDJXRFl5R1pEYVM5cnVyRlo4R0RPZDd0Z19wcDlrRGU4MkRYQVhVbnRZTGZ4MzlGLWE3VHdpaWNRNDBlNXBjLWZwcS1zb01WRFQ0aUlQOUdvSi1ublUwQURTa2dKeGZIZERSVkphV0k5LUFIM2xuY2l1cW5JQW5tMW5JTWRaclo4RldYb0dadjZYUWxjelF1S1N1bVE?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-12-30T18:19:38+00:00
-
-## 10 AI Predictions For 2027 - Forbes
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxOVFpmQUozeDZFUUhZOGZFUzhGUThVVlNUbkhKeGJUQkRISFRtLTNzN05DSGl3OU1mMHhDVXpaVzZvcllIYTFHNTdRTHFzUDBNcWpORm5XcldMeXRhNFBzc2ZRanVaQkkzWXBQOWUzemhRQWt0VlBuZG14aElSemNlb2dB?oc=5
-- **Source:** Forbes
-- **Published:** 2026-12-30T18:18:06+00:00
-
-## 2028 Democratic Hopefuls Target Kalshi, Polymarket With Bans - RG.org
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcEdDS1ZsYUVVNVR3UmVwQXR5bFlKSnZIcXlneWFiTlN1cmMwZ1Z0eEk3RW84d1F6dHdNZXp2NlE4RE5KdGl3ZHdQZEk0ZlJmb1AxNkwtVU51TDFSSEtkV2tFQXVxZVdpRjVIcjdjTmR3Y3haaDVZTVhlTEJEdHBOQVVnZnk0Y0ZYYlI3OUdqWjFVVWJEelhXWGJBbFBSVUh5emdweWpYVWRsUQ?oc=5
-- **Source:** RG.org
-- **Published:** 2026-12-30T17:47:56+00:00
