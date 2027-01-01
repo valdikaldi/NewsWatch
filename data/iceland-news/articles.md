@@ -1,8 +1,56 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2026-12-31T19:44:10.315136+00:00 · 50 articles_
+_Last updated: 2027-01-01T01:13:38.800494+00:00 · 50 articles_
 
 ---
+
+## Happy New Year 2027! - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1I3d3NRWkVNdEd6ejNrc2Y0WTRpV2NseUtCbDFRR0hHX1plZVk0REx2WlBVaGVScEN2NGlfN3kzOURWbUV5eUxpUUJWb1Q3eEFpX1pralRweDVQTXV3OGhYOUFEdUQyUUdLZ1A2eEhaWG1JMFBRSXdUNC01TmQxT25VeG0tQnlaUDdWenpR?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2027-01-01T00:00:00+00:00
+
+## The Day Iceland Stood Still - Davos Klosters Tourismus
+
+- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE9SYkpWUVZGYi1TWnFaR3otbHh6LVJrMlpZaHRoLThXd2pZVmhGTzczM042TXR4aFhwcktRME93Ni13WnFrdzV4QTZjM090UXhyb2pmc2Y4NWNoc29sOVVYTUpvWmhTVlRrSTJPSGJNcTBzN3BNb3I0TA?oc=5
+- **Source:** Davos Klosters Tourismus
+- **Published:** 2026-12-31T23:40:58+00:00
+
+## ▶️ YOUR WITNESS - A letter to Iceland - Trailer - IMDb
+
+- **URL:** https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BbTItaHYtTldtVWpNQlVIVnVXWGtLTnh3Z0lscEVWMVF2WWN0QTQ1blo4X05vUm5sbTluOGJoaWVRcVYzYUxkVzFxRDZHbVJqVXc?oc=5
+- **Source:** IMDb
+- **Published:** 2026-12-31T23:00:59+00:00
+
+## Veðurstofa Íslands | Icelandic Meteorological Office - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMiPEFVX3lxTE8zdk9WTXUwY3NRTHdmTTNHVXZIWW1ZYV9PSUJEU0xfQUw5aHJXR2dPd0xCdFFmMmxHQkY0Zw?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2026-12-31T22:55:47+00:00
+
+## Spent ISK 430,000 on fireworks - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNWTFCZjgzUkRXRFhKNnA3RDNubDItNWhaRE92ZU5JV2dvNGJmR0M4LXFqZDlWQUNiUjVjajVZMXZfeDJHSG9YS1BRRDlyR1dzeXZZSnBkc3NIeUdNRDdMMVBIRmNGTFRUQjFJR09rbjJvaUdrNkU5ZTEzUzI5SWRkVGZDSzNKVkVnU0JJWmNDSU5HS0VNemRXQUxIdVM?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-31T22:00:00+00:00
+
+## Japan, Canada, Ireland, Iceland Offering Relocation Incentives: What Nigerians Need to Know About Eligibility - 9News Nigeria
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQS2pjUkRjYzVzbmdrc3F5VGJjenhxczhpbXFubWpsNDVFWE1MT1pGQXlCNzUxNENXMGx1WFpIdmF0d2hVSWR2MmY4NDhaLXZSd1poQ09QekI3Z2lVQUFKRGp0Z3JJbjJWcEdlYW9Tc2d1SndQZ1pjTTlQNUEtZWdsZlJyN1d5ajdxNnpER0VWYXlwTzZhczZsSlQzTEIydkNrdDl0elJSQnZWTExGQXA0TnRzTXBxR28xbHFfYnRGZ0lZZlE0?oc=5
+- **Source:** 9News Nigeria
+- **Published:** 2026-12-31T21:22:06+00:00
+
+## Fireworks in Bangkok | Nat Geo Photo of the Day - National Geographic
+
+- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDJIWGNIbnhXdU5tWnNCU1dEVDMzclp1TDZ1N25qdXpLTG5pM2tOT2hndURBaUhlQ3ltX05IWXI0Ql9GTmdzSXk0eGpFWHNFclNRMHhYckJwMzNCb19KbExZblVXOXl0TWU2Z1hrNmlNU2NYNmduMlFnaFN0aVUxM2R5MWJGd1gyZ3JQazdaRUtYcVpsS0xYY1MzNFF2azNyaWZnVmtYbw?oc=5
+- **Source:** National Geographic
+- **Published:** 2026-12-31T21:02:12+00:00
+
+## Prime Minister: “The medicine is not to blame” - Iceland Monitor
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3Zod3hhTkJYSG5mRHo4aGUzOTRSb3FPbld3U1FJSmJOQmRDZVNPUVpRaUdyODM0SHNCX25HeTdRRDFORXFZMXJlYzFVMDYza0JVVHJmdHdvbWticDd0YUxzbVRWR2ZoSTd5cWFJVFg1VkhXY0VvZE44Q0RjWDluMDc0LWZFdDB6X2xWa2RhVnQyNzVQVTQ1S3VseXJMWnhXVmJmdGxWSjdYRDk5LTR4MA?oc=5
+- **Source:** Iceland Monitor
+- **Published:** 2026-12-31T20:38:00+00:00
 
 ## Pakkhús Restaurant Höfn | Langoustine by the Harbour, Rated 4.7 From 2,632 Reviews - stupidDOPE
 
@@ -255,51 +303,3 @@ _Last updated: 2026-12-31T19:44:10.315136+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFlGdE5SZUVTMURiZUt3ZGxSbTZjX0gtNHdRNEdUTmJxRExRV1FmaVNqVHA4NzJWbE9rRVJXTkptQkxTRFU2SGp1T3haNmtSUVVmbkxnQXl6WFpuMkxxa0VsRTNLWVBmRGJJeENrWWNMTy1SZEU0Q0dMZ0lBM3lVdnZwTkxVNUsxQmhhWTVsZjBCSEpmX1Ew?oc=5
 - **Source:** ch-aviation
 - **Published:** 2026-12-30T18:15:09+00:00
-
-## Minor mag. 0.7 earthquake - Iceland: 1.6 km SSW of Keilir on Wednesday, Dec 30, 2026, at 07:19 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmkwMmZrdDNteGRSbGs2NjE4Q1B5bXRCbTNkWERkZmUwcFVoZV90MXMzM1ZaY2dKVUs0Rnp2OHNTR2F2bk9SR016MHFqbk03Zm81OG5YelBDMjRSZmVwWndCX2YzRndjMUNVb01GRWNieXZxaUFOUGFEX1puT1VqVnNlZTdXeE5FUFZjMW9qbG5KUVF1bWJTN0xUdzdTR2g1UkZZTWpPbk96RFdBNGRKVzhVZTBhQzlUbHMw?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-30T17:24:52+00:00
-
-## What Do Champagne Bubbles and an Icelandic Index Finger Have in Common? (New Year’s Quiz) - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3l0ckRIUXBtd0JSNHZkNGREcFAtWmZNeE1tQUhUbDFKXzVQSDF1ZjJfWThlRnJ0dXZMZHNPWHBVLXBzdEV6T1ZnbGNiajF3QmFRUldhZXhVdk5vZDhPSUhrWEV1alVFejFOb1dKTmxtdEdFYnJaSW1xTjFDOW53dzhQeHkxYVNRREZ1YXF4cURLWEJnaFhLMG8teGlwOW84YUdv?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-30T17:00:00+00:00
-
-## Kuwait intensifies World Handball Championship preparations in Iceland - Arab Times Kuwait News
-
-- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzJuOXZvaHRsWVVOSUN6Y2hJR1ZPOVJkaXN1NTdqY2gxNkpCT0JCbWhGSnhoUU4yTUlQbHdNNDNqVEFETThEZENzaUZmRXU1V1dHWUJEQlFXblFWM092VFd6aEVMVHZyLXB6YUhHMFF3X05LR05Ed0FobEF6U1NZcFFBbVhCY01oVkZSbjdDM0hFVmRHaF9qUk5lOHZFcmk0SF8yQ0J1ZWtlTkFn?oc=5
-- **Source:** Arab Times Kuwait News
-- **Published:** 2026-12-30T16:55:27+00:00
-
-## Iceland House Prices in 2027: The November Drop of 2.2 Percent That Erased a Year of Gains - stupidDOPE
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxOMzlwNmJ6S0x2Mi1rT3phaTJtOVZURDhQMzNoWVRXZDdQdXU3R3JIUVktYzBnVjhUcmY4OVNNeE9OZ3pmQkRKTWFaQUlZVzlfT2xpWVJxRTM3cU1DdURvYWYyU3B3Vm1hQU1VTkJjTUVYMzFVajc2a2N3a0VMY09yZ2NDZ1VDOVRuTW5nUHM2QnJBLVBkdk9yXzJtbGlGdzAtOXNrVFVsZkVDczBMR01NRnBvRUozSGJQano1ZDFR?oc=5
-- **Source:** stupidDOPE
-- **Published:** 2026-12-30T16:31:12+00:00
-
-## WIN a £200 gift card from Iceland and The Food Warehouse - Glasgow Live
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVzFLQXhwN2MyamRzNzM4SERpM2FELXE3RktfS1ozZjVxZHA1LWdoWUhoekZMXzlWR2NYRUxDVHl5NXdqMDVMdXZ4RU5zSTROR1BBb3hNWlNMeGl4aDVqSnJ2dndDb3JmbThtaVpyS1NBdmd2ZUN5b1ZLSFZpNjk4Q0gwOHJleVA2Z09v0gGQAUFVX3lxTE02ZmhaTndDeHpQUFZQSkJNRWVaT0N0MllzLTR4ZHN0NnJWOWttQ3RuSlIwTG4yeXI3UFljY09xenM1ZEthLV9oZlNJWVBFX19TNkpjYmFOUFZET2NfTDlsQkVyWHl1UUxkSVdZZm5wYzQ5Y2Q2cFl1cUREZVRoUVU5aWxqeHY1RnlodEc1M0otNQ?oc=5
-- **Source:** Glasgow Live
-- **Published:** 2026-12-30T16:00:00+00:00
-
-## What Iceland’s New Year Tax Changes Mean for Travellers - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxQSmtsTEtyRXA5cy1RUzhwYVpLU2V1S0Z1aHE5eXVZZGFNMFV2YkdyOFlka0x6dU9KYk5hLWdaaGZoY2pjZC1fblAwYnAxd25fYWx5eGJWRVdTWk52NnhJSVB2S3JVdndEV0Q4QTZiYUdfUTFtRHZLNEMzZXBfZ2FoamlnNnZ3YWVUN2dTbWtOZHNzUl8tTlpHQw?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-30T15:30:06+00:00
-
-## Glódís Perla Viggósdóttir named Athlete of the Year 2026 - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGVJVEVxUTRNZDFTZlhiemdvZ3VkMDNVcVVXdXFWdUFCckJ5Y0hGeGVWTHBsbDVKelgzTXU1WjY0aUZzLUFHU0o0R1Z5MFQ5ckhSQ1B2akZXZHkwYWg0cXNSeWo1Vlg1LTNtYi1WUnBua0F5d0k5WENHZzNMV3FncFpiZUl1OGdFaWxDYm1pMUoxeTJodWZxOTlQR2lJM2JYajdyejFCc0xNNVZJVkE4Qm1IQ2VDbmtL?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-30T15:30:00+00:00
-
-## Mag. 0.0 quake - Iceland: 7.2 km NNE of Krýsuvík on Wednesday, Dec 30, 2026, at 12:48 pm (Reykjavik time) - just now - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPd3Zybkc5S05DNzIyWE1LOFhPaElhZm05QjEzWTJITWRLX1VxVWl4N0tXdDdYNF95Tzltc2hsQUpMY3FFZTNxN2cxLVpUMGlaRGE5ZGNwZ3pSTkx1VFRxRzFPODA2S2ZDQVM5OEZyd1lEUDcxZHNhUDVWLUttTnpESGxNcVZobVJwbURSd1VTYlZxVG9JN1RtU1dXS0RIZmVYM1A5ckJkZVNxT3JRYlN0OU5QZ3pNdDRSVl9nWA?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-30T15:22:43+00:00

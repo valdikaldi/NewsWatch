@@ -1,8 +1,44 @@
 # NewsWatch — Apple News
 
-_Last updated: 2026-12-31T19:44:09.421340+00:00 · 50 articles_
+_Last updated: 2027-01-01T01:13:37.734719+00:00 · 50 articles_
 
 ---
+
+## Form 4 Apple Inc For: 31 December - Investing.com South Africa
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNRUdrdUoybVJqUXB5LXNkbmUwWm90WDk0bWp3cklfYnlnLXgyNWNyZ3RYMC1KWDRUTGVHNnhBYmVmTmh1U1pVVzlOR3lzdlVBWktSRkM1SGdqbWJjbWNkeXBvdXpmaUJpZUk1cEZLS1pPaTNQZlNUU0NnUlZwLWl1ek1ZSUd1LVpFYVM2SklDRUlWcWpOby1tWg?oc=5
+- **Source:** Investing.com South Africa
+- **Published:** 2026-12-31T23:07:13+00:00
+
+## Greg Abel Beats S&P 500 in First Year Leading Berkshire Hathaway: How Top Stock Picks Performed - Benzinga
+
+- **URL:** https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTEs1RngyTnE4OXpILS1YM2pmN2VRTnFnOVQzZ21xRmUta2xRTFRzdDRPQXBzSUs1ZUdyTUpPaEZXUmNFbklsVnFtckJUaDc1ZGxueEJZTWRqeVFZbWN2RGI1RTZIcjdpUVNBdjRpSmdfajh3T2RqVGYteWlIZnI5WWN6YnZhcTRuaHd5Q092THRBN2YzOVd6T0JMMXlJMnNvd3FSbnVaZkFzOFFyMDlWZndGSlZZQVoyaWVFNENYTk1HYmRvRXFWcUdlV1JGblhXWTV3cWNGdjFVTThQWG9xcmNidkZQa2MxeFhWQTJ6WQ?oc=5
+- **Source:** Benzinga
+- **Published:** 2026-12-31T22:21:58+00:00
+
+## Fox Corp. Cl B stock underperforms Thursday when compared to competitors - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxPamRqNWVCeXlLN1JhR3B1MnMwd2xjRnBqdXBmZTZzSm1NOE43UWlJV19LbjVVOXdMQXdtVGFpSGNDQzNMUy1ZaENENGdsX0lWV1FLS3g2TXFNa0tqUVpaYUxlbFJCUlhmTzRkSHBXM2tpOTdPQlBtMlotMFBoWGF1eVpwa0xZdXlWVGRFRkowaVRndVNSQVRFUWV4bGFONGdaNEpzQlFBTU4zaE5PU2RwTE1YYk5vMmxUY0RRNFZ0dHlWRUdQcmRfNHJ2TU9TSS1HbV9DUkw0aTJZZ0YwOHZfX1dDQQ?oc=5
+- **Source:** MarketWatch
+- **Published:** 2026-12-31T21:52:00+00:00
+
+## Rep. Lucy McBath Discloses 3,013 Stock Trades Since 2019 - JournalArta
+
+- **URL:** https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbTJhM0g5ZTdrN2lKNEU1Vk5sc0taSVB3MWMyTThOcFF3OWY0LWE4eGtmQlptSFdtOGQtaEYyRHM4NmZhSXh1aHdrd3lSbHZmNEsxYUdxeVhPWGFyZ0FaSHV1VkFnWXpaa3V5WGo3dk1FTWZDcTFvSnRHeTZxV0N2V2xGdklzWUU4ajRoV0lGeDQ5RnhaYVAzWHdORGI1dFllTUhpem5uNjRMTV9QMEk1eWNDME41UkZMalN3NnltOC1VQWJUVGo2bDVNN2t2cnlSWnJjblV1bHBIdHc?oc=5
+- **Source:** JournalArta
+- **Published:** 2026-12-31T21:40:06+00:00
+
+## OpenAI seeks a week's delay on Apple documents, citing holiday shutdown - MLQ.ai
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxNUkV3VDdrVnFTbTQyTjg0UzdkR1U1bjg4ZG9iVmJ4bFVXUE1HUlpKZEo1QVI3MEtFLUdWUy1ucVhOQk5hckJZeWphdi1LcnNhMXFBckpReXBlNndyVEppeFhyOHV1QkhBNzVicGV1X0x4V3NUTkxYWjA4TXBlYXNEY2JwWUNIY191WTNOeEdzX2V1M3JB?oc=5
+- **Source:** MLQ.ai
+- **Published:** 2026-12-31T21:35:54+00:00
+
+## Apple in 2026: A New CEO and the Biggest Business Changes - AppleMagazine - AppleMagazine
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE5TUWVlUHg2emx2TmpjZHJmQlNpZUFVT2Nud2trVFgwTFZyanFVN3VVTFdEYWVtcGwxSnJMNW03N3pyVEpiY2dnRnhvcHlzeGNVdlNtaWNpWWVmNHRYcHlySkNuYmJXbjJjQkJ3UmdHTHdDSVpSaFHSAXtBVV95cUxOMjdnOExMc2l1TnRlRUZGM1JnRnBwSHdoNDZvZEw4OWtoNHFPNHU0OTU4dDFZMW9ZMllBMVNQU1oybTNKNWk3WjM2SHpVN2l3bklqXy0zNjlsR2NSWXI1Zi1TQlJjNFhDVXFVQkZ4SHozUXZpbjUwcVV3azA?oc=5
+- **Source:** AppleMagazine
+- **Published:** 2026-12-31T19:50:12+00:00
 
 ## Apple Is Paying Up for Memory Chips. Here’s Why Its Services Business Matters More Than Ever. - Barchart.com
 
@@ -267,39 +303,3 @@ _Last updated: 2026-12-31T19:44:09.421340+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQZTF5R1R0SkxzMVNGTmFNSThJa3BuRG1JX1RaMWl2YlZsQWVWa2dfZldfZHlZQ3dCNkZBTWRDa213dlJ4bGRLc1VhbGhqOWdTLXNpRjNBQXNfSHZDRjFmOUl5NU5LS0xiejBFMm8tcVBPanlqRjF2UExhbV9hVERnSWRMSC1XdEl1S094WUhWWmxTWkNiM1d0TE1hZEFaUnBsV21sOQ?oc=5
 - **Source:** TradingView
 - **Published:** 2026-12-30T15:29:53+00:00
-
-## Micron Faces Apple Threat After Pentagon's CXMT Move - Apple (NASDAQ:AAPL), Micron Technology (NASDAQ:MU) - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPR0hpM3htVDEwdEFCQ0hOUklmSmVEV283RHhRajJSOWRELWpNU25CY2ZzTGlzWW5tR3hxM0xjanVvX1pqRXB0cG9tM3JVV3puS0x3alB5cV9zQm5FLUxMblhLNFdVVUhvYjRQUTdlNjRPZDZCdFFWWVBTSHVHWktYVXlNV2RsNGhCaXNGdnNRakVMTmt3cmc?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-30T15:26:28+00:00
-
-## Micron Has an Apple Problem. Pentagon’s Latest CXMT Move Could Make It Worse - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxObGxIMS1PdWtiSTZ5WGtXd2RDOWV3amYxS25ZZ0NUVGlqbDRDRG5PaldJV0QwaTktVGxfcG0xZlhrRnNyMGN1WWZBcjlKWHJwLW5UVExYZE1WWVl0eHdwbDVPeFFXU2dCbHNxZmZVUFIyVFpzd2FTd3V1TkluUTFnOUM2bjU5NXNPbkJZelZoejljZVR6V1RGU1gwSHZKbnNRSFFwWGRPbV9zX3pkek0zeUZPZlllb2R5ZWpjTmNydUJTQ19DQzNMeFF3Wjh1UVk?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-30T15:26:28+00:00
-
-## Apple shares technical analysis: Price holds above $341.19 support with subdued volatility - Traders Union
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjR3bGlVZlZLWEt0RnktYnVTSThhRGN4LTd0bzI5SVk3bEE0RTVBWmdYeUF1YlhVMERNYkdDWGRsVktwSUtiMklRT1Z1Nzk2aXZnNGdYRlV1cHdCdm1zYmV2b2JCeDVmY0lZZHlIU1k3OTdzSzNlUXE1dWtrb0NiZnlrQTZHbmdUcmxwd1FRcnZMUQ?oc=5
-- **Source:** Traders Union
-- **Published:** 2026-12-30T14:44:50+00:00
-
-## Apple: Tactical Short, Long-Term Hold (NASDAQ:AAPL) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxOakg1WnhsZlA2UlhDMGFiYTN4M2JwQzZ4cUZtbGxVcEV6TDJSSVdxSm5vVlp3cl9FaVhSQTBXYnNCbGNTTzh2d3VxUXRhRUdja2wzWjAyb1hiYVJZQ3ZRU1pIWENFSHlPQWlsOXJ6Nl9DZk1jemc4YzUtMTRCc3VyOVFR?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-30T14:05:19+00:00
-
-## Apple agrees to pay Samsung 30% more for mobile memory chips: report (AAPL) - Seeking Alpha
-
-- **URL:** https://news.google.com/rss/articles/CBMisgFBVV95cUxQci1wVldiLU1hbFpDY1VMLTFnRU9jX3VERTd5WXlBYzhpTW5OMDNFbmNtRjRNUkl5UkVPcDFTOTRnSkV1a3FFVXp5cGxXNjF1N2xsUk5CTGtWSU1maVQ4djdBNnU1c1htdVBZRk9idnByeVRUQU9ObVM0ZkhKSUNFbWttN0RISFptS2d1UUx6UTVjbDg3Y1NKSVZPUzFtY3BWRE82YkEtTjNkbnJKdmRRZmp3?oc=5
-- **Source:** Seeking Alpha
-- **Published:** 2026-12-30T13:54:33+00:00
-
-## Did Apple make a new high or only touch one for NASDAQ:AAPL by chanceuponatrade - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTR1aHZzZnFKTmVyX2FxY3FmeUktTF9leEczVkV0U1VMaV91dDRsZV9rUVNrV2dCRHc3VE5VRnFaRnNaOHVIR3BmcWMzbFZkVmwxdzlTZkt4MTFGWFJoRWhkZG9EMXFwNUltLWdCaFE1MEZEQXExRmtfOUZERE1lb1dZVEdZbWdCWGtVNVltM2dRdmVxSjZr?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-30T13:29:54+00:00

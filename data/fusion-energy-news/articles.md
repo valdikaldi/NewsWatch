@@ -1,8 +1,32 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2026-12-31T19:44:10.731738+00:00 · 50 articles_
+_Last updated: 2027-01-01T01:13:39.275938+00:00 · 50 articles_
 
 ---
+
+## Trump Media (NASDAQ: DJT) Approaches Dangerous $1 Nasdaq Threshold After 87% Collapse In 2026 - Foreign Policy Journal
+
+- **URL:** https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZm80aWVtcXdKT3RIZ3lyd0lId1VSWURMQngwcXQ1SHpMNk5JOUZkUS1UZ0dzM3FPelkxLUVjREdPMXVjbWxlbGhZUlZpY0tVZ3ZtVG1IMG1HSFZ1QnFPQXdTa08wWW9pM0tGWTM1ZndfOHBYVzlCaXlocTMwSFp3OUlXWEtPTmFHWVdPbTJfbl8taFNLS0duUV8wVnVZQUx1LXA1NEFBeEpXb3hiaDdPZkw1Sl9fSkNIUU0xVmdrZlNjRURWeTJNNGFLZ2hDWmZzOTFR?oc=5
+- **Source:** Foreign Policy Journal
+- **Published:** 2026-12-31T22:44:00+00:00
+
+## Lotte Chemical — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiWEFVX3lxTE02MmV1RDUxZjk2TXlhQ080S21oSzlkRmdsbHFWamlVRWFPQldNaXVBNUtvZEJ0aTNheGd2MFVRc1hRNDBpNnJYQnQwekdhbENXQkNLY2lDZEM?oc=5
+- **Source:** energynews.pro
+- **Published:** 2026-12-31T22:09:50+00:00
+
+## World-first: China completes MW-scale seawater hydrogen trial with 99.99% pure output - Interesting Engineering
+
+- **URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFJpemhQVExCdnI1dkEwNjRnWUZhLWtkblhSRV9iSUt4NDFPOHVXZ1ZvVElIcm5TaWpRNU1BdkFpVDFTMVFhR3pKVnY0Z1VBd1ZNQXd0czlEaFV1SllkN203aDdiOVFqamh5WXlMdEZVVEZWMEdQekIyXzhfWTdIMm5hVndmOHlYTTZqUXpGSHVENlpYUENFWkRoOA?oc=5
+- **Source:** Interesting Engineering
+- **Published:** 2026-12-31T21:42:00+00:00
+
+## Wausau Bars celebrate New Year's Eve - WAOW
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQenZFVjFJSmxnNmJ1dVJhNjV1Y2lGbHhwWWtUQWRvSm16S19PVFVpcldlelpZeE5pMEhObzl0aDQtcW9wUlVLYzFPYy1MaGNUUHMya2tVMzBrb3J2LXdyeGFUUWwxTEhaRkNMRVF3RGVtamVWUGs5TVNZTHR1SHdLMm4xYUNKS1NwWXRCMWNncG9GNXJHR1pZa2NJTU0zQ3BhdEpPSVpEcHVENHhZSDY4Qw?oc=5
+- **Source:** WAOW
+- **Published:** 2026-12-31T21:24:00+00:00
 
 ## Alibaba-backed Nova Fusion raises $350M, makes first plasma - Dealroom
 
@@ -279,27 +303,3 @@ _Last updated: 2026-12-31T19:44:10.731738+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcEdDS1ZsYUVVNVR3UmVwQXR5bFlKSnZIcXlneWFiTlN1cmMwZ1Z0eEk3RW84d1F6dHdNZXp2NlE4RE5KdGl3ZHdQZEk0ZlJmb1AxNkwtVU51TDFSSEtkV2tFQXVxZVdpRjVIcjdjTmR3Y3haaDVZTVhlTEJEdHBOQVVnZnk0Y0ZYYlI3OUdqWjFVVWJEelhXWGJBbFBSVUh5emdweWpYVWRsUQ?oc=5
 - **Source:** RG.org
 - **Published:** 2026-12-30T17:47:56+00:00
-
-## Energy briefs–more energy shutdowns in Iran; more attacks on oil tankers - Oklahoma Energy Today
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnRjeEs5SGpKWWdOdWVKZlgydVFBN3UyNWhRQm4tTU9jYjQyb2VuS1pBaTZmdVg3Yk8tVlpyRC1NZExKWkJyMXJWdzF4SFd5cFlJc3EzTnd2c1dBT1ZCZkRCVXdBODFudGFWSzh6M2dIeUE2cU9uemdhRlpQbVc3U3I3akVVQUotWlQ3Q083VFMzaUJxcHVaMm1PLUtGT3hyVTVWaVh0Qk9EQQ?oc=5
-- **Source:** Oklahoma Energy Today
-- **Published:** 2026-12-30T17:40:06+00:00
-
-## Shanghai Electric unveils 25 MW typhoon-rated offshore wind turbine - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1EtUEdhc2FtRjk5TzEyR0syZFVQdFdqWWxKUUNXdUIxVVVPU0FMeDdydmVCOEg0amdDX2V5aTJhdFpwYXotNTNoOHZFeXVKanhBUHZ1czlCbVhLZFAwQmhwSTJOTGdELUhjc3VzMXFQY215d0lRLTlEYmZCZnB3N1pHWTh2WU94LVVNTHBn?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-30T17:13:00+00:00
-
-## Trump Media Faces Dilution and Bitcoin Debt Risks in 2027 - cwibc.co.id
-
-- **URL:** https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pNjBwc1c5ejdFS1pnYW9tVy12RmpENDNzeTNWVXpaWGtwU213TjNfSGRoRnBEd1NaY3ZubkppLV8yU0dlSkZMRHBzd2F0N0FiOHlpSFVadXlweTk3VERlbVZ4X1NlRDg?oc=5
-- **Source:** cwibc.co.id
-- **Published:** 2026-12-30T17:01:00+00:00
-
-## China's long-term development model draws growing Western interest - Pakistan Today
-
-- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxNM09FMTI1ak91YVJjWGhRZlpyRGhkdmhCNnpfdWxEQk5ZcTZzMFByVXRhXzRQSXpxWVViYlhGdG1DZVotOHBhNTlzdDYtZ3lUbzJVakM0bGUzWE1XYTNkV25BUzBKbzAtRkRwa3c0ajFSQ3J2d0xxUFFhMDZDczlDdEd1QnJTZW9md18xV1VXaFpjOWF4cFhCSzRjbFZfMFRlX0pZRFlBNU9TY1BJWkE?oc=5
-- **Source:** Pakistan Today
-- **Published:** 2026-12-30T16:39:40+00:00
