@@ -1,8 +1,68 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2027-01-01T12:14:33.909483+00:00 · 50 articles_
+_Last updated: 2027-01-01T21:10:43.191795+00:00 · 50 articles_
 
 ---
+
+## ORLEN Synthos Green Energy — Energy company - energynews.pro
+
+- **URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTE14MVpYUGxpVWhqWldVcm1SUFJKOENRS3pjOVZtbXI3YXNPVFVrQjJOS1h4WkRibHp2a1RselBITXJfa3k2N3Z6d00tLUFQLXpkcTVrR042R0RVQXlHLTR1cHhVR1FnbGJq?oc=5
+- **Source:** energynews.pro
+- **Published:** 2027-01-01T18:56:15+00:00
+
+## Xcel Energy agrees to power cloud giant's data center for 20 years - The Tech Buzz
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxQdklEZUhjZjBCTFRTNkl2OU1tMWhORERmeG53ZHowa21RQTVrVUhqcUdZWkFfZWlKVEtUNEpkcTNLYXlzbWtwWjhQNVdIaXJzZFJfYk5iMW5uOFhOYnZpaUZGOXpYbFBNVzRlLWhqeGxEWjNkbDd6NmpjamZndkZETy1yZlJncTNUY01WUFB5S0FHeDlFd3hHV0dELWtERlE?oc=5
+- **Source:** The Tech Buzz
+- **Published:** 2027-01-01T17:32:12+00:00
+
+## 10 US Deep Tech Companies to Watch in 2027 - Pasquale Pillitteri
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxPcUxjcmhXQjdCeURGYl8zMGZOY29RTzlJYXBqUC1HOGZSLXVqNDh3OFlLbU9HMUZHYVRIRHRfVnpYWDZFRmlQUnpEa0hCSG9FNGcydVlkS3B4WW5mbmJZQm1xRDJaLUdnTDVDdE5kMmstUFJLZzZlb3RJVDhoWXFZZElZUGVSa3M?oc=5
+- **Source:** Pasquale Pillitteri
+- **Published:** 2027-01-01T16:53:24+00:00
+
+## Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot - Pakistan Today
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGgxeVZ3WUJKN0tfVXJZRlBVa1R1dW9jc2trQlJxVFNYR3lVY3dnV0I0Rklib2pFRVk0dlJCUmVhbHFfR1pRcURnZmZ4NjhZODY0Wk53d3RhYVk2SWhXTS1FdTkxdVhmd1I1MXIzMlNUMFRxNl9DOFNFdDVUQ1B1TXJVTkJEa0U0YlNqSEdobklvbXFPcXFBMHJ6bXkzMktYQjdKMFNYUU56YjBYNWJwWjZLYjBpWW0tX1E?oc=5
+- **Source:** Pakistan Today
+- **Published:** 2027-01-01T16:05:42+00:00
+
+## India's interference in Bangladesh affairs exposed in Hasina extradition - Pakistan Today
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDRoYXFPRl9lMGJfdG1jOHpVNzUtUTNSRVI0U3hmVDNrS0tDWjVBQ0ZTZ2tJd182TExjd0N6N0ZETE5RRmJsYUNfX1RyOVRHUmYxSEt4N2J4Z1NncXhmbXpoSGlGY1poejBVZGlyZVJzNVA2dmRvd2xfVGNSU2NNM01uR3NtNkx4R2NFbWZUTDVWSjI4RHktNUJHU1JFcEJicnpKZnd5eFZBNG8tbG9NaUJXazBpUQ?oc=5
+- **Source:** Pakistan Today
+- **Published:** 2027-01-01T15:45:19+00:00
+
+## MIT Innovates Superconductor Defect Engineering to Boost Magnet Current Capacity - Inkorr
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDFKbWRNRk5MYkM3eGQ2aDNuUmhRSEliYlNUUVlHUDlMaFREYXF6QlA5M3VuVEdzWTFQYlcwUFpLWEYzTW14UGEwTmxDRXZ1cWhQc1ltYW1FYnpVZDQwWVhXaGg0Z0o5Z2xDOUhzUUtSOUI1WFc2U2VzbU9yMFZwSFoxcFRabWRRcjJDUlU0SUNPUHhPQkFDV1BnZ1d3aG9TWENFMWlqbTJzd0Z5TlhBdDFDZmpId1AyOUtxY2N3VzdSbHJYVEHSAcsBQVVfeXFMT09ibW1jZmNNQWpJYmR6M29icVE0YTJEX0h0OVNWNXJhZmVVZURpR2JEcDRIajc4TThyZmRmOGV4eDFwdzJnR3g5bVIyMndsOEZ4TERqT3ZfdV9jLXNsY09Rb0MteG1DQnRmcWRwdU9OS09WZmZIemNoTlJ3R0FwbzJZczBoeE5ua2x5YWRDNzFzT1lkVjFNT0lRdHhPV0FrX1JOYzh1elNBRFc0WURPeklITllWSUFIWG1NWGlUdTZHWmdyMTFoZ1NOMms?oc=5
+- **Source:** Inkorr
+- **Published:** 2027-01-01T15:32:45+00:00
+
+## The Daily Beam - Jan 1st, 2027 - Laser Focus World
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE8tYnQ0SG5rTUpWYmNFRUU0SmJPTjhiZW8wNEkyRXF5SFhZcXJLUzMzZDhKQ2w0UUdNNHFUa3pfMXNXZDgtWmNjYjNzX1dZSFllMHBSS1ZRaGR4b1NvN2pseXNHZk44RG5PalVCNjJPYmZXM3RzMGc?oc=5
+- **Source:** Laser Focus World
+- **Published:** 2027-01-01T15:11:45+00:00
+
+## 💡 380 fact-based optimistic news stories from 2026 - www.theangryoptimist.org
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSzF3elRXdXdEYzEwQlpqUE45TS1YUjRFMlRfWnBrbGxPc1VCVDBsU3A5YUkwS2dUdW82RzFVX0ZRZmJHN0tDNE9Lal9GZHdfVndzblBmY1BTVmFUOUh3bkhvV1ZkaThxXzJpdUt6QnM2RnNrZ05RSmk4cFJBNUZ4MHlJMGFsVmxhcGsw?oc=5
+- **Source:** www.theangryoptimist.org
+- **Published:** 2027-01-01T15:02:10+00:00
+
+## Superhumans in 2027? Gold Prices to Surge by 40%? 8 Shocking Predictions Attributed to Baba Vanga! - Erithazhal News
+
+- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JdlFVWG5LSlNObm8tR3BvQXpXV2otb2I5TGRweFRoZzZHMVpxVEd2eFo4eHQta1RleS14WW13Zmp6TmZhNVdJNmlRSGM5TE1Mc2Rv?oc=5
+- **Source:** Erithazhal News
+- **Published:** 2027-01-01T13:38:29+00:00
+
+## As Fusion Scales, Optics Suppliers Prepare to Meet Commercial Demands | Features | Jan 2027 - Photonics Spectra
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWFIU1hWWUl4WmswaUpiT3czRWxLNE1XZHVCbGo4amNUSnEwZFlxdFBXNm5lNmE3TXBSWjloVDFUZmVCOXJnbmQ4TS1lcG9VQ0ZWWDZGTFpyRFRCcWhoeWpiR1pDb0xWNGt4aDRqSTB3Yy1EcWpoRkRmSUVtY0x6d1hXYnlXTVdOLXg5UjlrTE1WeUk?oc=5
+- **Source:** Photonics Spectra
+- **Published:** 2027-01-01T12:33:05+00:00
 
 ## 3M — Energy company - energynews.pro
 
@@ -243,63 +303,3 @@ _Last updated: 2027-01-01T12:14:33.909483+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkNsSTNERmZsZVFya3NSZGVQa2Y4Tzk2c1J5dzBsclpnUG5mM3Exc2dhTE40ZDZGaWI0cjUzeUd5RnQ4S3hueks0RHZLeE1sWTE5OUlUc2VRVVp4MWFUczg1QVFxakxYNEstdmE5YjlUc1g0Yzk0aTNmZ3dtV0xtcS1kRlQzQXc1YTVZVXBLS2ZYeWlNZU5WY1IzekxsUW1fVGpVbmZqN3JjUG5ZakVzV21wZHo4MlktYmlQaA?oc=5
 - **Source:** Mjengo Hub
 - **Published:** 2026-12-31T09:20:34+00:00
-
-## ENEOS — Energy company - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMiTEFVX3lxTE12emozM2xac1h4ZjY4WkVQUndEdU9uMkhaeFBqeVgxRGNaVEVZZngzYVRlX3ZpRktQeU1TQ0NNZkVzN0N4bjhGaWpjc0U?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-31T09:09:40+00:00
-
-## Baba Vanga's 2027 Predictions: Superhumans, Mysterious Disease And Gold Price Surge - NDTV
-
-- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVdLSWZkR3lRaG56MFBydko2SkdITC1oUlVqR2t4RVNzUkNlT01xTHcwTEQ2ZENiYU9Ldld3Z2ZTajhUbkZONnpVbGszV3MtZXNSS0NrS1RoRVVyOHNiYW5GMUtQQk9QQUxKdURLTTNaVEE2M0ZpQkFPdHlXYkduQkRVaXBQeTBzTVFsX25KTTE2c0IwcVg3Y2ROSzdydFdpTmVRWUl2ZDRxYkw0ajNvVUxBcElmbWtjWXc?oc=5
-- **Source:** NDTV
-- **Published:** 2026-12-31T08:24:49+00:00
-
-## China Launches USD6 Billion Second Phase of National SME Development Fund - Yicai Global
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN215UGJwU0dYbzAzU1AwOXRsZWZzYzI2Q1RlSnY2R1BhVFItV3ZRZVlFVS02UDF0RVJKWU9ybjRNTUxCTG5hNG5Idk9VbTJCcDY0dGpveGNmWEVwekFwVjNieUtpVDE0RkE4cGFOS2E1YnBMMmpYMThUM0VycDRmV0dQajlKbG14dGVGX0ltdGFiaG5jdFVpUWdzSTVuR0FkM2RYMjM2RFZjUQ?oc=5
-- **Source:** Yicai Global
-- **Published:** 2026-12-31T08:03:08+00:00
-
-## Free Live Jazz and Art Welcome 2027 in Estes Park - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQeWpWZWhWWG16a1hOeDg5MFZ1czJDNUlST1NWYXRqSmRlVVJ2MENfUlBYcEVBNHoxLXF4YkF6UVFIV3UtVzNOQXZxRGZjaEh2QlBDc0RmS0JYcm9wR2c5WkljVS1tejV3Z1RVanlHVm1nUnNMY0R4TWh0MDl0dXNHLWpFLUlqMGhqLXRmNEZlYnVSQVdLV2hrY0ZoS0Eyb1ZsNFE?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-31T06:45:36+00:00
-
-## Poudre Express Schedule Changes Coming Jan. 28 - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQSllpSVFNSDdpWGFUVDFjRlhqTEN2cVhrbU5Ta19sZVFaODYwWVZ1c3Y5M28zNHdCcTRxLTF6cmhaN3g2TGgyUS13SU1LZHo5UHdqV0VJZnR6WXJCcVB5cGVpS3BBakRCdHNHUUNTTnU1ZlpBMDA0Y0xqUmpMdmVGU0ZZVHlnbnFXajVpSEg0azM?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-31T06:41:22+00:00
-
-## Fort Collins Seeks Public Input on Parking License Plate Readers - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTXVTNkJBZFF6MldUeUk3c3N6UWR1Mmg5TG5MRHVMVTVpV3FEN1hrdWowQmdhQ2VtbmtiU3pDTVViNjd5czYtcWF5WnlYMDlpMDR1NTFTcnVFMkZLYkV3UnY0akNtUW5UU2pGMTI5a1JQczI1ZGxWTXhfNmZySEk2c0tFTUpfR3EwdGVyQ1BQU01nZVFRRFI2V2V0ZVhNc2pTVkdMLVZmUTR4QQ?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-31T06:33:16+00:00
-
-## Johnstown Middle School Maintenance Building Fire Under Investigation - North Forty News
-
-- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHBGQmp1Z3lPMGNrQkcwbGJqM1JuZDJUX2wwMm5jdEEtOGVsQkM2dzRFZTYtOWQyVkhCZ0d6anl2TWZxbzdhZkotemY2d0NMRlRScU9EYUdBRmV1SEh5TUx0Z3BoWmpjM25oc3FXWGdWMlJQSW5VRmN1a3NrbUFRZVpMczc5SjN6Z2xocWZGUlAtd29tSjA4dUt3VExXcjNDMl84bkFlYUVWRDdIV2pSQQ?oc=5
-- **Source:** North Forty News
-- **Published:** 2026-12-31T06:28:51+00:00
-
-## China Achieves Tenfold Increase in Plasma Device Performance for ‘Artificial Sun’ Research - WE News English
-
-- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWtqYzFsX0xfZ2RsTXZVQU9zN1hCcS1rZlllVXJvb08taE9VRjNQb3ZTeXhUZnVKa0hZWTlSc05ZZEtjOVF1OTJvN1JvdnVwN2puSVZ4S2l6bTA1N3VJaHNRQ29UMzZxLU5waWR6NHE0Zno0cy1XQzVMSTFaX18yX3pTQ2gxOS1hTHV2M21scjhQWFdaOU1WRWVxMWVaR2NNazdYNTZpWjd4eS1lQkwtLUFGSlZvZw?oc=5
-- **Source:** WE News English
-- **Published:** 2026-12-31T05:15:52+00:00
-
-## KDB to expand financing for chip and AI projects - 매일경제
-
-- **URL:** https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VMm96UklQYWF5cU8tRk1mYXV0VmxsWWJWV210T0FMYkh2VUJfaTBxR01kTEhtNGdxSGRPdWxLZTk3ZEU1c2dhUl94YzdndjVHdWpTS0wxMA?oc=5
-- **Source:** 매일경제
-- **Published:** 2026-12-31T01:59:54+00:00
-
-## Why 2027 is shaping out to be a pivotal year in so many ways - The World from PRX
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVFjMjVnWTI0b0xlOExkUDhfYkhDQzFuTmxsUHZpLU1Fb3lBU1M5OGFndE5qV1ZIRmo0UEwwUGRZVXVsMFZZcS1vYVR5bFF3U0tSSUhoalhNdTJBMTNxbnIyU3NMOWUwdmFrQVRPRENHcHY3eXJDR1FVdGpoZVJuMU9CNzd2YTlENTZXLTVuWWN2RGJqdUFoc2h5S196OXkzUmc?oc=5
-- **Source:** The World from PRX
-- **Published:** 2026-12-31T01:41:53+00:00

@@ -1,8 +1,104 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2027-01-01T12:14:32.948919+00:00 · 50 articles_
+_Last updated: 2027-01-01T21:10:42.875274+00:00 · 50 articles_
 
 ---
+
+## Snowstorm Warnings Return to North Iceland Overnight - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjBoOXo4R01zWURoVENJRUs3WGlPVEhmdUhfWTBJdEVyUFUxTkZwRlo3RGR5VVZuS08yeXhwTlB3cnZlWXkySFdvLUh6ZzE3T1ROR2tjdVNReW14cExGWEFMSzBfSzlWbnhQZzF6YzdjaVlGY0x4bmJ3X1A4SjZHSENZRUlnSkdya1FFS1Z3?oc=5
+- **Source:** Iceland Review
+- **Published:** 2027-01-01T21:00:00+00:00
+
+## I visited Iceland’s secret adventure hotspot – away from the Golden Circle crowds - The Independent
+
+- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmhLQUxFd0J1eTlxVDJ0TEpqajNGMVozejJhMndnMWJQaGhyY2hHajlHeEZnZzNmNU0ySmMydDlZVjVQQlY3djRGMS1zQWJtNXc1QzktdGM0WUhMYVdfVGdEOERfTjhIUzl2SV84dVk2U1c5WXVURmtsejRYcGxZUlp6TjRvRjhuOU9KMy10WEZRTHZFSWxHYU0tLXZKRzNpV1dwNXlycUZsZw?oc=5
+- **Source:** The Independent
+- **Published:** 2027-01-01T19:29:00+00:00
+
+## European Film Week Brings Free Opening-Night Screening to Reykjavík - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXVzRjc1b01XeERWT2lZV1JZS1ZVcGN6V0NXdW42ekc4aVF0aXdyUnFLelhGeVpqVW53U1RUUmtlNEduc09UTmNoVndteG5idnZwd2h3eVc1Rmd3M1JlZXVnVXphcDJTcEpUNVNScnVrYnlxSG9jT1dHcFB0Nk5vQi1aOTVYXzNMcTRBTUZYYVpGTUU?oc=5
+- **Source:** Iceland Review
+- **Published:** 2027-01-01T19:00:00+00:00
+
+## Iceland supervisor loses wrongful dismissal tribunal claim - UKNIP
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxQTS14TWZWVG5xaGdZN3V4X0VVbEd5cFJiZC1ucEdmazllOGo3Z2JhS0RJdE9GMWp2VnZhbnp2dkpvUy1WT0JnWGpwbnAyRjI1UGtybFVuWmtfUEpfMG5QU0NlM0QyZnFkRno2VG5GdElfSWVrbng2dWNJSjI5QVI1a2FvVDcxRUJWQ1BibWZoNUJCOUpkNEhnWHpCTDZhNHFUU1d3THdFbzN6TUtIZ3hfemtJUmkzaXplVTFrdw?oc=5
+- **Source:** UKNIP
+- **Published:** 2027-01-01T18:43:00+00:00
+
+## Alcohol and Gambling in Iceland: History and Laws - PorchDrinking
+
+- **URL:** https://news.google.com/rss/articles/CBMiakFVX3lxTFBVWUJWNmoyVUdWaHhVSExaWXpJVUlzZzloQzVhSmt5Z2cyQWFETUlRajExNkhCZnU5eGR4b3BwMUoyWGE1ZWswM1pFRWpZczRDdnNmOExuQ3B1YjZBRy1JSHo2TVBGN1F6WFE?oc=5
+- **Source:** PorchDrinking
+- **Published:** 2027-01-01T18:20:21+00:00
+
+## A Focus on Iceland’s Arctic Infrastructure Projects in 2027 - The Maritime Executive
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxOdFdxYWs3WWppd3pUbjlQSHBteDhKUUNxejQyNzZySU1rcVVudi1kUkRxbERiSFFhcFFFYU9GVktYZ0h3eVpEUDBtajBjYTQ4cUR2RzBBM3RqMTh2Mk9TNmFzVnppc0tQbTBmMWFLQU5VOXQyMVRYMnF6VVI0NjRRTGRnR1cxN2xJUEJCcy1jcmtsbnM4QVBMQW1fQTBzb2M?oc=5
+- **Source:** The Maritime Executive
+- **Published:** 2027-01-01T18:03:55+00:00
+
+## EU eco-regulation expands, linking Norway and Iceland to carbon borders - The Brussels Times
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNelVmTzhLWDZrU1c0Sjkzcm1mckpJX2JFVHlHTXRBNlU0OXpxSWNnUU82N2dZNkhDRDJlcC1rdXNmUWtxQWdmYm53TXhhRWtCUEJxai1jMkdoYzNwVk9GN3ctdkRrUjNjVDl1OHpjRjZHZWJyWXREQXpXZE5YUXBTcTBrdnROSVlXNldrSmlrS29rVmc2NzU0Z0NVZ01tUVVGMS1mQzNVeUo4M1g3ai1CblJtcFVjQVVXcXhN?oc=5
+- **Source:** The Brussels Times
+- **Published:** 2027-01-01T17:22:46+00:00
+
+## How Long Is the Coastline of Iceland? - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMihwFBVV95cUxOWEZzRW1hLTYzSW94clhPUEYxVmRETmEwUURuTmpicDlwWjlYSE5UeWY3R1l2eEJJX1JxVEgwUG5pY3BZbEpzNVFxZlJ0T1ZmQkU4Z3ZBQUZQNW0xc1NwYkJlYWQ0Nkg3OXBRRVJWbHZkMGFGVXI5QjczdHd1V0VDdVNCWlVTZW8?oc=5
+- **Source:** Iceland Review
+- **Published:** 2027-01-01T17:00:03+00:00
+
+## 700-Year-Old Icelandic Manuscript Contains Dye From India, Offering Clues to Ancient Trade Routes - Discover Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVWt0WGZ2a1dHM2lDS1FVZ1cwSll5UDBwUUMzT21ydTdEeGFqY01GY2tqZGN0QnVybVpOdW1Sblk3M2R1dEh1Qlg4NFViVnBxYk55cThoOExxQjNUVVhBRUVDS2JmVHhiTHhtaHdPMFFLNkoyVmVrN05WQnRLVWVuR1ktRGlGbEgzRVdtVjlUc0NrblFjenBvc0ducUNQb3lJSWdaWnlvdU44bzl6M3ZsZHY4WXNkUDhWeVo4TTllQmJCbFRTSUtwWENBaU5VMk1a?oc=5
+- **Source:** Discover Magazine
+- **Published:** 2027-01-01T16:04:39+00:00
+
+## Hell on Earth: An oral history of the Hades scene in Christopher Nolan’s ‘The Odyssey’ - Gold Derby
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXZ0VlFZV0JOeHRETF9OMVFSb1VUblFTY3pBWFFBTV94anQxWk95aFFIR1JwQVkxUkljRDBPb1VpVlhkSDg2YXlMQzBEOEMwcjZHRktqV21Zaml6U09BTF9rckpFNUVkMk1qN0JkX1NkLU1mYzUwSUVSZGYxLVNSR0ZpLTh5VnFSbXZ4LWNwZVlGbDdkU1c0UGVoUXU?oc=5
+- **Source:** Gold Derby
+- **Published:** 2027-01-01T16:00:00+00:00
+
+## Where was Masters Of The Universe (2026) filmed? - The Worldwide Guide To Movie Locations
+
+- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE83QjlSYS1OMGstY29oSmlHbnlQZmJMdDhNTjNlNUpzTFdYd0pSRmZYZ1BCd0RoTkpQaWRKSGViMnpVV0tEcEZaOWg0MDBRRzRkUzRLdlk0MmY3bEhhd0pOaTAzTmJoQ2kzQXcySHdUUGx0aWVaTzF6cQ?oc=5
+- **Source:** The Worldwide Guide To Movie Locations
+- **Published:** 2027-01-01T15:51:48+00:00
+
+## South Earthquakes Archive: 2027 - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiggFBVV95cUxNLS1zX2x5TTJfQ252bHlRaDZHcjJCWXdCRGVlNnlZa3h1SF9CcHZJT2s3X2JOd0E5OU9vdGlubDVUQ0ZSMDVjaUJXNGNlY3N5cFg3b3MzaHlfZUpVLUJGS0ROS1c3U25YV2x6TDZ3czZSVzhuMnBzS2RwN3NoSEZPSUV3?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2027-01-01T15:18:37+00:00
+
+## Iceland Raises Cash Reserve Target to ISK 50 Billion - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQTFJDV3FoYWNEQVZNTHgyMGJKNG5lV2RBaDNybGRRMjdOUzJZYXBrMWxaaEdhUTM0X2U3NThvWWlCT2NxdFdHb1lFV3UzOEZzQlZ5U2FMZFNxUVpGSUplcWJERklLc3h6V3ppYl9BUGE1cE5zWnpjVHFacVpfV0xlLXhEOVdyMVhuVDA2b2RxMERIYkduMlp1RWVRSTRmaGxW?oc=5
+- **Source:** Iceland Review
+- **Published:** 2027-01-01T15:00:22+00:00
+
+## Thjodhatid 2027 in Vestmannaeyjar: 5 Days in a Volcano Valley From 29 July to 2 August - stupidDOPE
+
+- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGU2RXVWU29TSUREUnFZUVRwenVGZ2FaVk5mLUo1UW9QeFg4LWQzTG5uWmpRSFZLTW5CTG5PVzhyT1JySC01a254d0lrQ3ZJODJpeEk4cEFEU1g0aGVIVGk4RXR0cG9QYk14N3Q1OFNfVDh0cG9FbEduUVRQbVFsTTJwYzhma0dJMFZDc1RubWU5RlNNY1N1bzI2MFRVdUI5U3NNRUZJT2Z6UlMyMm1WMkdYQ1V4bFhC?oc=5
+- **Source:** stupidDOPE
+- **Published:** 2027-01-01T13:12:35+00:00
+
+## Jailed in 2026: Cold-blooded killers, lying care home boss and Iceland delivery driver - The Sentinel
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxPbGxfc1NBWmc3VVRhWUZmV05yejlGODdSWjdUMUhvQ25mejc1cWgzTTZfcXJ5bmJKWXJZb2xCcDF5NFBlWHVLRGxoZFdNYXJZMFdqZHdvRDM1Vmx2a2hhWEk5YW40TC1DT1NkUUFfYnJXdHVON3kzQ01HMTdHLVBJcDhQanhBVm56bjV4bG5NV2ZRenJzcTFyVzlKZE5TRmM?oc=5
+- **Source:** The Sentinel
+- **Published:** 2027-01-01T13:10:00+00:00
+
+## Reykjavík’s Water Utility Plans Stronger Infrastructure Defences - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxQSDJrZ0UxODQwYzlGR3lvYjllb0JmakZOSkJZdUlpdjVhQUExS29DQ05Sc0swVVp4UEkzZHkzaXpiRDRjUmlyRG4wZjhxdjZLQXZkVXV3c0t3aHdUUDBKWHpSWTBvVnFCVmpXMW1SQ25MdXJUZTJzbmRBb3FtTUhvbFdJLUVjSGhFRWg1eG5sVWk?oc=5
+- **Source:** Iceland Review
+- **Published:** 2027-01-01T13:00:59+00:00
 
 ## Coast Guard Rescuer Named RÚV’s Person of the Year - Iceland Review
 
@@ -207,99 +303,3 @@ _Last updated: 2027-01-01T12:14:32.948919+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmRtU0ZxRHRPVHAtTWpRZTZPUllJZEtrSU03U0lwajJQbEhsUDJjR3ZrZnE1VnFFM0FuMXRYU3dBLVlLOE5KV3NobDRDVzZnOXRFRVZRSzFWUHFSUTJXVDNjNEMyTUphNGZUdDRHbTNGdVoyMWJCQU1jc09CLU02RDd5ZXNZaC1EclpUd0tIcWpROWlXSUNNS0F4VFZIYkE?oc=5
 - **Source:** Iceland Review
 - **Published:** 2026-12-31T13:00:51+00:00
-
-## WIN a £200 gift card from Iceland and The Food Warehouse - Wales Online
-
-- **URL:** https://news.google.com/rss/articles/CBMiiAFBVV95cUxONS1Ia3BNcHBoaGcyVmxsalpvclNMUzdsQ0N1WnFiaUdlMEk4eWljVFNSV1o1MGJCRGZXZ0xMYzNKbDg1d3RaaXd1RnJNXzllVGdsRTQ4ZVF2b1ZXejhwMVo3QUhWc3luUmxLelBrODZXaTFHcDV3MnJYcEg5ZXJWM2lGaTdKT2FO0gGOAUFVX3lxTE1RaWRJMi1kaVdEVUFsVGdmTnVlQ0lURE90ckdPbEhvd3E5SmI4WVBYUmNoMmswYU9hbWhUY0tNMTlQdGd1THN4eTQyV3ZGUnZmcG9BNENLZ3RnVzBMTGtPY3ZMaF92X1dNMERULTgxbE41LXdTYUwwcmNVR3dOMTZiNDlEWXBIaElJeDdiNGc?oc=5
-- **Source:** Wales Online
-- **Published:** 2026-12-31T13:00:00+00:00
-
-## Scientists unveil the secrets of Iceland's spectacular lava fountains that pulse like a heartbeat - ZME Science
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxONnRSYjlWZ0ZQeDd6b1BSajdjV3R6OHoxQlNPTmxpdEE3SEFTVmJmTXpVckJkYlVGek40by1CYjFpZktLTk1EeHp1VFpVRHlQMUk5bi1YQ3dxLWlIa3MzVmozSGZnZmQ5ek5hUGx6d2lHTXNWbTFSbWJWSGlaLXBTZVJRNlpRR2s0cXpuV1dNel9HVnM1eENrNg?oc=5
-- **Source:** ZME Science
-- **Published:** 2026-12-31T12:41:16+00:00
-
-## What’s Open In Reykjavík On New Year’s Eve And New Year’s Day - The Reykjavík Grapevine
-
-- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOU1ZoN2Izd2ZCMGFZcGxtUFpkeEF6UUIwcGRQeUZLekgxcnlIel9rT1hMSGtYeTVrT08zbGNza2h6Ti1oaV96cVpwQkxhQWp5cjBBaXhXNlozQ1g5bUVGWEFCNnF3YmdDdV9fVFlGeDgwRTZ2enNVQnc5enRJUDk0UHdkanVnOXBmc1FCaUoxRUcwU2wzR0JUWWJKdVVaM29qNm9pXzNRVXBnM3BxNWpVUUJPbXE?oc=5
-- **Source:** The Reykjavík Grapevine
-- **Published:** 2026-12-31T12:13:10+00:00
-
-## Alison Ames was sacked after a confrontation with her boss at Iceland - Facebook
-
-- **URL:** https://news.google.com/rss/articles/CBMi2AFBVV95cUxNamN6cmhlYTJwZ1d0MXpKTXE3X0FIREx5M215SVdGeTRlRzQ1ZWgzOElMcThaSnFUVWItODBIUjBDblBoNEs2SWRQRWlCc1hGdU9nMjB6TUxnWDl5STJad0lNai1CRTFoVTNvUTFXZmpqaEQ2RDV2MmdOYnZzcVJwdkVzcTdZUThRRFQwT2dFdlNJWXZUbElDMEhsMThBdEhnSGpOTjR1eU50enFGVlhKVUc1aWFfVVV3VVljWS1ndlVLeTU1c2ppaTBlMkZfakFsM3JvNGZfRk4?oc=5
-- **Source:** Facebook
-- **Published:** 2026-12-31T11:02:58+00:00
-
-## Why Visiting Iceland Is Getting More Expensive In 2027 - Yahoo
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxOV0N2U25zZG90QURBbGctNDdJeHI2M0FfN0psT3V1TGVpdVhCTTNaNzRYZzgycDlBZFAxNnRZZ2NJTUE3eGhIWGo1T3ZFdjl2Y3dCV1AwWl9kWm9PYW4ySDVPWGpaOTRiRWhtRmEySWlRSTBrU25BUjBxQ181ZjMxeUtGRV9nLWxnOEV3VmpsVEE?oc=5
-- **Source:** Yahoo
-- **Published:** 2026-12-31T10:36:59+00:00
-
-## Iceland worker sacked after confronting boss over sexual relationship with teenager - Manchester Evening News
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGVEWWJRZExNeWZOYzBJQzFNMlVUZ1pReDd0Qm1Takw1bGdnbkE3cHJTWnBpeFN5QnhNdTBEUWhKam1reHVWQUVBbEJ4T3dMZ1dTUUtWbjZMa2Fsem9yeDVaVlI4Q0pFaE5BTFlrVUNQVEE3RnlUNHp6VGl2ZFhLOTJ2REQ3TW5tbGpaZFlwZWJSMnVkd0wxSVE5U2gtXzJWY01J0gGoAUFVX3lxTE9fRjJNRnZXcjN3Rnh3WmZ6QXB1enJOdW5RU3lyelgzT0c0bWJBLTRMOW16em96U0RtNWpqVjA1TmRHTFVTdzlYaTE0T0VvLXRYYkxhUEhJUnRBWlRUajl4TGRqQkV0QjRHMW9EZ1c0Y3RoWXFfaVY3VlM5TjlGenhFR3oydDlxVmpsOWdxQnBMVXRlX2diWXNQYnF0aGY5aGhHelRxaDU3Zg?oc=5
-- **Source:** Manchester Evening News
-- **Published:** 2026-12-31T10:10:00+00:00
-
-## 700-year-old Icelandic Old Testament manuscript reveals unexpected India connection: Scientists identify - The Times of India
-
-- **URL:** https://news.google.com/rss/articles/CBMiqAJBVV95cUxNUXRtOHZlYTNwSG1qcTRCT0tWUjE3dWJlRkZhMUFtaEVQa1FKQnQxNWlrbFZVMDFBQTI5ZGFtUUJ1VDZQQ2dBWnJxNkl5eXdNRFp4S1JwUnBnUTlFRXVNc3VpZUxwLXRpd2didEUtanJpWE93bEJDRUd6Yy03cUMtSDhLTlU4REtPc0dHbnJVclhFenA0WHRUemtsNXZKTko5Zjh4T0xxVjVZQXQ1MTFha3p1aWs2UXM4LXNKanJHVWczVmhINVNuM3VyV3FURjN4T29QMzZEMmJzQ3RnbE1ybll2ZFdZRTRSQ1I4N29iUUgwamhrOFZpbVJGX3dSb09OZmVJWEJTU29nNTZSMXJVN19tN0RicGRkeW05WFE4SHhhY0hGbWFpTdIBrgJBVV95cUxNTy1DOXlGMnZpaS1RSmFYUkJ1MFhFR2kzTkpGbDZ4Q1FWbW1pd296eHVOa0s4WnZ4Z09rZWN1dlNhZ3FvVnM0NWFxQ01nNmQtQm80emNFRml3NDBxckNKVmY4SkpzeS1ULWhGQ3VlWU5sV2RZY2NlMHhUZlFtaVdOMVFFTWpWenE0WWw0a3BRVEdMUHpLOEcwU1IxelRScXBlN0lmTG5uRWRyVW1QdnY2T3NfV1huWnJhOHVBNkNpQjBhajBZeUt0Nm9tY3J6N2xUVERFQWtzdUlWQnZPNTZBSlBzLWhieXBudEM2WjRQazg0X2RfNk5uaXIzME5NZU1jZkUzT1gxRFpxRHNMQk5vRm9KYjI0LUk2U3gwWkNKWldlTUk0amhtZVNqaE9YUQ?oc=5
-- **Source:** The Times of India
-- **Published:** 2026-12-31T09:32:00+00:00
-
-## Minor mag. 0.3 earthquake - Iceland: 1.1 km NNW of Krýsuvík on Thursday, Dec 31, 2026, at 05:03 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNZi13Wmg4RFJUWGFCRFhTdDNkdVBod0taRE9mTDAtNzBTTUM2Tm16UWZRekJBY2tMM0pSRGh3bWNXNEdTTk9MNUJaSmRMTmN5VXNNMTJWeXdmUTV4MjdkN3VjNm5hZGFxSE5zWHlwT1EyOTAtbzByZGVqb3VfMU40ZF8tN19FTWJtZDBLSmZiaVFTakNFeXlOSjduTmwwOUNicFk3UXNSQjduMC1SWnF6QUtuejlzMTRBc1I3cA?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-31T09:23:31+00:00
-
-## Reykjavík’s New Year’s Eve Run Marks 50 Years Today - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3N0b2pKaVJiODJCbzlYbGpIMGZoSnZzY0FNbzBPakRfX0hYYi1ma0ZfaFBxdWJVOGg3RXJsdHNfd3E4QTJTSmp0X2xJUTNBa1hHb0RwZU45eHpnc01velpSS3RteFBqN0tXbXhYNllxZC05TEJsNTFpV094V2dMVFllSmlnVTlYSDU0bnhB?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-31T09:18:38+00:00
-
-## Government Notifies Third Tranche of Tariff Concessions for Imports from Iceland, Norway and Switzerland under India–EFTA TEPA with effect from 1st January, 2027 - A2Z Taxcorp LLP
-
-- **URL:** https://news.google.com/rss/articles/CBMikAJBVV95cUxNVjBWYVZpdWpwYjFOa280QWkyX0F3NXJzR0VaSVplRTZobVIxeHN1aG1fV2ZkN1JybjNNWVg4T0RSUnRwWHJCOHliVnQwclgxbFVvdzVXbnN4NS1zM3hmbHE3MXJsZVA1WUp2ZlBRamg2V1lUQjUxc3Z5OW9vck5pM2xxSVc1TnFDN1dVVklHM2IzTGVKZUZkTE5lRnFKb3FqOEk5a2VrLTlhbERjaEVPZERrTC04R1hMQXNGSVBPZVZIS2ZBY1RnYmhGdjVRSmZ3TURoQVdETmtZZG83QjZFYkIzNEkxR3NGVzhHdmtvblhWanEweGRJLWN6NS00WE5RcXFTeHFseXYzWlQzQXN4Yw?oc=5
-- **Source:** A2Z Taxcorp LLP
-- **Published:** 2026-12-31T07:53:40+00:00
-
-## South Earthquakes Archive: 2026 - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaGljOUpOQVc1OEtoVkdhbGI0UzRNYmFVWTRNcnVmaVF5V2Y2M2VVWFUtUkFBYnZNRVdUaGdVXzZrOW5QaWRYbjVLVEZXNGlDZGtlN05ENFZMcG1YYmFVcGZrclM4UjdYUTlhUmdJMDZ1elBta1l2X0F3N0FRWXFmcE5mb3AycG9QMFJ3?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-31T07:21:08+00:00
-
-## Minor mag. 0.4 earthquake - Iceland: 4.9 km E of Keilir on Thursday, Dec 31, 2026, at 07:01 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUE13SHVaVm1LWHh0eVZBVG04dWh4RXFBaldvTUVaN1djV2JxYWl6UTBJdG05bkVabzlJNHFZbndDSTRmb3RpTzZJRzNrSjVNS25XOUVOQ0IxbnBDTlNLSDdsUm1iWlRmOTg1dHJLZHNXVUsxVjFDdTlSTVQ5U284Y1kwUXBfZ2xhQkRZMVA5OWtIQ2Z1T0xJRzJPTW5iNkV1aGQ3RndFTnZvU2hBanpVN2hfSExhSU5i?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-31T07:09:00+00:00
-
-## Icelandair Orders Four More Long-Range Airbus Jets - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0hVaXJlZjRuQWRTeThSQm1DRlpFWVg0Z2t4UkxZVEVtTHNlN0Q5M2NpV1l6N1poMllyX250UVZ3dGtrcjJLeko5b3VqMURJZ1NPSzN4THhUZ21CTmNPaTRTOTNJRURUeDFKa01qS0dhR3J5czFGY3BRMld6X1pLZWU0Y25VZ20yT19vT1Rqa1U?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-31T07:00:00+00:00
-
-## Minor mag. 0.2 earthquake - Iceland: 4.2 km ENE of Keilir on Thursday, Dec 31, 2026, at 06:13 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDRNeDNIclYzd0ZOYW5jVkhmYkUzcDRKTklJQlpQRUs3ZHFxcmJQZjJuNlBwOVlQQnVTRFRHaEdRQTBLazlybVM4TXhMYzhiYjlSdTc4dU0tcmRYb1JYVEItc1c0MzA4LVdKaW1xVUJKcHZLb2RBdDVMTkNBTFBnMGYtRmZneFRXYU9YTTByMmswcUtfWDJFbGpWd2l0c3VWVDhxOWRmeGJITHhqeWVsbk00b19rNlpOb0pj?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-31T06:18:00+00:00
-
-## McDonald's Iceland Exit: PR Lessons From the 2009 Closure - Everything-PR
-
-- **URL:** https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wR1dZT29CNmlhcGl0U2lmWnM5TUhSeS1jT19vMnNCaHBYcGZVeWg1aHN1bkc1YUNGOWlGbldrMTZGMUtXdGFZVVVYU2VLWkFTZHY2NVpoRHRQeW4w?oc=5
-- **Source:** Everything-PR
-- **Published:** 2026-12-31T06:12:00+00:00
-
-## Exact New Year's Day 2027 supermarket opening hours - Aldi, Lidl, Tesco, Asda, Morrisons, Sainsbury - Devon Live
-
-- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2ZNeV9ZZWpFa21DdEJWZnppZWUycVpJLV80ZkhxRmxjMG5BYmJzWlVDcXFzbEhDREllaWVGY1lVcHhkMlI2ME9zRDFHWHhoQWJ1TV9rX1d5ODZ0SGVTek1nV2JQajRJZ1UtYVoxckFWOGgzR3oxRmRpM3pCT1lraEhXeTbSAYoBQVVfeXFMUGt2a0ZQclJHUTI5T1FfUkRrM0syeFJPUVRValBWTUNZTXR0alFhYVkzLUZIa0xkZm16VGpzVGd2ZmV0NlRRQWJTc3oxeVQ1aHMxQWtSb3U4RmFlRGlpLUFzaTRFMWlnYXJNQl9FMFVTUDhmUHdQOXRIWlotaThyakNiN2pIR1FVSVR3?oc=5
-- **Source:** Devon Live
-- **Published:** 2026-12-31T06:02:46+00:00
