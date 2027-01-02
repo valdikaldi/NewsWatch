@@ -1,8 +1,32 @@
 # NewsWatch — Apple News
 
-_Last updated: 2027-01-01T21:10:41.956532+00:00 · 50 articles_
+_Last updated: 2027-01-02T02:27:18.444795+00:00 · 50 articles_
 
 ---
+
+## The Supreme Court Returns on January 11 to Hear Six Cases in Five Days - Howl.link
+
+- **URL:** https://news.google.com/rss/articles/CBMiO0FVX3lxTFBmZ1ppVXExbnJpTlU5eklTc3NXOGJTUVl4eXpQQjNBZVNVVUFsMnNEZmNlOXdPckN6bk9V?oc=5
+- **Source:** Howl.link
+- **Published:** 2027-01-02T01:13:53+00:00
+
+## Apple xStock (AAPLx) - $335.33 - Bleap
+
+- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zQ3ptQ0t3UzdiTEllaXFySGZSMnQ0UWxGc2VRdURCLVVjTVlRX2I4TDBOSktKdjE0VnlVZDBkenlaX3liUDI2Mmw4WU9mWWFyMjRRYzh2ZGc3V25aa2JB?oc=5
+- **Source:** Bleap
+- **Published:** 2027-01-02T00:57:00+00:00
+
+## LGCY Price Today: Legacy Education Inc. Stock Price, Quote & Chart - www.mexc.co
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjRU5tT2JjVmYyTURrN2VfTlhOUmdZbFdUVzh0S3dFcVQyYl9aUFRhcncwNkdadEZVOUhqRkI0UnJrOUEwdy1yeFdBd3NPZw?oc=5
+- **Source:** www.mexc.co
+- **Published:** 2027-01-01T23:59:04+00:00
+
+## Apple's Memory-Chip Cost Warning Raises Valuation Questions as Stock Sits at $337 - BigGo Finance
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE9pV2VveWhOdzNuRlBvMkotT0VIY2s5elZCNUNlT1BES2NhSnJQTTRXTkZKazNMUmp4cklBT18xUjcyanE4NEtBZ0N2c214ZEUyaE1mV2pJZHdZblpHUmtyZlJhN1lYYmhIel9XVVVzM0piRXQwQXc?oc=5
+- **Source:** BigGo Finance
+- **Published:** 2027-01-01T21:55:00+00:00
 
 ## Futurum's Daniel Newman Accuses Anthropic of Running a ‘Doom Campaign’ to Gain Regulatory Leverage and Do - Benzinga
 
@@ -279,27 +303,3 @@ _Last updated: 2027-01-01T21:10:41.956532+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaWhEal82RjRtLUpuc1o3UDNhOEF4OVZzQlBnclVZOE0yaHRrSmNtb2wtbjdWbkswZE5mblBNdy1EdU5RVjhhMy1yUXZ6bUs3bFBqUnlQRFM5N2x0VkxJa0UzdTdoNVM5RmEwMDZ3c1U5X2xQMENhbGxQeWRTVF93dWozTEl4akViQmxsd3pBRlg0dnUwQ1JJLUZ2Z1c4T3NXT3NsVHBsZnNmaHVLQVBHVTJ4R1JDb0RZVkliZ21sVGlUUEg2NUdRLXdKczVRb0NHT3pManh0YzIycGF10gHiAUFVX3lxTE5HOGpYOWpBR0VzcFFNbDRDbVZjbTdwVlRfakllazVmalcwSHFYWUJZd21WckVZX05oZWdTak5EQ0ttZUk0d2tBYnVkQUphY2pPYlRpNzhSWG55RTRRYzRUNElZZEhMbWU2OVA4MDV3cHNhTzY4VmRyRkQ4ZWd6MHJfRVljcDFudFZhZWVCLUFuLVNQN0pITXZjUnpnMTVaREtJNWtMY3pkVzB3eHhiMkRCcGFYNzhiVHpGaTdoSUJVMWZhaHUwV0Zqd1hYdUJJSjFXd0ktZzBtNUVOQnY3U3MwRnc?oc=5
 - **Source:** Business Standard
 - **Published:** 2026-12-31T10:40:47+00:00
-
-## How much of Apple's year comes from its ten best days for NASDAQ:AAPL by chanceuponatrade - TradingView
-
-- **URL:** https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2V4ekFHa1lVdWlxN2lhcjltZmoyTHA3QWNXZnJ5ZGtzNV9SYm96MEtFUmxUeUw3SkkxV1V6UG9Rejl4UWdqNFZDYklwQjNZSVZRNFFaMTdTRk5EUHU5YjVjdVJlT2tFZkFJSjJxVko2VnUzUnJLdDRxdXFlQzM0XzBhT2kzeUZfQnJ0dTJyaVBoZWk5bzdTNkh2NVNDd2ZIYTY2cw?oc=5
-- **Source:** TradingView
-- **Published:** 2026-12-31T10:30:28+00:00
-
-## E-Mini Dow Dec 2027 Overview (YMZ27) - Barron's
-
-- **URL:** https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5ZnFja0RhcmV0UFl1Y011Y05mREd6amlxOEd1T2JLLTZkeWxrUFc3VUJZaW1MNm9BSThSRmxLb2lqeU15NERZZ2lwT3RXREJMcld5UGVjcU1uaWRKOWc?oc=5
-- **Source:** Barron's
-- **Published:** 2026-12-31T09:29:41+00:00
-
-## Apple Insider Sold Shares Worth $853,715, According to a Recent SEC Filing - www.marketscreener.com
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2NyclBEQllHWFZQYlFmM1h0bVRMNWNNQVFyNzBGZWdpaW9jY3hNTjg5Tkh1X2I0Q3RiNlVTLVBiNHNscy1VcDF5REFxWDhxTHhOWV82VkZPdWd2RWpZR01RcHQ0U0FPV05sQm13VU9JVDdHNVhQZXBBM3VXWUMweDI4SkF6Yl8wVElRWGFiQnZGd3dUNzZOaER6WnVpSVpSM1ZlaGlxaFZBb0FoMTZjNGloMXdOa1FPbUhpVzRMblVxdFk?oc=5
-- **Source:** www.marketscreener.com
-- **Published:** 2026-12-31T09:01:08+00:00
-
-## Apple Inc. (AAPL) - What Are Analysts Saying About This Stock? - MarketBeat
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxOano3ME56VE5yZy1HS29VcHYwSVBCdndySmtZOXRwR1hpeTdFckZqcFNJSkxaMEZSN2otbW0yb2Z0cl92VW1uMnZkNTNiMTV2a1NYeU83bGJHdXJGd2YxaVNJZHcydk5jZVhkV3BmYy1pdmZZTHJpU0d3YVFvQ0xWRjFGRmlQamV4dmhXeEg0VmlUYlR2aG9BcDQ4dzUyNDU5V3BiRXdyQVpOZTVkTlBJTGR1ZFhmMzRTWkg4Zg?oc=5
-- **Source:** MarketBeat
-- **Published:** 2026-12-31T07:34:17+00:00

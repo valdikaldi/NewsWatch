@@ -1,8 +1,26 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2027-01-01T21:10:43.191795+00:00 · 50 articles_
+_Last updated: 2027-01-02T02:27:19.796707+00:00 · 50 articles_
 
 ---
+
+## 2026 Year in Review: Cosmic, Quantum and Everything In Between - Research Matters
+
+- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPV01QOXNyX2J3MUhqU3NyYVVqU2ZyVDdvcnNfSEsxT3Q0QjdqbVVYdG5BVFJiZlhlZVZJb3pTY18tVTdkdU1OSDV3WlR4X3NnS0EwSUhMNHQwaDJTVVZpdGFzVEhtdzhRRVBrTkNHOEV2ZFdMNENYRnc3RlJhZklJNWV5NllNTTdKN1dabTdyb3JtVzVfUW9R?oc=5
+- **Source:** Research Matters
+- **Published:** 2027-01-02T00:30:00+00:00
+
+## Nuclear & Fusion Energy: Major Industry Deals and AI Breakthroughs - Neutron Bytes
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkNwZklWNVFwcTJsNUFxdndWMG9md1hINmY3Q2tLQ2trZ2tGckFKcmZmV2d0TjRiS3phOENpTmlBNjFkYXl3V1BHakpDSGR0ek53THpxek00dWlCRG0yaEtjWDVpbk1oRFBfYXZBQmpBc1FlcV85MThhUFFnNERKWEdzVjA2Qkw0MXFyMm9FUDJTaGltSWYxeQ?oc=5
+- **Source:** Neutron Bytes
+- **Published:** 2027-01-01T21:20:25+00:00
+
+## Germany's Starforge Plans Compact Fusion Reactor With Removable Superconducting Magnets, Aiming for 40+ Years of Operation - XenoSpectrum
+
+- **URL:** https://news.google.com/rss/articles/CBMib0FVX3lxTFBmdmZCMzRRNU1zVDlzTEZheC1yRHU1NHBuaWMzaGpuam9OcFJuSkEzeWdTcFo3NVBVbFlIdWhQeHJlbmFoMHVObFF2RUdlUnhOUmxUTWNxcmZsLWlramF0Z3V6MFM4X3phdEUxSndRaw?oc=5
+- **Source:** XenoSpectrum
+- **Published:** 2027-01-01T21:15:00+00:00
 
 ## ORLEN Synthos Green Energy — Energy company - energynews.pro
 
@@ -285,21 +303,3 @@ _Last updated: 2027-01-01T21:10:43.191795+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0ZCdDNRWHVJczJCOEVpMmwyZXNBQzVoaHpKMVpYSXNITXZYZjdFV2hocVpNN2h3MFV6d0szYXAxYTFPT05HYldOMEFoSG9scmdrUnVyVUhkYlBuR3FST1FMaW84ZWVMVGZwQmRTNUxFaFVqTzZBR1BtVmVTQXI0a0c4bzVVdU42MzV6UlFzTk91NHBEN1VuZmd6THJWc1h6S0lXSnkwMTc2OVlGczFjYm5adGlQczRHTnNOenktVGvSAccBQVVfeXFMTnRjcmlna251dUluaE85T0J0RjBSU1BUYjZwYXpNajBuUkYzUm52bFVab3hXUXBRVkJpVTFVRExtU1RoWlB1a0g3NkFYeEdwc19laGRwMHVNTEpfSVRBamMzQ0pITFdVTXRMNzJlaGM2ZDViNFFSbGdXNHFXbDJ0ems5SUMwZ05tM1hIb0N1aEZINnl2cjhRNUhGaENQLXFOd25HdlpYbFlXeWl6ZXVQNWVXWExyR2MyVHdiOFlSaEZUTVV5MmJ0bw?oc=5
 - **Source:** The Daily Jagran
 - **Published:** 2026-12-31T11:01:00+00:00
-
-## Decades-old semiconductor glows nearly 20% brighter after soft doping - Interesting Engineering
-
-- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFQ4R29SLTExcVB2QnExWnkzdFcyUEJ0ak9QUEkybFVVV19tWXpxb2NHNzU4X1duNVhpbDQ4NmlmVWVyTmd4SGN4RncyNHo5V0tERWdFWkNoMmlkekFYV1hodzI4M0pENXJUbXF0eElMX3E0UUo0am0xS2xPNGJBMHVSaVhvdw?oc=5
-- **Source:** Interesting Engineering
-- **Published:** 2026-12-31T10:56:00+00:00
-
-## Megaprojects Under Construction Around World in 2027 - Newsweek
-
-- **URL:** https://news.google.com/rss/articles/CBMickFVX3lxTFBtamtDMXhINHpNVzhFb1RaT0Zsb09TN3Z3Wi1PVmpmREt0YTVvWF9QLVZ0TDhfSjQ4cjRFTlB4clJ5S1ZYZU5nY3NKMXFHejkweEMyX3l3UHhIZEFrSHRaREVsdjVWYXlkdXBIcFhuM0dlUQ?oc=5
-- **Source:** Newsweek
-- **Published:** 2026-12-31T10:00:00+00:00
-
-## Xiamen launches multi-venue New Year 2027 celebrations to attract global visitors - Mjengo Hub
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkNsSTNERmZsZVFya3NSZGVQa2Y4Tzk2c1J5dzBsclpnUG5mM3Exc2dhTE40ZDZGaWI0cjUzeUd5RnQ4S3hueks0RHZLeE1sWTE5OUlUc2VRVVp4MWFUczg1QVFxakxYNEstdmE5YjlUc1g0Yzk0aTNmZ3dtV0xtcS1kRlQzQXc1YTVZVXBLS2ZYeWlNZU5WY1IzekxsUW1fVGpVbmZqN3JjUG5ZakVzV21wZHo4MlktYmlQaA?oc=5
-- **Source:** Mjengo Hub
-- **Published:** 2026-12-31T09:20:34+00:00

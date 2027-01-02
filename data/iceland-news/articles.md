@@ -1,8 +1,26 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2027-01-01T21:10:42.875274+00:00 · 50 articles_
+_Last updated: 2027-01-02T02:27:19.394306+00:00 · 50 articles_
 
 ---
+
+## Weak mag. 2.6 earthquake - Iceland: 32.6 km ESE of Grímsey on Friday, Jan 1, 2027, at 11:28 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxPNEF4bzhqZ2J5R05mRk1IOU1ReElVTG1YVkxMZXNfRVdvNUpyelZlVmFlMTZiOEJ0dTcxckhMUUEwOE9GWHluRjdMNU93bzdBMU9qRjZQcFQ5eGRKcUlPQTZSZmIzSktMVmxYa0V3enJ1cjZnWklhMk9JQ3BGdG1TWEFQb0pVWGktZGpmcGRDTGd4Z2doVEo0NXZvZnRRX0p2Si0zYnVnNTY1eDQzN1B0YTd6U051MFlOQVFlUw?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2027-01-01T23:34:00+00:00
+
+## The World’s Safest Country to Visit in 2027 Isn’t Switzerland, Japan or Even Iceland, and the United States Didn’t Make the Top 15 - Yahoo
+
+- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFpHQW1DYkpIXzg0aTUwQ3RRNmRlNFd5T3p5a1VpRXdSZmRMLU92NGxaYVhRdDZPbzFNN055VlVPUlcyTm9PNmppQl9US0dkNkZybWNVbGp5ZXI0MTBwU1FmcFdpWUY2RzgwVWd6RUQxc0psUEloNDdMT0VGdUEyRVlydi1kdjBrdXd1amprZm1jUldCY3pQLVFB?oc=5
+- **Source:** Yahoo
+- **Published:** 2027-01-01T23:16:00+00:00
+
+## Minor mag. 1.0 earthquake - Iceland: 0.7 km S of Hrómundartindi on Friday, Jan 1, 2027, at 10:52 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRndVaVpkYzBjNXpGTXM4WXNYSGxNN2lmV3Iya1hMTHJyaHRpNUVrQTZGMlJZUTR0R0doT1RiUm9ER1A4dGJXNHloRE9RRlhZblpMTE1qa1c4SVAwdEF2NkoxNDB1VWRoaVBhcFd1SURxMVpYR1BVSURPbUR3TzdFcWFfZFRhaGFHZXZDYnlHWkVTS21tRVF0cGVfQWJrYnRfX3JkMW1lR28xbkFZQ2YyZnpMSUF0Vm42VjBSYVZhVFRSUQ?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2027-01-01T22:58:00+00:00
 
 ## Snowstorm Warnings Return to North Iceland Overnight - Iceland Review
 
@@ -285,21 +303,3 @@ _Last updated: 2027-01-01T21:10:42.875274+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOFVlbFJQZTRjNmVMbk1LM3JGRjNSWXEydmRXTGVCY1pqUnVGQ1dlb3BJR3hDOEFkQ3lmR2JmSjdmWS1yZ2VfT1lLZVZXZ3BldVBSMUZOTzI2VzVpczhHWURTX2VSb2tXWGVtX1pFTWhOejRDelZfX2xvc1BqLXZKbEx6Vk9vYjZpQ1FOY2JuQ0EzWkRsTW1WcDVHaEVGak1QR29RSEROeDZodFJGS3doVVRvdkRLVmFrbm9N?oc=5
 - **Source:** Oceanwide Expeditions
 - **Published:** 2026-12-31T14:05:23+00:00
-
-## Minor mag. 0.6 earthquake - Iceland: 8.2 km N of Eldey on Thursday, Dec 31, 2026, at 12:32 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxNVUstX2ZIQ2dwb3BTSXBVekJ6SVI5S3VaNFBqZjZrUmg1bmVaMG9rcDFaREszMTVwU0wxYlh6dlAzUk1veFpDcHFkS0E3VGtQTVBWTTZhNVRMWnZlU0R6MzlLQmJLWXB3UF90S3pvUURwTzVXQjItUnhybUNVMHJYMnIzbGZHb1NBekljWVFaZUg0a05wNU5PX1hRMXlVQmJBTktmMUxXdjJsZ1VjTkV2QzhhVmI4a0k?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-31T13:50:00+00:00
-
-## Iceland worker sacked after confronting boss over relationship with teenage colleague - LBC
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWhwd2VEN3BueVFScDc0S1ZNOTlmelJfZ2VUUHJmSG1TaFRBNUwxXy12MG5Eck15ZlEtWnVheWpvLVNITm1CbXQ4b2w5RFQ2S0FyMG1IZVJKZ3R0UkxQSkx3ZzdFQ0ptVzFfWk5vaVBTSHFpVTRJUnhkZTNTc3JVelZ3MXFZR19tM2JaVkxPc0UySmlrdkFVWVFyLW94NDFFNXFWbEhjdko1Mmg4N0hNeVlBVWlhTjcwYU1fNHpB?oc=5
-- **Source:** LBC
-- **Published:** 2026-12-31T13:37:35+00:00
-
-## Kristrún to Meet Xi Jinping During January China Visit - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmRtU0ZxRHRPVHAtTWpRZTZPUllJZEtrSU03U0lwajJQbEhsUDJjR3ZrZnE1VnFFM0FuMXRYU3dBLVlLOE5KV3NobDRDVzZnOXRFRVZRSzFWUHFSUTJXVDNjNEMyTUphNGZUdDRHbTNGdVoyMWJCQU1jc09CLU02RDd5ZXNZaC1EclpUd0tIcWpROWlXSUNNS0F4VFZIYkE?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-31T13:00:51+00:00

@@ -1,8 +1,182 @@
 # NewsWatch — Oil News
 
-_Last updated: 2027-01-01T21:10:43.662252+00:00 · 50 articles_
+_Last updated: 2027-01-02T02:27:20.385487+00:00 · 50 articles_
 
 ---
+
+## Oil And Copper Rally On Iran Strike Fears And New US Tariffs - InsuranceNewsNet
+
+- **URL:** https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmpSZDYtajdUOUM2UC1DYjVsM0tGOUxkejRYTHVodXIyd2I0bGpwMXhjZmZKeVRLVVZvSjVBVVZId2cxNEc5ZDhaSGFtNm1rcFdzUWt6Qk55dHRSOGh3NXJKd1d1LTdMQ05LZTJDd2ZkaHpwR1J1NF9RbGVLSzhXTDE4QTJvbGRFVV8yeG53Vld4eWhnNDFVWjNnamMzbk0?oc=5
+- **Source:** InsuranceNewsNet
+- **Published:** 2027-01-02T02:26:18+00:00
+
+## Trump attacks Iran: What now for mortgage rates, inflation and oil? - HousingWire
+
+- **URL:** https://news.google.com/rss/articles/CBMidEFVX3lxTE84eDlyODVYbG9uSWFZeXdiSm5YTVNLaUFyVWtxd2dNcU1lR1RnaE1DTXpxMXFCYkNjQWR5QTFlS1lRX1Z0WEpsbFJZU21DWmtjSmR0Z1JxbmkyR1pEYkk3cFlndmtwVXZsT201T3ZQa1dWeHpO?oc=5
+- **Source:** HousingWire
+- **Published:** 2027-01-02T02:21:29+00:00
+
+## Why Is Bitcoin Down Today? Trump’s Iran Strike Deliberations Lift Oil and Push BTC Below $47,000 - Around Prague
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxPcW82VUJ2NTZXVTE0ckY5Wm5ibm9WR0JjRDJuWXkwdjVaMHNyc0lSY2VWa25KOGI2b2hZZjNwYml0QWUxaHpnRkNjOEdybmI2bXE2NV9POVliaTRRV3FJRS1Ma19BUlZ4YkcyV1FDeGtwcTh2MEdHLXlyWEFJNnFBV1p3TUlUbkZFbGMxRkg5dXpsOVl5OE1pM3NPTFN4V2l4SVFvSzlPYktsbFFadHQwdA?oc=5
+- **Source:** Around Prague
+- **Published:** 2027-01-02T02:12:37+00:00
+
+## Iran says two more oil tankers exploded after hitting mines in Hormuz - Buttondown
+
+- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPZzViT0hVTnJVQU16Ymw1YllQRWVuVWh1amRJZ3pKQ0pfMFZvRG1IdVRzMGJKMjZyQlQ5OHFSNldJdFBMNzdFOXlxcU1HdlRWQVpHVS0tZ183bUo5cmJJdmFKRmpvVXpoR3BLOXh2T0prUzJZVk1FVjEyZ1REVlN1RE5GRTRvYkpudkZMZXB2WW4?oc=5
+- **Source:** Buttondown
+- **Published:** 2027-01-02T01:56:56+00:00
+
+## Market Wrap: Oil Prices Mixed On Weak US Demand Outlook, Supply Risk - MarketForces Africa
+
+- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxOU3VIbVZGSTNZTlpXRFYxNzJuV1FNQTN0M25TcW5KWGVBS2NPOHhoN3hZZWtjN3RMSGhzcnZXeGZtYjVCbEVoY2N5NkdlQkVyNjZ3ZlJkTXhxcWUyWVFFa2x6UkZ0bjdVYnRmQkFocjB6c2pia0ZvR3hFaTdRWUMtNkpNVnBYcGFxMjVHaTgtWGRLdTY4Vjg5cQ?oc=5
+- **Source:** MarketForces Africa
+- **Published:** 2027-01-02T01:50:32+00:00
+
+## Oil tank catches fire at Longview’s Nippon Dynawave Packaging on New Year’s Eve - KOIN.com
+
+- **URL:** https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDhORjVZWjVYYWIzVl9zNHlyX3lOc1FIZ1oxSGFsZHludk5sMFJmc3NXUHlqWldaYUtMN0NEbS1OaXo2cFZ3dkVXN1hxM0dIVW1PYTRGZDlmemhqR2R0Q2p6SE0yZVRKTGh5cVBOTnBYMHRSYTdid3hOajZrOFlsZk1DUjlpNE5xMGNtQTUxaU84TVB5OFRkLVNqSnZPQVJzczloZDB1c1NNWS1hNktKdXNUWUlwcXl2d0d0UEJPVE5UTG5oeXlwUEVBTEs?oc=5
+- **Source:** KOIN.com
+- **Published:** 2027-01-02T01:37:39+00:00
+
+## Oil tank catches fire at Longview’s Nippon Dynawave Packaging on New Year’s Eve - Yahoo
+
+- **URL:** https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVZyTWs5SEpCN08wbEcwa3pKckVvS2xqSmY2MzZmU2p0Z3JrSFdzdV9WWHpDWnI4ZjhrWmN0VGZxUjFfa2dxV29xa1lyenN3OFZfMFcxVjVxYWF2dkYyVnJqd0puLWdKSXFYdzhsTVdWOF9EYURLZHFINzRVWHcyNGF3LWh1QQ?oc=5
+- **Source:** Yahoo
+- **Published:** 2027-01-02T01:37:00+00:00
+
+## U.S. Energy Stocks Dominate AI Stocks; Should Investors Add “Oil Stocks” Again This Year as Iran Airstrikes Resume? - 매일경제
+
+- **URL:** https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ETGF6QVlCQjh2Zm85a1RFanZCVW81c1VRcUV6T0U2TTVFcktZNWtpTENYbUkwWnpoNFV4cnMyem9lUkw1RWRER0x3b25GRWVCQllv?oc=5
+- **Source:** 매일경제
+- **Published:** 2027-01-02T01:36:43+00:00
+
+## How Much Will “Hot” War Spike Oil Prices? - Robin J Brooks | Substack
+
+- **URL:** https://news.google.com/rss/articles/CBMif0FVX3lxTE5UbU84M2ozTEpnNmQ5T1doSGNrN0ZfM2d5bTg5bldwSWtUSndFMWhtTnR2aTJweGRva05Gb080VnBXWkQ5MzFUMWMtWVV4N05CTC1XSmxOaU9MckxYZERyRjVHMUdhYTRKYjRRY0t0LWJ3bmJ2amZQZHFaMmtja1U?oc=5
+- **Source:** Robin J Brooks | Substack
+- **Published:** 2027-01-02T01:32:44+00:00
+
+## Oil tank catches fire at Nippon Dynawave paper mill in Longview - KREM
+
+- **URL:** https://news.google.com/rss/articles/CBMi3gFBVV95cUxObE1pUDNzSGpYeWM3U0ZNU2lZVlFqbkNXbTVNZTBCaFFIalcybnc1YmxKWW1WbkFRd21uOWNJcGdYNl9JVUZfcm04dl9EV0ppaHZHTEgzOWltSlNlV0k2dlRUNk8xVWIxY1hYS3BYOUU3ZGV4N2M5X1dBZmZJSjRlYmxBSHpRZ3EyYXRLRzQ2ZU5DbVdmS0JVblhTdWhvdXBpWjBYSWdrNmZQZ1dQb2dJMm1ZcWU1YmhweXEwWGxMMWpFU05Nc1k4SkVnRkgxdzRtTnVwb3dIVVRNM3Nsd1E?oc=5
+- **Source:** KREM
+- **Published:** 2027-01-02T01:00:00+00:00
+
+## Trump escalates Iran attacks, sending oil prices higher - Politico
+
+- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGtMVDZ0b1FLLU9qaTFKaTE0NmFadWx1VDdIckNKaFd5VUU4MG91VWJzZVN4d0FUOHhZSnFnM0NoN1FmbzhGaHRRN25vTTRBNlRjOUF4aENvTHpKUW9DVkd2NnU1OFduVWZMbHh1dWFlaTVYVWplTlVOanVqY0xwREszODl4R1Q0dlpGS2FhNA?oc=5
+- **Source:** Politico
+- **Published:** 2027-01-02T00:57:00+00:00
+
+## Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5
+- **Source:** MarketWatch
+- **Published:** 2027-01-02T00:57:00+00:00
+
+## US warns of Iranian oil strikes after Mashhad bunker attack - UkrMedia News
+
+- **URL:** https://news.google.com/rss/articles/CBMigwFBVV95cUxPd1pzYlh1T0FCMUF5YUQ2eVVtTE5NdEJsZVBiNHpnUnZ1eVVVaWEtcEZJdVd1WXdOVTVhRTl1cXU0a0o2eXVFRzZRRHo1bEZRdUZYc0kwb3dMcFRWbDNoalFKUE0yUUxwTGRGNmRjNmF5dlpLVFRIMWg4MmRkSExxaGJpYw?oc=5
+- **Source:** UkrMedia News
+- **Published:** 2027-01-02T00:40:54+00:00
+
+## Iran expected to target Gulf oil facilities after US strikes - IntelliNews
+
+- **URL:** https://news.google.com/rss/articles/CBMikwFBVV95cUxQUzhRMVgtZ3FiOVY0a1JhQng2QnczQjV1cGhBYTJBYmlFQzZTYnNPVzBrc3VzeWVyWDZUQVJPZDM0SkozLUZadWl3eWo1MXJ1WHFTNDhEalMzUnVpdVVvbS14VTVQR3dpZVkyN0xjRl9kTHZ1LUZoekVPdURoRHNsaTdEQy02MExLM0lUeV9kazVkejg?oc=5
+- **Source:** IntelliNews
+- **Published:** 2027-01-02T00:31:43+00:00
+
+## (OPINION) Wyoming is a special place because of her people - Oil City News
+
+- **URL:** https://news.google.com/rss/articles/CBMingFBVV95cUxNMGItMHZJTENuSFcxVER3ZkhMYVVIdVhKZzBnT3RMcTh5RGRvVnRMLW9hbmsyOWJUZVFsaEtNVzEyaEc2UVlFSDZ2MjQyYzFNdERQWkNJY1VPay1iV0Y1emp6bFFTSGM4VVJHVlQ0SF9RUG1ockJIZ0doU3BGNC1WYm1xRE94S0FhSFY3dy16eDlZN3ZwdmNCQkxUMWF6Zw?oc=5
+- **Source:** Oil City News
+- **Published:** 2027-01-02T00:20:45+00:00
+
+## Iran Could Target Gulf Oil Facilities, U.S. Intelligence Warns - ClashReport
+
+- **URL:** https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVGZLRGZQUzI3NmNyUFVFZklLT0JmWDRDX0U1XzBJWmdPOTBkZzMyT21yeW82a082WUJsWnhJWlRlS2s4UnZfUVRSaEZ1WkY5b3lsb1hZRFBILVJsYlhLRThPRTdhSUFfOUpRSFF3NTd1SS0tTXI5Vm9WRFNtWFlhSmdobkpCR2xleUFNaUNoVVNYR295eWxEQ1VMeVB0ZS1iSFlwMVdGdUxJUUE0TkpLdUlPX0E2ODRja05YOGp4dVU4Zw?oc=5
+- **Source:** ClashReport
+- **Published:** 2027-01-02T00:19:00+00:00
+
+## Conservation group sues oil and gas company for abandoned wells in New Mexico - KRQE
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0FLVUU5ZHlWOVRYclpvUjJTQXZJdGEzXzg4cWYtZ2JadDM0Rl9wc1V4UmQ4eTJnd3dweWhNa1BXRU9ydWV0dGNNN0s5UE4tZnNwQTJndHdIZHBfTVVwbEExa0hwTE9xMWJJVGlTcko1d0U0bzRybW0wX2FEZWFzeW1aWlZ4RkZqRFRxY3V6d3RQTzNHQXZESHZTeTVoM2ZaYnhTSk4tZnZ2TEdnNkRiTHA1YUkyQdIBuwFBVV95cUxQN19pLUZoYUhPMWtidXRrTy1XTFNOV1VxQ053LU9hM2tocmNSb0lNbmFhb2Qzdk5PSjdmNDNGUldPblcxWmRreXg1NkdZMkN1bTJmUmtLWVBnSXVLbkdMWXA5V05icHFmZHFKaWhNcm44MnlvOGJmLURXak9TSDF6TTIwaUs2WmUxdllYanVZUS04NmVhc3l3RXRlcGFpcHRETnhqalowUDVRUnRtXzBBM2kxUTFFQUZkbTEw?oc=5
+- **Source:** KRQE
+- **Published:** 2027-01-02T00:00:00+00:00
+
+## 'Nigel weds in secret' and 'Power struggle over oil' - BBC
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTFBubVEwVmRNZXNXQk9lSFlfRzFQakZLWmZOX1VSVVVUbWNtdHRkNmtIenpNSWFVRjRHTDh5TXhLWUo5TnFFYW1xSVdNWjFUNzh3ZmJRejBRb1p0RFk?oc=5
+- **Source:** BBC
+- **Published:** 2027-01-01T23:21:41+00:00
+
+## Oil tank catches fire at Longview’s Nippon Dynawave Packaging on New Year’s Eve - KOIN.com
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxPV05GLW9vSDdEazZHWENJSXZISnpWSkNLZnlrd18tdmpDdFFfalJzVTMtSHlmdXFQd0JCSkZOT1duWGljNFlLaldCSDFsNDA5eFFfcmhoUzlBSjRBM0cxU0o4SmlDZnd4WFgzS1FBQnlrQzNxdmRyM0p3S0lYam1NVHg4TFZyMERrS1JsVzNRYkt2d3d2X3BSVG9GYXhIRjY3WmpYenVuWlAta2tOUWRvWEs4c3h6Zw?oc=5
+- **Source:** KOIN.com
+- **Published:** 2027-01-01T22:58:48+00:00
+
+## 360 Energy Pulse: What mattered this week in energy - Oil & Gas 360
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaS1RMGZxcm5fWk1nU2I5YkdGNi01ZjdrWWFQcUlWM1FoQXNlUDNwTXhtV2FySi1lMlQ4NEZRTTJQdHY5ZW5QTVREMlUtb1NycXpXZFB5SXlLRE50VFVUOHdMRzVJSmZQYUJYajBWM2ZkcjBfRVBmNkF5c1p1VVYzMTQ5bFJ6dXVNQnFV?oc=5
+- **Source:** Oil & Gas 360
+- **Published:** 2027-01-01T22:41:30+00:00
+
+## UK's Burnham insists oil field decision will come 'soon' - AFP.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sSk9kZERnYl9TMVh6R1BuOWF0UEFzd25lNWlhck9odzNTTWk1VWo3X3ZRRmdCZXZoN2VleGpBcmxjSTVNYzBES01EWQ?oc=5
+- **Source:** AFP.com
+- **Published:** 2027-01-01T22:19:39+00:00
+
+## Crude oil (Brent) price on Jan 8, 2027 at 5:00 PM EST - Robinhood
+
+- **URL:** https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnFKVmMwWEdMWDlBdXhZY1ZUejBzVWdkVzM3RWRCY1pVMzJWbG5ObFEyOU5RWXV3WlB1aTdkNkRSZThQUlI4MXVBUkFKYjhHQVIwZ3VxUnhyR05CR19wVDJ3Q085Y2VjTVZyREtWbFRPR0VvSl9qVXl2VGpSMzRZR2FVU1dZVzFVeDBzeldtTFNLM24weHNRS0dRckpQOExlLXJnUWJieTBpWWpXcEpIMDk0cnZmSVk5OC1CblFzbDNOalczSDczSA?oc=5
+- **Source:** Robinhood
+- **Published:** 2027-01-01T22:14:03+00:00
+
+## Oil tank fire extinguished at Longview, WA paper mill, months after implosion - FOX 13 Seattle
+
+- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE9JOF8zZUR5ZUlLaVBtd0xldlpDS1k5VS11cUdBcU0xUE42NjJkX1pQdkxEWWtONmFUS3BZdl9VVXpiaTNPZWxpcjlNZ3psNUEwR1lYc3JRZ3VkU2xuOHRtdDB4TTY4azdMbHY2UWdLTjJOcUlfN01iUjJR0gF_QVVfeXFMTUFwRlNJd1hBclk5RTBRRGtjUlNEMHVPUFFBSm9obzluMTAzV3g1ZV9Na3FDZFlhalR0bzZIc2h2WTFTcXdncXVhUnNHUFBGcU0ycnpvcThhMTlOTmFsQzh2bEZOV1BuMURHVXUyOGJyUm5Zb192eFNoRTFRTmppcw?oc=5
+- **Source:** FOX 13 Seattle
+- **Published:** 2027-01-01T22:11:01+00:00
+
+## Libya earns over $33 billion from oil sales, royalties and taxes in 2026 - Arab News
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3E1R2JnblBfOEdsLTB2cmNiQlplNDl4YTRSTERYc2lRVXE4elIxVnlweEVRLWpSemluZWwwOWFYQnZrQV9HcXR2LUN2bXJmQWNkamlzUmZ1Z21GdGVyWUhZMElsbkhTMkd4RFlfQ1cxVUhzNlBvTnoxdUJBMVJPMHl2RnQyV1FqZG9ZU1dsMHhUMTZvVF9RNEl1QndpbWtNdzVZb1JTTEM2TFI3dXlFdW0wRTF1dw?oc=5
+- **Source:** Arab News
+- **Published:** 2027-01-01T22:01:13+00:00
+
+## Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message - Fox News
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWjR6STFJTXVHTXUxd1lPM0Y2WF9SVlcwYTVDMEFwaGdmSFBOQzRRWmN4czFPY3YwLTFuTnNtVG9TbV9HSHNTX21TSXJ3Tzk0Z2l6cjE3aW01dFJGVEJtTzNIRjRkdXkwNjhNMGthWDlseGljbFZ2cnhBUDk4ZzZiTmN1WWdDb1B4Wmp1TDRoNXhwSk56cEhrdlZ1ZExQeFFnRWtMXzBBQ3JYMHBFQlBXUXJSRGhBX1ZET1Zr0gHAAUFVX3lxTE5lNUdVazRKb3MyRWZlR1dXNW1zNWVmc0wtYTN5OFd5X2VNTmU3WFh1S2FtVnZXZWVlME9rNGJoWG1tZG4xMnpFbnk5RWUxRE00bXZXUzZ3SmxxUVhjMkQyRWtkOVNuV0pJZm1VWXkxWVhxTFMwOG41LXJ0d1cyeTlIV0Z0QXRPcTVjcnVwcEhwYnJHdzdNZUUzQ3pYdWJnRWlLZi1LbVpNLVBSOFM2Yl80N3FDUm5saVptUlFyX0lkeg?oc=5
+- **Source:** Fox News
+- **Published:** 2027-01-01T21:56:37+00:00
+
+## Clean up continues in Stonington following oil spill - NBC Connecticut
+
+- **URL:** https://news.google.com/rss/articles/CBMirgFBVV95cUxQemtiYTIzN2N3MXR6bmxFcWVIZzZDYUt5TjlJVXJaZTN4ZmFjbi1rb2VCUV9vN1hkNWhYME5HU2JILWJ2UU92dDJNMlFkX0NaaEFheDV3b21wQVYyeEpuWGZnS3VVM3M1TkFiY0pEMWNWMlBCTHZUd0IwcmlSNFFKTzVoSVQyZ3ZMSnBIQlY2LXNhb1Vfc1JpOVp1a3M1dTFTTzNERDlKazhsOTF3OHfSAbYBQVVfeXFMUE51dXItX0p6Y1ZLalZ0OTFZZVYzYmFNX0pUUWFTN0dkV1NwMWotdkFMN3U2M3g3YkliNGk2QlpRYXNBSkJIbnhKU2xIdFpCWnU3M25aU1g3b3h0RTdvUnBCTlc4ZFRrV0dSZUNiUHJRYmFTRzhKYXhEbEhwYVdkXzJvNkx6UGRRNVR6RTYzODNoQUQyX2xOZEdGMHQteEhXdUx5WDgzVGVWSnFhNUVmc0dZZ0ZkZFE?oc=5
+- **Source:** NBC Connecticut
+- **Published:** 2027-01-01T21:20:08+00:00
+
+## Dietary Oils for Type 2 Diabetes: Is One Better? - Diabetes In Control
+
+- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTFBwbHZtbFhhSnA2a3pQNm5aRzcyWkxmWXZiOC03OUFrZG5XQk92bVE2ZnlTX1dYNlJvNDc2RFRGV2l1UGEwVFlkZjlyUUg1bVBFZHhYcmY5MWpjY2xMWnJhczBIc2JwYmJMUTdvcVVycmQwUnZZVmc?oc=5
+- **Source:** Diabetes In Control
+- **Published:** 2027-01-01T21:19:15+00:00
+
+## Crews respond to oil tank fire at Nippon Dynawave Longview paper plant - Oregon Public Broadcasting - OPB
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkM2anA1alM5NzdDc1d3b2JkZjFUTGUteF9OTl8tUUJqWEIxZV9qWUFlRklhRlV4M1RQWnNBWmF1RF9pbDU4LTcwR3NiVFl3SnFvS1o5anAxRmJZdVh2Sm85aXN3Z05RYUNnQUdNMFVuVjBodG9KUUxDOGhmVTl3aDZBRUI?oc=5
+- **Source:** Oregon Public Broadcasting - OPB
+- **Published:** 2027-01-01T21:17:04+00:00
+
+## Libya crude oil sales generated about $30 billion in 2026, NOC says - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVFp1OTRZQ1NvTzVwQzB0VGxzNkdKWGlNb3BKTG1ma1k5U3M3ekZkYUR0YUFQQklxRFJ3cEsxSTF4c1hEN2NLZjFlcmZ6RHhqelVwaENOLVU5X2tLQU9NRzZHbzdWcW9XRi12eE1jY2FLTEVKek1ZTjlTZDVvUE9wM1F2enJPQjlKZXJTSndGYk1zRV9pUnJmTTF0QUdHRndhdmF3elZWeDY5SmRsV3pVdWp1WUJQMzhMMjJEa3ZCNmRXdnBYRE9XcDlGRUloT2ZJ?oc=5
+- **Source:** TradingView
+- **Published:** 2027-01-01T21:11:10+00:00
 
 ## Oil-Packed vs Water-Packed: 3 Chefs Agree This Is the Best Canned Tuna To Buy - Allrecipes
 
@@ -129,177 +303,3 @@ _Last updated: 2027-01-01T21:10:43.662252+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUU9KVUtHdV82bG85U3M3d1JzYThDcFNMTGZfbDc3Q1AwUFZaZWk3SHV4WUt1WHBKM1FyMFo4LWRkQllYcVB2MjVqRnRvYTBpS2thVUVqS0hfWThyVDhXQWdVQlZENVdwZ3hNRVo3bUlvNC0wV0wxQVRLQnJObC0zdDY3SXZsc3doTThyMG1DdnZYUjNoQ0hidnhoUFBiNTdtNWM2SGNDVnk4NFdzR01vUlVCYVR2S0syS3IyX2pWY1RxSTVBNUJvTVIzQ2I5NXRyal9weEdJNV90WTZjei13bjI5V3ptS3Z2WkExZ09xRFVNRmhCeWtXcHhORlJKSzQ?oc=5
 - **Source:** Idaho State Journal
 - **Published:** 2027-01-01T17:58:05+00:00
-
-## Gov.-elect Deb Haaland promises to put New Mexico's oil and gas wealth to work - The Daily Independent
-
-- **URL:** https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQUUxMzZCSnUtaHlsRVZOREo4Wmd2cE9pVG04WjFSSmlocVZIMnZ6NURFZ0lWNTUxU1J6M0tHSkhGUl9OSGMxcVp2OVJhUHpvemR4VWVHSTlLeVlfZlQyaTFQaVdPVmtBaFV0cERJS1RQME5oSDgxY0RLZ0d6cnlnVUZzTnk4VXZDNWxtTGFYdnY1NHFrZUNPcl9XckNwVGZ6QXBidXIwVk5VUVhZUnlSSkEzOVQ5WlhFQ0RVakhvY3g2WTFjRFVrRzZDMkNHUnF3WUFTQnNxdHp3M21ybklxa00tOTdYS2lkcnlDYVVhOGpUdUFyZkZv?oc=5
-- **Source:** The Daily Independent
-- **Published:** 2027-01-01T17:58:05+00:00
-
-## Gov.-elect Deb Haaland promises to put New Mexico's oil and gas wealth to work - Jacksonville Daily Progress
-
-- **URL:** https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT3lrOVhDWElHaGo3c0dYVnR5cjNoU20wTmFFcTdBOWxwRmJ4R2pSTGxQUk41WHdtLWl0VVdSRkhXNjRRc0hBNWlzR3hXRWh0UFB5Yy04dTNOY3hrUWJTZ1dKSzlyQVpsdmVVeFFkZWtpVjVxV3RFZmp2dGY5TFBhWllFX01QVHR2RjFKLUFCb2NCNzhzNVY4bmszYnlCUXFxanlWUG9ZVEhjSl9qOHlhUlhkZ2dtR2dhQkIzTUFtdHZqX3NSZURZM2RLbnF5UFdqU1U0MW91UmQxNnREMDFHME5UeWt5NTNVb3RJZTRXNkYzaEtuSFlzbW53?oc=5
-- **Source:** Jacksonville Daily Progress
-- **Published:** 2027-01-01T17:58:05+00:00
-
-## Oil Tank Fire at Nippon Dynawave Packaging - Longview Daily News
-
-- **URL:** https://news.google.com/rss/articles/CBMicEFVX3lxTFB0MEpGUTBZMl9wdUtWMlJ0cmJIVXNhME1mRXR2R3RtU19IUnd5NFg3SENFR0laZGIxRmxtSDYyRE9jc0lEMEpQbFFaVmh6cEJrcDdUN2dWODM0NGppRkZIeUp6SUtaN2FsRGpGN3kzX3o?oc=5
-- **Source:** Longview Daily News
-- **Published:** 2027-01-01T17:58:00+00:00
-
-## U.S. Strategic Petroleum Reserve Hits 44-Year Low at 255.7M Barrels - ClashReport
-
-- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2pvY0QyRXhGZDh3OUd2V0ZqZEx3U3BCTFJBN18wSGNBemdGd1dHRFIyd29wLU9vdk5JeXNGenFsMkJCdmlnc2dJOGZOVU10X0hRUGE0SkZicXpUb0t6QUk3bHhjMGp3M01vSmprYW1HV0pwLTU1OHU1Z1ozUnV1dVNhb0lybEJYZ1V1RVhMemZ6TXZOODlJSzJaQ2lDdDN2Q05FVFZJN2QzdW1fb3FHUkowaTk3TlQtWDdUa2lDQQ?oc=5
-- **Source:** ClashReport
-- **Published:** 2027-01-01T17:32:00+00:00
-
-## Bitcoin Price Forecast — BTC-USD ($49,540) $54,082 Upside Target on Iran Oil Shock and $7.33B 2026 ETF Outflow - TradingNEWS
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxOLXBVTXZHdWx1U2NWUV8yTkN0T0ZLZklFNHFMZ2llSTd1RTk4OFpvUDlkUXdEOXA1X3B1S2lWb2pVcjJqaEVvVkp6S2ltQjNBQlNRU05TUDgwSE1mZlVuYVhWWUJMSzY4U0pIRzBJMFJFcC1rZmFjRG9fb1BCSkNPeWlabFQxc0h6N0QtaFFJdlNhTHBRZUNQVGJ4bG1maG00c2xYMms5MDJvcW1NUEx3?oc=5
-- **Source:** TradingNEWS
-- **Published:** 2027-01-01T17:13:58+00:00
-
-## Energy efficiency and electricity security in the Middle East: The strategic value of reducing peak demand - Middle East Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZVhIX01zejJBQ3g1TVN1NW9MZUVfY0xUVDRKZHlkNFROLVN0cVRqQmlSTHNubGU2dWxrWDFhNEoxamhfc1RXcW41dnpMZFFHNjJWR1lZYzZXOHB2Y2x2bkQ1TzBKRnE1U3ZDWDZ5cl9pZXBvbGNFSklWWWZnSURqbVBidDRHRE1kOUNENEZWNnRJRG1JQXRVQ0tTYXZBNEVVRGZiVlJBdUtVdGZTcUxXZTJ4NERmb3ZfYnctSDFOZFR1RGxFeFZxOF82aTZyejJIbkV1bklQbHFDRjJmSGRzZDRXSdIB6AFBVV95cUxQRkpRdFIwU2xWQmRuMXRWNkhHWDdfSk1HZTlmU2xvWkFGMmcyby1sckUtUkVWU2ZCaUpZUmFycEx3VTY5WDJJZVhFU0JlaHlfMlUtdlVlOWg2Mk15UWVCQkRuaWl2QXJ1YVNvektZWC0zN09YVmR0azZOeFZxUzF4YTE0bUNwVUpseG9SMVhSMFFMV2d6ampZanMtVUJWTXVBWG03NU4waHQ3ZEZZak9LMzdqcXlBTnN1MF93Slk1SnBoZWlsU1k4bXdPLUFuUjZaUkFXaFVrUFlhRmF4d2EwRjdmU3c3dlRi?oc=5
-- **Source:** Middle East Monitor
-- **Published:** 2027-01-01T17:10:10+00:00
-
-## Costly oil traffic — Oil trucks take toll on county road - News Letter Journal
-
-- **URL:** https://news.google.com/rss/articles/CBMieEFVX3lxTE14VFRwVTJ5T3BTcTR5TzdHb0RGOUIwRmg1Qkc5NlNtaS1ieXZTaFRzNXJwQVFrMVdHVjhlM0tQenBQa0FMaU1ETFBkS1FXb0hrMmQ1WXlUMjAyV01qZGhQbG51RG5UYzZncEJVSlJqZ2JZajAyUnZmRA?oc=5
-- **Source:** News Letter Journal
-- **Published:** 2027-01-01T17:07:24+00:00
-
-## Kurten Oil Facility Fire Under Investigation After Second Blaze in 18 Months - Latin Times
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxPVEFaUjJjanFub0x4a09vcVYtVnYtaGVYSUExTlV6S1ZsM2ZSMFZNSW1UN3BVZGFpanNwZ3B1RjRhLTJyRDZCd3QtTUtrR255cVZaN3VzTGhLd0dUYWJ1MkhnYTJlMWlKTHdfRzJoX29JNl9CX1dHdjJLZEVJcmRMaHNHTjBNWEFnOVZ2MnlGR0JiYUJ3NGc?oc=5
-- **Source:** Latin Times
-- **Published:** 2027-01-01T16:36:01+00:00
-
-## Year in Review: What does the future hold for the oil pipeline through Delta? - Delta Optimist
-
-- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzlaLTJLN1luaGF5VTlmUWtTdW5aZXBhTHpQc2NzVlJRU3FtOEd0T2gzblF1c3NDcXozYkM2YU1NZXh6emRET2pNMm9WcXVTbjZSOUYzdmFSUEdwYUxDYU9BdWUyaWJ0eV9ETVBGWjBiWnZESGV4Yy1EYW5td1pKSURkMkY0bjN6ejhUMWFST1NEN21Qdy1wWkdwWExNTC1SRG1HeGRic1B3Q1hQX2R0WGNHUnZ3Um5GUnJwX1J2alMyWEZ6?oc=5
-- **Source:** Delta Optimist
-- **Published:** 2027-01-01T16:30:00+00:00
-
-## Oil tank catches fire at Nippon Dynawave plant in Longview - KPTV
-
-- **URL:** https://news.google.com/rss/articles/CBMilgFBVV95cUxQVFJhVUhSdUczU3VVandjelJfNTRpTkJMbUVNbGlPeVhmWVc0cFpkM0Jhelpvblk5blZBVTNaWk5XcjNwTy1Ua3JIS3VpVzlfa3NhNGhQSGVvYmJEdmhhNHRBbVFsMVBMYjloczVfemJNbTJqekVoVXk1TVRQWWhNVmQ5aUhSYkh6X1hQek5DOTR0RDlnR3c?oc=5
-- **Source:** KPTV
-- **Published:** 2027-01-01T16:28:00+00:00
-
-## Carlos Slim's Grupo Carso expands in Mexican oil with $675 million in deals - Latin Times
-
-- **URL:** https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE44elp0VjhrMmM3WlUyTlpaVDlWejdiUldYX18wbEZMSW1CdFBXT3I0ZV8zamhNZ1BpTWpEdDdXOEM5SXZHeFd3dUhGb0Q5dGJjLUJoXzh6bE4yS2ktTU1WR0dfSk5vVnBJcERQR21BNHpoN0FqQXFURGRRQ2VISlBzRnRXMjZkYkR5cg?oc=5
-- **Source:** Latin Times
-- **Published:** 2027-01-01T16:12:32+00:00
-
-## 3 Oil Stocks Retail Investors Are Screening As Strait Of Hormuz Risk Returns - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3cyb1ljVHFtQzZDOE14Yno1TGg1ellQU0dlZ1JNSGFTaVJfZGQ3YTVBRmtmaXZLcUlabkhKaUxNLURBNThMb2pBRnZzSDF3SzUxWXphRW5VZFhlcG04cDh5bXBIVE5MU1JqVmFEVDlsa2JGOEFjOGFycUF3dlBOOVNpOXZmakJJbTdXY2Vrcw?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2027-01-01T16:06:41+00:00
-
-## Oil-Packed or Water-Packed Tuna—Which Should You Buy? - Martha Stewart
-
-- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE41eURMQTFSRlhRVEVQbnA1T1ZvY3FYdTVGMjBlOVRrZmhLMUZybWZ5aXp0Zkd0dU41TEF3dC12UEtZRlFJTXhtbkZxQmxCZG1YSnhyWllCcFF0Q21uNF9VTnc3V1ExdUc4N0NvLXZSR0F1ZXJUUHJGTjNn?oc=5
-- **Source:** Martha Stewart
-- **Published:** 2027-01-01T16:00:00+00:00
-
-## Trump says Iran strike not imminent as oil holds near 2027 highs, markets shut for holiday - CEO Economy
-
-- **URL:** https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3hWYW5IRHF0MG5pemRYd05GVnV6bUtrTWVKbllRMlhDSThYS2hSUG0wYi1odGpNNmNLdDJHZC12cjdEZU5EZU9ULUtyLXAwa2lzVlYxZGtpR1dtRVgtamJ3UHhjWGFoX2pHRGJjaHpXSmp4dGF5c01XZjJoZmVMa3ZEWW1McFpENWFLSGxtNndJeFpaenBTYkFsOFl3YWJOSlFr?oc=5
-- **Source:** CEO Economy
-- **Published:** 2027-01-01T15:50:04+00:00
-
-## Big oil & gas discoveries pinpoint Southeast Asia, Europe, and Africa as exploration hotspots in 2026 - Offshore Energy
-
-- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUk9ObG1KODVxdXZzVjdfcXp4VHB6dzNKS3hCUHVNUDNMMnM0aWlhX0F0UXRUMGdNSmR5TzBFN25rZFRVbmtzUnY5UDRCVWNZdDdZWjlGSnNKaTcxSmxsQTZoOVNoSFBLSlhJT2o0NXhYR0VkQnotcXZoR25PNDhBX21RU05ZNHhJbDJ0NWFvV0E4TEhld3NwWWEtTENOMXR3SGxyQ1RNSUJjWC1VZlBpRnY5R2dGV3hjQ3I4VmN2SVNsLVN0aWhXaXB6bVhTNWs4dWtQNEwzcGI2d2JZ?oc=5
-- **Source:** Offshore Energy
-- **Published:** 2027-01-01T15:29:09+00:00
-
-## Oil tank catches fire at Nippon Dynawave plant in Longview - KPTV
-
-- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWQ2NGc2R2E5bHpDRFNxdWlQLWtrNEcxVG9OSHdfTlc5cnBaSDk4a1ZXcGxfMEtCazJOU3hUT19aS1RLb1k3a2RVZDJiUi1HRlpPZTJJRTI0YTJoaUROb29XN1lMdmowSmlMbXFscWs5LXl0dkhGMERCZ0tsR3A1eXZaMmZiaGZvT0l5c3Zn0gGiAUFVX3lxTE93bTh2NmQ4RkdidTZVdDNNSkFZWlFhQS1qNloxU181b2w5ZkhDV3k0b3lYeF9nN1NScW8yazdpbUYyTFRueDJlaFIwNWhkY0RjQUxpT1dON2R5OS1oVWRZc25XNjdTV1RTdW1wY2ZtRno1V015SjR4S2V0THBGR2t3cGhrbnhWMmZqal9hYlZHTTczckhjYnRTRzFyNmNHRGxYZw?oc=5
-- **Source:** KPTV
-- **Published:** 2027-01-01T15:20:00+00:00
-
-## He Sells His Ranch at 65 but Keeps the Oil Rights. Crude Jumps 40%, the Royalties Pour In, and Social Security Treats Him Like He's Broke - 24/7 Wall St.
-
-- **URL:** https://news.google.com/rss/articles/CBMipgJBVV95cUxNbEFpSkJSdFpPRTA1MkdHQUNObUFKT3VxSFNpVVpmZXdZX19sRHotNWNjY3pNMURtS3lzZEh4Yk9LalBhVjl5OHFJME5heGI4SDNmN1F2Wl9RaEJQRndJdXFaY2lnSVZYczh5WF9IdTRpSjhTQ0pnU01ZMElDYmRoVnVubjZVZWRhWjNfX1k2aVpyU2ZpT29oZUw5QUx3VW9YYzdvM29qaG04MloxT1lpX2RFRXJ1cE9rRHBFRVVlZS1MVU0zbWwxclNwd2tUQjJmRWlDMnpWT0hZcjlWTzNRbUZ1dVZuWGh1NURyN3FORzA2dmgtbE1qdGc1SmJBYkYxWk9HbXpfZGF5RWN1UzMtNk9Sc2JIaVU3WGI4clVxcU82Z19xQkE?oc=5
-- **Source:** 24/7 Wall St.
-- **Published:** 2027-01-01T15:11:00+00:00
-
-## As New Mexico’s governor, Deb Haaland promises to put the state’s oil wealth to work - Los Angeles Times
-
-- **URL:** https://news.google.com/rss/articles/CBMiywFBVV95cUxNY1Z4VHlzaVdKM0NFSk5ZTElUZllxYlFNYk9STWdSYU1YTVVlNGNIalhjQ3FDZmNSQUIwRXVJQlV3NFRMc1BVYUxTOVNfMFVlYzUwaDd4NDBTZ2dTNG04ZkpEZFhZLXRnNl9KRURHRWJxUElfNng5eFBrMTYwR2tSMnpvNlR5Q0FCek9GcE84N0RLbWFQT3VQTndJbkxyZnEwRHMtZzRhQTRPMWVvMmdWVEdGYnpabFdHbUxicHMtWVhHMnp1enRmelRpdw?oc=5
-- **Source:** Los Angeles Times
-- **Published:** 2027-01-01T15:08:30+00:00
-
-## 'Trend is neither stable nor settled' - Midland Reporter-Telegram
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWo3Q2prbHhsSGIzcVdsSjV4Sl9ybHNuQVZ3MXNsRnJ0dkQ2N0tfVVRnZ1JWemJmQ0tRU1FZTDVzcXRVclEycEg3eENxTkNQbEpmOXZweS1EeGlxa3FxNEpaQlNKRUlmNXMwRGViLTYxR012NVQ4NktCMGFNV01vZEJPbnFBYVBRSnVhM2h0Z3U1eU80Wnozaw?oc=5
-- **Source:** Midland Reporter-Telegram
-- **Published:** 2027-01-01T15:03:44+00:00
-
-## Sulfate-rich seawater shifted carbonate wettability differently across two oils - Bioengineer.org
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxNUDdDaGowXzhRYkRBemVCaDBfaU5kWHBtU1BqWWJFVTl4aW1ieFlrd0xzdkViZUg3bXoxeUhFT0tZRFM5UG95bGNxTnhfME5JQnJYbHBqbEhXNzR1WHlYNkJMak9BZ3kxZ1B1QTBnUHF0NldBeGUyRjFJeV8yRVJ5ZmpkYnMtVk1yeTBaMk90WkppZXB5eE9DSmNHYldOYkdlU0UxcDRjQQ?oc=5
-- **Source:** Bioengineer.org
-- **Published:** 2027-01-01T15:00:23+00:00
-
-## Iran’s President Says Oil Sales Halted as Rial Falls Past 3 Million to the Dollar - Energy News Beat
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWVHdzFjMXBsSXRoVDJTNXZqLUVjbFNib3BKM2t0VDFuMWJBUlB6cXNtUldUaUlWaEFodld6ZTlkdk9vOVZXa0huR0Fmc0ZjTFJiZ2FQMldneno4YWR3SWw1a0hrbXZVNFZjdUh0cWw2UzVveE5NbTl5NHBteWRtLUs1akhHTGR4ckcwTnZpdnlLVEJfVVNXUTFNSE0tQzZCT3oyWEpEa05oU25kVWtfNVVORkpmSEVp?oc=5
-- **Source:** Energy News Beat
-- **Published:** 2027-01-01T14:59:47+00:00
-
-## Israeli oil firm in joint Falklands drilling project accused of financing West Bank settlements - Arab News
-
-- **URL:** https://news.google.com/rss/articles/CBMizwFBVV95cUxPakg2WV9uOExvbVRUblVRbXFDMlh1NmF2a2hjRnMzWVB6Tm9rbUxGSHFkdjRVU2VVcW5POVkzZTdZaVNXOTBHcHdON3JuVmd0U1BqNUZlbnVra25ldEhKTGdlOHNPS29GT3U1cnAxX0VVcDN6TDh4bVdtN2tPaGRIU2gzVndrNnFxdVNPMkYwWTlZVU5tWnRxLVFxWlFmSUtJNTFWeEs3T3pLOGFDaXlJdUNaTTVBQy1EeTFMWlFDNm5nd3FzNDhMNFVVWVBMa28?oc=5
-- **Source:** Arab News
-- **Published:** 2027-01-01T14:57:24+00:00
-
-## One Year After Maduro, Venezuela's Oil Is Flowing Again but Wages Have Not Caught Up - Latin Times
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc1RIbllsc3psV21oM0l6Y2lONG5ma2FqQ0JManFBd0ZjRzFUOWN0cHpKQWE1dVZwQ3lZUllsRlBwYmxSVFBFblMzbkd2UXhNdFVINVAyZG5nbkVRNldoNWxMaVI5WnFqUlFKQS1rNTNIN3BrY3NUYmRUNFZvMmNNVVpUVXNWcUFiOXZIMExQUUpTVXR3RUs5dmRWVV9HdmNpalBSal9DN2hPdw?oc=5
-- **Source:** Latin Times
-- **Published:** 2027-01-01T14:47:01+00:00
-
-## Roasting Boosted Pumpkin Seed Oil Yield, but Quality Markers Shifted - Bioengineer.org
-
-- **URL:** https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjdDMGNOV1JMcG5XSzZXVXViNWNOdHc2aGFuVXdBZTRzZGViNXg5ajVJRXF3amd4ZFpSR3EwU3d3SVZvSTFqQlR6aGVDSkJ3eklUMmF5Zk41a1B0eGNhZXFGME92LW56UzEwbERGMVh0ellKdjNXcUVCOUZlLWNpbGhVN24xWDFNejJSam9fT3ZfemJ5OWFJ?oc=5
-- **Source:** Bioengineer.org
-- **Published:** 2027-01-01T14:45:23+00:00
-
-## How Exxonmobil Hldg Stacks Up Against Chevron And Imperial Oil - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQU5nMkZUT01aYjdZNE5PU21PZURyMnM5eTFiV0FPOXk2Rl9SM0lVbWNzaEVIN3ppOVY3YW5kVW9GSEY2QzUya2pTZDJzR19pakZndHQ3b29xbHR5RDJMTjEwYmJjUWFLWDl5TW04TlY1WFhmZXRQaW9jcG1wMGJFM1Axb3pOT3d0Q2Z6Z2hTaXV6NGJrdjEwbmhRdjZUVVliMGJPLUtfX3JJdHM?oc=5
-- **Source:** Benzinga
-- **Published:** 2027-01-01T14:30:19+00:00
-
-## Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3poQVVqVzlzeXlVZG5tcHJnVjVXNDRBOV9iSFFRNGtwUzU0UDhsNlRVQ3J4ZWpNVC1URElNakJSVjNjOGRoTF9oM3B0MDRUcEU5UFU5V3ltVFdyZS1Nb0dSVDBuRlFWejNkRjdYNWVLR3d1aGdtbWtLbUVmWDZzdm01LU03RkdLdzNR?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2027-01-01T14:20:35+00:00
-
-## Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors? - Yahoo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0Q3WkUxOFl0TjdZNlh4cE9vQzVSRmZ1aVpfajM4SHlRUF9fbG5PXzJEVG96M3kxRWJnOXlEdGFSelVwRmRraWpydXNIS3plSkZjcVByV29WbXB4U1NWbHJ1M2lIYTdHZWlnc2IwZHdxZm9QbUFJa1R2LXBVSk1LUjlwVzBwbDlHbUhqMGFqYUt3YXRm?oc=5
-- **Source:** Yahoo Finance
-- **Published:** 2027-01-01T14:09:06+00:00
-
-## Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz - Middle East Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3BkQi1VNjAzX2N1Qm9USExhOGtxeHFpSF9FLXZlYVdpRU5fand4V0R1U1R2ekF1WTBhVEcxSDZ0X01tSGsxSVB4My1DZW5PZFRGbnRhUU9sQThidFNyb2tNb09Namw5V3pBc20xbnhVVUJfZS1lREYzZVpFRlhNa3ZEcWFJTmpSZzliS3JncGtOcmRmUmNSRW1CQ0hXenJVbjl3RmZ6UldsajJtUGpkZE9mRmNIaDRicTY3bjFjdDFhTk3SAcgBQVVfeXFMTlJOT0ZOd2lRSkx4UGJPRnVwQldBcGFJSy1PWXJVLVF5X05sM2pfRmJwT1RNYkR4cElOa2l1d0lxREk1d3RDOWkwODRQTGx4dm94MjZEOWp2c2M2SUNMZzZCN3JaVE53bkhuLWw2YlVkQ2hjU0xVSXMybk5lcEpHLXRzeENlVUEtMV82NmExQVFDWk5mMjlSWlY4YkdNSmNqUFMydzV4bEdubGhCWnpNNzVHYmVybjBtc1dmRnNnSkdRc1oxVTBjdWo?oc=5
-- **Source:** Middle East Monitor
-- **Published:** 2027-01-01T14:05:15+00:00
-
-## Oil tank catches fire above boiler at Nippon Dynawave plant in Longview - KING5.com
-
-- **URL:** https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYUZkbGhwVWhlcUxoZ0pTT3M2aEtOX0ZNRVMwY0JGRjFnbVFobTRWXzI0OXh3RGVjQnB6WUJETmFPajJpQ2VxRUJqbXpPN3ZYWWFXRm41ajd6ODFyYWN0WU5pMlpTM21ieFFLeUVHdHZMcHZJU0FhMUFaSGgxeVpaRTVHUkJNWXRDRnkyTDJmXzJNWVhNTGoyMF9IQjB1elVtWDRaVVA3aXRmdE5GMXJxTGNMVHN5c3JkNjBiZW1LeW5DNDJERzFLZDJEdl9UMVBPSGpIZHFfNGE5Y3RPV0g0NDVHZ05nQ1FUR1cxanB3?oc=5
-- **Source:** KING5.com
-- **Published:** 2027-01-01T14:04:00+00:00
