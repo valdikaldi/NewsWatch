@@ -1,8 +1,20 @@
 # NewsWatch — fusion energy News
 
-_Last updated: 2027-01-02T02:27:19.796707+00:00 · 50 articles_
+_Last updated: 2027-01-02T11:08:15.661479+00:00 · 50 articles_
 
 ---
+
+## What's the big idea behind Derby's Infinity plan? - BBC
+
+- **URL:** https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BUEs4WktCbmZLZ0E3VWpxR1JLNTVpRG1Jc1FXN21BX0l6TDF1LWZJZUMxY2VRUmpJaVpfVEI4WnJpcTBOeEZ3VlFYdTdhcVVHMm40NGRwVm93c1E?oc=5
+- **Source:** BBC
+- **Published:** 2027-01-02T07:03:17+00:00
+
+## Will the rise of 'unicorn' companies create a leap forward in the structural transformation of the German economy? - Vietnam.vn
+
+- **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjYxXy1YYy1jYS13OTd5am16N1BFMHlsTmcyRUxVV0xCTk4xb3d6X1NTdUUyTG9rR1RuVjh0cF9nbjBldmw4RGxpeDlpWkVaRVk2MEs0ZUhiQm5IbFM0YzBmbk9KVW52MDA2M2dVcEpoTWRyTkVqNVFFVWNybVdlYmdsOWZ0SlQ2S3gzZzAxR09zNHVrc1U4aDA2RldvUWx6WUxadzFJRk1Ebm83bWU2Mg?oc=5
+- **Source:** Vietnam.vn
+- **Published:** 2027-01-02T04:59:00+00:00
 
 ## 2026 Year in Review: Cosmic, Quantum and Everything In Between - Research Matters
 
@@ -291,15 +303,3 @@ _Last updated: 2027-01-02T02:27:19.796707+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTk82ZFBMVXRldXhYVDQzbFR2ZktJaVd2ZTRXYWpKb2JMNUowQjlyamxVSnBjQ2dOTjVack1ZUDNYZXlPZ1ZILXk0NzFpTVNFVzFESl9fRTFXVVZadnVGclJ6WWg4bE94VFVndkQ1V1o3bVBkUnI3LVJBTTZtZk9rcjdTbHJ0OEFqeUtn?oc=5
 - **Source:** Interesting Engineering
 - **Published:** 2026-12-31T12:12:00+00:00
-
-## China Energy and CNNC sign new strategic pact without announced project - energynews.pro
-
-- **URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxQdGp1YWw0QXRhTTFrNVNvZ3dZSzhHQ1ZkVFltZjA2VjRzaFBydE9DWWxvb1dpN0JMOF96UWpiY1YtLUdHZkU2MTJHeFJGOThYQk41MVFyRU41ejY4Q3ZkUWR4dXFadGViVkhYVElYWlZpUm5MZ2hGdFdZNV84bWhabXNhTzc2T0dOXy15Nmxmc2JLNzRndTRrdFhR?oc=5
-- **Source:** energynews.pro
-- **Published:** 2026-12-31T12:00:45+00:00
-
-## Baba Vanga's 2027 Predictions: Mysterious Disease, Rise Of 'Superhumans', Gold Prices To Surge; What Else Did She Foresee? - The Daily Jagran
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0ZCdDNRWHVJczJCOEVpMmwyZXNBQzVoaHpKMVpYSXNITXZYZjdFV2hocVpNN2h3MFV6d0szYXAxYTFPT05HYldOMEFoSG9scmdrUnVyVUhkYlBuR3FST1FMaW84ZWVMVGZwQmRTNUxFaFVqTzZBR1BtVmVTQXI0a0c4bzVVdU42MzV6UlFzTk91NHBEN1VuZmd6THJWc1h6S0lXSnkwMTc2OVlGczFjYm5adGlQczRHTnNOenktVGvSAccBQVVfeXFMTnRjcmlna251dUluaE85T0J0RjBSU1BUYjZwYXpNajBuUkYzUm52bFVab3hXUXBRVkJpVTFVRExtU1RoWlB1a0g3NkFYeEdwc19laGRwMHVNTEpfSVRBamMzQ0pITFdVTXRMNzJlaGM2ZDViNFFSbGdXNHFXbDJ0ems5SUMwZ05tM1hIb0N1aEZINnl2cjhRNUhGaENQLXFOd25HdlpYbFlXeWl6ZXVQNWVXWExyR2MyVHdiOFlSaEZUTVV5MmJ0bw?oc=5
-- **Source:** The Daily Jagran
-- **Published:** 2026-12-31T11:01:00+00:00

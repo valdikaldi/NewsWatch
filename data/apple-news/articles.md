@@ -1,8 +1,56 @@
 # NewsWatch — Apple News
 
-_Last updated: 2027-01-02T02:27:18.444795+00:00 · 50 articles_
+_Last updated: 2027-01-02T11:08:14.403217+00:00 · 50 articles_
 
 ---
+
+## How long does Apple stock take to recover from a 10% fall for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRTVpMU5FelZQNEZOM2VEXzhVXzU5VnFJWEo1TnYxc0NveUZiU0pVcDR4a1R5OGFhdi1zTHZ0LWJXdHk4MlhiYTBXWk1HdkNwajBEMktIV2JSU2Q3MWotX211YlFyMG9KaG9WamgxbHFDLTNvUEE0Ym04bXRXZW01ZE5uaHNoVEhxN2YteTE2WmgwTHN5MmdQMy10VmZNRVBQRTM3bS1HaVo?oc=5
+- **Source:** TradingView
+- **Published:** 2027-01-02T10:30:41+00:00
+
+## Apple stock adapts to California age-assurance law - AD HOC NEWS
+
+- **URL:** https://news.google.com/rss/articles/CBMiswFBVV95cUxPekpMR3h6WUNBdk5YMHVoalQ2cGF6Rk5WR3AwdEpaZTk5MGFBQzZlVTIxNzFreUNWWjB0Rng4enNRem5jUXAzRV9sdmpwMTB2Y2J5aW1XYTlyd0FHQjgteUZ0TDRSZTdMeG96VTFxUW9oajNBRXRmMHd3YnFPOWdMMnVtTmFXbUFXTS1zY0NuQnpadkFTcXMwZzJyeUZST0tsRERHTk9wODR2cDlMZURTOXlfRQ?oc=5
+- **Source:** AD HOC NEWS
+- **Published:** 2027-01-02T09:35:07+00:00
+
+## LGCY Price Today: Legacy Education Inc. Stock Price, Quote & Chart - www.mexc.co
+
+- **URL:** https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuVURjOGEzcFM4aGdzT1JKNmxGZmR6RF9mTDliVFFCYUNOR0ZjS2pwNTgtakpaT3NnSFV5SFdDQVFjTnNtcWIwVXl6Y1h2Zw?oc=5
+- **Source:** www.mexc.co
+- **Published:** 2027-01-02T08:41:23+00:00
+
+## Can Apple stock drift higher without a clear trend for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1Y3d1FBZTVmaERKcE5pWTQ0YVpvSVNiTGh2clhqNGdURDV0SDdmbHR4UEhhTi1GZ3ZNaHNURUNLaDVXNDBXOFZyYVJ1UU9QQWZNdncxZUk2SmVjZTBNUGEtUktNUWZEay1WYjVsV2N0THQ2OGsxOXp0YjdldnMyMkRNWEF2Vm9HUWg1NXFtdkVhZTVtbnA2NnNIcUFZa1RY?oc=5
+- **Source:** TradingView
+- **Published:** 2027-01-02T07:30:28+00:00
+
+## AAPL vs BX: Stocks Price & Performance Comparison 2027 - www.mexc.co
+
+- **URL:** https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qVjVqN1dsMzdPbnB3UF9RYjdKR00tWk4yZFpTZFl5dzJHSS1XeHNVTGFlU3p6YmlCZmE1bUhualc5aWtWYy12VjZoUjNoVlU?oc=5
+- **Source:** www.mexc.co
+- **Published:** 2027-01-02T07:08:08+00:00
+
+## iPhone 12 benchmark scores are not impressive, but don't be worried yet - HT Tech
+
+- **URL:** https://news.google.com/rss/articles/CBMixgFBVV95cUxNUU9ZZHIydHBaMXRLOUxfdXhSVUw2c29RVjRndXJ0WUJGczRFX1VJNzZQTnN5N0VINHVldVkyUThlckhFeHBnMWd6M2dvQkhOaTE0Z3BWcnVDTmNobzVPbkxtZUkwN2VNcXBjbjNzeGw4dEc0X3FpazczUnUyRnNPV2JnMEVxTV9LeGM5eXBRRzZSZU9JX2t5Z0JLaEIwZ2lrMkNlV256Uk02Njk3Y091a1RkNWE4X1hMQkpsb2xxSE9ZczM1WWc?oc=5
+- **Source:** HT Tech
+- **Published:** 2027-01-02T06:10:45+00:00
+
+## Why do Apple's old prices keep changing for NASDAQ:AAPL by chanceuponatrade - TradingView
+
+- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxNTTJhZ25Ga2wtemlib2EtdnBtRUhSbVVPNTJ5clFpaGVRQUNvUkU0cWFZVFY5Zi1DUzJ6Q2szaF9XRXpMcVRxcnVvdElHQU1oMFZXRElQNmtnTW9GZkFFWllxbVpMNXpLaDYzQWxxc3Bqb3kzY2hVd0hqdU9JOGpDNlJjWEQ5YXdkYktuc2k0S1VnUQ?oc=5
+- **Source:** TradingView
+- **Published:** 2027-01-02T05:30:52+00:00
+
+## Jack Karns: Right to repair challenges move from tractors to iPhones - reflector.com
+
+- **URL:** https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU19XUTZ5YUdIREVsazNSY04zNGljRzdlWFVYbHdwTExsZTZzc2F3eHFKYTNQT0NMbkgtYXdvbmVHeHNabzY2d0laWjFHY1R6dWhoemljTi1ScVZBSjNMS1YwbnF3V3Vjb0h5WmpxWW1OTXNtVUJfSDF2MlJteFBNUGRZVW9SZm5iV0VxQW1CT3BLaFdYZWNQVlFGWTJ4dnRzMExEOXp5Um1ISXctSl9pcjZiVGE0SW9qUlFNU2xyNVFLY3Z1SHo5TG92d3VwTUhwa19Za3ZIV0hZd1NlWEU4S29pV0ZhUXUxREE?oc=5
+- **Source:** reflector.com
+- **Published:** 2027-01-02T05:15:00+00:00
 
 ## The Supreme Court Returns on January 11 to Hear Six Cases in Five Days - Howl.link
 
@@ -255,51 +303,3 @@ _Last updated: 2027-01-02T02:27:18.444795+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWdLMTAzdXZOaFZ2MnZCcTdyUlk1OXFzUHdES05hVnk1UlpFTURKREJ1Yi1Ock9BTUpCODJkandxcUFuRGxmUHZjRzFjY3VKU0VDeXdJZng3Mng3Vm9GemN2Rm1BZk80QXg0Y2pDQmwzWE5qZ2lpem1rTmtQRTVaVEVldVd0ZXp6dEZ6dExaQlJwYmlKNjNJQURLcFM?oc=5
 - **Source:** GuruFocus
 - **Published:** 2026-12-31T15:47:53+00:00
-
-## All Three Major U.S. Stock Indexes Open Lower; Crypto-Related Stocks Buck the Trend, Airline Shares Weaken - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE1vWGlYWFRacVVRWFdObjc0TGtjYl9EdzhDNVN3WGV1eDctUE5jT1I2OThDNnZwcjhIN3lBbE0wNks3ZTF4MXZLcEItcTJ6ZXBTczVvc2ZLS3Q1V2J2b2EzOHJZVE1feVlwZXNpSjYyVHlhTnViZWc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-31T15:25:00+00:00
-
-## The Mac in 2026: Apple’s Biggest Changes From Neo to PROLED XDR - AppleMagazine - AppleMagazine
-
-- **URL:** https://news.google.com/rss/articles/CBMiX0FVX3lxTE41MmphN1FLQ0JLZDl5bmZGeFRPbUNKN3FMLWJ1LUFaTURaandiY3VEMjNYNVhjRk42YW8tdzYyekhmUkhxSjZzVk1keHBRR2R2VDUzN0lheHhsWkVzMEFv0gFkQVVfeXFMUGMzVTVxSmpjeWhPZXFxNkJ1S1Z3TW1CT3hiUWY5bnFPYTNzN3FVcWRqeTN4cjB6c0ZPa3pqVmFTNkNDVDNQM3lmM3gyWnYxYVpwblhiaWVaeVg3QVpvQWV2eEFNeg?oc=5
-- **Source:** AppleMagazine
-- **Published:** 2026-12-31T15:18:49+00:00
-
-## Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say - www.marketscreener.com
-
-- **URL:** https://news.google.com/rss/articles/CBMitwJBVV95cUxQaldfTHJOYWMzT1M4eHpnRGJCUkhocmxuaUJPT3ExckRkNklpN0pjcXRmSXJqYjdFVFVMbGVuZ25KNy1HRVV5dWp4WDltUHRwR0g0aTFUX1Z2NmJiTmg0RWl4SGQwNWpQTTAxTERFOVNkVjU4Z2l3ZTBXZEZSMWZqT2dhb1RFbzBaOXFWY0xzWGFwWGhBejhsSk9yczJ0MjBNMF9JZkpmY3RpWnBWNFBRTjdYNVFEaVp0OGpWa1BudzVIcnVWU29GWUlKTDlDVXBtaTgxUnVldm96YWVRaXN5Tl9OWnNsZDdPNU1qaTNuZFpJc0FlYlAtQWN4X081YXIyclVtZGJHTFlZT1VYc1VPWlI5Q0lleU1ZMUd6T2pEWUI4UndSVktlZkluRGFMVHJ5S1lfbXg1OA?oc=5
-- **Source:** www.marketscreener.com
-- **Published:** 2026-12-31T15:01:16+00:00
-
-## What's Going On With Apple Stock on Thursday? - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMipwFBVV95cUxPam9vNjZxUnpVUHdTM24xLWxnUGotY1lpVjVUdzlLbWpydXVCYThMeU1PWmVwSnZ5MHR3M0dNSFl0LWFXQm9YUEo1MHNjV3JNWHh2b043cGdNRC1sR2NQcGszdU1RaUYyVm11d0I1ejRDYXZGQXQzSVo2OTBMS2NweExOcUpNU2hucEJ3eC1SU3hISWt6UHVDaUU3ZGhaZDN0aTVFeUlPYw?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-31T14:57:52+00:00
-
-## Apple stock outlook: Range-bound trading likely with downside risk as sellers maintain control - Traders Union
-
-- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ1VhSHhzMGxqSWlRZmNJclhfSkZkYkFmbDVJMjNQVFM5MEVMd3gtTVhhS2plendpUm5CRUpXLXpuMnhWbFhONjdNT1JvRGZKLTlHSUFTb3R5c1hMd0FUWGNzcW9PVXZzbXNpOVM0b294QVFYMXIxbGtSZ3BISU5ZcTNaTF9QeGQ5d2VpWW4zVEI?oc=5
-- **Source:** Traders Union
-- **Published:** 2026-12-31T14:41:48+00:00
-
-## What's Going on With Micron Technology Stock on Thursday? - Benzinga
-
-- **URL:** https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnpVY25XZkhyNy1kam9sdnFuN3NWaFFCZ1ROSE9pV0dMenQ0dTh4aU9UODQ2aE1GUDhia0FGNi1wSFpWc055dXBKb2N0eGduUm5seUFKN1RDckh0R2o4a3dYbVZwa21UbFBiWDgwSktlZERTdnJSOVB0ZGRKbnlQZ2RCWk1RS0J5U3VSeXpRN1NaY0M1VVMzWDFaYXFSRU9LVjJCZ2ZSNGMwdDMtUjBhQXJpcE9HR0k?oc=5
-- **Source:** Benzinga
-- **Published:** 2026-12-31T13:58:10+00:00
-
-## Apple General Counsel Sells Another 2,480 Shares, Cashing Out $853,700 - BigGo Finance
-
-- **URL:** https://news.google.com/rss/articles/CBMidkFVX3lxTE0xNUt3RXI0dEdNRHBFd28xVkdFUDBSSEw3eEt5WUZ4Y2dZaGt3UElRZUFQOXNIVUJrN1RoWUs1TGlmbnNJWXNxRmZGUHpBR0hsTkF4d2xUQjZLV2g1ZWI2QjVRLTBUa0tLdkxOM1FWQ0NfLS00NGc?oc=5
-- **Source:** BigGo Finance
-- **Published:** 2026-12-31T12:05:00+00:00
-
-## From AI companions to smart home robots: Devices that could shape 2027 - Business Standard
-
-- **URL:** https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaWhEal82RjRtLUpuc1o3UDNhOEF4OVZzQlBnclVZOE0yaHRrSmNtb2wtbjdWbkswZE5mblBNdy1EdU5RVjhhMy1yUXZ6bUs3bFBqUnlQRFM5N2x0VkxJa0UzdTdoNVM5RmEwMDZ3c1U5X2xQMENhbGxQeWRTVF93dWozTEl4akViQmxsd3pBRlg0dnUwQ1JJLUZ2Z1c4T3NXT3NsVHBsZnNmaHVLQVBHVTJ4R1JDb0RZVkliZ21sVGlUUEg2NUdRLXdKczVRb0NHT3pManh0YzIycGF10gHiAUFVX3lxTE5HOGpYOWpBR0VzcFFNbDRDbVZjbTdwVlRfakllazVmalcwSHFYWUJZd21WckVZX05oZWdTak5EQ0ttZUk0d2tBYnVkQUphY2pPYlRpNzhSWG55RTRRYzRUNElZZEhMbWU2OVA4MDV3cHNhTzY4VmRyRkQ4ZWd6MHJfRVljcDFudFZhZWVCLUFuLVNQN0pITXZjUnpnMTVaREtJNWtMY3pkVzB3eHhiMkRCcGFYNzhiVHpGaTdoSUJVMWZhaHUwV0Zqd1hYdUJJSjFXd0ktZzBtNUVOQnY3U3MwRnc?oc=5
-- **Source:** Business Standard
-- **Published:** 2026-12-31T10:40:47+00:00

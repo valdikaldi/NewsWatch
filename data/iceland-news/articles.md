@@ -1,8 +1,92 @@
 # NewsWatch — Iceland News
 
-_Last updated: 2027-01-02T02:27:19.394306+00:00 · 50 articles_
+_Last updated: 2027-01-02T11:08:15.315387+00:00 · 50 articles_
 
 ---
+
+## The 10 Snowiest Countries in the World - WorldAtlas
+
+- **URL:** https://news.google.com/rss/articles/CBMihAFBVV95cUxNdS0ybGplZ09RVHdnOHk4b1FEcjNlemYwcHZ2cVJ5Z2NoVUJCcnV3TUU3UTExZHl3cE0wa295QzJ6R3BoQTI1ZzdsQU5rMkxDNlY1Q0toX3d0MDVmTUNQYmVRcDYtSTBVcEYxQnR3WDZUTm1ZUkpsMXl5bS0wWWplUFdjNHQ?oc=5
+- **Source:** WorldAtlas
+- **Published:** 2027-01-02T11:00:00+00:00
+
+## Wolf reintroduction, throwing puffins off cliffs and rescuing penguins from certain death: 6 times humans intervened in nature – for the better - BBC Wildlife Magazine
+
+- **URL:** https://news.google.com/rss/articles/CBMifkFVX3lxTE1yb0pSVGxpZHhCWmRHbnF6SW9NZHlTTWo1ZDVDVUZhZDFkMG1CNHJsaHgwbHFFQkJ3MkY1MWZleGh1ek5IZ3BWUFlnT2hrdFJFT3hPM2lVd3pwNExMZXZiWGpIemk4Qm5TXzROc0doNWhJTUp2NWtQNFA4Um5zUQ?oc=5
+- **Source:** BBC Wildlife Magazine
+- **Published:** 2027-01-02T10:50:49+00:00
+
+## Erik the Red explored Greenland after Icelandic law stripped him of legal protection - Dagens.com
+
+- **URL:** https://news.google.com/rss/articles/CBMitgFBVV95cUxNNGJLYUlxZTBySFNPOEg0SVYteDlqWms4TndEZVlNS0Z5YlM4TlN6d1F1NjRVTEdjclo2VDVuWmlmbl9sOWtiRjRfQ1pQSlNNdnpzMFloYWlLSXpqbXZ4UW50WnNOdDRTRUNSVlFBdkNDbjJiYzI4NnFIbXp3cXNvWUJya0RwQlNqdGplZE1HWVZfX3BVWU02S29ZSEFBaFpBbldlTm5ZTjY1SFhSX045RkE2YWNUQQ?oc=5
+- **Source:** Dagens.com
+- **Published:** 2027-01-02T10:11:00+00:00
+
+## Reykjavik From Naples June 2: How to Pick Flight Days - deeparrival.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkZ2MXdQR05hWWFUYm5Pa05Ub2MwcjZxWHNkMlpwb21XemtBcURsVHlUck5lZENWVFROWjhSQmZvRHJJalVTRnZYWU12ZHJYOUlaVnhqZzVzTWR4NlBOWXBXdTZFQ3FCNzZlRU9SUlBYcFlRc0diNVN0MWNPSTAxXzhyMUhodHlnLXNZ?oc=5
+- **Source:** deeparrival.com
+- **Published:** 2027-01-02T10:06:03+00:00
+
+## PV Sindhu appoints Danish-Icelandic duo Jeppe and Tinna Ludvigsen as coaches for 2027 season - Telangana Today
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUzJvcXJ6QTlpUWhSYzFERi1VaUVaa2hTaHVfQTZtSHJMa1VacnNSY3V6dkg1RWRteWFlWXM2WXdBYndTaTBXOEQ0SzB6ZVZfaGJEelZ2ZDJVNUNOdWFHakcxSzJzNUFPYk9CTl9BVXdvdzE3Q2hMYTFqa3pIQTUyT0J6MHNKS0Q1RWlPTHoyb2p1Y0VHZUVvUVI4THdRSkNWXzRweHpPc3pNM0xQZ3V4S0JjOVlIVFpGZWZF?oc=5
+- **Source:** Telangana Today
+- **Published:** 2027-01-02T09:05:25+00:00
+
+## Minor mag. 1.1 earthquake - 2.1 km SW of Grímsfjall on Friday, Jan 1, 2027, at 09:07 pm (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXhYR1lSeXdubnM5clVyNGJVVldQbjkyMG1YR1dUU3lITGhzUHdFSU5DaC1pQVBTMXVFaDhjU0xsVlkwSUtLV2lQMlFFdFByZWhnVV9BQk10NnBMTUdTV2VtX1BzU2FtSnJRSjFfVWU5MDlZanBNbXdlU1M5R1B3VUhIQmExVVlNOFByLXZGS2paR2I0dXRXaldlUUdjUmlBcFpfalBFZ29CUlR3eGRldlo4YUZmNzZRbi12UXpUTQ?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2027-01-02T07:17:26+00:00
+
+## Almost everywhere in Europe hunted women as witches, yet Iceland executed men - Dagens.com
+
+- **URL:** https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS0xqMFpzbFB3YlRlVmt1Y0lWLVhtZElBOTYtTnlmV3ZxMXRCdFl4dlFvLW5oNUZBZFl0eUR6NjdXdllQY3JDZHdBMW00czg4MFdxUlhnRVYycFZVaVBxcmh6dGpyTTU5bmotZmxDWTlyUmtzZ2lWSVRiT0dJZ3QzSGx1SEtIWUZhWDhSbXBkNXJvUkFJRkdILWluRFZ1TGM1S2dZRU51amx4dDg?oc=5
+- **Source:** Dagens.com
+- **Published:** 2027-01-02T07:11:48+00:00
+
+## Ring Road Pass Closed as Snowstorm Hits North Iceland - Iceland Review
+
+- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXVaSUZVMk5JZUp4UEtMaGlZdDlCMTg3R1UxeVhraVh5R2IwS0lSQlB0djlMeG03MUFjd3F6NVI5UEZDZ0FaVi1NSWhjZEdDTjNrNVFheXdKV1Z5RHpmMHF1dE92LTBwNnBpWjBfSFhRa0pxeVhwY2loOVhFdElNMEFmdmZSd0RrS3ZFY18tNmRyc0VIOHRfQ2pLN3E?oc=5
+- **Source:** Iceland Review
+- **Published:** 2027-01-02T07:00:00+00:00
+
+## Hotel Husafell: The 48 Room Hotel That Phones Your Room 3 Times When the Aurora Appears - stupidDOPE
+
+- **URL:** https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUpMY3pJNjVjUnNmN0tGZnZrekhIazdkMElYRjhYeFNfWnBEWTJySVVFUnJKV29QS1JxZzY0SURZX0JQTVY0S19vSnRkQWVvd0VrVjZwMGVvUG94b3lkRmVsbFJFaEFYcDFoYjd6Yy1ibFBFQ3ZrLVZYQnF6NkkzWVNUTXp6WXU3TV81MFFSZTJmSU9NNjJTNmdGQnFLTUhrT3dGMjBXbWdiTWpGN1k5OFp4RnBTUTZqUFE?oc=5
+- **Source:** stupidDOPE
+- **Published:** 2027-01-02T06:48:22+00:00
+
+## Minor mag. 0.2 earthquake - Iceland: 1.3 km SSW of Hrómundartindi on Saturday, Jan 2, 2027, at 05:20 am (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzh3NmNDVm94bU83Vnd1UVFPSE1LSTF0NW1TUHpRNmxBMnNYMFJNbHA0U3BhTUphZm41YmN0dWFSeXdwbXlJUlN6WUhIaE9tZHRYdVFOQWtSamZ6eUNjN2pHRnBCdGx0NEhYR0tkb0tOczdiaWh6bFNtVFhZakdvWl9CLV9mcHBLZ085azlOeDJXTHF3R3FNOTZ6M19OU0h5NmtKVUs1em9DclA2dmFBWk1TbkU3M3Zlc2ExaERKZEV5VzRj?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2027-01-02T06:09:26+00:00
+
+## Skogafoss: The 60 Metre Waterfall With 434 Steps to the Top - stupidDOPE
+
+- **URL:** https://news.google.com/rss/articles/CBMilAFBVV95cUxPSS13MUZMWXdhaWQwTU1TVnVuQ0pFV0VWd2wtcU9OWjlDNDdrVG9mUVB1TmhvWkRRVkRhNlBjeDlhME9MMjlkME1zVzFwQ0daWE85YVVCa0Z1XzdWQWNTUDluZW5iLUM1akFpclFUeVR3RjZ3UWltNTFtTTQ0NjMyM2FRQmxrdEx3RjBiVlJPWXZ1Z19s?oc=5
+- **Source:** stupidDOPE
+- **Published:** 2027-01-02T05:15:00+00:00
+
+## "World Dice Tour 4" Episode 11: John Park Takes on Iceland’s Hot Spring - www.diarypoint.com
+
+- **URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGlNc0RKc3NNVzQ3LXFhbkNIdk56MjhPYklfSGlDbG1IOXVRcmZkdmlVZHFVVzdSc3QxM0R2Y0R1X0lzS1IzSHZDZmdSWGVCYnhxVXJ5RElNSFVuUGNHZF8zVjJJbm1vNjFjaFkxdWtKd3B0WTlZNW4zUDBudVl4OW0tUTNiaGgxODNUVG9LaGtjdVVJX1NPMWNGdGd3aVhVS0ZsczE5NkVrMVVT?oc=5
+- **Source:** www.diarypoint.com
+- **Published:** 2027-01-02T04:15:00+00:00
+
+## Weak mag. 2.1 earthquake - Iceland: 4.5 km ENE of Húsavík on Saturday, Jan 2, 2027, at 03:24 am (Reykjavik time) - Volcano Discovery
+
+- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGRSemxna0FoM0d5VGpPMHZ2RHFQbGVIMHVPdWxtNUdjYW4wek5oOVpMbnlkODdLTXl6eGc0cUdDTUxnN0o1cFU2ZVNLV1BKU3VBbjRYbHMyRGJtVC1lNVZid0ZmSkR2VW9vOWN3dkpnSXh0WjRpZnpwSzRpOHItMDZLY1E4dDc4QmdUdWgtdmZ1aklOUUFOb1JxblFqMzhtcFVGb1FqLURqa1RJSUpqOW5Lcnoxa3NrUmNZ?oc=5
+- **Source:** Volcano Discovery
+- **Published:** 2027-01-02T03:36:30+00:00
+
+## Forecasts | Icelandic Meteorological Office - Veðurstofa Íslands
+
+- **URL:** https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzUG5pVVFwTlZQN2p4RkUxSDBxUE85VWRXLUdHNVg2Uld2eUxBNUkwRGcxNmxpY1gySDhrS3JYZU1mQWF0LW55a0lmSQ?oc=5
+- **Source:** Veðurstofa Íslands
+- **Published:** 2027-01-02T02:57:32+00:00
 
 ## Weak mag. 2.6 earthquake - Iceland: 32.6 km ESE of Grímsey on Friday, Jan 1, 2027, at 11:28 pm (Reykjavik time) - Volcano Discovery
 
@@ -219,87 +303,3 @@ _Last updated: 2027-01-02T02:27:19.394306+00:00 · 50 articles_
 - **URL:** https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3Zod3hhTkJYSG5mRHo4aGUzOTRSb3FPbld3U1FJSmJOQmRDZVNPUVpRaUdyODM0SHNCX25HeTdRRDFORXFZMXJlYzFVMDYza0JVVHJmdHdvbWticDd0YUxzbVRWR2ZoSTd5cWFJVFg1VkhXY0VvZE44Q0RjWDluMDc0LWZFdDB6X2xWa2RhVnQyNzVQVTQ1S3VseXJMWnhXVmJmdGxWSjdYRDk5LTR4MA?oc=5
 - **Source:** Iceland Monitor
 - **Published:** 2026-12-31T20:38:00+00:00
-
-## Pakkhús Restaurant Höfn | Langoustine by the Harbour, Rated 4.7 From 2,632 Reviews - stupidDOPE
-
-- **URL:** https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmZfRHo3WFBKWXJDT3NNdG1seFRpNUlKM0Jhb095b0Y2UjV5Tmwyek9wWk1sU1lBSFhpU1NzOEJxLUF0OHY2SEJqblZLOElVTU9FMXAtVm5OaUVLa0YycVF0MndWYlFnU255elE2bFowYl9fR1phUTZ2bG1yWHNZd0NhQWJsXzZIam9nN3RPMy1NMG9ZLVBLUHh3WEtkUDVucHc?oc=5
-- **Source:** stupidDOPE
-- **Published:** 2026-12-31T17:49:26+00:00
-
-## Minor mag. 0.6 earthquake - 6.4 km SW of Helgafell on Thursday, Dec 31, 2026, at 12:33 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkJFMERqbEpwVzRZSEZxc3lQMTU4LTVqX1lRaVBKMXJxei16V2JFTGdyaVZLVmZqVjBCSmpfYjdBS05tN281YWJLVTdHWURaVjdTRWtIZGNYaHp4WDJxMDRGUDFHNEdjNXlTcDgtQmREUnRiOTJOQkJaV1J4QkI5TG04aHNjbng1QnZHLUR5aTk4dlJ6ZzJWSzlCcy1uRjJTWEtfYjBCbFp0NUNvVlZ1QkwtdFNrNGw1U1BCTUZ3?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-31T17:22:26+00:00
-
-## Iceland supervisor loses dismissal claim despite judge's criticism of store management - Around Prague
-
-- **URL:** https://news.google.com/rss/articles/CBMirwFBVV95cUxQX2FmX3c3TnRWdHAxV0ctSjBZTk14dWdFLWljcW1oYmoxS1ppZGR2dXB0WGlWZGI0ZjBBeFVaSzhTbG8zLXdlRTRVNlZSNndQTlA4Z2todFpibm5uQVU3SFhSekkyMHNVM2lORHNkeUo2MmhnTFE5NzhFQ1d4VkYyWDBIdVlvMWw3djN6bDBXLUxIYlF3TDBoNWg0UEtRNHRzYmdnSGZvRjZrdmpNVjBV?oc=5
-- **Source:** Around Prague
-- **Published:** 2026-12-31T16:55:34+00:00
-
-## Iceland worker sacked after telling boss with teen lover to 'keep it in pants' - Daily Star
-
-- **URL:** https://news.google.com/rss/articles/CBMimAFBVV95cUxNSm9qLUo0bVplU1NiaGFjZ1piMUpxN3VlR2NhMENWQ3hrcjNWRXpSangzUXppMzhRcXdQUk9TOFlpNHVhUUtKYi1JRjl0TlFSazlwTW9qZERRbW80MmxRc1l2VXAtZnRsRmlkaHBGalNCd1RabFVuS1dzYktkVWxocnZya3NWTV96Y0pHc05UMkpTY0NXQ1N4TA?oc=5
-- **Source:** Daily Star
-- **Published:** 2026-12-31T16:23:00+00:00
-
-## Mag. 0.6 quake - Iceland: 1.8 km NW of Reykjanestá on Thursday, Dec 31, 2026, at 03:42 pm (Reykjavik time) - just now - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaHZSU3hGZ2dMLUxWbTBHMkc4elc1VTNmcFNzUUgyVEptWlpOQVVjeW9lejN4N0tLZTRoMS12Slh4ODZPT0pJcUpfal9EcnlsMDJEd0pyWjgwNldtNlRLbGRqS19OQ1Q5UDhocjFuM0c4Z2hzQThpamYxaVc0NklGemk3ZFpMa19feW94X2ZicnBqZU51UEFFR3JTUFZVYzhPYUtPZjZaRmdxYU0zbTEyTGx1Z2hZODY5aGFGY2lwcnk?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-31T15:49:00+00:00
-
-## Icelandic winger becomes Luton’s first signing of the January transfer window - Luton Today
-
-- **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVBRclNjSElBUDN2UC1xWHNGeDdYeDJDLVZHRXBSZEEzNFYwRmlDVTU4Z2xGUWR2Tm1pUUowY21WaEpaVzJlZVNqVVRUUnJNRi10bVBkODJwQU1OQ0t5MzlEMVZBWmM2a1J5blhMc1ZvUkJNN2hRUEQyWmVZbzFxenBhVkJsNExpaURyMlRXZThVQkwwenl2aTB5OFljMjVIVVVhY2sxcmZlNXA4WV8tUXExMHRWX3VzMVdxU01PX3lXSENZYnhONENWN2RVUWN4MkFnYmxn?oc=5
-- **Source:** Luton Today
-- **Published:** 2026-12-31T15:36:00+00:00
-
-## Iceland right to sack worker who confronted boss over teenage relationship, tribunal rules - The Independent
-
-- **URL:** https://news.google.com/rss/articles/CBMiqgFBVV95cUxONTYxcGtQQW5EVnA5TUdONW9taEFUYzFwdWtBQ1VuMGZrQXZaNW1QcFJ2N0o0c0lhdHN3bERsaEFNTmdxQTFXQVJGY1RqcXFac2ZFdjNlWmxleWtTQnhqQUgycDg1aWNUZm1Id2wxLTJEa1E2cGxxemR2OThDLTZ3Tl9PanRNbWprdjN1d1llVl9pM2VUSGhxS0R5RXVia3d6T1ppS241dHZmdw?oc=5
-- **Source:** The Independent
-- **Published:** 2026-12-31T15:28:00+00:00
-
-## Iceland worker sacked after confronting boss over 'teenage lover' - The Mirror
-
-- **URL:** https://news.google.com/rss/articles/CBMikgFBVV95cUxPaFZSSG9RVmtwOEJvdFR5bGRxWXlfQ0lWVnhLcWlXSldEWEt0R2FqT3ZLdU1Nc1FTSjlhU016N3BoaGU2VG9RS19kMXYxU3JZMVk3cXhDVjRmSEJCMWFXZlktUzd6cHd5SHRkU2F1eFhGMjZQUnFyejdGYUJzZzZ6VktoVTRILVlkajhiUl9SSkZjd9IBlwFBVV95cUxQYnhpeEdMVEhLOU9lVlZYUXQ0VzRmS2JNVTBEYUNwb1FyYkJVZFFqaXpjTmJXdC1nYVlLUEJ6YTRCRnQ1WXdVZmVvZG9xLVFZX2poNTNIb1Y3UnFVdEtkWEdtREp0bUVwaExNLVY0TUhaam5jVkFkVUI2Nk51ajYxY2xXN1RKRl9uUndGd1NOcUptZDhmcE5J?oc=5
-- **Source:** The Mirror
-- **Published:** 2026-12-31T15:24:00+00:00
-
-## Minor mag. 1.5 earthquake - 13.3 km SSE of Árnes on Thursday, Dec 31, 2026, at 07:51 am (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUZ4dDNfaTdXWXBHZmNfRjI0NjFXZEpUYkhjdzhkQWxvNXpoWjFObjI2ZE4yWUNkbVFOMnVCSGdFeFhlMkRPYTlhUjNPRDJaMHY3aUNwWFQ1Q0N3aERKVHB5UVI2STlWQUQ3Q3JXa3FKdFBvWlpacHlXdTYwVENLeGdXT2taMmFCaC15NXNOVThoZzBUbUh2NEphUE1YTTN1UUppWUp4aGlHNmhobUNLWE1wdEFEZjdNNW4w?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-31T15:21:01+00:00
-
-## Fireworks pollution to blanket the city tonight: “No one escapes it” - Iceland Monitor
-
-- **URL:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMWdSTkVMbTZ2R2N6S1c1NWJfR2lMVG5BWDZOd0kyS1hHTk5xTHVVaHZiMVNGallHRUtfZFlDMEJyV2xlX3ZSdzdiaElXZVZHUjFWbXRNaDF5UVBKS1hST2dnN29Gb1BkTmhBSmt6X3JaNDlhRWZrX244UE9aYnpCUlhoRzQweHpwLVRKTXo0ZlJyd0VtWUItRnczUjdCUlNZWS1jWTBhTDhWSVE2M0x4ejdEVk5mQkM3?oc=5
-- **Source:** Iceland Monitor
-- **Published:** 2026-12-31T15:20:00+00:00
-
-## Iceland worker sacked after ‘confronting boss over relationship with teenager’ - The Telegraph
-
-- **URL:** https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2JoNlByWThXZkVkSWRsRGt5OWt5eENCUDJjVEREYWJ0ME5ZZ0xETFg2OXFPd0JicXRqS2QyMlpYSDliMnowZTA2ZzlYdzAtTWRlaHZBSzgwNXhJWDExYms5T3NsWS1RNDVGWUdVMUs4ZWRmSlBncVZ2U0drMTJBVzlwZEhYaXBuYUpvbHhfX1lpdV9lUHpUZ0thS3M?oc=5
-- **Source:** The Telegraph
-- **Published:** 2026-12-31T15:09:00+00:00
-
-## Forest Lagoon Will Absorb Iceland’s New Spa Tax Increase - Iceland Review
-
-- **URL:** https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlVKWHZRWEliSTVaMy1ha3hCMTJRTlFsSW4xM2FBQWFJNmdPMDNhZk9HUWtERm01ZHV6REFqazVCLXRBQ1JockJ6bjZmWUtvdktzWFdsYjYzNmFreGlsbmRQY0k5YWdnUFBfdDR1R3JvbFRrSHhLSlNPbUsycl8xYWtua2IxSFFONG95NFpEVQ?oc=5
-- **Source:** Iceland Review
-- **Published:** 2026-12-31T15:00:24+00:00
-
-## Minor mag. 1.0 earthquake - Iceland: 2.4 km WNW of Hábunga on Thursday, Dec 31, 2026, at 02:52 pm (Reykjavik time) - Volcano Discovery
-
-- **URL:** https://news.google.com/rss/articles/CBMivAFBVV95cUxNNld5T2xJZDFLcGJCaXVRM3FvQmJfSG1wN3NiNFJzQUl1Wm1peTBnMFk1VnFfcjhvQ2RBeFFqU21zak9kaURWaFN1czJnUi1Gam5jcEcyTGdVWHZIMElNLUlfdVBNX1VqZDFCTnA3Qy12WEQwTkY2cU9Vb3BvZEotZjdSb2JienZ1UjdDQlFKYUt4RkpaYURQRS1yLUhjTXdBU1Q0UWpiRUdfeTlhY2xObnFOUDNlX1g5NE82bQ?oc=5
-- **Source:** Volcano Discovery
-- **Published:** 2026-12-31T14:58:00+00:00
-
-## Northeast Greenland & Scoresby Sund Explorer: Svalbard to Iceland gallery - Oceanwide Expeditions
-
-- **URL:** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOFVlbFJQZTRjNmVMbk1LM3JGRjNSWXEydmRXTGVCY1pqUnVGQ1dlb3BJR3hDOEFkQ3lmR2JmSjdmWS1yZ2VfT1lLZVZXZ3BldVBSMUZOTzI2VzVpczhHWURTX2VSb2tXWGVtX1pFTWhOejRDelZfX2xvc1BqLXZKbEx6Vk9vYjZpQ1FOY2JuQ0EzWkRsTW1WcDVHaEVGak1QR29RSEROeDZodFJGS3doVVRvdkRLVmFrbm9N?oc=5
-- **Source:** Oceanwide Expeditions
-- **Published:** 2026-12-31T14:05:23+00:00
